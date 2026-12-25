@@ -1,0 +1,5 @@
+maps_new.json diff-bytes=0
+landmarks_new.json diff-bytes=0
+world_atlas.json diff-bytes=0
+maps_draft.json diff-bytes=0
+done

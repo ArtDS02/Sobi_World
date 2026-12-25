@@ -1,0 +1,8 @@
+{
+ "prompt": "Create one original standalone hand-painted fantasy exploration game prop on true transparent alpha, isolated and centered with clear margin all around. Subject (Vietnamese art brief, do not write it): front stone bridge railing alone, no deck only. Use no other objects. 6 × 4 · 6 × 1,5 tiles. \nUse image 1 only for the local palette and light. Image 2 only for brushwork and oblique three-quarter overhead camera, do not copy its subject. Show top and front surfaces. Quiet, tactile, soft gouache scumbling with grouped shapes readable small. Warm sunlight from upper left, muted cool plum shade into the right flank and deep foot. Natural edges, no heavy outlines or white rim. No surrounding scenery, dirt base, floor, drop shadow, contact shadow, halo, particles, characters, text, numbers, watermark, grid, border, logo or sheet. All enclosed gaps are transparent. Keep the entire object including extremities within frame. High resolution RGBA PNG. Spans horizontally strictly left to right, parallel top and bottom edges and straight vertical ends, no diagonal perspective. Isolate just the requested piece on alpha. Dark basalt masonry, copper joints. No wood.",
+ "referenced_image_paths": [
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_peak/goc.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cau_lan_can_truoc.png"
+ ],
+ "transparent_background": true
+}

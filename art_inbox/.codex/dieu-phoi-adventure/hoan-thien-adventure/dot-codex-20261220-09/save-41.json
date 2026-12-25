@@ -1,0 +1,252 @@
+{
+ "total": 4122,
+ "moved": 2033,
+ "entries": [
+  {
+   "id": "map_forest_edge",
+   "n": 101,
+   "moved": 51,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_forest_deep",
+   "n": 101,
+   "moved": 0,
+   "furthest": 0
+  },
+  {
+   "id": "map_forest_heart",
+   "n": 101,
+   "moved": 0,
+   "furthest": 0
+  },
+  {
+   "id": "map_mountain_foot",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_mountain_mine",
+   "n": 101,
+   "moved": 51,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_mountain_peak",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_ruins_gate",
+   "n": 101,
+   "moved": 51,
+   "furthest": 46
+  },
+  {
+   "id": "map_ruins_hall",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_ruins_sanctum",
+   "n": 101,
+   "moved": 51,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_forest_hollow",
+   "n": 101,
+   "moved": 51,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_forest_falls",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_forest_marsh",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_mountain_pass",
+   "n": 101,
+   "moved": 52,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_mountain_tunnels",
+   "n": 101,
+   "moved": 51,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_ruins_crypt",
+   "n": 101,
+   "moved": 51,
+   "furthest": 49.254441424099
+  },
+  {
+   "id": "map_coast_beach",
+   "n": 101,
+   "moved": 51,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_coast_reef",
+   "n": 101,
+   "moved": 52,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_coast_cove",
+   "n": 101,
+   "moved": 51,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_darklamp_clock",
+   "n": 101,
+   "moved": 56,
+   "furthest": 59.54829972383762
+  },
+  {
+   "id": "map_darklamp_fountain",
+   "n": 101,
+   "moved": 54,
+   "furthest": 66.48308055437865
+  },
+  {
+   "id": "map_darklamp_citadel",
+   "n": 101,
+   "moved": 51,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_darklamp_library",
+   "n": 101,
+   "moved": 53,
+   "furthest": 44.55333881989093
+  },
+  {
+   "id": "map_darklamp_lighthouse",
+   "n": 100,
+   "moved": 52,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_coast_sunken",
+   "n": 100,
+   "moved": 58,
+   "furthest": 56.568542494923804
+  },
+  {
+   "id": "map_coast_whirl",
+   "n": 100,
+   "moved": 54,
+   "furthest": 53.36665625650534
+  },
+  {
+   "id": "map_ruins_workshop",
+   "n": 100,
+   "moved": 56,
+   "furthest": 51.03920062069938
+  },
+  {
+   "id": "map_sleepless_gate",
+   "n": 100,
+   "moved": 50,
+   "furthest": 50.009999000199954
+  },
+  {
+   "id": "map_sleepless_loom",
+   "n": 100,
+   "moved": 53,
+   "furthest": 45.89117562233507
+  },
+  {
+   "id": "map_sleepless_hill",
+   "n": 100,
+   "moved": 50,
+   "furthest": 46
+  },
+  {
+   "id": "map_sleepless_village",
+   "n": 100,
+   "moved": 50,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_sleepless_shade",
+   "n": 100,
+   "moved": 50,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_storm_landing",
+   "n": 100,
+   "moved": 51,
+   "furthest": 44.55333881989093
+  },
+  {
+   "id": "map_storm_isles",
+   "n": 100,
+   "moved": 53,
+   "furthest": 51.19570294468082
+  },
+  {
+   "id": "map_storm_eyrie",
+   "n": 100,
+   "moved": 57,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_storm_nest",
+   "n": 100,
+   "moved": 50,
+   "furthest": 47.67598976424087
+  },
+  {
+   "id": "map_storm_rods",
+   "n": 100,
+   "moved": 51,
+   "furthest": 52.009614495783374
+  },
+  {
+   "id": "map_turtle_shore",
+   "n": 100,
+   "moved": 52,
+   "furthest": 47.67598976424087
+  },
+  {
+   "id": "map_turtle_ridge",
+   "n": 100,
+   "moved": 50,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_turtle_crown",
+   "n": 100,
+   "moved": 58,
+   "furthest": 53.36665625650534
+  },
+  {
+   "id": "map_turtle_fossil",
+   "n": 100,
+   "moved": 56,
+   "furthest": 46.69047011971501
+  },
+  {
+   "id": "map_turtle_slide",
+   "n": 100,
+   "moved": 50,
+   "furthest": 43.41658669218482
+  }
+ ]
+}

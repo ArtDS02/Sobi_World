@@ -1,0 +1,277 @@
+{
+  "browser-before": {
+    "frames": 35022,
+    "gpuSamples": 440,
+    "median": 19.0,
+    "p95": 43.0,
+    "peak": 75,
+    "memory": 1345,
+    "over25": [
+      {
+        "id": "map_sleepless_loom",
+        "ms": 51.189,
+        "main": [
+          634,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpu": [
+          0,
+          ""
+        ],
+        "gpuPercent": 26,
+        "clock": 1492
+      }
+    ],
+    "over19": 1
+  },
+  "electron-before": {
+    "frames": 35022,
+    "gpuSamples": 737,
+    "median": 22,
+    "p95": 59.1,
+    "peak": 100,
+    "memory": 1667,
+    "over25": [
+      {
+        "id": "map_mountain_mine",
+        "ms": 25.895,
+        "main": [
+          20688,
+          "MajorGC"
+        ],
+        "gpu": [
+          581,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 32,
+        "clock": 607
+      },
+      {
+        "id": "map_ruins_sanctum",
+        "ms": 199.413,
+        "main": [
+          1088,
+          "TimerFire"
+        ],
+        "gpu": [
+          556,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 22,
+        "clock": 315
+      },
+      {
+        "id": "map_ruins_sanctum",
+        "ms": 48.334,
+        "main": [
+          844,
+          "TimerFire"
+        ],
+        "gpu": [
+          536,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 5,
+        "clock": 277
+      },
+      {
+        "id": "map_ruins_sanctum",
+        "ms": 153.094,
+        "main": [
+          818,
+          "TimerFire"
+        ],
+        "gpu": [
+          0,
+          ""
+        ],
+        "gpuPercent": 5,
+        "clock": 277
+      },
+      {
+        "id": "map_ruins_workshop",
+        "ms": 26.431,
+        "main": [
+          4670,
+          "TimerFire"
+        ],
+        "gpu": [
+          0,
+          ""
+        ],
+        "gpuPercent": 34,
+        "clock": 435
+      },
+      {
+        "id": "map_turtle_fossil",
+        "ms": 25.301,
+        "main": [
+          4861,
+          "TimerFire"
+        ],
+        "gpu": [
+          1144,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 15,
+        "clock": 1012
+      }
+    ],
+    "over19": 612
+  },
+  "browser-after": {
+    "frames": 35022,
+    "gpuSamples": 460,
+    "median": 19.0,
+    "p95": 44.95,
+    "peak": 78,
+    "memory": 1380,
+    "over25": [],
+    "over19": 157
+  },
+  "electron-after": {
+    "frames": 35022,
+    "gpuSamples": 541,
+    "median": 24,
+    "p95": 56.9,
+    "peak": 100,
+    "memory": 1835,
+    "over25": [
+      {
+        "id": "map_mountain_peak",
+        "ms": 26.326,
+        "main": [
+          5749,
+          "RunPostTaskCallback"
+        ],
+        "gpu": [
+          0,
+          ""
+        ],
+        "gpuPercent": 31,
+        "clock": 682
+      }
+    ],
+    "over19": 771
+  },
+  "browser-final": {
+    "frames": 35022,
+    "gpuSamples": 447,
+    "median": 19,
+    "p95": 43.0,
+    "peak": 78,
+    "memory": 1782,
+    "over25": [
+      {
+        "id": "map_forest_deep",
+        "ms": 25.757,
+        "main": [
+          8739,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpu": [
+          1373,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpuPercent": 10,
+        "clock": 1492
+      },
+      {
+        "id": "map_darklamp_fountain",
+        "ms": 25.218,
+        "main": [
+          5945,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpu": [
+          723,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpuPercent": 28,
+        "clock": 840
+      },
+      {
+        "id": "map_sleepless_gate",
+        "ms": 25.733,
+        "main": [
+          5480,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpu": [
+          738,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpuPercent": 16,
+        "clock": 1410
+      },
+      {
+        "id": "map_turtle_fossil",
+        "ms": 26.618,
+        "main": [
+          6411,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpu": [
+          778,
+          "ThreadControllerImpl::RunTask"
+        ],
+        "gpuPercent": 19,
+        "clock": 450
+      }
+    ],
+    "over19": 670
+  },
+  "electron-final": {
+    "frames": 35022,
+    "gpuSamples": 461,
+    "median": 25,
+    "p95": 56.9,
+    "peak": 100,
+    "memory": 1948,
+    "over25": [
+      {
+        "id": "map_coast_sunken",
+        "ms": 25.97,
+        "main": [
+          8258,
+          "RunPostTaskCallback"
+        ],
+        "gpu": [
+          577,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 29,
+        "clock": 817
+      },
+      {
+        "id": "map_coast_sunken",
+        "ms": 26.285,
+        "main": [
+          9239,
+          "RunPostTaskCallback"
+        ],
+        "gpu": [
+          54,
+          "Scheduler::RunTask"
+        ],
+        "gpuPercent": 0,
+        "clock": 765
+      },
+      {
+        "id": "map_turtle_fossil",
+        "ms": 25.547,
+        "main": [
+          5838,
+          "RunPostTaskCallback"
+        ],
+        "gpu": [
+          0,
+          ""
+        ],
+        "gpuPercent": 16,
+        "clock": 1237
+      }
+    ],
+    "over19": 665
+  }
+}

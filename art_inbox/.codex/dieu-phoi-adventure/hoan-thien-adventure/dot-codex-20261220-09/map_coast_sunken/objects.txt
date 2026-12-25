@@ -1,0 +1,55 @@
+objects of map_coast_sunken (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_c4_a             closed   vat/obj-chest_c4_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_c4_a             open     vat/obj-chest_c4_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_c4_b             closed   vat/obj-chest_c4_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_c4_b             open     vat/obj-chest_c4_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_c4_c             closed   vat/obj-chest_c4_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_c4_c             open     vat/obj-chest_c4_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_c4_hidden        closed   vat/obj-chest_c4_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_c4_hidden        open     vat/obj-chest_c4_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_c4_vault         closed   vat/obj-chest_c4_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_c4_vault         open     vat/obj-chest_c4_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_c4_a              default  vat/obj-herb_c4_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_c4_b               default  vat/obj-ore_c4_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_c4              default  vat/obj-spring_c4-default.png          92x78    magic__thanh_chim__suoi_hoi_thanh_chim x1
+lore    lore_c4_wall           default  vat/obj-lore_c4_wall-default.png       76x91    stone__thanh_chim__bia_thanh_chim x1
+lore    lore_c4_gate           default  vat/obj-lore_c4_gate-default.png       76x91    stone__thanh_chim__bia_thanh_chim x1
+portal  map_coast_sunken       off      vat/obj-map_coast_sunken-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_coast_sunken       on       vat/obj-map_coast_sunken-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_c4_w              locked   vat/obj-exit_c4_w-locked.png          116x83    stone__thanh_chim__loi_thanh_chim_khoa_doc x1
+exit    exit_c4_w              open     vat/obj-exit_c4_w-open.png            116x82    stone__thanh_chim__loi_thanh_chim_mo_doc x1
+19 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_coast_sunken\contact-sheet.png
+g_c4_a           closed=True  open=True  ok
+g_c4_b           closed=True  open=True  ok
+g_c4_c           closed=True  open=True  ok
+g_c4_d           closed=True  open=True  ok
+g_c4_e           closed=True  open=True  ok
+g_c4_f           closed=True  open=True  ok
+g_c4_g           closed=True  open=True  ok
+g_c4_h           closed=True  open=True  ok
+g_c4_i           closed=True  open=True  ok
+g_c4_j           closed=True  open=True  ok
+g_c4_k           closed=True  open=True  ok
+g_c4_l           closed=True  open=True  ok
+g_c4_elite       closed=True  open=True  ok
+g_c4_boss        closed=True  open=True  ok
+g_c4_mimic       closed=True  open=True  ok
+g_c4_mut         closed=True  open=True  ok
+exit_c4_w        closed=True  open=True  ok
+chest_c4_a       closed=True  open=True  ok
+chest_c4_b       closed=True  open=True  ok
+chest_c4_c       closed=True  open=True  ok
+chest_c4_hidden  closed=True  open=True  ok
+chest_c4_vault   closed=True  open=True  ok
+spring_c4        closed=True  open=True  ok
+herb_c4_a        closed=True  open=True  ok
+ore_c4_b         closed=True  open=True  ok
+lore_c4_wall     closed=True  open=True  ok
+lore_c4_gate     closed=True  open=True  ok
+cover_c4_a       closed=True  open=True  ok
+cover_c4_b       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_coast_reef closed=True  open=True  ok
+walk check: 31 places, 0 failing

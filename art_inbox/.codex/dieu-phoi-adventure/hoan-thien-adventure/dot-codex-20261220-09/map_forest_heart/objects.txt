@@ -1,0 +1,54 @@
+objects of map_forest_heart (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_f3_hidden        closed   vat/obj-chest_f3_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_f3_hidden        open     vat/obj-chest_f3_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_f3_root          closed   vat/obj-chest_f3_root-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_f3_root          open     vat/obj-chest_f3_root-open.png         80x66    wood__chung__ruong_go_mo x1
+chest   chest_forest_heart_3   closed   vat/obj-chest_forest_heart_3-closed.png   72x61    magic__chung__ruong_an x1
+chest   chest_forest_heart_3   open     vat/obj-chest_forest_heart_3-open.png   80x68    magic__chung__ruong_an_mo x1
+chest   chest_forest_heart_4   closed   vat/obj-chest_forest_heart_4-closed.png   72x61    magic__chung__ruong_an x1
+chest   chest_forest_heart_4   open     vat/obj-chest_forest_heart_4-open.png   80x68    magic__chung__ruong_an_mo x1
+gate    gate_f3_shadow         closed   vat/obj-gate_f3_shadow-closed.png     158x249   magic__chung__cong_bong_toi_doan_ngang x1
+gate    gate_f3_shadow         open     vat/obj-gate_f3_shadow-open.png       114x52    magic__chung__cong_bong_toi_mo_ngang x1
+spring  spring_f3              default  vat/obj-spring_f3-default.png          88x65    magic__chung__suoi_hoi_rung x1
+lore    lore_f3_root           default  vat/obj-lore_f3_root-default.png       62x84    stone__chung__bia_rung x1
+shrine  shrine_f3              default  vat/obj-shrine_f3-default.png         118x113   magic__chung__shrine x1
+portal  map_forest_heart       off      vat/obj-map_forest_heart-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_forest_heart       on       vat/obj-map_forest_heart-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_f3_west           locked   vat/obj-exit_f3_west-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_f3_west           open     vat/obj-exit_f3_west-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+exit    exit_f3_north          locked   vat/obj-exit_f3_north-locked.png      165x88    wood__chung__loi_rung_duong_khoa_ngang x1
+exit    exit_f3_north          open     vat/obj-exit_f3_north-open.png        164x87    wood__chung__loi_rung_duong_mo_ngang x1
+exit    exit_f3_next           locked   vat/obj-exit_f3_next-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_f3_next           open     vat/obj-exit_f3_next-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+prop    prop_adv_lm_f3@21,12   default  vat/v022.png                          208x227   scene piece moc (retouched game art)
+22 pictures, 0 missing
+contact sheet 1680x2100 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_forest_heart\contact-sheet.png
+g_f3_boss        closed=True  open=True  ok
+g_f3_a           closed=True  open=True  ok
+g_f3_b           closed=True  open=True  ok
+g_f3_c           closed=True  open=True  ok
+g_f3_d           closed=True  open=True  ok
+g_f3_e           closed=True  open=True  ok
+g_f3_f           closed=True  open=True  ok
+g_f3_g           closed=True  open=True  ok
+g_f3_sleep       closed=True  open=True  ok
+g_forest_heart_13 closed=True  open=True  ok
+g_forest_heart_11_2 closed=True  open=True  ok
+gate_f3_shadow   closed=False open=True  ok
+exit_f3_west     closed=True  open=True  ok
+exit_f3_north    closed=True  open=True  ok
+exit_f3_next     closed=True  open=True  ok
+chest_f3_hidden  closed=True  open=True  ok
+chest_f3_root    closed=False open=True  ok
+chest_forest_heart_3 closed=True  open=True  ok
+chest_forest_heart_4 closed=True  open=True  ok
+spring_f3        closed=True  open=True  ok
+lore_f3_root     closed=True  open=True  ok
+cover_f3_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+shrine_f3        closed=True  open=True  ok
+spawn_from_forest_deep closed=True  open=True  ok
+spawn_from_mountain_foot closed=True  open=True  ok
+spawn_from_forest_falls closed=True  open=True  ok
+walk check: 27 places, 0 failing

@@ -1,0 +1,22 @@
+{
+  "id": "magic__trai_mo",
+  "attempt": 1,
+  "prompt": "Use case: precise-object-edit. Image 1 camera, 2 and 3 rock brushwork, 4 coastal color only. Edit image 5 ONLY for its second game state. Keep the exact original geometry of the lower half of this specific closed stone clam, registered to the canvas with a transparent 5.5 percent margin on the left and right and 7 percent at the bottom. Same width, same perspective, same three tiny barnacles on the lower right at exactly the original position, same dark charcoal plum colors and shadows. Change only the seam, slightly raising the upper lip in place to show a small softly glowing pale turquoise round pearl in a narrow crack between the shells, barely open. Illumination confined to that narrow gap. No rays. Keep all outer contours, especially the bottom edge, identical. Use 9:7 landscape, high resolution.\nHand-painted fantasy world map object, 3/4 overhead with the front facing the viewer and the upper plane visible. A few broad rounded groups of brush strokes with thin darker local edges. Low-key lighting with warm soft upper left ridges, violet cool shadows lower right and deeply shaded underside. Muted colors. True transparent PNG. One complete isolated subject only, clear margins on every side. Absolutely no ground, surrounding debris, shadow cast underneath, aura, fog, thick outlines, lettering, emblem, frame or watermark. No photorealism, shiny 3D, vector graphics or pixel art.",
+  "refs": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/kiem/stone__trai_dong-2/stone__trai_dong.png"
+  ],
+  "hashes": [
+    "4EDEDABA2C2A8A14946AEC23D9B5A2CFEB12A788B0466E40483B7E26D461310F",
+    "1F96CDAF36DF2ECF9069C47FEF2F254A292C9A7E87C8880C02C5E21719609488",
+    "F2662860E9B39AF1CC2F232C0CF2B48F7EB17D3F44DD0257A20ABCB93D541B13",
+    "8DA1BF63E6AFFE3654237506DC0485D6C3FEB9110BC23167E4E94002E4122928",
+    "AE68A5C5FF7AD9CE2E664E925D452F97FCD6B9DF4EE0540740FE1562810936D0"
+  ],
+  "change": "không",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}

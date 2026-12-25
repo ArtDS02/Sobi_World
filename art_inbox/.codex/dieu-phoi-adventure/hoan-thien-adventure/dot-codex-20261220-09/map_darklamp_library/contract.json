@@ -1,0 +1,33 @@
+{
+ "name": "Thư Viện Chìm",
+ "focus": "cửa chạm khắc",
+ "landmark": {
+  "nameVi": "Cửa thư viện chạm khắc",
+  "x": 66,
+  "y": 3,
+  "w": 4,
+  "h": 4,
+  "map": "map_darklamp_library"
+ },
+ "water": "vùng ngập phía đông chảy xuống nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 2,
+  "covers": 1,
+  "lore": 2,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

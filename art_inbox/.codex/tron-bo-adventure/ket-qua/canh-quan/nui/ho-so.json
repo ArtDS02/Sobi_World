@@ -1,0 +1,98 @@
+[
+  {
+    "file": "stone__lo_ren_bo_hoang.png",
+    "lop": 2,
+    "co_o": [
+      3.0,
+      2.5
+    ],
+    "chan": [
+      128,
+      208
+    ],
+    "o_chiem": [
+      2.8,
+      1.25
+    ],
+    "nhom_cao": "vat_roi",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__phu_n5_a.png",
+    "lop": 4,
+    "co_o": [
+      14.0,
+      11.0
+    ],
+    "chan": [
+      568,
+      888
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "phu_khu_an",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_n5.png",
+    "lop": 2,
+    "co_o": [
+      3.0,
+      4.225
+    ],
+    "chan": [
+      128,
+      346
+    ],
+    "o_chiem": [
+      3,
+      3
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "wood__khung_chong_ham.png",
+    "lop": 2,
+    "co_o": [
+      4.0,
+      3.0
+    ],
+    "chan": [
+      168,
+      248
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "vat_roi",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  }
+]

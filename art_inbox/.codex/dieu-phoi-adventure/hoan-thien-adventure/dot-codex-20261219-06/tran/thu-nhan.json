@@ -1,0 +1,224 @@
+{
+ "du_cong": [
+  "chain_censer",
+  "shadow_priest",
+  "guard_crooked_mirror"
+ ],
+ "loai": {
+  "chain_censer": {
+   "so_khung": 44,
+   "ngoai_tran": [
+    "chain_censer_corr_prowl.png",
+    "chain_censer_corr_sleep.png"
+   ],
+   "ho_so": "9e4f0a4d0a6be63bb3c0e32e1c22da060c797a51dda29270575ac6de80e1955a",
+   "giu_nguyen_json": false,
+   "doi_chieu": null,
+   "thay": [
+    {
+     "tep": "chain_censer_corr_cast_3.png",
+     "nguon": "tran/sua4/chain_censer/cat/chain_censer_corr_cast_3.png",
+     "truoc": "bc22547a3252160c501282176985cf51d8684dc51008a52ff10701ffc16032f2",
+     "sau": "2766afef6a8f48e5ad4671a39cf74d2bd96501d471ef85a14703eac2c5a9a438"
+    }
+   ],
+   "hanh_dong": [
+    {
+     "id": "chain_censer/idle",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/attack",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/cast",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/dodge",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/guard",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/hurt",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/ko",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/sacrifice",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/stun",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/ultimate",
+     "con_thieu": []
+    },
+    {
+     "id": "chain_censer/victory",
+     "con_thieu": []
+    }
+   ],
+   "du_cong": true
+  },
+  "shadow_priest": {
+   "so_khung": 44,
+   "ngoai_tran": [],
+   "ho_so": "778abb40dfeab28444ea9990d5c6cc699941ffc24ad2376c947f2298c44b0417",
+   "giu_nguyen_json": false,
+   "doi_chieu": null,
+   "thay": [
+    {
+     "tep": "shadow_priest_corr_cast_3.png",
+     "nguon": "tran/sua4/shadow_priest/cat/shadow_priest_corr_cast_3.png",
+     "truoc": "e4eea391fcc8a518d12e2c7f74b6605da04bf4065ce43f9eb0e421ca14582686",
+     "sau": "073664c5da9fa8e7234c8bc4952947efd920d6be0b03b630048f72f74b40d6fa"
+    },
+    {
+     "tep": "shadow_priest_corr_hurt_1.png",
+     "nguon": "tran/sua4/shadow_priest/cat/shadow_priest_corr_hurt_1.png",
+     "truoc": "e09f37914a77b85509973ad1e2caf214ac1031fdec16845cf905a85d3f0cc4a7",
+     "sau": "4491337d5c40d5121d4af93a78163aef55ef318c3652d039926694deda7b2d95"
+    },
+    {
+     "tep": "shadow_priest_corr_hurt_4.png",
+     "nguon": "tran/sua4/shadow_priest/cat/shadow_priest_corr_hurt_4.png",
+     "truoc": "0a7a63f7db3c0b765123d6f1b7d85404d582ebe241f63bf8cc904b78b09836b2",
+     "sau": "63b4405d87604f0b94e4a3293334adf88bf96b5183766aec4c71de1b0d8ae04f"
+    },
+    {
+     "tep": "shadow_priest_corr_ultimate_4.png",
+     "nguon": "tran/sua4/shadow_priest/cat/shadow_priest_corr_ultimate_4.png",
+     "truoc": "6b964b37717d42ada98f8850d42f719536cd26374aea14d9d94ddf5f2ac48878",
+     "sau": "493c164a00858c9f2965ec648b1396abc5adf2e840034c36f1c420754eb50978"
+    }
+   ],
+   "hanh_dong": [
+    {
+     "id": "shadow_priest/idle",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/attack",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/cast",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/dodge",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/guard",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/hurt",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/ko",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/sacrifice",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/stun",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/ultimate",
+     "con_thieu": []
+    },
+    {
+     "id": "shadow_priest/victory",
+     "con_thieu": []
+    }
+   ],
+   "du_cong": true
+  },
+  "guard_crooked_mirror": {
+   "so_khung": 40,
+   "ngoai_tran": [],
+   "ho_so": "44e65cf3885b5ab67d32a36a5f3075e6281af69e63e8963b0454221f8e86f2c4",
+   "giu_nguyen_json": true,
+   "doi_chieu": "48af3f600c902a15a23ee6f39c43a170052209fed2e6f13a224a3780b5767714",
+   "thay": [
+    {
+     "tep": "guard_crooked_mirror_corr_hurt_1.png",
+     "nguon": "tran/sua4/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_1.png",
+     "truoc": "ee4c29066225f3fe937e70d4af2860505cb9c9164dfdb0ce7d4a62db6ae93fea",
+     "sau": "1da5ab3c56a448db363a89d0113c96a0cd403972a93abb38bfccf5581db19233"
+    },
+    {
+     "tep": "guard_crooked_mirror_corr_hurt_3.png",
+     "nguon": "tran/sua4/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_3.png",
+     "truoc": "292d52bddcdca80d9a6c8896bd704a193a707316285efd3769b16d8ca2214abf",
+     "sau": "0c6b6de9b457d08eacc4ca97ee88ab6040270dc60ae46c527b75686a73de222b"
+    },
+    {
+     "tep": "guard_crooked_mirror_corr_hurt_4.png",
+     "nguon": "tran/sua4/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_4.png",
+     "truoc": "a6597ce997a45fa18586f3d354f62a180adf1085dbbf52cf78fa5e117311e929",
+     "sau": "212d831581f068336d9f1d2993215701854d14d85d5fb82d9a43f6eba5e683d7"
+    }
+   ],
+   "hanh_dong": [
+    {
+     "id": "guard_crooked_mirror/idle",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/attack",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/cast",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/dodge",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/guard",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/hurt",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/ko",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/stun",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/ultimate",
+     "con_thieu": []
+    },
+    {
+     "id": "guard_crooked_mirror/victory",
+     "con_thieu": []
+    }
+   ],
+   "du_cong": true
+  }
+ }
+}

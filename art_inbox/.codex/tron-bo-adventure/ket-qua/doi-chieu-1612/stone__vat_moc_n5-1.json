@@ -1,0 +1,10 @@
+{
+  "id": "stone__vat_moc_n5-1",
+  "refs": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_tunnels/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png"
+  ],
+  "prompt": "Create one original transparent RGBA game sprite, a separate prop for a hand-painted top-down exploration map. Image 1 is ONLY the color and camera reference: use the dim cool charcoal-plum stone of its cave walls, never the brighter walkway or red pools. Image 2 and 3 are ONLY references for the softly brushed rendering and fine natural broken edge. Do not copy their colors, structures or vegetation. Subject: one massive SEALED stone doorway landmark for an ancient underground tunnel. One intact freestanding upright, closed, solid stone double door in a heavy arched surround of uneven slate blocks, broad structured feet and a single oversized interlocking circular stone plug visibly pinning both doors shut at the central join. No opening, no stairs, no glow. Tall silhouette, height 1.40 times its width. Keep the circular mechanical stone seal very legible at just 120 px width. Shallow overhead three-quarter view with visible upper planes and front, facing the bottom of the canvas, no perspective convergence. Soft broad brushwork with restrained tiny chipped details, large grouped shapes, thin local-color edges. Keep most stone dark and muted (#453d4c), lower edges shaded cool deep aubergine, subtle glancing warm light from top left along a few worn edges, no bright white. No heavy outlines, no gloss, no photorealism, no hard vector look, no text, logo or symbols. Absolutely no scenery, floor patch, backing, plinth, shadow below the object, aura or surrounding debris. Preserve full silhouette with small transparent padding on every side.",
+  "mod": ""
+}

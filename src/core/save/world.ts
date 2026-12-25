@@ -1,11 +1,12 @@
-// World save document v11 (ARCHITECTURE §9, AUDIT_AND_PLAN §d): world-level state shared by every Area,
+// World save document v13 (ARCHITECTURE §9, AUDIT_AND_PLAN §d): world-level state shared by every Area,
 // plus one opaque slice per Area under `areas` that the Area's own schema validates.
 import { z } from 'zod';
+import { CONTENT } from '../config/content';
 import { goalsSchema, initialGoals, type GoalsState } from '../goals/state';
 import { initialLive, liveSchema, type LiveState } from '../live/state';
 import { newPlayer, playerSchema, type PlayerSave } from '../player/player';
 
-export const WORLD_SAVE_VERSION = 11;
+export const WORLD_SAVE_VERSION = 13;
 
 export const CURRENCY_VALUES = ['coins', 'gems', 'eventTokens'] as const;
 export type Currency = (typeof CURRENCY_VALUES)[number];
@@ -21,10 +22,16 @@ export interface WorldTransaction {
   note?: string;
 }
 
+/** How much light and how many particles the scenes show (decision 057, B8): for slow machines and light-sensitive players. */
+export const EFFECTS_MODES = ['off', 'light', 'full'] as const;
+export type EffectsMode = (typeof EFFECTS_MODES)[number];
+
 export interface WorldSettings {
   musicOn: boolean;
   sfxOn: boolean;
   reduceMotion: boolean;
+  /** Independent of reduceMotion (that one stops movement; this one is the amount of light and particles). */
+  effects: EffectsMode;
   tutorialDone: boolean;
   lastExportAt: number | null;
 }
@@ -49,6 +56,8 @@ export interface WorldSave {
     stats: Record<string, number>; // stat id -> count, absent = 0
     claimed: Record<string, number>; // achievement id -> claimed at
     daily: { lastDay: number | null; streak: number };
+    /** Highest world level whose reward (content progression.worldLevel.rewards) was already paid (v13, decision 056). */
+    levelRewardsPaid: number;
   };
   /** Discovered ids per kind (`breed`, `crop`, `item`, later `fish`…) and the Codex milestones already claimed (v10). */
   collection: { discovered: Record<string, string[]>; claimed: string[] };
@@ -56,6 +65,8 @@ export interface WorldSave {
   goals: GoalsState;
   /** The festival, the merchant and the test switches (v11). */
   live: LiveState;
+  /** Cosmetic unlocks that belong to the player, not to an Area (v13, decision 056): the plot skins forged so far. */
+  cosmetics: { plotSkins: string[] };
   settings: WorldSettings;
   /** Area id -> that Area's state; validated by the Area's save spec. */
   areas: Record<string, unknown>;
@@ -87,14 +98,17 @@ export const worldSaveSchema = z.object({
     stats: z.record(z.string(), nonNeg),
     claimed: z.record(z.string(), time),
     daily: z.object({ lastDay: z.number().int().nullable(), streak: z.number().int().min(0) }),
+    levelRewardsPaid: z.number().int().min(1),
   }),
   collection: z.object({ discovered: z.record(z.string(), z.array(z.string())), claimed: z.array(z.string()) }),
   goals: goalsSchema,
   live: liveSchema,
+  cosmetics: z.object({ plotSkins: z.array(z.string().min(1)) }),
   settings: z.object({
     musicOn: z.boolean(),
     sfxOn: z.boolean(),
     reduceMotion: z.boolean(),
+    effects: z.enum(EFFECTS_MODES),
     tutorialDone: z.boolean(),
     lastExportAt: time.nullable(),
   }),
@@ -111,20 +125,23 @@ export function emptyWorld(now: number, settings: WorldSettings, firstArea: stri
     wallet: { coins: 0, gems: 0, eventTokens: 0 },
     inventory: { items: {} },
     transactions: [],
-    progression: { areas: {}, stats: {}, claimed: {}, daily: { lastDay: null, streak: 0 } },
+    progression: { areas: {}, stats: {}, claimed: {}, daily: { lastDay: null, streak: 0 }, levelRewardsPaid: 1 },
     collection: { discovered: {}, claimed: [] },
     goals: initialGoals(now),
     live: initialLive(),
+    cosmetics: { plotSkins: [] },
     settings,
     areas: {},
   };
 }
 
-/** Settings of a new world; `reduceMotion` = the OS preference at first launch (spec §11.3). */
+/** Settings of a new world (sound off until the player turns it on; existing saves keep their own values);  `reduceMotion` = the OS preference at first launch (spec §11.3). */
 export const defaultSettings = (opts: { reduceMotion?: boolean } = {}): WorldSettings => ({
-  musicOn: true,
-  sfxOn: true,
+  musicOn: CONTENT.defaults.newSave.musicOn,
+  sfxOn: CONTENT.defaults.newSave.sfxOn,
   reduceMotion: opts.reduceMotion ?? false,
+  // A player whose system asks for less motion starts on the gentle level; everyone else on the full look.
+  effects: opts.reduceMotion ? 'light' : 'full',
   tutorialDone: false,
   lastExportAt: null,
 });

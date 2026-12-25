@@ -1,0 +1,15 @@
+{
+ "before": "09f83afdc6e9ed75a206fa8e49bd80985c32096a9da5e85f02bc4fb89c744d72",
+ "source": "952de19933084ae31bfdfe0057f4d3017347801686f780e6cd5477187a47b79d",
+ "extra": 4,
+ "changes": {},
+ "values": {
+  "chest_v5_a": 0.06737,
+  "chest_v5_b": 0.06822,
+  "chest_v5_c": 0.05891,
+  "chest_v5_hidden": 0.08692,
+  "chest_v5_boss": 0.06164,
+  "map_sleepless_shade": 0.24735,
+  "exit_v5_n": 0.17238
+ }
+}

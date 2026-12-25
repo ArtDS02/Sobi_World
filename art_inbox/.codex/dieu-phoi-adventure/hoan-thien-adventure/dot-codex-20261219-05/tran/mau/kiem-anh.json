@@ -1,0 +1,11 @@
+{
+ "enemy_mossling": {
+  "khung": 44,
+  "it_nhat": 12668,
+  "diem": 16,
+  "sai_so": 2.2005777929892393e-06,
+  "fps": 52.25,
+  "anh": "tran/mau/enemy_mossling.jpg",
+  "sha": "87c19bc170b3adc36322640f59db735d7a2bd81361c8e38f227bc6afd2c5d53d"
+ }
+}

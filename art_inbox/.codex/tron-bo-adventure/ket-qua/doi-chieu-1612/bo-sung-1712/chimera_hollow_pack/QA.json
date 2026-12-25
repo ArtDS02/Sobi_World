@@ -1,0 +1,63 @@
+{
+ "id": "chimera_hollow_pack",
+ "luot": 1,
+ "chon": 1,
+ "diem": 9,
+ "loi": "",
+ "nhan_xet": "Lượt riêng 1/1 sau 3/3. Còn đủ bốn móng, hai đầu và mặt nạ. Mắt nhỏ trên nền tối. Đặt trên phần đất sáng.",
+ "file": "xuat/chimera_hollow_pack_map.png",
+ "ho_so": {
+  "id": "chimera_hollow_pack",
+  "file": "quai/chimera_hollow_pack_map.png",
+  "huong": "phai",
+  "chan": [
+   546,
+   630
+  ],
+  "be_ngang_chan": 753
+ },
+ "do": {
+  "goc": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/cuoi-quai/chimera_hollow_pack/goc/chimera_hollow_pack_map-1.png",
+   "sha256": "6fdfefeafb3aae8cca73d8812b35118c069703240eebef851270e330fd07cd35"
+  },
+  "co": [
+   1024,
+   684
+  ],
+  "cat": [
+   164,
+   112,
+   1362,
+   906
+  ],
+  "le": [
+   164,
+   112,
+   174,
+   118
+  ],
+  "ton": [
+   28,
+   50,
+   86
+  ],
+  "nen": [
+   28,
+   152,
+   88
+  ],
+  "loi": [],
+  "alpha": [
+   [
+    379965
+   ],
+   [
+    375463
+   ],
+   [
+    372998
+   ]
+  ]
+ }
+}

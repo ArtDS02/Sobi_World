@@ -1,0 +1,13 @@
+{
+  "prompt": "One full-body original enemy idle sprite for a cozy hand-painted RPG overworld. Reference 1 gives exact character, proportions, color and corruption. Reference 2 only for light and habitat. Last two references for brushwork and camera only. A gigantic low squat toad with precisely four grounded clawed legs. Massive wide jaw slightly open in angry idle with ivory teeth visible, NOT roaring. Exactly two short, broken bronze lamp posts bent and chained into the ridges of its back, dull unlit, no aura. A few swallowed lanterns barely visible in the translucent dull amber throat sac. One large rough black spiked cluster grown into the near shoulder, magenta core in that shoulder, glowing thin cracks. Dusky neutral gray-brown skin, muted ocher accents, median brightness 73/255, muted neutral saturation around 22 percent. Face screen RIGHT. True elevated 40 degree overhead three quarter view of head and wide back. Far feet higher than near. Alert fierce narrowed luminous magenta eyes, idle still. Broad softly painted shapes, subtle darker outlines, diffuse light from upper left. Jagged matte dark rough crystals with a few connected magenta fissures growing asymmetrically. Preserve visible eyes and core even at thumbnail size. No glow except eyes, fissures and core. No particles, aura, shadow, ground, props, text, watermark, frame or scenery. Transparent RGBA background crisp contour. Large canvas 1600 on the long side, creature fills 85 percent. Clear air beyond every tip.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/08/lamp_eater/kiem/nhan-dang/lamp_eater_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/thanh_den_tat/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png"
+  ],
+  "change": "không",
+  "id": "lamp_eater",
+  "attempt": 1
+}

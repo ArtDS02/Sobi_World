@@ -1,0 +1,25 @@
+{
+ "note": "Đèo Gió",
+ "region": "nui",
+ "landmark": {
+  "scale": 1.3
+ },
+ "puzzle": "chung/cot_set_tat",
+ "bridges": [
+  [
+   31.2,
+   11,
+   5.2,
+   3.2,
+   "h"
+  ]
+ ],
+ "put": {
+  "nui/cot_co_gio": "26,8 44,8 34,30 16,34",
+  "nui/co_day": "39,6 60,30",
+  "nui/cot_da_a": "10,8 66,14*.9",
+  "nui/cot_da_b": "28,34 58,34",
+  "nui/leu_nghi": "10,32*.8",
+  "nui/thong_kho_a": "6,14 48,34 64,6"
+ }
+}

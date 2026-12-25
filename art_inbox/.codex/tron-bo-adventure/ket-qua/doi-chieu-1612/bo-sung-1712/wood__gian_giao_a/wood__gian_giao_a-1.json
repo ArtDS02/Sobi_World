@@ -1,0 +1,14 @@
+{
+  "prompt": "One wooden sculptor's scaffold. A squat wide freestanding raw-wood construction staging, slightly wider than tall. One broad plank work deck at waist height above four stout square timber legs, crossed diagonal timber braces visibly supporting the deck at each end. Low wooden safety rail running behind the platform. Short wooden ladder with four rungs leaning up on the RIGHT end from the ground. Coil of dusty hemp rope and one wooden mallet laid on left end. A narrow muted sage cloth hangs over left rail. No roof, no canopy, no walls, no stone or sculpture. Open air gaps between the legs, ladder rungs and cross-braces must be empty transparent holes. Match reference 3 for pale weathered wood values, NOT the shape. Muted ash-brown pine dusted with pale sandstone powder: dominant dusty brown (#998066), restrained honey highlights (#b69c7d), dusky cool shaded faces (#64534a). Dry muted earths, low saturation, soft values overall; no vivid orange, no black, no white.\nFirst image is area palette reference only. Second shows painting technique. Last image shows a DIFFERENT variant in the same set; do not copy or mirror. Three quarter overhead view like the last reference, front-facing and broad upper surfaces visible. Original 2D hand-painted cozy game world map prop. Clean broad tactile brush marks, local thin edges, warm grazing light from upper LEFT, cool shadows to lower right. Deepest shadows inside the object near the feet. Fully isolated, large centered, clear margins all sides. Real transparent alpha background INCLUDING EVERY gap between elements, no shadow on the ground. No floating scraps, ground, grass, base plate, haze, people, effects, labels, text, logo or watermark. No thick outline, vector art, pixel art, glossy 3D or photorealism.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/xuong_tuong/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cau_lan_can_truoc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/xuong_tuong/wood__gian_giao_b.png"
+  ],
+  "transparent_background": true,
+  "change": "Lấy sắc gỗ phủ bụi sa thạch theo mẫu b, giữ kết cấu giàn thấp hở và tránh mảng sáng chói.",
+  "id": "wood__gian_giao_a",
+  "attempt": 1,
+  "luot_cu": 3,
+  "bo_sung": 1
+}

@@ -1,0 +1,30 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_turtle_fossil.png",
+ "sha": "8db56ea8e8be0c85e0c71a573f201a4b62539da5bc1258e1081f6ef299260dd2",
+ "mau": {
+  "e28c46": "d1b284",
+  "ceb28c": "cbac7e",
+  "9e8668": "c6a779",
+  "969668": "d7b88a",
+  "462c22": "735247",
+  "704a3c": "695748",
+  "46b2ac": "398785"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  2
+ ],
+ "lat": 357,
+ "hep": [
+  [
+   42.375,
+   24.125,
+   69.18,
+   4.5,
+   4.75
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_turtle_fossil.md"
+}

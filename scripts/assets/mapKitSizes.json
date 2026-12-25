@@ -1,0 +1,606 @@
+{
+  "adv_map_chest_gold": [
+    242,
+    237
+  ],
+  "adv_map_chest_gold_open": [
+    263,
+    296
+  ],
+  "adv_map_chest_hidden": [
+    241,
+    240
+  ],
+  "adv_map_chest_hidden_open": [
+    263,
+    298
+  ],
+  "adv_map_chest_mimic": [
+    387,
+    390
+  ],
+  "adv_map_chest_silver": [
+    242,
+    236
+  ],
+  "adv_map_chest_silver_open": [
+    264,
+    295
+  ],
+  "adv_map_chest_wood": [
+    241,
+    236
+  ],
+  "adv_map_chest_wood_open": [
+    266,
+    296
+  ],
+  "adv_map_coast_corrupt_coral": [
+    256,
+    248
+  ],
+  "adv_map_coast_corrupt_driftwood": [
+    278,
+    211
+  ],
+  "adv_map_coast_corrupt_kelp": [
+    247,
+    304
+  ],
+  "adv_map_coast_corrupt_pool": [
+    290,
+    178
+  ],
+  "adv_map_coast_cover_awning": [
+    310,
+    283
+  ],
+  "adv_map_coast_cover_palm_one": [
+    307,
+    250
+  ],
+  "adv_map_coast_cover_palms_big": [
+    391,
+    314
+  ],
+  "adv_map_coast_cover_seacave_ceiling": [
+    394,
+    259
+  ],
+  "adv_map_coast_edge_cliff": [
+    609,
+    209
+  ],
+  "adv_map_coast_edge_stairs": [
+    277,
+    284
+  ],
+  "adv_map_coast_exit_clam": [
+    246,
+    190
+  ],
+  "adv_map_coast_exit_clam_open": [
+    244,
+    266
+  ],
+  "adv_map_coast_exit_coralwall": [
+    297,
+    205
+  ],
+  "adv_map_coast_exit_coralwall_open": [
+    312,
+    222
+  ],
+  "adv_map_coast_exit_dock_arch": [
+    240,
+    224
+  ],
+  "adv_map_coast_exit_ladder": [
+    128,
+    280
+  ],
+  "adv_map_coast_exit_seacave": [
+    328,
+    245
+  ],
+  "adv_map_coast_exit_stepping_stones": [
+    244,
+    259
+  ],
+  "adv_map_coast_landmark_lighthouse": [
+    357,
+    552
+  ],
+  "adv_map_coast_landmark_shipwreck": [
+    417,
+    387
+  ],
+  "adv_map_coast_landmark_turtle_arch": [
+    390,
+    304
+  ],
+  "adv_map_coast_prop_barnacle_rock": [
+    240,
+    204
+  ],
+  "adv_map_coast_prop_bush": [
+    278,
+    221
+  ],
+  "adv_map_coast_prop_driftwood": [
+    274,
+    195
+  ],
+  "adv_map_coast_prop_palm": [
+    262,
+    344
+  ],
+  "adv_map_coast_prop_shells": [
+    257,
+    258
+  ],
+  "adv_map_coast_tile_boardwalk": [
+    271,
+    271
+  ],
+  "adv_map_coast_tile_dune": [
+    272,
+    272
+  ],
+  "adv_map_coast_tile_sand_a": [
+    270,
+    270
+  ],
+  "adv_map_coast_tile_sand_b": [
+    271,
+    271
+  ],
+  "adv_map_coast_tile_sea": [
+    271,
+    271
+  ],
+  "adv_map_coast_tile_sea_deep": [
+    273,
+    273
+  ],
+  "adv_map_coast_tile_tideflat": [
+    272,
+    272
+  ],
+  "adv_map_corrupt_cracks": [
+    271,
+    204
+  ],
+  "adv_map_corrupt_crystal_l": [
+    236,
+    254
+  ],
+  "adv_map_corrupt_crystal_s": [
+    163,
+    187
+  ],
+  "adv_map_corrupt_roots": [
+    273,
+    236
+  ],
+  "adv_map_corrupt_sludge": [
+    273,
+    140
+  ],
+  "adv_map_corrupt_wilted": [
+    219,
+    189
+  ],
+  "adv_map_forest_corrupt_bush": [
+    274,
+    227
+  ],
+  "adv_map_forest_corrupt_log": [
+    263,
+    201
+  ],
+  "adv_map_forest_corrupt_mushrooms": [
+    248,
+    260
+  ],
+  "adv_map_forest_corrupt_oak": [
+    281,
+    330
+  ],
+  "adv_map_forest_corrupt_rock": [
+    245,
+    245
+  ],
+  "adv_map_forest_cover_canopy_big": [
+    353,
+    325
+  ],
+  "adv_map_forest_cover_canopy_blossom": [
+    318,
+    268
+  ],
+  "adv_map_forest_cover_canopy_mid": [
+    295,
+    259
+  ],
+  "adv_map_forest_edge_cliff": [
+    620,
+    156
+  ],
+  "adv_map_forest_edge_cliff_end_l": [
+    260,
+    153
+  ],
+  "adv_map_forest_edge_cliff_end_r": [
+    257,
+    151
+  ],
+  "adv_map_forest_edge_stairs": [
+    283,
+    147
+  ],
+  "adv_map_forest_edge_waterfall": [
+    214,
+    185
+  ],
+  "adv_map_forest_exit_arch": [
+    236,
+    242
+  ],
+  "adv_map_forest_exit_bramble": [
+    266,
+    255
+  ],
+  "adv_map_forest_exit_cave": [
+    275,
+    274
+  ],
+  "adv_map_forest_exit_log_tunnel": [
+    256,
+    271
+  ],
+  "adv_map_forest_exit_vinewall": [
+    276,
+    282
+  ],
+  "adv_map_forest_exit_vinewall_open": [
+    276,
+    283
+  ],
+  "adv_map_forest_landmark_oak_giant": [
+    438,
+    618
+  ],
+  "adv_map_forest_landmark_stone_ring": [
+    397,
+    472
+  ],
+  "adv_map_forest_prop_bushes": [
+    259,
+    211
+  ],
+  "adv_map_forest_prop_rocks": [
+    233,
+    198
+  ],
+  "adv_map_forest_prop_stumps": [
+    292,
+    219
+  ],
+  "adv_map_forest_prop_tree_blossom": [
+    247,
+    275
+  ],
+  "adv_map_forest_prop_tree_fir": [
+    210,
+    322
+  ],
+  "adv_map_forest_prop_tree_oak": [
+    276,
+    298
+  ],
+  "adv_map_forest_tile_grass_a": [
+    260,
+    260
+  ],
+  "adv_map_forest_tile_top": [
+    261,
+    261
+  ],
+  "adv_map_forest_tile_water": [
+    260,
+    260
+  ],
+  "adv_map_forest_tile_water_deep": [
+    260,
+    260
+  ],
+  "adv_map_mountain_corrupt_boulder": [
+    270,
+    266
+  ],
+  "adv_map_mountain_corrupt_ore": [
+    225,
+    246
+  ],
+  "adv_map_mountain_cover_overhang_big": [
+    366,
+    276
+  ],
+  "adv_map_mountain_cover_overhang_mid": [
+    256,
+    177
+  ],
+  "adv_map_mountain_cover_pines_top": [
+    264,
+    303
+  ],
+  "adv_map_mountain_edge_cliff": [
+    607,
+    169
+  ],
+  "adv_map_mountain_edge_cliff_end_l": [
+    262,
+    169
+  ],
+  "adv_map_mountain_edge_cliff_end_r": [
+    261,
+    169
+  ],
+  "adv_map_mountain_edge_stairs": [
+    304,
+    168
+  ],
+  "adv_map_mountain_exit_arch": [
+    287,
+    250
+  ],
+  "adv_map_mountain_exit_boulder": [
+    231,
+    234
+  ],
+  "adv_map_mountain_exit_boulder_broken": [
+    244,
+    236
+  ],
+  "adv_map_mountain_exit_cave": [
+    272,
+    278
+  ],
+  "adv_map_mountain_exit_crackwall": [
+    273,
+    233
+  ],
+  "adv_map_mountain_exit_crackwall_open": [
+    296,
+    262
+  ],
+  "adv_map_mountain_exit_ladder": [
+    274,
+    274
+  ],
+  "adv_map_mountain_exit_tunnel": [
+    272,
+    270
+  ],
+  "adv_map_mountain_landmark_dragon_skull": [
+    398,
+    393
+  ],
+  "adv_map_mountain_landmark_headframe": [
+    335,
+    444
+  ],
+  "adv_map_mountain_prop_boulders": [
+    280,
+    230
+  ],
+  "adv_map_mountain_prop_dry_grass": [
+    237,
+    215
+  ],
+  "adv_map_mountain_prop_ore_rock": [
+    188,
+    190
+  ],
+  "adv_map_mountain_prop_pine": [
+    216,
+    307
+  ],
+  "adv_map_mountain_prop_stump": [
+    193,
+    213
+  ],
+  "adv_map_mountain_tile_ground_a": [
+    255,
+    255
+  ],
+  "adv_map_mountain_tile_ground_b": [
+    255,
+    255
+  ],
+  "adv_map_mountain_tile_lava": [
+    255,
+    255
+  ],
+  "adv_map_mountain_tile_top": [
+    255,
+    255
+  ],
+  "adv_map_puzzle_brazier": [
+    165,
+    183
+  ],
+  "adv_map_puzzle_brazier_lit": [
+    165,
+    246
+  ],
+  "adv_map_puzzle_gear": [
+    248,
+    249
+  ],
+  "adv_map_puzzle_gear_open": [
+    243,
+    254
+  ],
+  "adv_map_puzzle_mirror": [
+    221,
+    289
+  ],
+  "adv_map_puzzle_mirror_lit": [
+    267,
+    316
+  ],
+  "adv_map_puzzle_plate": [
+    225,
+    169
+  ],
+  "adv_map_puzzle_plate_down": [
+    214,
+    142
+  ],
+  "adv_map_puzzle_pod": [
+    209,
+    248
+  ],
+  "adv_map_puzzle_pod_open": [
+    332,
+    212
+  ],
+  "adv_map_puzzle_rod": [
+    65,
+    280
+  ],
+  "adv_map_puzzle_rod_on": [
+    139,
+    304
+  ],
+  "adv_map_puzzle_veil": [
+    263,
+    296
+  ],
+  "adv_map_puzzle_veil_gone": [
+    201,
+    273
+  ],
+  "adv_map_puzzle_wheel": [
+    202,
+    241
+  ],
+  "adv_map_puzzle_wheel_on": [
+    235,
+    252
+  ],
+  "adv_map_ruins_corrupt_brazier": [
+    167,
+    320
+  ],
+  "adv_map_ruins_corrupt_shard": [
+    202,
+    323
+  ],
+  "adv_map_ruins_corrupt_stump": [
+    282,
+    267
+  ],
+  "adv_map_ruins_cover_deadtree_top": [
+    424,
+    330
+  ],
+  "adv_map_ruins_cover_roof_big": [
+    374,
+    256
+  ],
+  "adv_map_ruins_cover_vault": [
+    271,
+    256
+  ],
+  "adv_map_ruins_exit_crypt": [
+    215,
+    255
+  ],
+  "adv_map_ruins_exit_gate": [
+    304,
+    296
+  ],
+  "adv_map_ruins_exit_gate_open": [
+    305,
+    296
+  ],
+  "adv_map_ruins_exit_runewall": [
+    298,
+    186
+  ],
+  "adv_map_ruins_exit_runewall_open": [
+    304,
+    211
+  ],
+  "adv_map_ruins_exit_stairs_down": [
+    272,
+    279
+  ],
+  "adv_map_ruins_landmark_sealed_door": [
+    415,
+    532
+  ],
+  "adv_map_ruins_landmark_statue_broken": [
+    408,
+    523
+  ],
+  "adv_map_ruins_prop_black_roots": [
+    265,
+    261
+  ],
+  "adv_map_ruins_prop_column_fallen": [
+    186,
+    147
+  ],
+  "adv_map_ruins_prop_ivy_stones": [
+    276,
+    264
+  ],
+  "adv_map_ruins_prop_pillar": [
+    181,
+    418
+  ],
+  "adv_map_ruins_prop_pillar_broken": [
+    166,
+    372
+  ],
+  "adv_map_ruins_prop_rubble": [
+    212,
+    146
+  ],
+  "adv_map_ruins_prop_urns": [
+    244,
+    217
+  ],
+  "adv_map_ruins_tile_floor_a": [
+    263,
+    263
+  ],
+  "adv_map_ruins_tile_floor_b": [
+    262,
+    262
+  ],
+  "adv_map_ruins_tile_water": [
+    261,
+    261
+  ],
+  "adv_map_spring_coast": [
+    287,
+    234
+  ],
+  "adv_map_spring_forest": [
+    287,
+    238
+  ],
+  "adv_map_spring_mountain": [
+    281,
+    222
+  ],
+  "adv_map_spring_ruins": [
+    213,
+    201
+  ]
+}

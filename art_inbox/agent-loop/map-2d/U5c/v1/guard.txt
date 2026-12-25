@@ -1,0 +1,9 @@
+== E:\AI_Project\Sobi_World\Sobi_World\art_inbox
+    if (!inside || inside === '..' || inside.startsWith(`..${sep}`) || isAbsolute(inside)) throw new Error(`--userData must be a folder inside ${temp} (got ${dir}): the play test writes into its save`);
+exit=1
+== C:\Users\THINHN~1\AppData\Local\Temp
+    if (!inside || inside === '..' || inside.startsWith(`..${sep}`) || isAbsolute(inside)) throw new Error(`--userData must be a folder inside ${temp} (got ${dir}): the play test writes into its save`);
+exit=1
+== C:\Users\THINHN~1\AppData\Local\Temp\..\x-not-temp
+    if (!inside || inside === '..' || inside.startsWith(`..${sep}`) || isAbsolute(inside)) throw new Error(`--userData must be a folder inside ${temp} (got ${dir}): the play test writes into its save`);
+exit=1

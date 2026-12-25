@@ -1,0 +1,35 @@
+{
+ "distances": {
+  "g_l3_a": 0.0,
+  "g_l3_b": 0.0,
+  "g_l3_c": 0.0,
+  "g_l3_d": 0.0,
+  "g_l3_e": 0.0,
+  "g_l3_f": 0.0,
+  "g_l3_g": 0.0,
+  "g_l3_h": 0.0,
+  "g_l3_boss": 0.0
+ },
+ "diff": {
+  "chest_l3_boss": 0.05792,
+  "chest_l3_hidden": 0.08521,
+  "chest_l3_a": 0.06691,
+  "map_darklamp_citadel": 0.24862,
+  "exit_l3_w": 0.07251
+ },
+ "points": 25,
+ "moves": [
+  {
+   "n": 549,
+   "moved": 12,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 549,
+   "moved": 12,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

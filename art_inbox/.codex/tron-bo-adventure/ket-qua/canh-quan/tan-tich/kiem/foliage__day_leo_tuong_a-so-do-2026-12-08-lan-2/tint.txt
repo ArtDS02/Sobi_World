@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+foliage__day_leo_tuong_a.png       foliage  (143, 173, 78) -> (124, 150, 75)  ok
+1 files, 0 failing

@@ -1,0 +1,27 @@
+{
+ "before": "29f6b64561542e80d19a3af0eac4e387c48173d76a9bd6881673700abf72eb17",
+ "source": "a0d8f08304b930af6b761026294bdee97654f570cf2318a7353f2303cbd5e684",
+ "extra": 8,
+ "changes": {
+  "puzzle_v4_a": [
+   0.02312,
+   0.05364
+  ],
+  "puzzle_v4_b": [
+   0.02136,
+   0.05554
+  ]
+ },
+ "values": {
+  "chest_v4_a": 0.06095,
+  "chest_v4_b": 0.05276,
+  "chest_v4_c": 0.06532,
+  "chest_v4_hidden": 0.07269,
+  "chest_v4_vault": 0.05603,
+  "gate_v4_dark": 0.17499,
+  "puzzle_v4_a": 0.05364,
+  "puzzle_v4_b": 0.05554,
+  "map_sleepless_village": 0.18959,
+  "exit_v4_w": 0.25571
+ }
+}

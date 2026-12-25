@@ -1,0 +1,15 @@
+{
+  "prompt": "Image 1 is the mountain palette only. Other images show the painting quality, angle and modelling only. Create ONE original isolated 2D hand-painted map prop. An OPEN mountain pass marker. EXACTLY TWO separate upright posts, one at far left, one at far right, with a very wide completely empty transparent passage between them. Each post a thick weathered silver gray wood timber, round sawn top, long wood grain, foot reinforced by a dark iron band, short tattered windblown silver-grey triangular cloth pennant tied near top with a rope knot. Wind blows both tiny ragged flags to the RIGHT. No connection whatsoever, no arch or rail. The pillars are the same height and stand at the SAME Y baseline. Front view from elevated angle with visible top of both posts. Both posts and gap together make a landscape rectangle 1.35 times as wide as tall. Each timber about a fifth as wide as its height.\nExtremely low saturation, nearly monochrome cool neutral silver grey. HSV saturation median 4%, median value 115 of 255. A whisper of blue in shadow, hint of pale warm edge light; muted, no black or white.\nThree-quarter view from above, visible front and top planes. Big readable shapes, soft brushwork, delicate dark local outlines. Soft light upper left, cooler shadows bottom right, darken feet. Fully visible, centered with empty margin ALL sides, on true transparent alpha. Transparent enclosed gaps between parts. No surrounding ground, soil, cast shadow, glow outside subject, scenery, detached pieces, text, icon, watermark, logos. No thick outlines, 3D render, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cau_lan_can_sau.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "wood__loi_dinh_giong_duong_mo_ngang",
+  "attempt": 1,
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "e448f357a02f397f1c3340fbcec0eadc2ce8af7bc745376a2ca67682adab071f"
+  ]
+}

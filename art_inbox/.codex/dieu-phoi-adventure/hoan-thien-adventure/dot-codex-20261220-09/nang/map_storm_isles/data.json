@@ -1,0 +1,27 @@
+{
+ "before": "be6583d5028a44f1419b1f0ee2f222d73d3ee3eef01b09b80d2a2bb433b35924",
+ "source": "fe5ff6e0d57820289e58d7fb9f6af6daef5dee78fdbd48a740a3a27ac70b05a5",
+ "extra": 8,
+ "changes": {
+  "exit_s2_n": [
+   0.0349,
+   0.09827
+  ],
+  "exit_s2_s": [
+   0.03252,
+   0.08159
+  ]
+ },
+ "values": {
+  "chest_s2_a": 0.07735,
+  "chest_s2_b": 0.06206,
+  "chest_s2_c": 0.0812,
+  "chest_s2_hidden": 0.08258,
+  "chest_s2_pocket": 0.06736,
+  "gate_s2_chain": 0.13953,
+  "map_storm_isles": 0.13026,
+  "exit_s2_n": 0.09827,
+  "exit_s2_w": 0.1122,
+  "exit_s2_s": 0.08159
+ }
+}

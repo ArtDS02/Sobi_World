@@ -1,0 +1,380 @@
+{
+  "art": "enemy_mimic_ruins",
+  "realKey": "adv_enemy_mimic_ruins_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_mimic_ruins_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_attack_1",
+      "pt": {
+        "x": 84.1015625,
+        "y": 466.203125
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_attack_2",
+      "pt": {
+        "x": 321.8046875,
+        "y": 411.875
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_attack_3",
+      "pt": {
+        "x": 566.65625,
+        "y": 470.96875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_attack_4",
+      "pt": {
+        "x": 847.7265625,
+        "y": 458.578125
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_cast_1",
+      "pt": {
+        "x": 91.7265625,
+        "y": 991.4453125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_cast_2",
+      "pt": {
+        "x": 375.1796875,
+        "y": 973.8125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_cast_3",
+      "pt": {
+        "x": 597.15625,
+        "y": 962.8515625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_cast_4",
+      "pt": {
+        "x": 858.6875,
+        "y": 974.765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ultimate_1",
+      "pt": {
+        "x": 137.4765625,
+        "y": 1985.6953125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ultimate_2",
+      "pt": {
+        "x": 388.5234375,
+        "y": 1995.2265625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ultimate_3",
+      "pt": {
+        "x": 601.4453125,
+        "y": 1989.5078125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ultimate_4",
+      "pt": {
+        "x": 854.3984375,
+        "y": 2013.3359375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mimic_ruins_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.0000021417182759814703,
+  "fps": 14.863268993646871,
+  "ms": [
+    46.59999999962747,
+    49.09999999962747,
+    45,
+    37.90000000037253,
+    32.20000000111759,
+    36.19999999925494,
+    50.80000000074506,
+    52.399999998509884,
+    36.70000000111759,
+    33.59999999962747,
+    37.59999999962747,
+    37.30000000074506,
+    45.69999999925494
+  ]
+}

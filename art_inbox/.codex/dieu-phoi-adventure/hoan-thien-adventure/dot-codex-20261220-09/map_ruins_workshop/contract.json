@@ -1,0 +1,33 @@
+{
+ "name": "Xưởng Tượng",
+ "focus": "giàn giáo",
+ "landmark": {
+  "nameVi": "Tượng khổng lồ dang dở",
+  "x": 60,
+  "y": 30,
+  "w": 6,
+  "h": 6,
+  "map": "map_ruins_workshop"
+ },
+ "water": "kênh xưởng chảy về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 2,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

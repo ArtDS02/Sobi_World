@@ -180,7 +180,7 @@ Giá mua ở chợ: Thức ăn heo 6, Thức ăn cao cấp 15, Phân bón 12.
 
 | Thông số | Giá trị |
 |---|---|
-| EXP cần cho level n | `100 × n^1.5` (làm tròn) |
+| EXP cần cho level n | cấp 2–20: `100 × n^1.5` (làm tròn); cấp 21–100 (decision 056): `4000 + 300 × (n − 21)` mỗi cấp, cấp 100 = 1.335.135 KN (~13 tháng với bot 3 phiên/ngày). Thưởng mỗi cấp 21–100: `1000 + 100 × (n − 21)` xu + 1 Gem, trả một lần qua sổ cái |
 | EXP hành động | Cho ăn 1, dọn phân 2, vuốt ve 1, thu hoạch 2, chế biến 3, xuất chuồng 20, đơn hàng 15–40 |
 | World Development | Tổng level các Area + (mục Codex / 10) + số công trình Lv3 trở lên |
 
@@ -194,6 +194,13 @@ Giá mua ở chợ: Thức ăn heo 6, Thức ăn cao cấp 15, Phân bón 12.
 
 ---
 
+### 7.1 Bậc nâng cấp tầng mây / khu đất và mẫu khuông (decision 056; số ở `content/cloud/tiers.json`, `content/garden/zones.json`, `content/shared/plotSkins.json`)
+- 5 bậc mỗi tầng mây / khu đất (bậc 1 = mặc định). Lợi ích duy nhất: **bội thu** — mỗi vật phẩm thu được có 5 / 10 / 15 / 20 % (bậc 2 / 3 / 4 / 5) ra thêm 1, tung bằng `ctx.rng` lúc thu hoạch; không thưởng KN, không đổi tốc độ, `simulate()` không đổi.
+- Điều kiện: tầng / khu đủ ô (15 / 24); cấp thế giới 12 / 25 / 40 / 60. Giá xu `base × (1 + k × (g − 1))` (Cloud 3k / 9k / 24k / 60k, k 0,2; Garden 4k / 12k / 32k / 80k, k 0,4) + vật phẩm theo từng bậc. Không trả bằng Gems. KN một lần = 50 × bậc mới.
+- Đặc quyền bậc 5: Cloud — 25 % mỗi lần tưới một ô không tốn Nước tinh khiết. (Garden chống héo 72 giờ **không làm**, xem `PLOT_UPGRADE_LOG.md` bước 7.)
+- Mẫu khuông (4 mẫu v1): chỉ thẩm mỹ, vĩnh viễn, đúc tức thì bằng vật liệu + xu **hoặc** Gems (1 Gem = 500 xu: 10.000 xu / 20 Gems cho mẫu thường, 30.000 / 60 cho mẫu hiếm), +30 KN một lần; không tính vào Codex / World Development.
+- Bot 120 ngày: bậc 2 ~ngày 24, bậc 3 ~ngày 50, bậc 4 ~ngày 80 (theo cổng cấp); ~1M xu cho nâng bậc; bảng so sánh trong `docs/PLOT_UPGRADE_LOG.md`.
+
 ## 8. Hệ thống gắn kết
 
 | Hệ thống | Giá trị |
@@ -205,7 +212,8 @@ Giá mua ở chợ: Thức ăn heo 6, Thức ăn cao cấp 15, Phân bón 12.
 | Loot hiếm Adventure | 1–3 Gems, tỉ lệ 3% mỗi rương |
 | Gems dùng cho | Đồ trang trí độc quyền, đổi đơn hàng (5 Gems), mở rộng kho vượt mức tối đa, giống heo đặc biệt |
 | Chợ theo ngày | 2 nhóm hàng ×1.2, 1 nhóm ×0.9, chọn theo seed ngày; ngày Thương nhân ghé, một nhóm hàng được cộng +0.15 (GĐ12, mục 10) |
-| Túi đồ | 40 ô, stack 99; mỗi cấp Kho +20 ô |
+| Túi đồ | Không giới hạn (decision 038, 057; schema không còn nhận `slots`, nên content không đặt lại trần được) |
+| Số lượng mỗi lần mua | Tùy ý: ô nhập + nút "Tối đa" (decision 057). Trần kỹ thuật 999.999 (`PURCHASE_QTY_MAX`, không phải luật gameplay). Giới hạn mua của lễ hội (`PURCHASE_LIMIT`) là luật riêng, giữ nguyên |
 
 Gems không được mua lợi thế lớn về sức mạnh (không pay-to-win, kể cả khi chưa có nạp tiền).
 
@@ -222,8 +230,8 @@ Gems không được mua lợi thế lớn về sức mạnh (không pay-to-win,
 | Hoa Cloud | 4–12 giờ, cần Nước tinh khiết (GĐ9 chốt 6 hoa, suối 3 cấp, vạc: `content/cloud/`, decision 016) |
 | Healing Potion | Hoa hiếm ×1 + Nước tinh khiết ×1 → chữa bệnh + Tâm trạng +20 |
 | Đội Adventure | Tối đa 3 sinh vật (GĐ10 chốt kiểu đánh, kỹ năng, trang bị, vùng Rừng, năng lượng phiêu lưu riêng mỗi chiến binh: `content/adventure/`, decision 018) |
-| Nguyên tố | Lửa > Gió > Đất > Nước > Lửa (khắc chế: ×1.5 sát thương) |
-| Skill | Mỗi sinh vật: đòn thường + 2 skill (mở thêm ở level 10, 20) |
+| Nguyên tố | **Thay bởi decision 037**: 9 nguyên tố, ma trận Ngũ hành — xem `update_spec_sobi_adventure_gameplay_v1.md` §9 |
+| Skill | **Thay bởi decision 037**: 4 Unique + Class Skill Tree (loadout 3) + Ultimate — spec Adventure §6–7 |
 | Kiệt sức khi thua | Nghỉ 4 giờ |
 | Năng lượng phiêu lưu | Mỗi lần vào vùng tốn 30 Năng lượng của sinh vật |
 | Vùng đầu tiên | Rừng: 5 ô sự kiện + 1 trùm |

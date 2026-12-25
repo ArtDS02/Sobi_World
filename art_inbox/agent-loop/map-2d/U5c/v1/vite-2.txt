@@ -1,0 +1,135 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/dev/saveApi" without a file extension (vite.config.ts:2:28). Add the file extension
+  - import "../../electron/dataDir" without a file extension (scripts/dev/saveApi.ts:9:72). Add the file extension
+  - import "../../electron/saveFiles" without a file extension (scripts/dev/saveApi.ts:10:58). Add the file extension
+  - import "../../src/platform/desktop/bridge" without a file extension (scripts/dev/saveApi.ts:11:42). Add the file extension
+  - import "../../src/platform/web/devSaveApi" without a file extension (scripts/dev/saveApi.ts:12:63). Add the file extension
+  - import "./importExport" without a file extension (electron/saveFiles.ts:7:49). Add the file extension
+  - import "./saveWatcher" without a file extension (electron/saveFiles.ts:8:51). Add the file extension
+  - import "../src/platform/desktop/bridge" without a file extension (electron/saveFiles.ts:13:8). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+  [32m[1mVITE[22m v8.3.1[39m  [2mready in [0m[1m654[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5197[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+11 │   @media (min-width: map-get($_breakpoints, $name)) {
+   │                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\core\_mixins.scss 11:22  mq()
+    src\styles\core\_layout.scss 142:5  @forward
+    src\styles\core\_index.scss 7:1     @use
+    src\styles\main.scss 2:1            root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass($force): !important)
+
+More info: https://sass-lang.com/d/if-function
+
+    ╷
+200 │   $important: if($force, !important, null);
+    │               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\core\_popupKit.scss 200:15  @forward
+    src\styles\core\_index.scss 10:1       @use
+    src\styles\main.scss 2:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+270 │         border-color: var(--c-rarity-rare, #{map-get($c-rarity, rare)});
+    │                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_farm.scss 270:46  @forward
+    src\styles\features\_index.scss 2:1    @use
+    src\styles\main.scss 3:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+274 │         border-color: var(--c-rarity-epic, #{map-get($c-rarity, epic)});
+    │                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_farm.scss 274:46  @forward
+    src\styles\features\_index.scss 2:1    @use
+    src\styles\main.scss 3:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+261 │     --rar: var(--c-rarity-common, #{map-get($c-rarity, common)});
+    │                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_inventory.scss 261:37  @forward
+    src\styles\features\_index.scss 5:1         @use
+    src\styles\main.scss 3:1                    root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+26 │     border-color: map-get($c-rarity, rare);
+   │                   ^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 26:19  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+DEPRECATION WARNING [color-functions]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -14.7292418773%)
+color.adjust($color, $lightness: -8%)
+
+More info: https://sass-lang.com/d/color-functions
+
+   ╷
+27 │     color: darken(map-get($c-rarity, rare), 8%);
+   │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 27:12  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+DEPRECATION WARNING [color-functions]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -13.7373737374%)
+color.adjust($color, $lightness: -8%)
+
+More info: https://sass-lang.com/d/color-functions
+
+   ╷
+32 │     color: darken(map-get($c-rarity, epic), 8%);
+   │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 32:12  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+WARNING: 8 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.
+
+[2m5:33:35 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(419,1): warning X4000: use of potentially uninitialized variable (f_ApplyFXAA)
+[2m5:35:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mcontent/adventure/maps.json[22m
+[2m5:37:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mcontent/adventure/maps.json[22m
+[2m5:37:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mcontent/adventure/maps.json[22m
+[2m5:40:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mcontent/adventure/maps.json[22m

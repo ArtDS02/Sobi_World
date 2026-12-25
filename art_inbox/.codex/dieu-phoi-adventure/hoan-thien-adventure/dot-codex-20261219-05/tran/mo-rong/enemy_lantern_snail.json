@@ -1,0 +1,424 @@
+{
+  "art": "enemy_lantern_snail",
+  "realKey": "adv_enemy_lantern_snail_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_lantern_snail_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_attack_1",
+      "pt": {
+        "x": 120.796875,
+        "y": 493.3671875
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_attack_2",
+      "pt": {
+        "x": 347.0625,
+        "y": 477.640625
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_attack_3",
+      "pt": {
+        "x": 539.4921875,
+        "y": 455.71875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_attack_4",
+      "pt": {
+        "x": 844.390625,
+        "y": 458.1015625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_cast_1",
+      "pt": {
+        "x": 98.875,
+        "y": 1019.5625
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_cast_2",
+      "pt": {
+        "x": 354.6875,
+        "y": 975.71875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_cast_3",
+      "pt": {
+        "x": 587.1484375,
+        "y": 942.359375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_cast_4",
+      "pt": {
+        "x": 859.640625,
+        "y": 991.921875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ultimate_1",
+      "pt": {
+        "x": 93.6328125,
+        "y": 2061.9453125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ultimate_2",
+      "pt": {
+        "x": 342.296875,
+        "y": 1995.703125
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ultimate_3",
+      "pt": {
+        "x": 589.0546875,
+        "y": 1974.734375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ultimate_4",
+      "pt": {
+        "x": 858.6875,
+        "y": 2041.9296875
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_sacrifice_1",
+      "pt": {
+        "x": 109.359375,
+        "y": 2826.6953125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_sacrifice_2",
+      "pt": {
+        "x": 346.109375,
+        "y": 2779.0390625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_sacrifice_3",
+      "pt": {
+        "x": 604.78125,
+        "y": 2804.7734375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_lantern_snail_sacrifice_4",
+      "pt": {
+        "x": 867.7421875,
+        "y": 2826.6953125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000002925186358034601,
+  "fps": 16.616065407815952,
+  "ms": [
+    44.09999999962747,
+    42.30000000074506,
+    39.79999999888241,
+    37.600000001490116,
+    38.899999998509884,
+    44.5,
+    36.20000000111759,
+    39.90000000037253,
+    37.19999999925494,
+    38,
+    37.09999999962747,
+    37.59999999962747,
+    37.600000001490116
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "magic__cong_anh_sang_doan_ngang",
+  "luot": 1,
+  "luot_bo_sung": 1,
+  "luot_cu": 3,
+  "chon": null,
+  "diem": 5,
+  "loi": "Trung vị 95 vượt trần 89,25 khoảng 6,44%, quá ngưỡng 93,7125. Có khe dọc ở mối ghép, 166/200 hàng có alpha ngoài cùng dưới 128 hai bên.",
+  "nhan_xet": "Tông sáng quá và có khe hở. Giữ để đối chiếu.",
+  "chu_duyet": false,
+  "sha256": "cdab7ac98024a1e6b5aa0ecfff28af39aa5a72bdc6df82f3be85e4595dd6d7d0",
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        95,
+        108,
+        68
+      ],
+      "file": "kiem/so.json"
+    }
+  ],
+  "tep": {
+    "magic__cong_anh_sang_doan_ngang.png": {
+      "tone": [
+        95,
+        108,
+        68
+      ],
+      "nguong": {
+        "min": 63.75,
+        "max": 89.25,
+        "p90": 132.84,
+        "sat": 86.9
+      },
+      "lech": {
+        "min": 0,
+        "max": 0.06442577030812324,
+        "p90": 0,
+        "sat": 0
+      },
+      "dat": false,
+      "sha256": "cdab7ac98024a1e6b5aa0ecfff28af39aa5a72bdc6df82f3be85e4595dd6d7d0",
+      "alpha": [
+        8,
+        8,
+        88,
+        208
+      ]
+    }
+  },
+  "ho_so": "xuat/ho-so.json",
+  "prompt": "goc/magic__cong_anh_sang_doan_ngang-1.json"
+}

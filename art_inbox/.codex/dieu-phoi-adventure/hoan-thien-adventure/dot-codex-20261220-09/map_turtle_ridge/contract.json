@@ -1,0 +1,33 @@
+{
+ "name": "Sống Lưng Rùa",
+ "focus": "mõm rùa",
+ "landmark": {
+  "nameVi": "Đầu rùa đá ngủ",
+  "x": 52,
+  "y": 2,
+  "w": 7,
+  "h": 4,
+  "map": "map_turtle_ridge"
+ },
+ "water": "vũng nhỏ và vành biển trôi về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 15,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

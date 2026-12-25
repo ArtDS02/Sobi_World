@@ -1,0 +1,71 @@
+{
+  "map_forest_edge": {
+    "status": "",
+    "note": "",
+    "frames": [
+      {
+        "x": 117,
+        "y": 142,
+        "w": 339,
+        "h": 178,
+        "kind": "bad",
+        "note": "Không phù hợp, quá lệch vibe so với các asset xung quanh ",
+        "open": false
+      },
+      {
+        "x": 587,
+        "y": 608,
+        "w": 125,
+        "h": 161,
+        "kind": "bad",
+        "note": "Khi di chuyển, nahan vật chưa xoay đúng chiều và chưa di chuyển đúng. Và cũng cần thêm tính năng điều khiển bằng nút mũi tên",
+        "open": false
+      },
+      {
+        "x": 567,
+        "y": 1050,
+        "w": 167,
+        "h": 155,
+        "kind": "bad",
+        "note": "Ghi chú chung cho tất cả quái trên bản đồ: kích thước quá nhỏ, dáng đứng chưa phù hợp (tôi rõ ràng là đã có note kích thước  tiêu chuẩn và dáng đứng rõ ràng cho các quái vật trong map, phải làm đúng yêu cầu đi)",
+        "open": false
+      },
+      {
+        "x": 1334,
+        "y": 0,
+        "w": 278,
+        "h": 128,
+        "kind": "bad",
+        "note": "lối đi chưa bị chặn kín, còn khoảng hở và vật cản nhìn rất xấu, cực kì mất cân đối. Yêu cầu phải chỉnh sửa thay thế gấp",
+        "open": false
+      },
+      {
+        "x": 1552,
+        "y": 136,
+        "w": 541,
+        "h": 275,
+        "kind": "bad",
+        "note": "Khu vực khá trống trải, cần thêm rương quý (đã có note tiêu chuẩn sắp xếp rương quý theo từng khu vực quái, hãy tuân theo)",
+        "open": false
+      },
+      {
+        "x": 2299,
+        "y": 660,
+        "w": 254,
+        "h": 326,
+        "kind": "bad",
+        "note": "lối đi chưa bị chặn kín, còn khoảng hở và vật cản nhìn rất xấu, cực kì mất cân đối. Yêu cầu phải chỉnh sửa thay thế gấp",
+        "open": false
+      },
+      {
+        "x": 1798,
+        "y": 883,
+        "w": 658,
+        "h": 446,
+        "kind": "bad",
+        "note": "Vùng ẩn nhìn quá giả, lớp phù không phù hợp và đang chưa che kín hết khu vực ẩn",
+        "open": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 1140
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1140,
+  "y": 620
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1140,
+  "y": 735
+ },
+ {
+  "name": "cover_m1_a",
+  "x": 1160,
+  "y": 1320
+ },
+ {
+  "name": "gate_m1_metal · đóng",
+  "x": 260,
+  "y": 300,
+  "opened": false
+ },
+ {
+  "name": "gate_m1_metal · mở",
+  "x": 260,
+  "y": 300,
+  "opened": true
+ },
+ {
+  "name": "exit_m1_back · đóng",
+  "x": 20,
+  "y": 1160,
+  "opened": false
+ },
+ {
+  "name": "exit_m1_back · mở",
+  "x": 20,
+  "y": 1160,
+  "opened": true
+ },
+ {
+  "name": "exit_m1_east · đóng",
+  "x": 2540,
+  "y": 360,
+  "opened": false
+ },
+ {
+  "name": "exit_m1_east · mở",
+  "x": 2540,
+  "y": 360,
+  "opened": true
+ },
+ {
+  "name": "exit_m1_north · đóng",
+  "x": 1480,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_m1_north · mở",
+  "x": 1480,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "npc_m1_miner",
+  "x": 660,
+  "y": 980
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "chest_m1_ledge · đóng",
+  "x": 580,
+  "y": 140,
+  "opened": false
+ },
+ {
+  "name": "chest_m1_ledge · mở",
+  "x": 580,
+  "y": 140,
+  "opened": true
+ },
+ {
+  "name": "chest_m1_hidden · đóng",
+  "x": 1140,
+  "y": 1380,
+  "opened": false
+ },
+ {
+  "name": "chest_m1_hidden · mở",
+  "x": 1140,
+  "y": 1380,
+  "opened": true
+ },
+ {
+  "name": "chest_m1_terrace · đóng",
+  "x": 900,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "chest_m1_terrace · mở",
+  "x": 900,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "chest_m1_camp · đóng",
+  "x": 580,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "chest_m1_camp · mở",
+  "x": 580,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "chest_mountain_foot_5 · đóng",
+  "x": 1660,
+  "y": 1380,
+  "opened": false
+ },
+ {
+  "name": "chest_mountain_foot_5 · mở",
+  "x": 1660,
+  "y": 1380,
+  "opened": true
+ },
+ {
+  "name": "Lán thợ mỏ",
+  "x": 1140,
+  "y": 680
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1300,
+  "y": 420
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1100,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 2060,
+  "y": 420
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1900,
+  "y": 1140
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 420,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2340,
+  "y": 1020
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 2420,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1580,
+  "y": 980
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 860,
+  "y": 220
+ }
+]

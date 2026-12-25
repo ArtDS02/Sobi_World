@@ -1,0 +1,48 @@
+{
+ "distances": {
+  "g_n2_boss": 0.0,
+  "g_n2_elite": 0.0,
+  "g_n2_special": 0.0,
+  "g_n2_a": 0.0,
+  "g_n2_b": 0.0,
+  "g_n2_c": 0.0,
+  "g_n2_d": 0.0,
+  "g_n2_e": 0.0,
+  "g_n2_f": 0.0,
+  "g_n2_g": 0.0,
+  "g_n2_h": 0.0,
+  "g_n2_i": 0.0,
+  "g_n2_j": 0.0,
+  "g_n2_k": 0.0,
+  "g_n2_l": 0.0,
+  "g_n2_m": 0.0,
+  "g_n2_n": 0.0
+ },
+ "diff": {
+  "chest_n2_shelf": 0.05713,
+  "chest_n2_cave": 0.09191,
+  "chest_n2_nook": 0.05547,
+  "chest_n2_glade": 0.06828,
+  "chest_n2_bank": 0.06902,
+  "gate_n2_boulder": 0.20065,
+  "map_forest_falls": 0.21548,
+  "exit_n2_west": 0.25964,
+  "exit_n2_south": 0.10789,
+  "exit_n2_east": 0.2076
+ },
+ "points": 35,
+ "moves": [
+  {
+   "n": 2350,
+   "moved": 162,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2391,
+   "moved": 169,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

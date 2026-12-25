@@ -1,0 +1,14 @@
+{
+  "prompt": "Create one new original hand-painted game prop for our cozy, mysterious adventure. Reference 1 is the cave for light and mood only, 2 for soft rounded painterly forms, 3 a companion from our set for scale and design language. Orthographic high 3/4 view from above, looking down 60 degrees, light from upper left. One solid, broad low boulder of wet stone, softly flattened asymmetrical cap on a chunky unbroken base. No holes. On the top surface two clearly visible small ridged scallop shells, warm ash gray with a touch of muted beige, nested together on one side. Few tiny wet streaks along the edge. The outer silhouette width is 1.75 times its height. Landscape canvas. Use one fixed deep neutral graphite exposure everywhere: the vast majority of this stone has median RGB (54,61,66), very low saturation cool charcoal near-gray with only a hint of slate, the light planes muted RGB (84,93,98), crevices dark charcoal (32,36,39), specular marks tiny and sparse. No bright highlights or saturated blues. Isolated single opaque cutout on real transparent background, no shadows outside it, no dirt or floor, no other objects, no glow, no text or marks. Very large sprite fills about 88% of frame, longest canvas side >= 1500 px, nothing cropped. Gentle matte painterly texture, coherent simplified planes, no outlines, no vector or 3D look.",
+  "change": "Use one fixed deep neutral graphite exposure everywhere: the vast majority of this stone has median RGB (54,61,66), very low saturation cool charcoal near-gray with only a hint of slate, the light planes muted RGB (84,93,98), crevices dark charcoal (32,36,39), specular marks tiny and sparse. No bright highlights or saturated blues.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/hang_xoay_nuoc/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/hang_xoay_nuoc/stone__da_uot_b.png"
+  ],
+  "transparent_background": true,
+  "id": "stone__da_uot_a",
+  "attempt": 1,
+  "old_attempts": 3,
+  "limit": 1
+}

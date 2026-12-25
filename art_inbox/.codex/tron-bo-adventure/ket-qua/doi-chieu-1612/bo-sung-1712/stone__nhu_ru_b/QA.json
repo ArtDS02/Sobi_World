@@ -1,0 +1,94 @@
+{
+  "id": "stone__nhu_ru_b",
+  "luot": 1,
+  "chon": 1,
+  "diem": 9,
+  "loi": "",
+  "nhan_xet": "Nhũ kép thon, nhánh trái dài. Chóp nhỏ bên phải ít tương phản trên vách đá tối ở bản 960. Lớp 3, neo giữa trên bám trần, không chặn. Tỉ lệ khung đề xuất theo chuẩn đá 1–3 ô. Thu đều, không nắn.",
+  "do": {
+    "co": [
+      124,
+      240
+    ],
+    "bbox": [
+      74,
+      82,
+      814,
+      1694
+    ],
+    "ground": [
+      69,
+      127,
+      59
+    ],
+    "tone": [
+      64,
+      100,
+      38
+    ],
+    "limit": [
+      72.45,
+      132.08,
+      59.0
+    ],
+    "dat_tong": true,
+    "goc": {
+      "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/bo-sung-vat/stone__nhu_ru_b/goc/stone__nhu_ru_b-1.png",
+      "sha256": "6e5778f4f01a61fd87b15d8b3ca2ae01341b13255c9aa299a601041fe10db824"
+    },
+    "ton": [
+      64,
+      100,
+      38
+    ],
+    "ton_goc": [
+      65,
+      101,
+      39
+    ],
+    "cat": [
+      74,
+      82,
+      814,
+      1694
+    ],
+    "phoi": 1,
+    "lien": 0,
+    "so_khoi": 1,
+    "vung_anh": [
+      103,
+      224
+    ],
+    "vi_tri": [
+      460,
+      162
+    ]
+  },
+  "ho_so": {
+    "lop": 3,
+    "co_o": [
+      1.35,
+      2.8
+    ],
+    "chan": [
+      62,
+      8
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "trung",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__nhu_ru_b.png"
+  },
+  "chu_duyet": false,
+  "old_attempts": 3,
+  "limit": 1
+}

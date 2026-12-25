@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_t5_a": 0.0,
+  "g_t5_b": 0.0,
+  "g_t5_c": 0.0,
+  "g_t5_d": 0.0,
+  "g_t5_e": 0.0,
+  "g_t5_f": 0.0,
+  "g_t5_g": 0.0,
+  "g_t5_h": 0.0,
+  "g_t5_i": 0.0,
+  "g_t5_j": 0.0,
+  "g_t5_k": 0.0,
+  "g_t5_l": 0.0,
+  "g_t5_elite": 0.0,
+  "g_t5_boss": 0.0,
+  "g_t5_rain": 0.0,
+  "g_t5_mut": 0.0
+ },
+ "diff": {
+  "chest_t5_a": 0.07276,
+  "chest_t5_b": 0.07312,
+  "chest_t5_c": 0.06351,
+  "chest_t5_hidden": 0.10271,
+  "chest_t5_gold": 0.06514,
+  "map_turtle_slide": 0.29889,
+  "exit_t5_n": 0.11765
+ },
+ "points": 29,
+ "moves": [
+  {
+   "n": 1098,
+   "moved": 3,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1098,
+   "moved": 3,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

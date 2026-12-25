@@ -1,0 +1,117 @@
+[
+ {
+  "around": [
+   "-0.1 main ProxyMain::BeginMainFrame 715.4ms {\"begin_frame_id\":10879,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660227600,\"step\":\"BEGIN_MAIN_FRAME\"}}"
+  ],
+  "point": "outside a window (after before)",
+  "ms": 711.7,
+  "atMs": 0,
+  "gcMs": 0,
+  "busyMs": 1423.4,
+  "idleMs": 0,
+  "kinds": [
+   "ProxyMain::BeginMainFrame 711.7ms",
+   "FireAnimationFrame 711.7ms",
+   "v8.callFunction 711.6ms",
+   "FunctionCall 711.6ms",
+   "CpuProfiler::StartProfiling 710.8ms"
+  ],
+  "game": [
+   "loop@gamepadInput.ts:38 710ms"
+  ],
+  "leaf": [
+   "loop@gamepadInput.ts:38 710ms"
+  ],
+  "gpuProcess": [
+   "RunTask 725.3ms",
+   "ThreadControllerImpl::RunTask 723.4ms",
+   "Graphics.Pipeline 7ms",
+   "ExternalBeginFrameSource::OnBeginFrame 5.6ms",
+   "WinVSyncProvider::GetVSyncIntervalIfAvailable 5ms",
+   "IOHandler::OnIOCompleted 3.6ms"
+  ],
+  "gcKinds": []
+ },
+ {
+  "around": [
+   "-57.7 gpu GpuChannel::ExecuteDeferredRequest 1.7ms {}",
+   "-53.8 main ProxyMain::BeginMainFrame 2.6ms {\"begin_frame_id\":16015,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-53.7 main FunctionCall 2.2ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936959875,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-50.9 gpu GpuChannel::ExecuteDeferredRequest 1.7ms {}",
+   "-46.8 main ProxyMain::BeginMainFrame 3.1ms {\"begin_frame_id\":16016,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-46.7 main FunctionCall 2.7ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960119,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-43.5 gpu GpuChannel::ExecuteDeferredRequest 1.7ms {}",
+   "-39.9 main ProxyMain::BeginMainFrame 3ms {\"begin_frame_id\":16017,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-39.8 main FunctionCall 2.5ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960107,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-36.9 gpu GpuChannel::ExecuteDeferredRequest 1.7ms {}",
+   "-32.9 main ProxyMain::BeginMainFrame 3.1ms {\"begin_frame_id\":16018,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-32.7 main FunctionCall 2.6ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960095,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-29.5 gpu GpuChannel::ExecuteDeferredRequest 1.6ms {}",
+   "-26 main ProxyMain::BeginMainFrame 3.1ms {\"begin_frame_id\":16019,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-25.9 main FunctionCall 2.6ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960048,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-22.9 main V8.GCIncrementalMarkingStart 4.7ms {\"value\":{\"gc_reason\":\"memory reducer\",\"global_allocation_limit\":1118263780,\"global_consumed_bytes\":1024811138,\"global_space_available\":93452642,\"old_gen_allocation_limit\":188561296,\"old_gen_consumed_bytes\":54814524,\"old_gen_space_available\":133746772,\"reason\"",
+   "-22.9 main V8.GC_MC_INCREMENTAL_START 4.7ms {\"epoch\":249}",
+   "-22.9 main V8.GC_MC_INCREMENTAL_EXTERNAL_PROLOGUE 2.9ms {}",
+   "-22.7 gpu GpuChannel::ExecuteDeferredRequest 2ms {}",
+   "-18.3 renderer V8.GC_MC_BACKGROUND_MARKING 15.9ms {\"epoch\":249}",
+   "-18.3 gpu SkiaOutputSurfaceImplOnGpu::SwapBuffers 1.8ms {}",
+   "-18.3 renderer V8.GC_MC_BACKGROUND_MARKING 15.9ms {\"epoch\":249}",
+   "-18.2 renderer V8.GC_MC_BACKGROUND_MARKING 15.7ms {\"epoch\":249}",
+   "-18.2 renderer V8.GC_MC_BACKGROUND_MARKING 15.7ms {\"epoch\":249}",
+   "-18.2 renderer V8.GC_MC_BACKGROUND_MARKING 15.7ms {\"epoch\":249}",
+   "-18.1 renderer V8.GC_MC_BACKGROUND_MARKING 15.7ms {\"epoch\":249}",
+   "-18.1 main ProxyMain::BeginMainFrame 6.5ms {\"begin_frame_id\":16020,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-18.1 renderer V8.GC_MC_BACKGROUND_MARKING 15.6ms {\"epoch\":249}",
+   "-17.9 main FunctionCall 6ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960036,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-11.9 gpu GpuChannel::ExecuteDeferredRequest 2.3ms {}",
+   "-11.4 main ProxyMain::BeginMainFrame 3.8ms {\"begin_frame_id\":16021,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-11.2 main FunctionCall 3.2ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960028,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "-7.5 gpu GpuChannel::ExecuteDeferredRequest 3.1ms {}",
+   "-5.1 main ProxyMain::BeginMainFrame 5.4ms {\"begin_frame_id\":16022,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}",
+   "-4.9 main FunctionCall 4.9ms {\"data\":{\"columnNumber\":33,\"frame\":\"424B94861F1818F5533FF57628771B18\",\"functionName\":\"step\",\"isolate\":\"13210638891126846678\",\"lineNumber\":22908,\"sampleTraceId\":3492265936960242,\"scriptId\":\"102\",\"url\":\"http://localhost:5197/node_modules/.vite/deps/phaser.js?v=1",
+   "0.5 gpu GpuChannel::ExecuteDeferredRequest 1.8ms {}",
+   "0.8 main V8.GC_HEAP_EXTERNAL_PROLOGUE 3.3ms {}",
+   "4.1 main MajorGC 42.1ms {\"type\":\"finalize incremental marking via task\",\"usedHeapSizeAfter\":44179164,\"usedHeapSizeBefore\":56954520}",
+   "4.1 main V8.GCFinalizeMCReduceMemory 41.8ms {}",
+   "4.1 main V8.GC_MARK_COMPACTOR 41.8ms {\"epoch\":249}",
+   "4.1 main V8.GC_MC_MARK 2.2ms {\"UseBackgroundThreads\":true}",
+   "6.3 main V8.GC_MC_CLEAR 2.4ms {}",
+   "6.4 main V8.GC_MC_CLEAR_JOIN_JOB 2ms {}",
+   "15.9 main V8.GC_MC_EVACUATE 3.1ms {}",
+   "16.7 main V8.GC_MC_EVACUATE_UPDATE_POINTERS 2.3ms {}",
+   "16.7 main V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS 1.6ms {}",
+   "19.4 renderer V8.GC_MC_BACKGROUND_SWEEPING 4.2ms {\"epoch\":249}",
+   "19.4 renderer V8.GC_MC_BACKGROUND_SWEEPING 4.2ms {\"epoch\":249}",
+   "19.4 renderer V8.GC_MC_BACKGROUND_SWEEPING 4.1ms {\"epoch\":249}",
+   "19.4 renderer V8.GC_MC_BACKGROUND_SWEEPING 4.2ms {\"epoch\":249}",
+   "19.4 main V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE 16.4ms {}",
+   "19.4 renderer V8.GC_MC_BACKGROUND_SWEEPING 4.2ms {\"epoch\":249}",
+   "35.9 main V8.GC_HEAP_EPILOGUE_SAFEPOINT 9.9ms {}",
+   "46.3 main ProxyMain::BeginMainFrame 5.1ms {\"begin_frame_id\":16023,\"main_frame_pipeline\":{\"main_frame_id\":2327349673660136000,\"step\":\"BEGIN_MAIN_FRAME\"}}"
+  ],
+  "point": "P11",
+  "ms": 46.3,
+  "atMs": 1258.6,
+  "gcMs": 42.1,
+  "busyMs": 92.5,
+  "idleMs": 0,
+  "kinds": [],
+  "game": [],
+  "leaf": [
+   "(garbage collector)@:1 42.4ms",
+   "(program)@:1 4ms"
+  ],
+  "gpuProcess": [
+   "RunTask 50.7ms",
+   "ThreadControllerImpl::RunTask 50.5ms",
+   "Scheduler::RunTask 3.1ms"
+  ],
+  "gcKinds": [
+   "MajorGC 42.1ms",
+   "V8.GCFinalizeMCReduceMemory 41.8ms",
+   "V8.GC_MARK_COMPACTOR 41.8ms",
+   "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE 16.4ms",
+   "V8.GC_HEAP_EPILOGUE_SAFEPOINT 9.9ms"
+  ]
+ }
+]

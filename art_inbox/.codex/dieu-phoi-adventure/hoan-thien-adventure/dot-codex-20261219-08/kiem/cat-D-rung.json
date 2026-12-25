@@ -1,0 +1,802 @@
+{
+ "D/rung/bark__cay_chet_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__cay_chet_a.png",
+  "sha": "50f542391cd51d1b8a1001f93c6be6d8160cb2d539caf15916e793e476927e0b",
+  "lop": 2,
+  "co_o": [
+   5.4,
+   5.5
+  ],
+  "chan": [
+   261,
+   430
+  ],
+  "o_chiem": [
+   4,
+   1
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.3682008368200837,
+  "xem": [],
+  "khung": [
+   448,
+   456
+  ],
+  "noi_dung": [
+   432,
+   440
+  ]
+ },
+ "D/rung/bark__cay_chet_b": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__cay_chet_b.png",
+  "sha": "1d5654c01f08450652e0ddab70816ba0f7edc96d7ddc112e4327eb2c2ba019d2",
+  "lop": 2,
+  "co_o": [
+   4.375,
+   5.5
+  ],
+  "chan": [
+   149,
+   430
+  ],
+  "o_chiem": [
+   3,
+   1
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.32287822878228783,
+  "xem": [],
+  "khung": [
+   366,
+   456
+  ],
+  "noi_dung": [
+   350,
+   440
+  ]
+ },
+ "D/rung/bark__re_troi_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__re_troi_a.png",
+  "sha": "94d96dd2ced8e2ec827d7be87f42246a0aafb71f55ed29aeb378a36c94fdc897",
+  "lop": 2,
+  "co_o": [
+   3.0,
+   1.2
+  ],
+  "chan": [
+   186,
+   101
+  ],
+  "o_chiem": [
+   2,
+   1
+  ],
+  "nhom_cao": 1.2,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.12415933781686497,
+  "xem": [],
+  "khung": [
+   256,
+   112
+  ],
+  "noi_dung": [
+   240,
+   75
+  ]
+ },
+ "D/rung/bark__re_troi_b": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__re_troi_b.png",
+  "sha": "189e495c77128ad21e1df2ee57668124be6f97a821a1207654d5e40b3b4b0fc8",
+  "lop": 2,
+  "co_o": [
+   3.0,
+   1.2
+  ],
+  "chan": [
+   46,
+   100
+  ],
+  "o_chiem": [
+   2,
+   1
+  ],
+  "nhom_cao": 1.2,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.12358393408856849,
+  "xem": [],
+  "khung": [
+   256,
+   112
+  ],
+  "noi_dung": [
+   240,
+   89
+  ]
+ },
+ "D/rung/accent__nam_phat_sang_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_a.png",
+  "sha": "04862472494dac1134d5527e84f8a0295b22f0fee1fe3605be5c9e2e966905fe",
+  "lop": 2,
+  "co_o": [
+   1.15,
+   0.5625
+  ],
+  "chan": [
+   67,
+   51
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 0.56,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.08211678832116788,
+  "xem": [],
+  "khung": [
+   108,
+   61
+  ],
+  "noi_dung": [
+   92,
+   45
+  ]
+ },
+ "D/rung/accent__nam_phat_sang_b": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_b.png",
+  "sha": "2a1d71942159508870aed6b60a8fe3eaaf212bce0943f6acd03ade2b5c6bf01a",
+  "lop": 2,
+  "co_o": [
+   1.15,
+   0.65
+  ],
+  "chan": [
+   25,
+   58
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 0.65,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.07975460122699386,
+  "xem": [],
+  "khung": [
+   108,
+   68
+  ],
+  "noi_dung": [
+   92,
+   52
+  ]
+ },
+ "D/rung/accent__nam_phat_sang_c": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_c.png",
+  "sha": "ab72e27d92710024507e0cec2d0b016ef0e087712622ed4b62e2e4368eb0ad09",
+  "lop": 2,
+  "co_o": [
+   1.15,
+   0.4625
+  ],
+  "chan": [
+   58,
+   44
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 0.46,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.08251121076233184,
+  "xem": [],
+  "khung": [
+   108,
+   53
+  ],
+  "noi_dung": [
+   92,
+   37
+  ]
+ },
+ "D/rung/sapling__nam_cao_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__nam_cao_a.png",
+  "sha": "f0238802fb3ebac35614b3c7eb8b3cbf37e14149d2f1ad5bb6ee047e52ba32d7",
+  "lop": 2,
+  "co_o": [
+   2.775,
+   3.0
+  ],
+  "chan": [
+   120,
+   238
+  ],
+  "o_chiem": [
+   2,
+   1
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.20126926563916592,
+  "xem": [],
+  "khung": [
+   238,
+   256
+  ],
+  "noi_dung": [
+   222,
+   240
+  ]
+ },
+ "D/rung/sapling__nam_cao_b": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__nam_cao_b.png",
+  "sha": "c04aadb0bdcd449f84bdbfea1a275d597e49ec71418ed8fbfb6e24e85a3ca1d3",
+  "lop": 2,
+  "co_o": [
+   2.5875,
+   3.0
+  ],
+  "chan": [
+   55,
+   238
+  ],
+  "o_chiem": [
+   2,
+   1
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2063628546861565,
+  "xem": [],
+  "khung": [
+   223,
+   256
+  ],
+  "noi_dung": [
+   207,
+   240
+  ]
+ },
+ "D/rung/stone__da_reu_uot_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_a.png",
+  "sha": "34f458eb565f98ce016540a87cd73f4fce203ba583f89668fad8ead07c8a5a6b",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.575
+  ],
+  "chan": [
+   78,
+   129
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.57,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.14349775784753363,
+  "xem": [],
+  "khung": [
+   176,
+   142
+  ],
+  "noi_dung": [
+   160,
+   126
+  ]
+ },
+ "D/rung/stone__da_reu_uot_b": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_b.png",
+  "sha": "bcd996fbc91fc60fae0604a692e6e29d29e8003ddfb0ef14790dfdc0ea6c7669",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   2.2375
+  ],
+  "chan": [
+   73,
+   180
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 2.24,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.15594541910331383,
+  "xem": [],
+  "khung": [
+   176,
+   195
+  ],
+  "noi_dung": [
+   160,
+   179
+  ]
+ },
+ "D/rung/stone__da_reu_uot_c": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_c.png",
+  "sha": "60f02f885d70e0ebb373c5a2d4f1dfe475429a7a429d25361f61e86c6b0793b9",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.425
+  ],
+  "chan": [
+   78,
+   117
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.43,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.1368547418967587,
+  "xem": [],
+  "khung": [
+   176,
+   130
+  ],
+  "noi_dung": [
+   159,
+   114
+  ]
+ },
+ "D/rung/stone__bac_da_thac": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__bac_da_thac.png",
+  "sha": "f4c759b0d34b541ff286f282eafe71a6d065e6102cb63eadca453dcbcc049bb6",
+  "lop": 1,
+  "co_o": [
+   2.0,
+   3.0
+  ],
+  "chan": [
+   88,
+   128
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.13114754098360656,
+  "xem": [],
+  "khung": [
+   176,
+   256
+  ],
+  "noi_dung": [
+   160,
+   115
+  ]
+ },
+ "D/rung/bark__vat_moc_f3": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__vat_moc_f3.png",
+  "sha": "9f297cf7741eb21e0fab492ddaa74e0bdd4c0928131ebfacbf96bdb187003cfb",
+  "lop": 2,
+  "co_o": [
+   5.025,
+   5.5
+  ],
+  "chan": [
+   202,
+   430
+  ],
+  "o_chiem": [
+   4,
+   4
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.3442879499217527,
+  "xem": [],
+  "khung": [
+   418,
+   456
+  ],
+  "noi_dung": [
+   402,
+   440
+  ]
+ },
+ "D/rung/sapling__vat_moc_n1": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__vat_moc_n1.png",
+  "sha": "ec685d8b5676651c0b08a419651abfc2cb857d05f0cc0efb22e7d44c0e9623cc",
+  "lop": 2,
+  "co_o": [
+   6.1625,
+   5.5
+  ],
+  "chan": [
+   246,
+   430
+  ],
+  "o_chiem": [
+   3,
+   3
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.4162724692526017,
+  "xem": [],
+  "khung": [
+   509,
+   456
+  ],
+  "noi_dung": [
+   493,
+   440
+  ]
+ },
+ "D/rung/bark__vat_moc_n2": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__vat_moc_n2.png",
+  "sha": "7540d3cdb557f0cf0b797278ff5d25fc792d653dba6134395c13f52b388806e1",
+  "lop": 2,
+  "co_o": [
+   7.0,
+   4.7875
+  ],
+  "chan": [
+   255,
+   376
+  ],
+  "o_chiem": [
+   3,
+   3
+  ],
+  "nhom_cao": 4.79,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.3853118712273642,
+  "xem": [],
+  "khung": [
+   576,
+   399
+  ],
+  "noi_dung": [
+   559,
+   383
+  ]
+ },
+ "D/rung/foliage__phu_f3_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_f3_a.png",
+  "sha": "655d54960a96e3df9b760cf6ae6b4fcee2fc5a5c5b29031961d7294940aaf130",
+  "lop": 4,
+  "co_o": [
+   9.0,
+   6.0
+  ],
+  "chan": [
+   368,
+   248
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 6.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.482897384305835,
+  "xem": [],
+  "khung": [
+   736,
+   496
+  ],
+  "noi_dung": [
+   720,
+   457
+  ]
+ },
+ "D/rung/foliage__phu_n1_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_n1_a.png",
+  "sha": "c77c642a89342066298efe9587c45a00b192f2a7181ef12e05499aa526d81bfb",
+  "lop": 4,
+  "co_o": [
+   14.0,
+   9.0
+  ],
+  "chan": [
+   568,
+   368
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 9.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.6969508400746733,
+  "xem": [
+   "kiểm độ kín"
+  ],
+  "khung": [
+   1136,
+   736
+  ],
+  "noi_dung": [
+   1120,
+   622
+  ]
+ },
+ "D/rung/foliage__phu_n2_a": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_n2_a.png",
+  "sha": "8cd9364a5637744c5faf8bf401bcee1e7bef6aeefc5a4fc0f24f1a32dc09b013",
+  "lop": 4,
+  "co_o": [
+   13.0,
+   4.0
+  ],
+  "chan": [
+   528,
+   168
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 4.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.4726735598227474,
+  "xem": [],
+  "khung": [
+   1056,
+   336
+  ],
+  "noi_dung": [
+   1004,
+   320
+  ]
+ }
+}

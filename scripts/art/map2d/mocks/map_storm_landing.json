@@ -1,0 +1,19 @@
+{
+ "note": "Bến Gió Lên",
+ "worn_bridges": {"ends": 34, "tips": 12},
+ "region": "dinh_giong",
+ "landmark": {
+  "scale": 1.15
+ },
+ "put": {
+  "dinh_giong/thong_gio_a": "22.6,6.8*1.4!",
+  "dinh_giong/thong_gio_b": "46.6,5.4*.8",
+  "dinh_giong/chong_chong": "44.4,5.8! 48.6,8! 31.6,21.8!",
+  "dinh_giong/cot_co_bac_a": "29,5.4*.8 61.6,17.6*.7!",
+  "dinh_giong/co_dai": "34.4,5*1.2! 56.4,11.6*1.3! 56,23!",
+  "dinh_giong/rong_roc": "52,11.6!",
+  "bien/thung_hang": "53.4,12*.9! 50.2,10.4*.8!",
+  "dinh_giong/hoa_gio": "56,28.4 20,9.6 38,9.6 57.6,22",
+  "dinh_giong/da_ho_a": "22.2,22.6*1.3!"
+ }
+}

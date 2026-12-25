@@ -1,0 +1,156 @@
+[
+ {
+  "id": "g_m1_elite.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_a.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_b.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_c.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_d.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_e.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_f.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_g.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_h.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_i.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_j.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_m1_k.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_13.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_14.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_15.png",
+  "dx": 100,
+  "dy": -40,
+  "touch": 0.0014184397163120568,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_16.png",
+  "dx": -80,
+  "dy": 60,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_17.png",
+  "dx": 0,
+  "dy": -80,
+  "touch": 0.0007880220646178094,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_18.png",
+  "dx": -80,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_19.png",
+  "dx": 0,
+  "dy": -80,
+  "touch": 0.0007880220646178094,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_20.png",
+  "dx": -100,
+  "dy": 40,
+  "touch": 0.00425531914893617,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_21.png",
+  "dx": 100,
+  "dy": 20,
+  "touch": 0.001260835303388495,
+  "foot": 1.0
+ },
+ {
+  "id": "g_mountain_foot_22.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ }
+]

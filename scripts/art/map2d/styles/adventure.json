@@ -1,0 +1,140 @@
+{
+ "note": "Shared profile for the art batch art_inbox/.codex/tron-bo-adventure: one profile for every zone until each zone gets its own (copy this, tune shade_tint on the assembled scene). A file's kind is its name prefix '<kind>__'. Limits are ratios to the map's own ground painting. See docs/maps/MAP_2D_LESSONS.md section 2.",
+ "shade_tint": [
+  240,
+  232,
+  244
+ ],
+ "gain_limits": [
+  0.68,
+  1.14
+ ],
+ "kinds": {
+  "bark": {
+   "median_max": 0.8,
+   "median_min": 0.6,
+   "p90_max": 0.88,
+   "sat_max": 1.0
+  },
+  "foliage": {
+   "median_max": 0.95,
+   "median_min": 0.7,
+   "p90_max": 1.0,
+   "sat_max": 1.1
+  },
+  "sapling": {
+   "median_max": 0.95,
+   "median_min": 0.7,
+   "p90_max": 1.0,
+   "sat_max": 1.1,
+   "wood_kind": "bark"
+  },
+  "stone": {
+   "median_max": 1.05,
+   "median_min": 0.75,
+   "p90_max": 1.04,
+   "sat_max": 1.0
+  },
+  "wood": {
+   "median_max": 1.1,
+   "median_min": 0.8,
+   "p90_max": 1.02,
+   "sat_max": 1.15
+  },
+  "magic": {
+   "median_max": 1.05,
+   "median_min": 0.75,
+   "p90_max": 1.08,
+   "sat_max": 1.1,
+   "keep_glow": true
+  },
+  "accent": {
+   "median_max": 1.15,
+   "median_min": 0.8,
+   "p90_max": 1.2,
+   "sat_max": 1.35
+  },
+  "creature": {
+   "median_max": 1.0,
+   "median_min": 0.55,
+   "p90_max": 1.08,
+   "sat_max": 1.6,
+   "keep_glow": true
+  },
+  "wood_creature": {
+   "median_max": 0.85,
+   "median_min": 0.55,
+   "p90_max": 0.95,
+   "sat_max": 1.35,
+   "keep_glow": true
+  },
+  "character": {
+   "keep": true
+  },
+  "pickup": {
+   "keep": true
+  }
+ },
+ "files": [
+  [
+   "quai/*treant*",
+   "wood_creature"
+  ],
+  [
+   "quai/*",
+   "creature"
+  ],
+  [
+   "quai/*treant*",
+   "wood_creature"
+  ],
+  [
+   "quai/*",
+   "creature"
+  ],
+  [
+   "bark__*",
+   "bark"
+  ],
+  [
+   "foliage__*",
+   "foliage"
+  ],
+  [
+   "sapling__*",
+   "sapling"
+  ],
+  [
+   "stone__*",
+   "stone"
+  ],
+  [
+   "wood__*",
+   "wood"
+  ],
+  [
+   "magic__*",
+   "magic"
+  ],
+  [
+   "accent__*",
+   "accent"
+  ],
+  [
+   "character__*",
+   "character"
+  ],
+  [
+   "pickup__*",
+   "pickup"
+  ],
+  [
+   "creature__*",
+   "creature"
+  ],
+  [
+   "wood_creature__*",
+   "wood_creature"
+  ]
+ ]
+}

@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 1620,
+  "y": 1340
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1100,
+  "y": 1134
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1100,
+  "y": 1249
+ },
+ {
+  "name": "cover_n1_a",
+  "x": 520,
+  "y": 860
+ },
+ {
+  "name": "gate_n1_bramble · đóng",
+  "x": 2220,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "gate_n1_bramble · mở",
+  "x": 2220,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "exit_n1_south · đóng",
+  "x": 1640,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_n1_south · mở",
+  "x": 1640,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "exit_n1_east · đóng",
+  "x": 2540,
+  "y": 520,
+  "opened": false
+ },
+ {
+  "name": "exit_n1_east · mở",
+  "x": 2540,
+  "y": 520,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1580,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1580,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "chest_n1_terrace · đóng",
+  "x": 580,
+  "y": 260,
+  "opened": false
+ },
+ {
+  "name": "chest_n1_terrace · mở",
+  "x": 580,
+  "y": 260,
+  "opened": true
+ },
+ {
+  "name": "chest_n1_hidden · đóng",
+  "x": 500,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_n1_hidden · mở",
+  "x": 500,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "chest_n1_nook · đóng",
+  "x": 2300,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "chest_n1_nook · mở",
+  "x": 2300,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "chest_n1_ridge · đóng",
+  "x": 620,
+  "y": 500,
+  "opened": false
+ },
+ {
+  "name": "chest_n1_ridge · mở",
+  "x": 620,
+  "y": 500,
+  "opened": true
+ },
+ {
+  "name": "chest_n1_glade · đóng",
+  "x": 1660,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "chest_n1_glade · mở",
+  "x": 1660,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "puzzle_n1_brazier_a · đóng",
+  "x": 1900,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "puzzle_n1_brazier_a · mở",
+  "x": 1900,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "puzzle_n1_brazier_b · đóng",
+  "x": 2220,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "puzzle_n1_brazier_b · mở",
+  "x": 2220,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "Nấm khổng lồ",
+  "x": 1580,
+  "y": 840
+ },
+ {
+  "name": "Cầu chính",
+  "x": 860,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 700,
+  "y": 1180
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1540,
+  "y": 700
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 980,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 2140,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 300,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 820,
+  "y": 460
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1300,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1140,
+  "y": 1020
+ }
+]

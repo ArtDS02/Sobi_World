@@ -1,0 +1,4076 @@
+{
+ "note": "What the maps of a region share; mock_region.py reads it. Sizes in tiles.",
+ "gates": {
+  "DARK": [
+   "chung/cong_toi_ngang_khoa",
+   "chung/cong_toi_ngang_mo"
+  ],
+  "WATER": [
+   "chung/cong_nuoc_ngang_khoa",
+   "chung/cong_nuoc_ngang_mo"
+  ],
+  "LIGHTNING": {
+   "h": [
+    "chung/cong_set_ngang_khoa",
+    "chung/cong_set_ngang_mo"
+   ],
+   "v": [
+    "chung/cong_set_doc_khoa",
+    "chung/cong_set_doc_mo"
+   ]
+  },
+  "LIGHT": {
+   "h": [
+    "chung/cong_sang_doc_khoa",
+    "chung/cong_sang_doc_mo"
+   ],
+   "v": [
+    "chung/cong_sang_doc_khoa",
+    "chung/cong_sang_doc_mo"
+   ]
+  },
+  "EARTH": {
+   "h": [
+    "chung/cong_da_ngang_khoa",
+    "chung/cong_da_ngang_mo"
+   ],
+   "small": [
+    "chung/cong_da_nho_khoa",
+    "chung/cong_da_nho_mo"
+   ],
+   "v": [
+    "chung/cong_da_doc_khoa",
+    "chung/cong_da_doc_mo"
+   ]
+  },
+  "METAL": [
+   "nui/cong_sat_khoa",
+   "nui/cong_sat_mo"
+  ],
+  "FIRE": [
+   "rung/gai_kho_kin",
+   "rung/gai_kho_chay"
+  ]
+ },
+ "puzzles": {
+  "chung/lo_lua_tat": [
+   "chung/lo_lua_chay",
+   2.2
+  ],
+  "chung/guong_nuoc_dung": [
+   "chung/guong_nuoc_quay",
+   3.6
+  ],
+  "chung/banh_rang_dung": [
+   "chung/banh_rang_chay",
+   2.4
+  ],
+  "chung/cot_set_tat": [
+   "chung/cot_set_sang",
+   1.8
+  ],
+  "chung/phien_sang_tat": [
+   "chung/phien_sang_bat",
+   2.2
+  ],
+  "thung_khong_ngu/chuong_gio_tat": [
+   "thung_khong_ngu/chuong_gio_sang",
+   2.1
+  ],
+  "dao_mai_rua/be_da_tat": [
+   "dao_mai_rua/be_da_sang",
+   2.1
+  ],
+  "chung/trai_dong": [
+   "chung/trai_mo",
+   2
+  ]
+ },
+ "regions": {
+  "rung": {
+   "spring": [
+    "rung/suoi_nho",
+    4
+   ],
+   "lore": [
+    "chung/bia_rung",
+    1.35
+   ],
+   "post": [
+    "rung/goc_cao",
+    0.8
+   ],
+   "barrier": {
+    "h": [
+     "rung/chan_re_ngang_khoa",
+     "rung/chan_re_ngang_mo"
+    ],
+    "v": [
+     "rung/chan_re_doc_khoa",
+     "rung/chan_re_doc_mo"
+    ]
+   },
+   "cover": [
+    "rung/tan_lien_a",
+    "rung/tan_lien_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "mau/cau_mat",
+     "rails": [
+      "mau/cau_lan_can_sau",
+      "mau/cau_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "mau/cau_mat_doc",
+     "posts": [
+      "bien/coc_cau_van",
+      1.2
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     44,
+     36,
+     10
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0
+   },
+   "retouch": {
+    "foliage__mau": {
+     "balance": [
+      0.98,
+      1.02,
+      0.78
+     ]
+    },
+    "foliage__rung__cay": {
+     "balance": [
+      0.98,
+      1.02,
+      0.78
+     ]
+    },
+    "foliage__rung__tan": {
+     "balance": [
+      0.98,
+      0.98,
+      0.76
+     ]
+    },
+    "foliage__rung__co": {
+     "balance": [
+      0.95,
+      1,
+      0.8
+     ]
+    },
+    "sapling__mau": {
+     "balance": [
+      0.96,
+      1,
+      0.78
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "mau/cay_lon_a_than",
+       2.9,
+       2,
+       {
+        "file": "mau/cay_lon_a_tan",
+        "wide": 5.8,
+        "up": 2.291
+       }
+      ],
+      [
+       "mau/cay_lon_b_than",
+       2.6,
+       3,
+       {
+        "file": "mau/cay_lon_b_tan",
+        "wide": 4.992,
+        "up": 2.0020000000000002
+       }
+      ],
+      [
+       "rung/cay_lon_c_than",
+       2.6,
+       3,
+       {
+        "file": "rung/cay_lon_c_tan",
+        "wide": 4.992,
+        "up": 2.1060000000000003
+       }
+      ]
+     ],
+     "reach": [
+      1.4,
+      60
+     ],
+     "gap": 2.45,
+     "over": 0.14
+    },
+    {
+     "pick": [
+      [
+       "mau/cay_lon_a_than",
+       2.2,
+       1,
+       {
+        "file": "mau/cay_lon_a_tan",
+        "wide": 4.4,
+        "up": 1.7380000000000002
+       }
+      ],
+      [
+       "mau/cay_lon_b_than",
+       2.1,
+       2,
+       {
+        "file": "mau/cay_lon_b_tan",
+        "wide": 4.032,
+        "up": 1.6170000000000002
+       }
+      ],
+      [
+       "rung/cay_lon_c_than",
+       2.1,
+       2,
+       {
+        "file": "rung/cay_lon_c_tan",
+        "wide": 4.032,
+        "up": 1.7010000000000003
+       }
+      ],
+      [
+       "mau/cay_nho_a",
+       3,
+       3
+      ],
+      [
+       "mau/cay_nho_b",
+       2.6,
+       3
+      ]
+     ],
+     "reach": [
+      0.6,
+      60
+     ],
+     "gap": 1.5,
+     "over": 0.2
+    },
+    {
+     "pick": [
+      [
+       "mau/cay_nho_a",
+       2.2,
+       2
+      ],
+      [
+       "mau/cay_nho_b",
+       1.9,
+       2
+      ],
+      [
+       "mau/da_c",
+       2.4,
+       1
+      ],
+      [
+       "mau/da_b",
+       1.7,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.7,
+       4
+      ],
+      [
+       "mau/bui_c",
+       1.6,
+       4
+      ]
+     ],
+     "reach": [
+      0.3,
+      60
+     ],
+     "gap": 0.95,
+     "over": 0.28
+    },
+    {
+     "pick": [
+      [
+       "mau/cay_nho_a",
+       2.4,
+       1
+      ],
+      [
+       "mau/cay_nho_b",
+       2.1,
+       1
+      ]
+     ],
+     "reach": [
+      0.3,
+      60
+     ],
+     "gap": 1.0,
+     "over": 0.42,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_a",
+       1.5,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.6,
+       4
+      ],
+      [
+       "mau/bui_c",
+       1.5,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.3,
+       2
+      ],
+      [
+       "mau/da_b",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.62,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_a",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.7,
+       4
+      ],
+      [
+       "mau/bui_c",
+       1.6,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.3,
+       1
+      ],
+      [
+       "rung/co_dam_b",
+       1.3,
+       1
+      ],
+      [
+       "mau/da_a",
+       0.9,
+       1
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.3,
+       2
+      ],
+      [
+       "mau/hoa_thap_c",
+       1.1,
+       1
+      ]
+     ],
+     "reach": [
+      0.1,
+      1.6
+     ],
+     "gap": 0.7,
+     "over": 0.45
+    },
+    {
+     "pick": [
+      [
+       "mau/la_sen_a",
+       1.1,
+       1
+      ],
+      [
+       "mau/la_sen_b",
+       1.1,
+       1
+      ]
+     ],
+     "reach": [
+      1.3,
+      4
+     ],
+     "gap": 2.4,
+     "over": 0.1,
+     "on": "water",
+     "layer": 1,
+     "most": 8
+    },
+    {
+     "pick": [
+      [
+       "rung/hoa_trang",
+       1.3,
+       2
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       3
+      ],
+      [
+       "mau/bui_c",
+       1.2,
+       4
+      ],
+      [
+       "rung/co_dam_c",
+       1.2,
+       4
+      ],
+      [
+       "mau/soi_a",
+       1.1,
+       1
+      ],
+      [
+       "mau/da_a",
+       0.8,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      1.0
+     ],
+     "gap": 1.1,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 130
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_c",
+       1.3,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.2,
+       3
+      ],
+      [
+       "rung/co_dam_c",
+       1.2,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.25,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 110
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_c",
+       1.3,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.2,
+       3
+      ],
+      [
+       "rung/co_dam_c",
+       1.2,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.25,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 110
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_c",
+       1.3,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.2,
+       3
+      ],
+      [
+       "rung/co_dam_c",
+       1.2,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.25,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 110
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_c",
+       1.3,
+       4
+      ],
+      [
+       "rung/co_dam_a",
+       1.2,
+       3
+      ],
+      [
+       "rung/co_dam_c",
+       1.2,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.25,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 110
+    }
+   ]
+  },
+  "nui": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "chung/bia_nui",
+    1.6
+   ],
+   "post": [
+    "nui/den_cot",
+    1
+   ],
+   "barrier": {
+    "h": [
+     "chung/loi_nui_ham_khoa_ngang",
+     "chung/loi_nui_ham_mo_ngang"
+    ],
+    "v": [
+     "chung/loi_nui_ham_khoa_doc",
+     "chung/loi_nui_ham_mo_doc"
+    ]
+   },
+   "cover": [
+    "nui/mai_da_thong_a",
+    "nui/mai_da_thong_b"
+   ],
+   "puzzle": "chung/banh_rang_dung",
+   "bridge": {
+    "h": {
+     "deck": "nui/cau_go_sat_mat",
+     "rails": [
+      "nui/cau_go_sat_lan_can_sau",
+      "nui/cau_go_sat_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "nui/cau_go_sat_mat_doc",
+     "posts": [
+      "bien/coc_cau_van",
+      1.3
+     ]
+    }
+   },
+   "grade": {
+    "color": 1.2,
+    "by": 1.2,
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0
+   },
+   "retouch": {
+    "foliage__nui": {
+     "balance": [
+      1.2,
+      1.0,
+      0.55
+     ]
+    },
+    "stone__nui__da_tang": {
+     "balance": [
+      0.82,
+      0.8,
+      0.95
+     ]
+    },
+    "stone__nui__cot_da": {
+     "balance": [
+      0.85,
+      0.82,
+      0.95
+     ]
+    },
+    "stone__nui__soi": {
+     "balance": [
+      0.85,
+      0.82,
+      0.92
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      0.9,
+      0.85,
+      0.95
+     ]
+    },
+    "sapling__nui": {
+     "balance": [
+      1.05,
+      1.0,
+      0.7
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "nui/thong_kho_a",
+       3.6,
+       2
+      ],
+      [
+       "nui/thong_kho_b",
+       3.6,
+       1
+      ]
+     ],
+     "reach": [
+      0.5,
+      5
+     ],
+     "gap": 8.5,
+     "over": 0.3,
+     "most": 9
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       7.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       6.6,
+       3
+      ],
+      [
+       "nui/da_tang_b",
+       6.6,
+       1
+      ]
+     ],
+     "reach": [
+      1.0,
+      60
+     ],
+     "gap": 2.9,
+     "over": 0.05
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.8,
+       2
+      ],
+      [
+       "mau/da_b",
+       1.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.35,
+      60
+     ],
+     "gap": 1.9,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.2,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.6,
+       2
+      ]
+     ],
+     "reach": [
+      0.4,
+      60
+     ],
+     "gap": 1.35,
+     "over": 0.3,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/da_b",
+       1.6,
+       1
+      ],
+      [
+       "nui/da_tang_c",
+       1.6,
+       2
+      ],
+      [
+       "nui/bui_kho_a",
+       1.4,
+       2
+      ],
+      [
+       "nui/bui_kho_c",
+       1.4,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.7,
+     "over": 0.5,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "nui/tinh_the_quang_a",
+       1.3,
+       1
+      ],
+      [
+       "nui/tinh_the_quang_c",
+       1.3,
+       1
+      ]
+     ],
+     "reach": [
+      0.5,
+      8
+     ],
+     "gap": 8,
+     "over": 0.1,
+     "most": 9
+    },
+    {
+     "pick": [
+      [
+       "nui/bui_kho_a",
+       1.5,
+       3
+      ],
+      [
+       "nui/bui_kho_c",
+       1.5,
+       3
+      ],
+      [
+       "nui/bui_kho_b",
+       1.4,
+       2
+      ]
+     ],
+     "reach": [
+      0.0,
+      1.2
+     ],
+     "gap": 0.85,
+     "over": 0.55
+    },
+    {
+     "pick": [
+      [
+       "nui/bui_kho_c",
+       1.0,
+       3
+      ],
+      [
+       "nui/soi_nui_a",
+       0.7,
+       1
+      ],
+      [
+       "mau/soi_a",
+       0.8,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.8
+     ],
+     "gap": 1.9,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 36
+    }
+   ],
+   "lava": true
+  },
+  "tan_tich": {
+   "spring": [
+    "rung/suoi_nho",
+    3.6
+   ],
+   "lore": [
+    "chung/bia_tan_tich",
+    1.2
+   ],
+   "post": [
+    "tan_tich/be_trong",
+    0.7
+   ],
+   "barrier": {
+    "h": [
+     "tan_tich/chan_rune_ngang_khoa",
+     "tan_tich/chan_rune_ngang_mo"
+    ],
+    "v": [
+     "tan_tich/chan_rune_doc_khoa",
+     "tan_tich/chan_rune_doc_mo"
+    ]
+   },
+   "gates": {
+    "METAL": [
+     "tan_tich/cua_go_khoa",
+     "tan_tich/cua_go_mo"
+    ]
+   },
+   "puzzle": "chung/phien_sang_tat",
+   "cover": [
+    "tan_tich/vom_sap_a",
+    "tan_tich/vom_sap_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "xuong_tuong/cau_da_mat"
+    },
+    "v": {
+     "deck": "xuong_tuong/cau_da_mat",
+     "rails": [
+      "xuong_tuong/cau_da_tru_trai",
+      "xuong_tuong/cau_da_tru_phai"
+     ]
+    }
+   },
+   "grade": {
+    "color": 1.16,
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0
+   },
+   "retouch": {
+    "foliage__tan_tich": {
+     "balance": [
+      1.12,
+      1.04,
+      0.6
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      1.12,
+      1.02,
+      0.62
+     ]
+    },
+    "stone__nui__da_tang": {
+     "balance": [
+      0.82,
+      0.78,
+      0.95
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      0.95,
+      0.88,
+      0.95
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "tan_tich/cot_gay_a",
+       1.3,
+       2
+      ],
+      [
+       "tan_tich/cot_gay_c",
+       1.0,
+       2
+      ],
+      [
+       "tan_tich/tuong_dau_trai",
+       3.4,
+       1
+      ],
+      [
+       "tan_tich/tuong_dau_phai",
+       3.4,
+       1
+      ],
+      [
+       "tan_tich/cot_gay_b",
+       2.0,
+       1
+      ]
+     ],
+     "reach": [
+      0.4,
+      2.5
+     ],
+     "gap": 6,
+     "over": 0.12,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       7.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       6.6,
+       3
+      ],
+      [
+       "nui/da_tang_b",
+       6.6,
+       1
+      ]
+     ],
+     "reach": [
+      1.0,
+      60
+     ],
+     "gap": 2.9,
+     "over": 0.05
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.8,
+       2
+      ],
+      [
+       "mau/da_b",
+       1.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.35,
+      60
+     ],
+     "gap": 2.1,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.2,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.6,
+       2
+      ]
+     ],
+     "reach": [
+      0.4,
+      60
+     ],
+     "gap": 1.35,
+     "over": 0.3,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/da_b",
+       1.6,
+       1
+      ],
+      [
+       "nui/da_tang_c",
+       1.6,
+       2
+      ],
+      [
+       "tan_tich/bui_tan_tich_a",
+       1.4,
+       2
+      ],
+      [
+       "mau/bui_c",
+       1.4,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.7,
+     "over": 0.5,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "tan_tich/bui_tan_tich_a",
+       1.3,
+       3
+      ],
+      [
+       "tan_tich/bui_tan_tich_b",
+       1.3,
+       3
+      ],
+      [
+       "tan_tich/bui_tan_tich_c",
+       1.4,
+       3
+      ],
+      [
+       "mau/bui_c",
+       1.4,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       1
+      ],
+      [
+       "mau/hoa_thap_c",
+       1.1,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      1.2
+     ],
+     "gap": 0.95,
+     "over": 0.55
+    },
+    {
+     "pick": [
+      [
+       "tan_tich/da_lat_vo_a",
+       1.1,
+       2
+      ],
+      [
+       "tan_tich/bui_tan_tich_b",
+       0.9,
+       2
+      ],
+      [
+       "mau/soi_b",
+       1,
+       1
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.9
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 40
+    }
+   ],
+   "dress": {
+    "stone__tan_tich__tuong_doan": [
+     [
+      "tan_tich/day_leo_tuong_b",
+      0.36,
+      -0.3,
+      0.03
+     ],
+     [
+      "tan_tich/day_leo_tuong_a",
+      0.28,
+      0.24,
+      0.04
+     ],
+     [
+      "tan_tich/bui_tan_tich_c",
+      0.34,
+      -0.42,
+      0.2
+     ],
+     [
+      "tan_tich/bui_tan_tich_b",
+      0.36,
+      0.4,
+      0.24
+     ]
+    ],
+    "stone__tan_tich__tuong_dau": [
+     [
+      "tan_tich/day_leo_tuong_b",
+      0.36,
+      -0.3,
+      0.03
+     ],
+     [
+      "tan_tich/day_leo_tuong_a",
+      0.28,
+      0.24,
+      0.04
+     ],
+     [
+      "tan_tich/bui_tan_tich_c",
+      0.34,
+      -0.42,
+      0.2
+     ],
+     [
+      "tan_tich/bui_tan_tich_b",
+      0.36,
+      0.4,
+      0.24
+     ]
+    ]
+   }
+  },
+  "xuong_tuong": {
+   "spring": [
+    "rung/suoi_nho",
+    3.6
+   ],
+   "lore": [
+    "xuong_tuong/bia_xuong_tuong",
+    1.3
+   ],
+   "post": [
+    "tan_tich/be_trong",
+    0.7
+   ],
+   "barrier": {
+    "h": [
+     "tan_tich/chan_rune_ngang_khoa",
+     "tan_tich/chan_rune_ngang_mo"
+    ],
+    "v": [
+     "tan_tich/chan_rune_doc_khoa",
+     "tan_tich/chan_rune_doc_mo"
+    ]
+   },
+   "gates": {
+    "METAL": [
+     "tan_tich/cua_go_khoa",
+     "tan_tich/cua_go_mo"
+    ]
+   },
+   "puzzle": "chung/phien_sang_tat",
+   "cover": [
+    "xuong_tuong/mai_vai_a",
+    "xuong_tuong/mai_vai_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "xuong_tuong/cau_da_mat"
+    },
+    "v": {
+     "deck": "xuong_tuong/cau_da_mat",
+     "rails": [
+      "xuong_tuong/cau_da_tru_trai",
+      "xuong_tuong/cau_da_tru_phai"
+     ]
+    }
+   },
+   "grade": {
+    "color": 1.16,
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0
+   },
+   "retouch": {
+    "foliage__tan_tich": {
+     "balance": [
+      1.12,
+      1.04,
+      0.6
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      1.12,
+      1.02,
+      0.62
+     ]
+    },
+    "stone__nui__da_tang": {
+     "balance": [
+      0.82,
+      0.78,
+      0.95
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      0.95,
+      0.88,
+      0.95
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "xuong_tuong/khoi_chong_a",
+       2.2,
+       2
+      ],
+      [
+       "xuong_tuong/khoi_chong_b",
+       2,
+       2
+      ],
+      [
+       "tan_tich/cot_gay_a",
+       1.3,
+       1
+      ]
+     ],
+     "reach": [
+      0.4,
+      2.5
+     ],
+     "gap": 6,
+     "over": 0.12,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       7.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       6.6,
+       3
+      ],
+      [
+       "nui/da_tang_b",
+       6.6,
+       1
+      ]
+     ],
+     "reach": [
+      1.0,
+      60
+     ],
+     "gap": 2.9,
+     "over": 0.05
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.4,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.8,
+       2
+      ],
+      [
+       "mau/da_b",
+       1.9,
+       2
+      ]
+     ],
+     "reach": [
+      0.35,
+      60
+     ],
+     "gap": 2.1,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "nui/da_tang_a",
+       3.2,
+       3
+      ],
+      [
+       "nui/da_tang_c",
+       3,
+       3
+      ],
+      [
+       "mau/da_c",
+       2.6,
+       2
+      ]
+     ],
+     "reach": [
+      0.4,
+      60
+     ],
+     "gap": 1.35,
+     "over": 0.3,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/da_b",
+       1.6,
+       1
+      ],
+      [
+       "nui/da_tang_c",
+       1.6,
+       2
+      ],
+      [
+       "tan_tich/bui_tan_tich_a",
+       1.4,
+       2
+      ],
+      [
+       "mau/bui_c",
+       1.4,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.7,
+     "over": 0.5,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "tan_tich/bui_tan_tich_a",
+       1.3,
+       3
+      ],
+      [
+       "tan_tich/bui_tan_tich_b",
+       1.3,
+       3
+      ],
+      [
+       "tan_tich/bui_tan_tich_c",
+       1.4,
+       3
+      ],
+      [
+       "mau/bui_c",
+       1.4,
+       3
+      ],
+      [
+       "mau/hoa_thap_a",
+       1.2,
+       1
+      ],
+      [
+       "mau/hoa_thap_c",
+       1.1,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      1.2
+     ],
+     "gap": 0.95,
+     "over": 0.55
+    },
+    {
+     "pick": [
+      [
+       "tan_tich/da_lat_vo_a",
+       1.1,
+       2
+      ],
+      [
+       "tan_tich/bui_tan_tich_b",
+       0.9,
+       2
+      ],
+      [
+       "mau/soi_b",
+       1,
+       1
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.9
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 40
+    }
+   ],
+   "dress": {
+    "stone__tan_tich__tuong_doan": [
+     [
+      "tan_tich/day_leo_tuong_b",
+      0.36,
+      -0.3,
+      0.03
+     ],
+     [
+      "tan_tich/day_leo_tuong_a",
+      0.28,
+      0.24,
+      0.04
+     ],
+     [
+      "tan_tich/bui_tan_tich_c",
+      0.34,
+      -0.42,
+      0.2
+     ],
+     [
+      "tan_tich/bui_tan_tich_b",
+      0.36,
+      0.4,
+      0.24
+     ]
+    ],
+    "stone__tan_tich__tuong_dau": [
+     [
+      "tan_tich/day_leo_tuong_b",
+      0.36,
+      -0.3,
+      0.03
+     ],
+     [
+      "tan_tich/day_leo_tuong_a",
+      0.28,
+      0.24,
+      0.04
+     ],
+     [
+      "tan_tich/bui_tan_tich_c",
+      0.34,
+      -0.42,
+      0.2
+     ],
+     [
+      "tan_tich/bui_tan_tich_b",
+      0.36,
+      0.4,
+      0.24
+     ]
+    ]
+   }
+  },
+  "bien": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "chung/bia_bien",
+    1.35
+   ],
+   "post": [
+    "bien/coc_cau_van",
+    1.3
+   ],
+   "barrier": {
+    "h": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ],
+    "v": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ]
+   },
+   "cover": [
+    "bien/cum_co_a",
+    "bien/cum_co_b"
+   ],
+   "puzzle": "chung/trai_dong",
+   "bridge": {
+    "h": {
+     "deck": "bien/cau_van_ngang",
+     "posts": [
+      "bien/coc_cau_van",
+      1.1
+     ]
+    },
+    "v": {
+     "deck": "bien/cau_van_doc",
+     "posts": [
+      "bien/coc_cau_van",
+      1.1
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.1
+   },
+   "retouch": {
+    "foliage__bien": {
+     "balance": [
+      1.04,
+      1.04,
+      0.72
+     ]
+    },
+    "stone__bien__da": {
+     "balance": [
+      1.1,
+      1.0,
+      0.85
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      1.05,
+      1.04,
+      0.7
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      1.1,
+      1.0,
+      0.88
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "bien/co_than_a",
+       2.5,
+       2,
+       {
+        "file": "bien/co_tan_a",
+        "wide": 4.3,
+        "up": 3.18,
+        "dx": -0.95
+       }
+      ],
+      [
+       "bien/co_than_b",
+       2.5,
+       2,
+       {
+        "file": "bien/co_tan_b",
+        "wide": 4.2,
+        "up": 3.16,
+        "dx": 0.99
+       }
+      ]
+     ],
+     "reach": [
+      1.2,
+      60
+     ],
+     "gap": 4.6,
+     "over": 0.12,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "bien/da_bo_a",
+       3.6,
+       2
+      ],
+      [
+       "bien/da_bo_b",
+       3.4,
+       2
+      ],
+      [
+       "bien/da_bo_c",
+       3.2,
+       2
+      ],
+      [
+       "mau/da_c",
+       3.0,
+       2
+      ]
+     ],
+     "reach": [
+      0.5,
+      60
+     ],
+     "gap": 2.6,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "bien/san_ho_a",
+       1.8,
+       2
+      ],
+      [
+       "bien/san_ho_b",
+       1.8,
+       2
+      ]
+     ],
+     "reach": [
+      0.1,
+      2.5
+     ],
+     "gap": 4.6,
+     "over": 0.3,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "bien/da_ha_a",
+       1.8,
+       1
+      ],
+      [
+       "bien/da_bo_a",
+       2.0,
+       1
+      ],
+      [
+       "bien/bui_bien_a",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.9,
+       2
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 1.05,
+     "over": 0.4
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.8,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.8,
+       3
+      ],
+      [
+       "bien/da_bo_c",
+       2.2,
+       2
+      ],
+      [
+       "bien/da_ha_b",
+       1.6,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.8,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/san_ho_a",
+       1.4,
+       1
+      ],
+      [
+       "bien/san_ho_b",
+       1.4,
+       1
+      ],
+      [
+       "bien/da_bo_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/vo_so_a",
+       1.0,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      0.5
+     ],
+     "gap": 1.15,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 150,
+     "wet": 0.55
+    },
+    {
+     "pick": [
+      [
+       "bien/vo_so_a",
+       0.9,
+       3
+      ],
+      [
+       "bien/vo_so_b",
+       0.9,
+       3
+      ],
+      [
+       "bien/san_ho_c",
+       1.1,
+       1
+      ],
+      [
+       "bien/bui_bien_b",
+       1.1,
+       2
+      ]
+     ],
+     "reach": [
+      0.05,
+      1.1
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 60
+    }
+   ]
+  },
+  "hang_xoay": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "hang_xoay_nuoc/bia_hang_xoay_nuoc",
+    1.2
+   ],
+   "post": [
+    "bien/coc_cau_van",
+    1.3
+   ],
+   "barrier": {
+    "h": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ],
+    "v": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ]
+   },
+   "cover": [
+    "hang_xoay_nuoc/da_phu"
+   ],
+   "puzzle": "chung/trai_dong",
+   "bridge": {
+    "v": {
+     "deck": "hang_xoay_nuoc/cau_xoan"
+    },
+    "h": {
+     "deck": "hang_xoay_nuoc/cau_xoan"
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.1
+   },
+   "retouch": {
+    "foliage__bien": {
+     "balance": [
+      1.04,
+      1.04,
+      0.72
+     ]
+    },
+    "stone__bien__da": {
+     "balance": [
+      1.1,
+      1.0,
+      0.85
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      1.05,
+      1.04,
+      0.7
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      1.1,
+      1.0,
+      0.88
+     ]
+    },
+    "stone__hang_xoay_nuoc": {
+     "balance": [
+      1.05,
+      1.0,
+      0.92
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "hang_xoay_nuoc/da_khac",
+       2.2,
+       1
+      ],
+      [
+       "hang_xoay_nuoc/mang_da_b",
+       1.6,
+       1
+      ]
+     ],
+     "reach": [
+      0.4,
+      3
+     ],
+     "gap": 8,
+     "over": 0.1,
+     "most": 8
+    },
+    {
+     "pick": [
+      [
+       "hang_xoay_nuoc/da_uot_a",
+       2.8,
+       2
+      ],
+      [
+       "hang_xoay_nuoc/da_uot_b",
+       2.8,
+       2
+      ],
+      [
+       "bien/da_bo_a",
+       3,
+       1
+      ]
+     ],
+     "reach": [
+      0.4,
+      3.5
+     ],
+     "gap": 2.0,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "bien/san_ho_a",
+       1.8,
+       2
+      ],
+      [
+       "bien/san_ho_b",
+       1.8,
+       2
+      ]
+     ],
+     "reach": [
+      0.1,
+      2.5
+     ],
+     "gap": 4.6,
+     "over": 0.3,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "bien/da_ha_a",
+       1.8,
+       1
+      ],
+      [
+       "bien/da_bo_a",
+       2.0,
+       1
+      ],
+      [
+       "bien/bui_bien_a",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.9,
+       2
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      2.4
+     ],
+     "gap": 1.05,
+     "over": 0.4
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.8,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.8,
+       3
+      ],
+      [
+       "bien/da_bo_c",
+       2.2,
+       2
+      ],
+      [
+       "bien/da_ha_b",
+       1.6,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      2.4
+     ],
+     "gap": 0.8,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/san_ho_a",
+       1.4,
+       1
+      ],
+      [
+       "bien/san_ho_b",
+       1.4,
+       1
+      ],
+      [
+       "bien/da_bo_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/vo_so_a",
+       1.0,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      0.5
+     ],
+     "gap": 1.15,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 150,
+     "wet": 0.55
+    },
+    {
+     "pick": [
+      [
+       "bien/vo_so_a",
+       0.9,
+       3
+      ],
+      [
+       "bien/vo_so_b",
+       0.9,
+       3
+      ],
+      [
+       "bien/san_ho_c",
+       1.1,
+       1
+      ],
+      [
+       "bien/bui_bien_b",
+       1.1,
+       2
+      ]
+     ],
+     "reach": [
+      0.05,
+      1.1
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 60
+    }
+   ]
+  },
+  "thanh_chim": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "thanh_chim/bia_thanh_chim",
+    1.25
+   ],
+   "post": [
+    "thanh_chim/cot_hau_b",
+    0.9
+   ],
+   "barrier": {
+    "h": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ],
+    "v": [
+     "bien/chan_ben_doc_khoa",
+     "bien/chan_ben_doc_mo"
+    ]
+   },
+   "cover": [
+    "bien/cum_co_a",
+    "bien/cum_co_b"
+   ],
+   "puzzle": "chung/trai_dong",
+   "bridge": {
+    "v": {
+     "deck": "xuong_tuong/cau_da_mat"
+    },
+    "h": {
+     "deck": "xuong_tuong/cau_da_mat"
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.1
+   },
+   "retouch": {
+    "foliage__bien": {
+     "balance": [
+      0.95,
+      1.0,
+      0.7
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      0.95,
+      1.0,
+      0.7
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      1.0,
+      1.0,
+      0.85
+     ]
+    },
+    "stone__thanh_chim": {
+     "balance": [
+      1.02,
+      1.02,
+      0.86
+     ]
+    },
+    "stone__bien__da": {
+     "balance": [
+      1.0,
+      1.0,
+      0.85
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "thanh_chim/tuong_oc",
+       4.0,
+       2
+      ],
+      [
+       "thanh_chim/tuong_goc",
+       3.6,
+       2
+      ],
+      [
+       "thanh_chim/cot_hau_a",
+       1.3,
+       1
+      ],
+      [
+       "thanh_chim/cot_hau_b",
+       1.3,
+       2
+      ]
+     ],
+     "reach": [
+      0.4,
+      3
+     ],
+     "gap": 5,
+     "over": 0.1,
+     "most": 18
+    },
+    {
+     "pick": [
+      [
+       "bien/da_bo_a",
+       3.6,
+       2
+      ],
+      [
+       "bien/da_bo_b",
+       3.4,
+       2
+      ],
+      [
+       "bien/da_bo_c",
+       3.2,
+       2
+      ],
+      [
+       "mau/da_c",
+       3.0,
+       2
+      ]
+     ],
+     "reach": [
+      0.5,
+      60
+     ],
+     "gap": 2.6,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "bien/san_ho_a",
+       1.8,
+       2
+      ],
+      [
+       "bien/san_ho_b",
+       1.8,
+       2
+      ]
+     ],
+     "reach": [
+      0.1,
+      2.5
+     ],
+     "gap": 4.6,
+     "over": 0.3,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "bien/da_ha_a",
+       1.8,
+       1
+      ],
+      [
+       "bien/da_bo_a",
+       2.0,
+       1
+      ],
+      [
+       "bien/bui_bien_a",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.9,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.9,
+       2
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 1.05,
+     "over": 0.4
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.8,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.8,
+       3
+      ],
+      [
+       "bien/da_bo_c",
+       2.2,
+       2
+      ],
+      [
+       "bien/da_ha_b",
+       1.6,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.8,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "bien/bui_bien_a",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_b",
+       1.7,
+       3
+      ],
+      [
+       "bien/bui_bien_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/san_ho_a",
+       1.4,
+       1
+      ],
+      [
+       "bien/san_ho_b",
+       1.4,
+       1
+      ],
+      [
+       "bien/da_bo_c",
+       1.7,
+       2
+      ],
+      [
+       "bien/vo_so_a",
+       1.0,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      0.5
+     ],
+     "gap": 1.15,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 150,
+     "wet": 0.55
+    },
+    {
+     "pick": [
+      [
+       "bien/vo_so_a",
+       0.9,
+       3
+      ],
+      [
+       "bien/vo_so_b",
+       0.9,
+       3
+      ],
+      [
+       "bien/san_ho_c",
+       1.1,
+       1
+      ],
+      [
+       "bien/bui_bien_b",
+       1.1,
+       2
+      ]
+     ],
+     "reach": [
+      0.05,
+      1.1
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 60
+    }
+   ]
+  },
+  "thanh_den_tat": {
+   "spring": [
+    "rung/suoi_nho",
+    3.6
+   ],
+   "lore": [
+    "thanh_den_tat/bia_thanh_den_tat",
+    1.35
+   ],
+   "post": [
+    "thanh_den_tat/cong_pho_a_cot_trai",
+    0.7
+   ],
+   "barrier": {
+    "h": [
+     "thanh_den_tat/cong_sat_ngang_khoa",
+     "thanh_den_tat/cong_sat_ngang_mo"
+    ],
+    "v": [
+     "thanh_den_tat/cong_sat_doc_khoa",
+     "thanh_den_tat/cong_sat_doc_mo"
+    ]
+   },
+   "gates": {
+    "LIGHT": [
+     "thanh_den_tat/cong_hoa_sat_khoa",
+     "thanh_den_tat/cong_hoa_sat_mo"
+    ]
+   },
+   "puzzle": "chung/phien_sang_tat",
+   "cover": [
+    "thanh_den_tat/nha_che_a",
+    "thanh_den_tat/nha_che_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "thanh_den_tat/cau_da_mat",
+     "rails": [
+      "thanh_den_tat/cau_da_lan_can_sau",
+      "thanh_den_tat/cau_da_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "thanh_den_tat/cau_cong_c_doc_mat",
+     "rails": [
+      "thanh_den_tat/cau_cong_c_doc_lan_can_trai",
+      "thanh_den_tat/cau_cong_c_doc_lan_can_phai"
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.12
+   },
+   "retouch": {
+    "foliage__mau": {
+     "balance": [
+      1.15,
+      1.0,
+      0.62
+     ]
+    },
+    "foliage__tan_tich": {
+     "balance": [
+      1.15,
+      1.02,
+      0.6
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      1.0,
+      0.88,
+      0.95
+     ]
+    },
+    "stone__thanh_den_tat__cau": {
+     "balance": [
+      1.2,
+      1.12,
+      1.0
+     ]
+    },
+    "foliage__thung": {
+     "balance": [
+      0.95,
+      0.85,
+      0.98
+     ]
+    },
+    "stone__thanh_den_tat__cau_cong_c_doc_mat": {
+     "contrast": 1.3,
+     "balance": [
+      2.1,
+      1.95,
+      1.55
+     ]
+    },
+    "stone__thanh_den_tat__cau_da_mat": {
+     "balance": [
+      0.98,
+      0.86,
+      0.86
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "thanh_den_tat/bui_hoa_tim",
+       2.8,
+       3
+      ],
+      [
+       "thanh_den_tat/day_hoa_ru",
+       2.6,
+       2
+      ]
+     ],
+     "reach": [
+      0.3,
+      3.5
+     ],
+     "gap": 5.2,
+     "over": 0.12,
+     "most": 22
+    },
+    {
+     "pick": [
+      [
+       "mau/da_b",
+       1.8,
+       2
+      ],
+      [
+       "mau/da_c",
+       2.3,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_c",
+       1.6,
+       3
+      ],
+      [
+       "tan_tich/bui_tan_tich_c",
+       1.5,
+       2
+      ]
+     ],
+     "reach": [
+      0.1,
+      1.6
+     ],
+     "gap": 1.7,
+     "over": 0.25
+    },
+    {
+     "pick": [
+      [
+       "thanh_den_tat/bui_hoa_tim",
+       2.4,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.6,
+       2
+      ],
+      [
+       "mau/bui_c",
+       1.6,
+       2
+      ]
+     ],
+     "reach": [
+      1.6,
+      60
+     ],
+     "gap": 4.4,
+     "over": 0.1
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_a",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_c",
+       1.6,
+       3
+      ],
+      [
+       "mau/da_b",
+       1.7,
+       2
+      ],
+      [
+       "thanh_den_tat/bui_hoa_tim",
+       2.4,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 1.0,
+     "over": 0.5,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "mau/bui_c",
+       0.9,
+       2
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       1
+      ],
+      [
+       "mau/soi_b",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.6
+     ],
+     "gap": 3.2,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 26
+    }
+   ],
+   "dress": {
+    "stone__thanh_den_tat__tuong_thanh": [
+     [
+      "tan_tich/day_leo_tuong_b",
+      0.28,
+      -0.33,
+      0.03
+     ]
+    ]
+   }
+  },
+  "thung_khong_ngu": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "thung_khong_ngu/bia_thung_khong_ngu",
+    1.4
+   ],
+   "post": [
+    "bien/coc_cau_van",
+    1.3
+   ],
+   "barrier": {
+    "h": [
+     "thung_khong_ngu/chan_gai_ngang_khoa",
+     "thung_khong_ngu/chan_gai_ngang_mo"
+    ],
+    "v": [
+     "thung_khong_ngu/chan_gai_doc_khoa",
+     "thung_khong_ngu/chan_gai_doc_mo"
+    ]
+   },
+   "gates": {
+    "DARK": [
+     "thung_khong_ngu/man_toi_khoa",
+     "thung_khong_ngu/man_toi_mo"
+    ]
+   },
+   "puzzle": "thung_khong_ngu/chuong_gio_tat",
+   "cover": [
+    "thung_khong_ngu/tan_phu_a",
+    "thung_khong_ngu/tan_phu_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "mau/cau_mat",
+     "rails": [
+      "thung_khong_ngu/cau_mong_a_lan_can_sau",
+      "thung_khong_ngu/cau_mong_a_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "mau/cau_mat_doc",
+     "posts": [
+      "bien/coc_cau_van",
+      1.5
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.14
+   },
+   "retouch": {
+    "foliage__thung_khong_ngu__bui": {
+     "balance": [
+      0.95,
+      1.0,
+      0.8
+     ]
+    },
+    "foliage__mau": {
+     "balance": [
+      0.9,
+      0.92,
+      0.85
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      0.92,
+      0.85,
+      1.05
+     ]
+    },
+    "foliage__thung_khong_ngu__cay": {
+     "balance": [
+      1.14,
+      1.08,
+      1.12
+     ]
+    },
+    "stone__thung_khong_ngu__chuong": {
+     "balance": [
+      1.6,
+      1.42,
+      1.4
+     ]
+    },
+    "wood__mau__cau": {
+     "balance": [
+      1.15,
+      1.0,
+      0.95
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/cay_ru_a_than",
+       2.9,
+       3,
+       {
+        "file": "thung_khong_ngu/cay_ru_a_tan",
+        "wide": 5.22,
+        "up": 1.22,
+        "dx": 0.1
+       }
+      ],
+      [
+       "thung_khong_ngu/cay_ru_b_than",
+       2.9,
+       3,
+       {
+        "file": "thung_khong_ngu/cay_ru_b_tan",
+        "wide": 4.78,
+        "up": 1.45,
+        "dx": 0.37
+       }
+      ],
+      [
+       "thung_khong_ngu/cay_mong_b_than",
+       2.5,
+       1,
+       {
+        "file": "thung_khong_ngu/cay_mong_b_tan",
+        "wide": 3.75,
+        "up": 1.88,
+        "dx": 0.6
+       }
+      ]
+     ],
+     "reach": [
+      1.2,
+      60
+     ],
+     "gap": 3.2,
+     "over": 0.14
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/cay_ru_a_than",
+       2.1,
+       2,
+       {
+        "file": "thung_khong_ngu/cay_ru_a_tan",
+        "wide": 3.78,
+        "up": 0.88,
+        "dx": 0.07
+       }
+      ],
+      [
+       "thung_khong_ngu/cay_ru_b_than",
+       2.1,
+       2,
+       {
+        "file": "thung_khong_ngu/cay_ru_b_tan",
+        "wide": 3.46,
+        "up": 1.05,
+        "dx": 0.27
+       }
+      ],
+      [
+       "thung_khong_ngu/cay_con_a",
+       3.4,
+       2
+      ],
+      [
+       "thung_khong_ngu/cay_con_b",
+       1.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.6,
+      60
+     ],
+     "gap": 2.0,
+     "over": 0.18
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/da_reu_cham_a",
+       2.2,
+       2
+      ],
+      [
+       "mau/da_c",
+       2.3,
+       1
+      ],
+      [
+       "mau/da_b",
+       1.7,
+       1
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_a",
+       2.2,
+       3
+      ],
+      [
+       "thung_khong_ngu/bui_cham_a",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/bui_cham_b",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_b",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.5,
+       2
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.15,
+     "over": 0.28
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/nam_hong_a",
+       1.4,
+       2
+      ],
+      [
+       "thung_khong_ngu/nam_hong_b",
+       1.2,
+       2
+      ],
+      [
+       "thung_khong_ngu/nam_den_a",
+       1.4,
+       1
+      ]
+     ],
+     "reach": [
+      0.1,
+      2
+     ],
+     "gap": 5.5,
+     "over": 0.3,
+     "most": 16
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/da_reu_cham_a",
+       2.0,
+       1
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_a",
+       2.2,
+       2
+      ],
+      [
+       "thung_khong_ngu/bui_cham_a",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/bui_cham_b",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_b",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.5,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.75,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/bui_cham_a",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/bui_cham_b",
+       1.6,
+       3
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_b",
+       1.6,
+       3
+      ],
+      [
+       "mau/bui_b",
+       1.5,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      1.4
+     ],
+     "gap": 0.72,
+     "over": 0.5
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/bui_cham_a",
+       1.1,
+       2
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_b",
+       1.1,
+       3
+      ],
+      [
+       "mau/soi_a",
+       0.8,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.9
+     ],
+     "gap": 1.6,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 70
+    },
+    {
+     "pick": [
+      [
+       "thung_khong_ngu/bui_cham_a",
+       1.3,
+       3
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_b",
+       1.3,
+       3
+      ],
+      [
+       "thung_khong_ngu/hoa_dem_a",
+       1.6,
+       1
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.6,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 40
+    }
+   ],
+   "water_by_colour": false
+  },
+  "dinh_giong": {
+   "spring": [
+    "rung/suoi_nho",
+    3.8
+   ],
+   "lore": [
+    "dinh_giong/bia_dinh_giong",
+    1.25
+   ],
+   "post": [
+    "bien/coc_cau_van",
+    1.5
+   ],
+   "barrier": {
+    "h": [
+     "dinh_giong/chan_xich_ngang_khoa",
+     "dinh_giong/chan_xich_ngang_mo"
+    ],
+    "v": [
+     "dinh_giong/chan_xich_doc_khoa",
+     "dinh_giong/chan_xich_doc_mo"
+    ]
+   },
+   "gates": {
+    "LIGHTNING": {
+     "h": [
+      "chung/cong_set_ngang_khoa",
+      "chung/cong_set_ngang_mo"
+     ],
+     "v": [
+      "dinh_giong/cong_set_doc_khoa",
+      "dinh_giong/cong_set_doc_mo"
+     ]
+    }
+   },
+   "puzzle": "chung/cot_set_tat",
+   "cover": [
+    "dinh_giong/co_rap_a",
+    "dinh_giong/co_rap_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "dinh_giong/cau_day_a_mat",
+     "rails": [
+      "dinh_giong/cau_day_a_lan_can_sau",
+      "dinh_giong/cau_day_a_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "dinh_giong/cau_day_b_mat",
+     "rails": [
+      "dinh_giong/cau_day_b_day_trai",
+      "dinh_giong/cau_day_b_day_phai"
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.2
+   },
+   "retouch": {
+    "foliage__mau": {
+     "balance": [
+      1.0,
+      1.0,
+      0.7
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      0.95,
+      0.95,
+      1.0
+     ]
+    },
+    "foliage__dinh_giong": {
+     "balance": [
+      1.1,
+      1.1,
+      0.92
+     ]
+    },
+    "foliage__dinh_giong__vat_moc_to_may": {
+     "contrast": 1.5,
+     "balance": [
+      1.12,
+      0.94,
+      0.62
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "dinh_giong/co_vang_a",
+       3.6,
+       3
+      ],
+      [
+       "dinh_giong/co_vang_c",
+       4.2,
+       2
+      ]
+     ],
+     "reach": [
+      0.6,
+      60
+     ],
+     "gap": 2.3,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/granit_a",
+       2.8,
+       3
+      ],
+      [
+       "dinh_giong/granit_b",
+       1.3,
+       1
+      ],
+      [
+       "mau/da_c",
+       2.5,
+       2
+      ],
+      [
+       "mau/da_b",
+       1.7,
+       2
+      ]
+     ],
+     "reach": [
+      0.3,
+      60
+     ],
+     "gap": 2.6,
+     "over": 0.15
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/co_vang_b",
+       2.4,
+       3
+      ],
+      [
+       "dinh_giong/co_gio_a",
+       1.7,
+       2
+      ],
+      [
+       "dinh_giong/co_gio_b",
+       1.1,
+       2
+      ],
+      [
+       "dinh_giong/granit_a",
+       1.9,
+       1
+      ],
+      [
+       "dinh_giong/hoa_gio",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 1.0,
+     "over": 0.4
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/co_vang_b",
+       2.4,
+       3
+      ],
+      [
+       "dinh_giong/co_gio_a",
+       1.7,
+       2
+      ],
+      [
+       "dinh_giong/co_gio_b",
+       1.1,
+       2
+      ],
+      [
+       "dinh_giong/granit_a",
+       1.9,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      60
+     ],
+     "gap": 0.8,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/co_gio_a",
+       1.1,
+       3
+      ],
+      [
+       "mau/soi_b",
+       0.9,
+       1
+      ],
+      [
+       "mau/hoa_thap_b",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.9
+     ],
+     "gap": 1.9,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 50
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/co_vang_a",
+       2.9,
+       3
+      ],
+      [
+       "dinh_giong/co_vang_c",
+       3.2,
+       2
+      ],
+      [
+       "dinh_giong/granit_a",
+       1.8,
+       2
+      ]
+     ],
+     "reach": [
+      0,
+      1.3
+     ],
+     "gap": 1.6,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 70,
+     "wet": 0.4
+    },
+    {
+     "pick": [
+      [
+       "dinh_giong/co_vang_b",
+       1.9,
+       4
+      ],
+      [
+       "dinh_giong/co_gio_a",
+       1.6,
+       4
+      ],
+      [
+       "dinh_giong/hoa_gio",
+       1.2,
+       1
+      ],
+      [
+       "mau/da_a",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 0.95,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 240
+    }
+   ],
+   "clouds": true
+  },
+  "dao_mai_rua": {
+   "spring": [
+    "rung/suoi_nho",
+    3.9
+   ],
+   "lore": [
+    "dao_mai_rua/bia_dao_mai_rua",
+    1.3
+   ],
+   "post": [
+    "dao_mai_rua/cot_da_phien_b",
+    0.8
+   ],
+   "barrier": {
+    "h": [
+     "dao_mai_rua/chan_mai_doc_khoa",
+     "dao_mai_rua/chan_mai_doc_mo"
+    ],
+    "v": [
+     "dao_mai_rua/chan_mai_doc_khoa",
+     "dao_mai_rua/chan_mai_doc_mo"
+    ]
+   },
+   "gates": {
+    "WATER": [
+     "dao_mai_rua/cong_nuoc_re_khoa",
+     "dao_mai_rua/cong_nuoc_re_mo"
+    ]
+   },
+   "puzzle": "dao_mai_rua/be_da_tat",
+   "cover": [
+    "dao_mai_rua/duong_xi_phu_a",
+    "dao_mai_rua/duong_xi_phu_b"
+   ],
+   "bridge": {
+    "h": {
+     "deck": "dao_mai_rua/cau_re_mat",
+     "rails": [
+      "dao_mai_rua/cau_re_lan_can_sau",
+      "dao_mai_rua/cau_re_lan_can_truoc"
+     ]
+    },
+    "v": {
+     "deck": "dao_mai_rua/cau_re_mat_doc",
+     "posts": [
+      "bien/coc_cau_van",
+      1.4
+     ]
+    }
+   },
+   "grade": {
+    "sun": [
+     34,
+     26,
+     8
+    ],
+    "shade": [
+     238,
+     236,
+     244
+    ],
+    "trust": 1.0,
+    "color": 1.12
+   },
+   "retouch": {
+    "foliage__mau": {
+     "balance": [
+      1.0,
+      1.02,
+      0.68
+     ]
+    },
+    "stone__mau": {
+     "balance": [
+      1.22,
+      0.98,
+      0.85
+     ]
+    }
+   },
+   "fill": [
+    {
+     "pick": [
+      [
+       "dao_mai_rua/duong_xi_a",
+       3.4,
+       3
+      ],
+      [
+       "dao_mai_rua/re_vom_a",
+       4.4,
+       1
+      ],
+      [
+       "dao_mai_rua/re_vom_b",
+       4.6,
+       1
+      ]
+     ],
+     "reach": [
+      0.4,
+      3.5
+     ],
+     "gap": 4.4,
+     "over": 0.14
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/da_vay_mai_a",
+       2.6,
+       3
+      ],
+      [
+       "dao_mai_rua/da_vay_mai_b",
+       1.8,
+       1
+      ],
+      [
+       "mau/da_c",
+       2.6,
+       2
+      ],
+      [
+       "dao_mai_rua/vay_xep_b",
+       4.6,
+       1
+      ]
+     ],
+     "reach": [
+      0.3,
+      3.2
+     ],
+     "gap": 3.1,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/da_vay_mai_a",
+       3.0,
+       3
+      ],
+      [
+       "dao_mai_rua/vay_xep_b",
+       5,
+       2
+      ],
+      [
+       "dao_mai_rua/duong_xi_a",
+       3.2,
+       2
+      ],
+      [
+       "mau/da_c",
+       2.8,
+       1
+      ]
+     ],
+     "reach": [
+      3.2,
+      60
+     ],
+     "gap": 5.2,
+     "over": 0.12
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/re_da_troi_a",
+       2.8,
+       1
+      ],
+      [
+       "dao_mai_rua/re_da_troi_b",
+       2.8,
+       1
+      ],
+      [
+       "dao_mai_rua/hoa_trang",
+       1.5,
+       2
+      ],
+      [
+       "dao_mai_rua/bui_la_do",
+       1.8,
+       1
+      ],
+      [
+       "mau/da_b",
+       1.6,
+       2
+      ]
+     ],
+     "reach": [
+      0.1,
+      2.5
+     ],
+     "gap": 2.7,
+     "over": 0.3
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/duong_xi_b",
+       1.9,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_a",
+       1.6,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_b",
+       1.1,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      1.4
+     ],
+     "gap": 0.95,
+     "over": 0.5
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/duong_xi_b",
+       1.9,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_a",
+       1.6,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_b",
+       1.1,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ]
+     ],
+     "reach": [
+      1.4,
+      60
+     ],
+     "gap": 3.4,
+     "over": 0.2
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/duong_xi_b",
+       1.9,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_a",
+       1.6,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_b",
+       1.1,
+       1
+      ],
+      [
+       "mau/bui_a",
+       1.5,
+       1
+      ],
+      [
+       "dao_mai_rua/da_vay_mai_a",
+       2.0,
+       2
+      ],
+      [
+       "dao_mai_rua/duong_xi_a",
+       2.8,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      1.6
+     ],
+     "gap": 0.95,
+     "over": 0.6,
+     "on": "open"
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/co_da_a",
+       1.1,
+       3
+      ],
+      [
+       "mau/soi_a",
+       0.9,
+       1
+      ],
+      [
+       "mau/soi_b",
+       0.9,
+       1
+      ]
+     ],
+     "reach": [
+      0.05,
+      0.9
+     ],
+     "gap": 1.9,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 50
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/duong_xi_b",
+       1.7,
+       3
+      ],
+      [
+       "dao_mai_rua/co_da_a",
+       1.5,
+       3
+      ],
+      [
+       "dao_mai_rua/hoa_trang",
+       1.3,
+       1
+      ],
+      [
+       "mau/da_b",
+       1.3,
+       2
+      ],
+      [
+       "mau/bui_a",
+       1.4,
+       1
+      ]
+     ],
+     "reach": [
+      0,
+      0.5
+     ],
+     "gap": 1.2,
+     "over": 1,
+     "on": "way",
+     "layer": 1,
+     "most": 130,
+     "wet": 0.55
+    },
+    {
+     "pick": [
+      [
+       "dao_mai_rua/co_da_a",
+       1.3,
+       4
+      ],
+      [
+       "dao_mai_rua/duong_xi_b",
+       1.4,
+       1
+      ],
+      [
+       "dao_mai_rua/hoa_trang",
+       1.1,
+       1
+      ]
+     ],
+     "reach": [
+      0.2,
+      60
+     ],
+     "gap": 1.7,
+     "over": 1,
+     "on": "grass",
+     "layer": 1,
+     "most": 60
+    }
+   ]
+  }
+ },
+ "retouch": {
+  "wood__chung__ruong": {
+   "balance": [
+    1.28,
+    1.14,
+    0.82
+   ]
+  },
+  "magic__chung__ruong": {
+   "balance": [
+    1.15,
+    1.1,
+    1.0
+   ]
+  },
+  "magic__chung__cong_set": {
+   "balance": [
+    1.45,
+    1.32,
+    0.95
+   ]
+  },
+  "magic__chung__cong_sang": {
+   "balance": [
+    1.22,
+    1.14,
+    0.9
+   ]
+  },
+  "magic__chung__cong_nuoc": {
+   "balance": [
+    1.08,
+    1.2,
+    1.28
+   ]
+  },
+  "magic__chung__diem_quang": {
+   "balance": [
+    1.15,
+    1.3,
+    1.1
+   ]
+  },
+  "stone__rung__suoi": {
+   "balance": [
+    1.12,
+    1.2,
+    1.22
+   ]
+  },
+  "stone__chung__cong_da": {
+   "balance": [
+    1.35,
+    1.25,
+    1.1
+   ]
+  }
+ }
+}

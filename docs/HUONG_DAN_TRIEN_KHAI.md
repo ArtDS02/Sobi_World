@@ -3,7 +3,7 @@
 ## A. Chuẩn bị (làm 1 lần) — ✅ ĐÃ XONG 2026-10-04
 
 > Repo `Sobi_World` đã nhập lịch sử Sobi Farm (tag `sobi-farm-final`); tài liệu ở `docs/`, tài liệu cũ ở
-> `docs/archive/sobi-farm/`, quyết định đã chốt ở `docs/decisions/`. Bản gốc Sobi Farm giữ ở `D:\Local\Sobi_Farm`.
+> tag `sobi-farm-final` (đã gỡ khỏi `docs/archive/` ngày 2026-11-16), quyết định đã chốt ở `docs/decisions/`. Bản gốc Sobi Farm giữ ở `D:\Local\Sobi_Farm`.
 
 1. Tạo thư mục `Sobi_World/docs/`.
 2. Chép vào `docs/` 6 file: `SOBI_WORLD_PROJECT_SPEC_V2.md`, `ARCHITECTURE.md`, `GAME_BALANCE.md`, `ROADMAP.md`, `AGENT_RULES.md`, `HUONG_DAN_TRIEN_KHAI.md`.
@@ -34,7 +34,7 @@ BỐI CẢNH: Repo này chứa code game nuôi heo Sobi Farm đã hoàn thiện 
 BƯỚC 1 — KIỂM TRA (chưa sửa code):
 - Làm trên nhánh git phase-01-world-foundation.
 - Đọc toàn bộ code Sobi Farm: tech stack, cách chạy, cấu trúc, model heo, AI, lai giống, túi đồ, tiền, shop, save, asset, layout, admin, cách đóng gói.
-- Tạo docs/AUDIT_AND_PLAN.md gồm:
+- Tạo docs/archive/plans/AUDIT_AND_PLAN.md gồm:
   a) Bảng: mỗi phần code hiện có → đi vào core / systems / areas/farm / content / admin.
   b) Chỗ đang hard-code nội dung, số liệu, chữ hiển thị, hoặc gắn chặt với "heo".
   c) Con số hiện có so với GAME_BALANCE.md (giữ số hiện có nếu đang chơi ổn).
@@ -401,7 +401,7 @@ Bạn là art director kiêm lập trình viên của dự án Sobi World.
 NHIỆM VỤ: Giai đoạn 14 — thay toàn bộ placeholder bằng art cuối. Không đổi logic, content hay save.
 
 VIỆC CẦN LÀM (làm theo từng Area, báo cáo sau mỗi Area):
-1. Art theo ASSET_TODO.md và ảnh tham khảo trong docs/reference-assets/ và asset/reference/.
+1. Art theo ASSET_TODO.md, kế hoạch asset/batches/README.md và ảnh tham khảo trong asset/reference/ (decision 022: phong cách Sobi Farm, Gemini vẽ sheet).
 2. Animation nhân vật, sinh vật, cảnh; VFX (lên cấp, mở khóa, Codex, thời tiết, sự kiện).
 3. Nhạc nền mỗi Area và Sảnh; âm thanh tương tác; chỉnh âm lượng đã có ở Cài đặt.
 4. Polish UI (bố cục, chuyển cảnh, khoảng cách).

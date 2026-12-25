@@ -1,0 +1,3289 @@
+{
+ "maps": {
+  "map_darklamp_clock": {
+   "C4": {
+    "ok": true,
+    "things": 28,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.544,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.108,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.02
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_darklamp_fountain": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.539,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.053,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.01
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_darklamp_citadel": {
+   "C4": {
+    "ok": true,
+    "things": 17,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.424,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.078,
+    "high": 0.0,
+    "cliff": 0.031,
+    "bridge": 0.015
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_darklamp_library": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.488,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.285,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.047
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_darklamp_lighthouse": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.263,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.358,
+    "high": 0.113,
+    "cliff": 0.046,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_coast_sunken": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.381,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.223,
+    "high": 0.0,
+    "cliff": 0.226,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 6,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_coast_whirl": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.421,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.077,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.01
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_ruins_workshop": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.496,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.043,
+    "high": 0.023,
+    "cliff": 0.031,
+    "bridge": 0.007
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     6
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 6,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_sleepless_gate": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.458,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.089,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.026
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 3,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_sleepless_loom": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.467,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.053,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.013
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     3
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_sleepless_hill": {
+   "C4": {
+    "ok": true,
+    "things": 15,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.466,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.127,
+    "high": 0.383,
+    "cliff": 0.143,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 2,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 6,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_sleepless_village": {
+   "C4": {
+    "ok": true,
+    "things": 31,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.443,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.31,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.036
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 3,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 2,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_sleepless_shade": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.454,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.053,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.019
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 3,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     3
+    ],
+    "gap_to_road": 2,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_storm_landing": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.441,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.185,
+    "high": 0.0,
+    "cliff": 0.02,
+    "bridge": 0.026
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     6
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_storm_isles": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.366,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.618,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.059
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_storm_eyrie": {
+   "C4": {
+    "ok": true,
+    "things": 15,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.472,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.211,
+    "high": 0.105,
+    "cliff": 0.088,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_storm_nest": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.358,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.539,
+    "high": 0.0,
+    "cliff": 0.008,
+    "bridge": 0.003
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_storm_rods": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.338,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.575,
+    "high": 0.138,
+    "cliff": 0.027,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     3
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_turtle_shore": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.422,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.23,
+    "high": 0.0,
+    "cliff": 0.025,
+    "bridge": 0.022
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_turtle_ridge": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.451,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.135,
+    "high": 0.122,
+    "cliff": 0.039,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     7,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_turtle_crown": {
+   "C4": {
+    "ok": true,
+    "things": 16,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.474,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.296,
+    "high": 0.119,
+    "cliff": 0.009,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_turtle_fossil": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.39,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.009,
+    "high": 0.033,
+    "cliff": 0.053,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     12,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  },
+  "map_turtle_slide": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.386,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.007,
+    "high": 0.16,
+    "cliff": 0.162,
+    "bridge": 0.009
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     5
+    ],
+    "gap_to_road": 2,
+    "props": 0
+   },
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   }
+  }
+ },
+ "old_maps": {
+  "map_coast_beach": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_coast_cove": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_coast_reef": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": [],
+    "behind_gate_in_arena": [
+     "g_c2_boss"
+    ]
+   }
+  },
+  "map_forest_edge": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.011,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_forest_falls": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_forest_heart": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_forest_hollow": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_forest_marsh": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.019,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": [],
+    "behind_gate_in_arena": [
+     "g_n3_boss"
+    ]
+   }
+  },
+  "map_mountain_foot": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_mountain_mine": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_mountain_pass": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_mountain_peak": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_mountain_tunnels": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": [],
+    "behind_gate_in_arena": [
+     "g_n5_boss"
+    ]
+   }
+  },
+  "map_ruins_crypt": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": [],
+    "behind_gate_in_arena": [
+     "g_n6_boss"
+    ]
+   }
+  },
+  "map_ruins_gate": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.003,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_ruins_hall": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  },
+  "map_ruins_sanctum": {
+   "C12": {
+    "ok": true,
+    "smallest_mouth": 5,
+    "problems": []
+   },
+   "C13": {
+    "ok": true,
+    "thin4": 0.0,
+    "narrow_bridge_tiles": 0,
+    "bridges_without_land": 0
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   }
+  }
+ },
+ "C14": {
+  "ok": true,
+  "pairs": 54,
+  "problems": []
+ },
+ "paintable": {
+  "smallest_mouth": [
+   5,
+   "map_coast_beach"
+  ],
+  "largest_thin4": [
+   0.019,
+   "map_forest_marsh"
+  ]
+ },
+ "necks": {
+  "maps": {
+   "map_coast_beach": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 20,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_coast_cove": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_coast_reef": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 12,
+     "largest_pocket": 19,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        13,
+        12
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        15,
+        24
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 3,
+       "main": true
+      },
+      {
+       "at": [
+        32,
+        12
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 2,
+       "main": true
+      },
+      {
+       "at": [
+        48,
+        22
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_coast_sunken": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_coast_whirl": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        34,
+        24
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_darklamp_citadel": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 24,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        24,
+        8
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_darklamp_clock": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 40,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        10,
+        19
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 3,
+       "main": true
+      },
+      {
+       "at": [
+        28,
+        19
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 3,
+       "main": true
+      },
+      {
+       "at": [
+        38,
+        19
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 3,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_darklamp_fountain": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        15,
+        2
+       ],
+       "axis": "x",
+       "width": 4,
+       "length": 6,
+       "main": false
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_darklamp_library": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        39,
+        22
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        50,
+        12
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 5,
+       "main": true
+      },
+      {
+       "at": [
+        50,
+        27
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        56,
+        7
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        56,
+        22
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_darklamp_lighthouse": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 8,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_forest_falls": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 10,
+     "largest_pocket": 66,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        37,
+        6
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 2,
+       "main": true
+      },
+      {
+       "at": [
+        39,
+        24
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 2,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_forest_heart": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_forest_hollow": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 10,
+     "largest_pocket": 16,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        23,
+        17
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_mountain_foot": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        26,
+        23
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 1,
+       "main": true
+      },
+      {
+       "at": [
+        39,
+        6
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 1,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_mountain_mine": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 12,
+     "largest_pocket": 16,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        38,
+        18
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        40,
+        4
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_mountain_pass": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 12,
+     "largest_pocket": 40,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        33,
+        24
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        34,
+        12
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 2,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_mountain_peak": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 52,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        20,
+        17
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 1,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_mountain_tunnels": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_ruins_crypt": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 10,
+     "largest_pocket": 12,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_ruins_hall": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 8,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_ruins_sanctum": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 44,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    },
+    "gate_access": {
+     "ok": true,
+     "changed": []
+    }
+   },
+   "map_ruins_workshop": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        38,
+        20
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 2,
+       "main": true
+      },
+      {
+       "at": [
+        60,
+        20
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 2,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_sleepless_gate": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        27,
+        15
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        34,
+        4
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_sleepless_hill": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 8,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_sleepless_loom": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 42,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        30,
+        19
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_sleepless_shade": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        36,
+        31
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        38,
+        16
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_sleepless_village": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 4,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        11,
+        25
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      },
+      {
+       "at": [
+        26,
+        22
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        34,
+        16
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        41,
+        23
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_storm_eyrie": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_storm_isles": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        19,
+        20
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        22,
+        4
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      },
+      {
+       "at": [
+        32,
+        10
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 1,
+       "main": true
+      },
+      {
+       "at": [
+        39,
+        17
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 3,
+       "main": true
+      },
+      {
+       "at": [
+        48,
+        9
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        48,
+        22
+       ],
+       "axis": "y",
+       "width": 5,
+       "length": 4,
+       "main": true
+      },
+      {
+       "at": [
+        53,
+        15
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 4,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_storm_landing": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 31,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        41,
+        20
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      },
+      {
+       "at": [
+        41,
+        30
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 6,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_storm_nest": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 24,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        65,
+        6
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 2,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_storm_rods": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 4,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_turtle_crown": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_turtle_fossil": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 19,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_turtle_ridge": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 24,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_turtle_shore": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        16,
+        15
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      },
+      {
+       "at": [
+        40,
+        8
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   },
+   "map_turtle_slide": {
+    "C15": {
+     "ok": true,
+     "thin4": 0,
+     "at": []
+    },
+    "C16": {
+     "ok": true,
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    },
+    "C17": {
+     "ok": true,
+     "spans": [
+      {
+       "at": [
+        41,
+        22
+       ],
+       "axis": "x",
+       "width": 5,
+       "length": 5,
+       "main": true
+      }
+     ],
+     "bad_deck_or_banks": []
+    }
+   }
+  },
+  "worst": {
+   "thin4": [
+    0,
+    "map_turtle_slide"
+   ],
+   "thin5_main": [
+    0,
+    "map_turtle_slide"
+   ],
+   "largest_pocket": [
+    124,
+    "map_darklamp_fountain"
+   ]
+  },
+  "C18": {
+   "ok": true,
+   "problems": []
+  },
+  "C19": {
+   "ok": true,
+   "connected": true,
+   "south_row_water": [
+    38,
+    39,
+    40
+   ],
+   "inner_row_water": [
+    38,
+    39,
+    40
+   ],
+   "want": [
+    38,
+    39,
+    40
+   ]
+  }
+ },
+ "C9": {
+  "ok": true,
+  "max_pair": [
+   "map_sleepless_loom",
+   "map_turtle_fossil",
+   0.485
+  ],
+  "problems": []
+ },
+ "C2_C3": {
+  "ok": true,
+  "problems": []
+ },
+ "under": {
+  "ok": true,
+  "maps": [
+   "map_coast_whirl"
+  ],
+  "problems": []
+ },
+ "forest_deep_walkable": 0.497,
+ "C1": {
+  "ok": true,
+  "atlasCheck_last_line": "no new problems"
+ },
+ "C10": {
+  "ok": true,
+  "content_diff": "",
+  "files_over_300": {},
+  "lines": {
+   "scripts/art/map2d/newmaps.py": 219,
+   "scripts/art/map2d/newmaps_checks.py": 178,
+   "scripts/art/map2d/newmaps_finish.py": 147,
+   "scripts/art/map2d/newmaps_metrics.py": 266,
+   "scripts/art/map2d/newmaps_necks.py": 259,
+   "scripts/art/map2d/newmaps_paint.py": 115,
+   "scripts/art/map2d/newmaps_paintable.py": 146,
+   "scripts/art/map2d/newmaps_place.py": 150,
+   "docs/maps/atlas/plans/zone_darklamp.json": 220,
+   "docs/maps/atlas/plans/zone_oldnew.json": 184,
+   "docs/maps/atlas/plans/zone_sleepless.json": 206,
+   "docs/maps/atlas/plans/zone_storm.json": 277,
+   "docs/maps/atlas/plans/zone_turtle.json": 288,
+   "scripts/maps/atlasCheck.ts": 41,
+   "scripts/art/map2d/blockout.py": 291,
+   "scripts/art/map2d/blockout_compose.py": 81,
+   "scripts/art/map2d/atomic_io.py": 35,
+   "scripts/art/map2d/widen.py": 297,
+   "scripts/art/map2d/widen_water.py": 158,
+   "scripts/art/map2d/seams.py": 123,
+   "scripts/art/map2d/atlas.py": 252,
+   "scripts/art/map2d/necks.py": 293
+  }
+ }
+}

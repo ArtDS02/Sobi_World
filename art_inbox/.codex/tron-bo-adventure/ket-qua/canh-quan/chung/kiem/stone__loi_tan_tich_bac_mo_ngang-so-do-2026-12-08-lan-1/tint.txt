@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+stone__loi_tan_tich_bac_mo_ngang.png stone    (106, 153, 61) -> (106, 153, 61)  ok
+1 files, 0 failing

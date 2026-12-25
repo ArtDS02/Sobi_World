@@ -1,0 +1,22 @@
+{
+ "before": "a1d054a99cf82aca6af3a7c684bb669f3c24142c7c2d6b9c7dadc93409b799d0",
+ "source": "0ee2653d02b642f399b3c67ec26416309ea2559707defc0da9b4bb78c92b6a85",
+ "extra": 0,
+ "changes": {
+  "puzzle_c2_clam": [
+   0.03034,
+   0.0578
+  ]
+ },
+ "values": {
+  "chest_c2_island": 0.06417,
+  "chest_c2_cave": 0.08398,
+  "chest_c2_bar": 0.06954,
+  "chest_c2_guarded": 0.05547,
+  "gate_c2_coral": 0.07377,
+  "puzzle_c2_clam": 0.0578,
+  "map_coast_reef": 0.25951,
+  "exit_n8_west": 0.13818,
+  "exit_n8_south": 0.08034
+ }
+}

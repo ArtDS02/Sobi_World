@@ -1,0 +1,424 @@
+{
+  "art": "enemy_cinder_vulture",
+  "realKey": "adv_enemy_cinder_vulture_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_cinder_vulture_attack_1",
+      "pt": {
+        "x": 52.171875,
+        "y": 200.484375
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_attack_2",
+      "pt": {
+        "x": 293.6875,
+        "y": 181.421875
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_attack_3",
+      "pt": {
+        "x": 539.015625,
+        "y": 189.046875
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_attack_4",
+      "pt": {
+        "x": 795.78125,
+        "y": 187.140625
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_cast_1",
+      "pt": {
+        "x": 39.78125,
+        "y": 726.203125
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_cast_2",
+      "pt": {
+        "x": 302.265625,
+        "y": 689.03125
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_cast_3",
+      "pt": {
+        "x": 531.390625,
+        "y": 684.7421875
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_cast_4",
+      "pt": {
+        "x": 795.78125,
+        "y": 695.703125
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ultimate_1",
+      "pt": {
+        "x": 49.3125,
+        "y": 2031.921875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ultimate_2",
+      "pt": {
+        "x": 311.796875,
+        "y": 1991.890625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ultimate_3",
+      "pt": {
+        "x": 551.40625,
+        "y": 1979.5
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_ultimate_4",
+      "pt": {
+        "x": 808.171875,
+        "y": 1999.515625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_sacrifice_1",
+      "pt": {
+        "x": 95.0625,
+        "y": 2800.484375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_sacrifice_2",
+      "pt": {
+        "x": 337.53125,
+        "y": 2791.90625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_sacrifice_3",
+      "pt": {
+        "x": 594.296875,
+        "y": 2793.8125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_cinder_vulture_sacrifice_4",
+      "pt": {
+        "x": 858.6875,
+        "y": 2822.40625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000032013628986283784,
+  "fps": 29.96484375,
+  "ms": [
+    41.80000000074506,
+    34.59999999962747,
+    35,
+    33.20000000111759,
+    34.399999998509884,
+    37.100000001490116,
+    33.69999999925494,
+    34.30000000074506,
+    37.79999999888241,
+    36,
+    36.5,
+    39.09999999962747,
+    36.30000000074506
+  ]
+}

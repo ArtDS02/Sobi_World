@@ -1,0 +1,162 @@
+[
+  {
+    "names": [
+      "knight",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 2,
+    "check": 4,
+    "rounds": 15.991666666666667
+  },
+  {
+    "names": [
+      "samurai",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 3,
+    "check": 5,
+    "rounds": 14.9
+  },
+  {
+    "names": [
+      "knight",
+      "sunflower",
+      "robot"
+    ],
+    "win": 2,
+    "check": 4,
+    "rounds": 15.991666666666667
+  },
+  {
+    "names": [
+      "ninja",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 8,
+    "check": 14,
+    "rounds": 16.0375
+  },
+  {
+    "names": [
+      "vampire",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 8,
+    "check": 14,
+    "rounds": 16.0375
+  },
+  {
+    "names": [
+      "pirate",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 37,
+    "check": 60,
+    "rounds": 16.870833333333334
+  },
+  {
+    "names": [
+      "poseidon",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 14,
+    "check": 14,
+    "rounds": 14.1625
+  },
+  {
+    "names": [
+      "tiger",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 2,
+    "check": 3,
+    "rounds": 11.979166666666666
+  },
+  {
+    "names": [
+      "valkyrie",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 73,
+    "check": 154,
+    "rounds": 14.45
+  },
+  {
+    "names": [
+      "knight",
+      "unicorn",
+      "hedgehog"
+    ],
+    "win": 28,
+    "check": 48,
+    "rounds": 29.825
+  },
+  {
+    "names": [
+      "dragon",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 17,
+    "check": 14,
+    "rounds": 11.104166666666666
+  },
+  {
+    "names": [
+      "phoenix",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 27,
+    "check": 35,
+    "rounds": 12.233333333333333
+  },
+  {
+    "names": [
+      "knight",
+      "sunflower",
+      "turtle"
+    ],
+    "win": 6,
+    "check": 4,
+    "rounds": 17.354166666666668
+  },
+  {
+    "names": [
+      "knight",
+      "sunflower",
+      "crystal"
+    ],
+    "win": 1,
+    "check": 3,
+    "rounds": 18.095833333333335
+  },
+  {
+    "names": [
+      "galaxy",
+      "sunflower",
+      "hedgehog"
+    ],
+    "win": 3,
+    "check": 2,
+    "rounds": 13.054166666666667
+  },
+  {
+    "names": [
+      "knight",
+      "sunflower",
+      "boar"
+    ],
+    "win": 9,
+    "check": 19,
+    "rounds": 18.7875
+  }
+]

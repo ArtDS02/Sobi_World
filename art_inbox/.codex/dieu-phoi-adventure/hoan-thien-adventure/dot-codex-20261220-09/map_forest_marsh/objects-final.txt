@@ -1,0 +1,28 @@
+objects of map_forest_marsh (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_n3_island        closed   vat/obj-chest_n3_island-closed.png     78x58    wood__chung__ruong_vang x1
+chest   chest_n3_island        open     vat/obj-chest_n3_island-open.png       80x62    wood__chung__ruong_vang_mo x1
+chest   chest_n3_reeds         closed   vat/obj-chest_n3_reeds-closed.png      72x61    magic__chung__ruong_an x1
+chest   chest_n3_reeds         open     vat/obj-chest_n3_reeds-open.png        80x68    magic__chung__ruong_an_mo x1
+chest   chest_n3_guarded       closed   vat/obj-chest_n3_guarded-closed.png    78x62    wood__chung__ruong_bac x1
+chest   chest_n3_guarded       open     vat/obj-chest_n3_guarded-open.png      78x64    wood__chung__ruong_bac_mo x1
+chest   chest_n3_bank          closed   vat/obj-chest_n3_bank-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_n3_bank          open     vat/obj-chest_n3_bank-open.png         80x66    wood__chung__ruong_go_mo x1
+chest   chest_n3_north         closed   vat/obj-chest_n3_north-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_n3_north         open     vat/obj-chest_n3_north-open.png        80x66    wood__chung__ruong_go_mo x1
+node    herb_n3                default  vat/obj-herb_n3-default.png            59x52    foliage__chung__diem_thao_moc x1
+gate    gate_n3_water          closed   vat/obj-gate_n3_water-closed.png      122x117   magic__chung__cong_nuoc_doan_ngang x2
+gate    gate_n3_water          open     vat/obj-gate_n3_water-open.png         98x35    magic__chung__cong_nuoc_mo_ngang x2
+puzzle  puzzle_n3_wheel        off      vat/obj-puzzle_n3_wheel-off.png        61x69    wood__chung__guong_nuoc_dung x1
+puzzle  puzzle_n3_wheel        on       vat/obj-puzzle_n3_wheel-on.png         59x70    wood__chung__guong_nuoc_quay x1
+spring  spring_n3              default  vat/obj-spring_n3-default.png          88x65    magic__chung__suoi_hoi_rung x1
+lore    lore_n3                default  vat/obj-lore_n3-default.png            62x84    stone__chung__bia_rung x1
+portal  map_forest_marsh       off      vat/obj-map_forest_marsh-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_forest_marsh       on       vat/obj-map_forest_marsh-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n3_west           locked   vat/obj-exit_n3_west-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_n3_west           open     vat/obj-exit_n3_west-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+exit    exit_n3_east           locked   vat/obj-exit_n3_east-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_n3_east           open     vat/obj-exit_n3_east-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+prop    prop_adv_lm_n3@51,39   default  vat/v089.png                          168x164   scene piece moc (retouched game art)
+24 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_forest_marsh\contact-sheet.png

@@ -1,0 +1,5025 @@
+{
+ "umbra_vessel": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p3_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "rooted_colossus": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "blind_stormbird": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "sleepless_moth": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "lamp_eater": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "guard_hollow_armor": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "guard_one_voice": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "guard_crooked_mirror": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {
+    "guard_crooked_mirror_corr_hurt_1.png": [
+     "T3"
+    ],
+    "guard_crooked_mirror_corr_hurt_3.png": [
+     "T3"
+    ],
+    "guard_crooked_mirror_corr_hurt_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "soot_cat": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "bell_angler": [
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mushroom_lurker": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "cinder_vulture": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chain_censer": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {
+    "chain_censer_corr_cast_3.png": [
+     "T4"
+    ]
+   }
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mossling": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "thorn_sprout": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {
+    "thorn_sprout_corr_cast_3.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "gale_sparrow": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "ember_fox": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "dew_frog": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "forest_wolf": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "bramble_boar": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "wolf_alpha": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "old_treant": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_thornfang": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mimic_forest": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "rock_beetle": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "cliff_hawk": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "lava_newt": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "snow_goat": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "ore_golem": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "thunder_ram": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "magma_drake": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "pebble_mole": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "shale_lizard": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "fossil_snail": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "root_crawler": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "cairn_spirit": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "cliff_rhino": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "spark_squirrel": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "cloud_puffer": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "kite_ray": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "rod_crane": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "floating_mantis": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "storm_yak": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {
+    "storm_yak_corr_attack_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "insomnia_bat": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "lantern_snail": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "web_weaver": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "yawn_toad": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "thistle_hedgehog": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "nightmare_stag": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "wick_mouse": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "glass_moth": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "lamp_post_stork": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "bell_tortoise": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "dark_lamp_knight": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {
+    "dark_lamp_knight_corr_sacrifice_1.png": [
+     "T3"
+    ],
+    "dark_lamp_knight_corr_sacrifice_2.png": [
+     "T3"
+    ],
+    "dark_lamp_knight_corr_sacrifice_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_forgewing": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_wreckmaw": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_idol_warden": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_quakeback": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_tempest": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_nightterror": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_blackout": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_hollow_pack": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "chimera_first_wound": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "void_mite": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "void_stalker": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mimic_mountain": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "reef_crab": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "salt_gull": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "coral_eel": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "stone_sentinel": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {
+    "stone_sentinel_corr_attack_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mimic_coast": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "rune_wisp": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "drift_jelly": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "mimic_ruins": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "brine_wraith": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "tide_wraith": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "ember_idol": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "abyss_kraken": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "shell_knight": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "shadow_priest": [
+  {
+   "hd": "idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "cast",
+   "t9_thieu": 4,
+   "can_soi": {
+    "shadow_priest_corr_cast_3.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "hurt",
+   "t9_thieu": 4,
+   "can_soi": {
+    "shadow_priest_corr_hurt_1.png": [
+     "T3"
+    ],
+    "shadow_priest_corr_hurt_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "sacrifice",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "ultimate",
+   "t9_thieu": 4,
+   "can_soi": {
+    "shadow_priest_corr_ultimate_4.png": [
+     "T3"
+    ]
+   }
+  },
+  {
+   "hd": "victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ],
+ "ancient_guardian": [
+  {
+   "hd": "p1_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_idle",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_dodge",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_intro",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p1_victory",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_attack",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_cast",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_guard",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_hurt",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ko",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_stun",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_transform",
+   "t9_thieu": 4,
+   "can_soi": {}
+  },
+  {
+   "hd": "p2_ultimate",
+   "t9_thieu": 4,
+   "can_soi": {}
+  }
+ ]
+}

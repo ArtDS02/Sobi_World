@@ -1,0 +1,130 @@
+{
+  "map_forest_edge": {
+    "n": 27,
+    "fail": 0
+  },
+  "map_mountain_foot": {
+    "n": 34,
+    "fail": 0
+  },
+  "map_mountain_mine": {
+    "n": 30,
+    "fail": 0
+  },
+  "map_mountain_peak": {
+    "n": 23,
+    "fail": 0
+  },
+  "map_ruins_gate": {
+    "n": 29,
+    "fail": 0
+  },
+  "map_ruins_hall": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_ruins_sanctum": {
+    "n": 23,
+    "fail": 0
+  },
+  "map_forest_hollow": {
+    "n": 34,
+    "fail": 0
+  },
+  "map_forest_falls": {
+    "n": 34,
+    "fail": 0
+  },
+  "map_forest_marsh": {
+    "n": 34,
+    "fail": 0
+  },
+  "map_mountain_pass": {
+    "n": 36,
+    "fail": 0
+  },
+  "map_ruins_crypt": {
+    "n": 35,
+    "fail": 0
+  },
+  "map_coast_beach": {
+    "n": 29,
+    "fail": 0
+  },
+  "map_coast_reef": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_coast_cove": {
+    "n": 25,
+    "fail": 0
+  },
+  "map_coast_sunken": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_coast_whirl": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_ruins_workshop": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_darklamp_clock": {
+    "n": 36,
+    "fail": 0
+  },
+  "map_darklamp_fountain": {
+    "n": 32,
+    "fail": 0
+  },
+  "map_darklamp_citadel": {
+    "n": 20,
+    "fail": 0
+  },
+  "map_darklamp_library": {
+    "n": 33,
+    "fail": 0
+  },
+  "map_sleepless_gate": {
+    "n": 32,
+    "fail": 0
+  },
+  "map_sleepless_shade": {
+    "n": 31,
+    "fail": 0
+  },
+  "map_storm_landing": {
+    "n": 34,
+    "fail": 0
+  },
+  "map_storm_isles": {
+    "n": 33,
+    "fail": 0
+  },
+  "map_storm_eyrie": {
+    "n": 18,
+    "fail": 0
+  },
+  "map_storm_rods": {
+    "n": 29,
+    "fail": 0
+  },
+  "map_turtle_shore": {
+    "n": 32,
+    "fail": 0
+  },
+  "map_turtle_crown": {
+    "n": 20,
+    "fail": 0
+  },
+  "map_turtle_fossil": {
+    "n": 33,
+    "fail": 0
+  },
+  "map_turtle_slide": {
+    "n": 30,
+    "fail": 0
+  }
+}

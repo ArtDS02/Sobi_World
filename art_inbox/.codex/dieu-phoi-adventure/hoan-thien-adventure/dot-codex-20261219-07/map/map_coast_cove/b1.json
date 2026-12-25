@@ -1,0 +1,156 @@
+{
+ "source": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_coast_cove.png",
+ "sha": "b0f606034018b93e9a16614092c8890390dc2fc67e5d08ec8a733b6d0da8718f",
+ "material": "f6b8aa4ba81dfd4a06941b3f29d9f781689826a619aa15add1b432d51a52ea87",
+ "seed": 23,
+ "guide": "c23f8e8ee36c4f5af0ccde165a7ba286551b9abb52ee93789a901539232fb668",
+ "palette": "{(60, 96, 92): (72, 74, 71), (206, 178, 140): (211, 151, 114), (158, 134, 104): (211, 151, 113), (66, 108, 160): (59, 82, 99)}",
+ "du_yeu_cau": 0.4,
+ "du_tb": 0.4035274982210023,
+ "them_px": 127024,
+ "mat_px": 0,
+ "doi_mep": 0,
+ "topo": [
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "lien_thong": true,
+ "thang": [
+  [
+   87,
+   899,
+   128
+  ],
+  [
+   88,
+   697,
+   1855
+  ]
+ ],
+ "vat": {
+  "exits": [
+   {
+    "id": "exit_n9_west",
+    "x": 16,
+    "y": 0,
+    "w": 4,
+    "h": 1,
+    "to": "map_coast_beach",
+    "arriveX": 54,
+    "arriveY": 38,
+    "kind": "shore",
+    "facing": "up",
+    "arrive": "spawn_from_coast_cove"
+   },
+   {
+    "id": "exit_n9_north",
+    "x": 53,
+    "y": 0,
+    "w": 4,
+    "h": 1,
+    "to": "map_coast_reef",
+    "arriveX": 19,
+    "arriveY": 38,
+    "kind": "shore",
+    "facing": "up",
+    "arrive": "spawn_from_coast_cove"
+   },
+   {
+    "x": 12,
+    "y": 31,
+    "w": 2,
+    "h": 1,
+    "id": "exit_c3_whirl",
+    "to": "map_coast_whirl",
+    "facing": "right",
+    "kind": "tunnel",
+    "arriveX": 1,
+    "arriveY": 20,
+    "arrive": "spawn_from_coast_cove"
+   },
+   {
+    "x": 63,
+    "y": 15,
+    "w": 1,
+    "h": 4,
+    "id": "exit_n9_east",
+    "to": "map_turtle_shore",
+    "facing": "right",
+    "kind": "trail",
+    "lock": "guardian",
+    "arriveX": 1,
+    "arriveY": 17,
+    "arrive": "spawn_from_coast_cove"
+   }
+  ],
+  "chests": [
+   {
+    "id": "chest_c3_grotto",
+    "x": 6,
+    "y": 4,
+    "table": "treasure_coast",
+    "type": "hidden"
+   },
+   {
+    "id": "chest_c3_cliff",
+    "x": 12,
+    "y": 26,
+    "table": "chest_wood_coast",
+    "type": "wood"
+   },
+   {
+    "id": "chest_c3_boss",
+    "x": 40,
+    "y": 20,
+    "table": "chest_gold_coast",
+    "type": "gold"
+   },
+   {
+    "id": "chest_c3_shore",
+    "x": 46,
+    "y": 23,
+    "table": "treasure_coast",
+    "type": "silver"
+   }
+  ],
+  "gates": [],
+  "npcs": [
+   {
+    "id": "npc_c3_shrine",
+    "x": 34,
+    "y": 10,
+    "event": "event_shrine"
+   }
+  ],
+  "portal": {
+   "x": 4,
+   "y": 8
+  },
+  "covers": [
+   {
+    "id": "cover_c3_a",
+    "x": 2,
+    "y": 2,
+    "w": 7,
+    "h": 6,
+    "look": "rock"
+   }
+  ]
+ },
+ "min_main": 5.3125,
+ "min_side": 5.125,
+ "thieu": [],
+ "ok": true,
+ "A1": {
+  "goc": "a99a621de7bc942dae91e33e8a8c7345acae9e0a710f5b4f4c820266890d3377",
+  "px": 1169,
+  "lech": 0,
+  "vi_tri": "x12–13 y31 theo A1, vị trí lối hầm. Cát ẩm, không đổi lưới."
+ }
+}

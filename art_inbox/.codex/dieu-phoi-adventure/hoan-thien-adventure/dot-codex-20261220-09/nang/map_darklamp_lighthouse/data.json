@@ -1,0 +1,15 @@
+{
+ "before": "1c2baf4f4a8b6fc030316dbe051fbf79ea219b55915cd4c86c9074d281f4c33a",
+ "source": "cd3635021849bbee3b0f2da720a4e3b8aea9b4fb38776ad8267ed0936d8a53a3",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_l5_a": 0.06443,
+  "chest_l5_b": 0.06641,
+  "chest_l5_c": 0.05771,
+  "chest_l5_hidden": 0.08457,
+  "chest_l5_boss": 0.05824,
+  "map_darklamp_lighthouse": 0.1735,
+  "exit_l5_n": 0.15309
+ }
+}

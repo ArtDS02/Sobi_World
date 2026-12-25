@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..');
-const CATALOGUE = 'asset/animals/PIG_CATALOGUE.md';
+const CATALOGUE = 'asset/animals/sobi_farm/PIG_CATALOGUE.md';
 const PACK = 'asset/AI_ASSET_GENERATION_PACK.md';
 const MANIFEST = 'public/assets/manifest/assets.json';
 const REGISTRY = '.claude/skills/image-to-asset/references/reference-registry.json';
@@ -23,7 +23,7 @@ const SECTION_COLLECTION = {
   9: 'mythology', 10: 'horror', 11: 'seasonal', 12: 'food', 13: 'funny',
 };
 const PRICE = { P1: 2000, P2: 6000, P3: 15000, P4: 40000, P5: null }; // pack §9 price ladder
-const P0 = ['pig_classic', 'pig_watermelon', 'pig_superhero', 'pig_thienlong'];
+const P0 = ['pig_classic', 'pig_watermelon', 'pig_hero', 'pig_thienlong'];
 
 function cataloguePigs() {
   const pigs = [];
@@ -135,7 +135,7 @@ y('row', row ? `exists (status: ${row.status})` : 'MISSING — new shop skin, re
 if (!row)
   y('proposed_row', { id: p.id, status: 'placeholder', nameVi: p.nameVi, collection, rarity, priceGold: PRICE[rarity] ?? null, allowedBreeds: 'ALL', asset: `${dir}/${p.id}.png`, ...(wantsSleep ? { sleepAsset: `${dir}/${p.id}_sleep.png` } : {}), tags: [collection] }, '  ');
 console.log('reference_set:');
-y('style_anchor', 'public/assets/pigs/base/pig_classic.png (+ asset/reference/style_reference_pigs.png)', '  ');
+y('style_anchor', 'public/assets/pigs/base/pig_classic.png (+ asset/reference/sobi_farm/style_reference_pigs.png)', '  ');
 if (refHits.length) {
   console.log('  concept_cells:');
   for (const c of refHits)

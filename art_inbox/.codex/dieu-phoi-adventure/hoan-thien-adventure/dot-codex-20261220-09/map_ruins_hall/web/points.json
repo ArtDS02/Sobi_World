@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 740
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 260,
+  "y": 1054
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 260,
+  "y": 1169
+ },
+ {
+  "name": "cover_r2_a",
+  "x": 1040,
+  "y": 1140
+ },
+ {
+  "name": "gate_r2_lightning · đóng",
+  "x": 1620,
+  "y": 540,
+  "opened": false
+ },
+ {
+  "name": "gate_r2_lightning · mở",
+  "x": 1620,
+  "y": 540,
+  "opened": true
+ },
+ {
+  "name": "gate_r2_dark · đóng",
+  "x": 480,
+  "y": 1020,
+  "opened": false
+ },
+ {
+  "name": "gate_r2_dark · mở",
+  "x": 480,
+  "y": 1020,
+  "opened": true
+ },
+ {
+  "name": "exit_r2_west · đóng",
+  "x": 20,
+  "y": 760,
+  "opened": false
+ },
+ {
+  "name": "exit_r2_west · mở",
+  "x": 20,
+  "y": 760,
+  "opened": true
+ },
+ {
+  "name": "exit_r2_east · đóng",
+  "x": 2540,
+  "y": 760,
+  "opened": false
+ },
+ {
+  "name": "exit_r2_east · mở",
+  "x": 2540,
+  "y": 760,
+  "opened": true
+ },
+ {
+  "name": "exit_r2_south · đóng",
+  "x": 2280,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_r2_south · mở",
+  "x": 2280,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "exit_r2_tunnels · đóng",
+  "x": 1080,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_r2_tunnels · mở",
+  "x": 1080,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "npc_r2_vault",
+  "x": 1100,
+  "y": 380
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 700,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 700,
+  "opened": true
+ },
+ {
+  "name": "chest_r2_lightning · đóng",
+  "x": 1620,
+  "y": 340,
+  "opened": false
+ },
+ {
+  "name": "chest_r2_lightning · mở",
+  "x": 1620,
+  "y": 340,
+  "opened": true
+ },
+ {
+  "name": "chest_r2_dark · đóng",
+  "x": 500,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "chest_r2_dark · mở",
+  "x": 500,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "chest_r2_hidden · đóng",
+  "x": 1060,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "chest_r2_hidden · mở",
+  "x": 1060,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "chest_r2_vault · đóng",
+  "x": 1620,
+  "y": 820,
+  "opened": false
+ },
+ {
+  "name": "chest_r2_vault · mở",
+  "x": 1620,
+  "y": 820,
+  "opened": true
+ },
+ {
+  "name": "Bức tường cổ",
+  "x": 2080,
+  "y": 400
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 2220,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1260,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1980,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 820,
+  "y": 100
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2380,
+  "y": 660
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 180,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1900,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 2300,
+  "y": 1100
+ }
+]

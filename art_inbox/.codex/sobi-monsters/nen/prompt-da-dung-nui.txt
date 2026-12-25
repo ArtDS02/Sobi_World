@@ -1,0 +1,43 @@
+
+
+nen_mountain_trum.png
+D:/Local/Sobi_World/public/assets/environment/bg_adventure_mountain.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/nen/goc/tham-chieu-rung-cho-nui.png
+Battle background for the 2D game Sobi World, 16:9, hand-painted digital illustration with soft painterly detail.
+Side-on battle view with a wide, flat, open ground plane across the lower middle; horizon at about 45% of the height.
+This land is being consumed by Umbraflux and is about to become a battlefield: heavy swirling sky with dramatic but
+readable light, thin violet-magenta cracks in the ground, jagged black stone clusters growing mostly toward the edges
+and distance, broken scenery and churned earth, drifting ash and motes, withered plants with a few healthy colour
+patches left. Tense and dangerous, suitable for all ages: no blood, bodies or bones.
+The area behind the right half is a soft hazy lighter backdrop with very little detail, so a huge dark boss stands out
+clearly. The background has lower contrast and saturation than the characters that will stand on it. Top strip and
+bottom strip are calm and simple (game UI covers them). Left and right edges frame the scene.
+NO characters, NO creatures, NO UI, NO text, NO symbols, NO frame, NO watermark. Original design; do not imitate any
+existing game, film, brand or artist.
+Scene: BOSS ARENA: Volcanic mouth, distant basalt pillars and a large breached basalt caldera throat around x1430 to far right as the single corruption landmark. Burnt ash-red sky and faint rusty molten lava running in thin muted lines at the back and right corner, with occasional sparse low-value magenta. Corruption twice as strong but flat battle plateau and backdrop for boss remain light in value, muted and uncluttered. Landmark well to the right of the boss.
+
+Canvas 16:9 widescreen, 1600×900 composition, no letterbox. At 44.6 percent from top (y402/900) the long horizontal far edge of the fighting floor crosses the center as a clear subtle break between the flat foreground rocks and the background. From that far edge down the whole lower portion is flat open slate/earth, particularly x250-1380 in y420-680. Leave sky at top 12% simple and bottom foreground dark and subdued. Behind x780-1350 and y180-560 use bright diffuse atmospheric mist with LOW spatial detail. Guide images 2–4 show layout and material only. Reference 5 contains two forest backgrounds vertically, showing expected hand-painted finish, restrained saturation and legibility. Paint a wholly new MOUNTAIN landscape without forest motifs. Magenta much quieter and less abundant than on reference characters. No characters or UI.
+
+nen_mountain_thuong.png
+D:/Local/Sobi_World/public/assets/environment/bg_adventure_mountain.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/nen/goc/tham-chieu-rung-cho-nui.png
+Battle background for the 2D game Sobi World, 16:9, hand-painted digital illustration with soft painterly detail.
+Side-on battle view with a wide, flat, open ground plane across the lower middle; horizon at about 45% of the height.
+This land is being consumed by Umbraflux and is about to become a battlefield: heavy swirling sky with dramatic but
+readable light, thin violet-magenta cracks in the ground, jagged black stone clusters growing mostly toward the edges
+and distance, broken scenery and churned earth, drifting ash and motes, withered plants with a few healthy colour
+patches left. Tense and dangerous, suitable for all ages: no blood, bodies or bones.
+The area behind the right half is a soft hazy lighter backdrop with very little detail, so a huge dark boss stands out
+clearly. The background has lower contrast and saturation than the characters that will stand on it. Top strip and
+bottom strip are calm and simple (game UI covers them). Left and right edges frame the scene.
+NO characters, NO creatures, NO UI, NO text, NO symbols, NO frame, NO watermark. Original design; do not imitate any
+existing game, film, brand or artist.
+Scene: Mountain mining pass: split rocky cliffs, broken dry rail and collapsed mine headframe at the far left, drifting ash, traces of scrub and slate-blue distant mountain ridges. Preserve the first reference's land identity, flat fight floor and side-on tabletop camera. Cool rocky foothills with faint sparse gray-violet corruption.
+
+Canvas 16:9 widescreen, 1600×900 composition, no letterbox. At 44.6 percent from top (y402/900) the long horizontal far edge of the fighting floor crosses the center as a clear subtle break between the flat foreground rocks and the background. From that far edge down the whole lower portion is flat open slate/earth, particularly x250-1380 in y420-680. Leave sky at top 12% simple and bottom foreground dark and subdued. Behind x780-1350 and y180-560 use bright diffuse atmospheric mist with LOW spatial detail. Guide images 2–4 show layout and material only. Reference 5 contains two forest backgrounds vertically, showing expected hand-painted finish, restrained saturation and legibility. Paint a wholly new MOUNTAIN landscape without forest motifs. Magenta much quieter and less abundant than on reference characters. No characters or UI.

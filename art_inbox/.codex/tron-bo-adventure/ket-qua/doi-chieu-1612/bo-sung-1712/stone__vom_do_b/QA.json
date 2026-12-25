@@ -1,0 +1,25 @@
+{
+  "id": "stone__vom_do_b",
+  "luot": 1,
+  "luot_cu": 3,
+  "bo_sung": 1,
+  "chon": 1,
+  "diem": 8,
+  "loi": "",
+  "da_loai": [],
+  "dung_sai": [],
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        82,
+        118,
+        26
+      ],
+      "file": "kiem/1/so.json"
+    }
+  ],
+  "sha256": "be0ed91a63de564b9a1d0c6c4a4130016a6f23916b7dec6c4806222da37fc2a3",
+  "chu_duyet": false,
+  "nhan_xet": "Vòm đứt một trụ trái, đá đổ liền chân, không đi xuyên. Khác mẫu a hai trụ. Màu dịu hơn mẫu a."
+}

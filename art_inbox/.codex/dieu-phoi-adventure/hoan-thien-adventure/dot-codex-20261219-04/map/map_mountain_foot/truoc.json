@@ -1,0 +1,81 @@
+{
+ "source": "210a3b527fc7b9ba83412a151286ad980ab080a680d28ec393141d1794b888e5",
+ "guide": "04a0f83148d499f8bed6aa6d82a18d0311f3e6b3538af04df4febb7ecc9c0817",
+ "sau": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+ "khac": 0,
+ "lat": 438,
+ "du": 0.3125,
+ "tia_doc_lap": 438,
+ "kiem": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "moc": [
+  [
+   "nham liên tục dưới vị trí cầu tương lai",
+   [
+    1248,
+    192,
+    1280,
+    352
+   ],
+   5120
+  ],
+  [
+   "nham liên tục dưới vị trí cầu tương lai",
+   [
+    832,
+    736,
+    864,
+    896
+   ],
+   5120
+  ]
+ ],
+ "cua": [
+  {
+   "id": "exit_m1_back",
+   "x": 0,
+   "y": 20,
+   "w": 1,
+   "h": 4,
+   "to": "map_forest_heart",
+   "arriveX": 46,
+   "arriveY": 22,
+   "facing": "left",
+   "kind": "trail",
+   "arrive": "spawn_from_mountain_foot"
+  },
+  {
+   "id": "exit_m1_east",
+   "x": 63,
+   "y": 8,
+   "w": 1,
+   "h": 2,
+   "to": "map_mountain_mine",
+   "arriveX": 1,
+   "arriveY": 10,
+   "lock": "guardian",
+   "facing": "right",
+   "kind": "trail",
+   "arrive": "spawn_from_mountain_foot"
+  },
+  {
+   "id": "exit_m1_north",
+   "x": 44,
+   "y": 35,
+   "w": 4,
+   "h": 1,
+   "to": "map_mountain_pass",
+   "arriveX": 46,
+   "arriveY": 1,
+   "facing": "down",
+   "kind": "trail",
+   "arrive": "spawn_from_mountain_foot"
+  }
+ ],
+ "doi": "Recess the entire rock rim into the rock side: paint the chipped lip, bevel, contact shadow and dark flecks wholly within the stone. Let clean evenly lit soil reach the foot of the rock at full breadth, especially on the southeast bend around 89% across and 91% down and at the south and east exits."
+}

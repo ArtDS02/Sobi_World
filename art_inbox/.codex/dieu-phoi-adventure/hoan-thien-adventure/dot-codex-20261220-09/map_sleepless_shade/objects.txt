@@ -1,0 +1,54 @@
+objects of map_sleepless_shade (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_v5_a             closed   vat/obj-chest_v5_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_v5_a             open     vat/obj-chest_v5_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_v5_b             closed   vat/obj-chest_v5_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_v5_b             open     vat/obj-chest_v5_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_v5_c             closed   vat/obj-chest_v5_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_v5_c             open     vat/obj-chest_v5_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_v5_hidden        closed   vat/obj-chest_v5_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_v5_hidden        open     vat/obj-chest_v5_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_v5_boss          closed   vat/obj-chest_v5_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_v5_boss          open     vat/obj-chest_v5_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+node    herb_v5_a              default  vat/obj-herb_v5_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_v5_b               default  vat/obj-ore_v5_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_v5              default  vat/obj-spring_v5-default.png          90x72    magic__thung_khong_ngu__suoi_hoi_thung_khong_ngu x1
+lore    lore_v5_shade          default  vat/obj-lore_v5_shade-default.png      68x70    stone__thung_khong_ngu__bia_thung_khong_ngu x1
+portal  map_sleepless_shade    off      vat/obj-map_sleepless_shade-off.png   144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_sleepless_shade    on       vat/obj-map_sleepless_shade-on.png    144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_v5_n              locked   vat/obj-exit_v5_n-locked.png          208x124   bark__thung_khong_ngu__loi_mong_khoa_ngang+foliage__chung__cong_lua_doan_ngang x4
+exit    exit_v5_n              open     vat/obj-exit_v5_n-open.png            206x95    bark__thung_khong_ngu__loi_mong_mo_ngang x1
+18 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_sleepless_shade\contact-sheet.png
+g_v5_a           closed=True  open=True  ok
+g_v5_b           closed=True  open=True  ok
+g_v5_c           closed=True  open=True  ok
+g_v5_d           closed=True  open=True  ok
+g_v5_e           closed=True  open=True  ok
+g_v5_f           closed=True  open=True  ok
+g_v5_g           closed=True  open=True  ok
+g_v5_h           closed=True  open=True  ok
+g_v5_i           closed=True  open=True  ok
+g_v5_j           closed=True  open=True  ok
+g_v5_k           closed=True  open=True  ok
+g_v5_l           closed=True  open=True  ok
+g_v5_elite       closed=True  open=True  ok
+g_v5_boss        closed=True  open=True  ok
+g_v5_night       closed=True  open=True  ok
+g_v5_mut         closed=True  open=True  ok
+exit_v5_n        closed=True  open=True  ok
+chest_v5_a       closed=True  open=True  ok
+chest_v5_b       closed=True  open=True  ok
+chest_v5_c       closed=True  open=True  ok
+chest_v5_hidden  closed=True  open=True  ok
+chest_v5_boss    closed=True  open=True  ok
+spring_v5        closed=True  open=True  ok
+herb_v5_a        closed=True  open=True  ok
+ore_v5_b         closed=True  open=True  ok
+lore_v5_shade    closed=True  open=True  ok
+cover_v5_a       closed=True  open=True  ok
+cover_v5_b       closed=True  open=True  ok
+cover_v5_c       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_sleepless_loom closed=True  open=True  ok
+walk check: 31 places, 0 failing

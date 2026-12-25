@@ -1,0 +1,21 @@
+{
+  "prompt": "One original isolated hand-painted 2D game prop. A HANGING downward-pointing sea cave stalactite cluster, rigid and attached overhead, with all tips pointing vertically DOWN, a clean silhouette. Compact wide cluster of THREE stout downward tapering hanging limestone stalactites joined at the top by a narrow irregular dark shoulder. Thick longest tooth slightly left of center, smaller blunt short outer teeth curving in toward center, irregular deep gaps between their lower halves. Slightly taller than wide, height to width ratio 1.17. Ref 1 is the game's cave for light only, ref 2 for rounded painterly forms only, ref 3 for exact dark exposure ONLY (do NOT include shells), ref 4 for the gentle layered surface texture of the stone, do not imitate its upright orientation. Use one deep neutral graphite exposure for this entire limestone: the majority is dark cool gray RGB (54,61,66), light planes only (84,93,98), dark crevices (32,36,39). Very low saturation, only a hint of slate. Tiny subtle wet highlights. No pale limestone or strong blue. High three quarter game view from above, a little of the top face visible. Upper left light with very restrained warm glints along rounded ridges on the left. Deep cool shadows within the stone to lower right. Broad softly scalloped layers of mineral growth, avoid fine busy detailing, no thick outline, no flat vector or 3D render. No water drops, icicles, dirt base, platform, plants, floor, ground, shadows outside the rock, no text or marks. Real transparent background, opaque single connected object, fully empty transparent gaps between hanging points. Fill 85 percent of portrait canvas, with clear empty margins on all sides. Do not imitate any game, film, brand or artist.",
+  "change": "Use one deep neutral graphite exposure for this entire limestone: the majority is dark cool gray RGB (54,61,66), light planes only (84,93,98), dark crevices (32,36,39). Very low saturation, only a hint of slate. Tiny subtle wet highlights. No pale limestone or strong blue.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/hang_xoay_nuoc/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/bo-sung-vat/stone__da_uot_a/xuat/stone__da_uot_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/hang_xoay_nuoc/stone__mang_da_a.png"
+  ],
+  "transparent_background": true,
+  "id": "stone__nhu_ru_a",
+  "attempt": 1,
+  "old_attempts": 3,
+  "limit": 1,
+  "hashes": [
+    "16687c3b80aaf6f30fb6c2ab412bdb190517b8d15229be212243ff0792cdf0db",
+    "6936b13fdc51adf24c831dfcd52d896c531ea9d80e7f2b198414dfffeffecbaf",
+    "025a62480b16ba60ff3b6dea35ed71670770f8c9988a88d87a615fe39c0b0131",
+    "653ab4f2c35a676ba547bb32e844708203205f068b5d3274be47079ee20619eb"
+  ]
+}

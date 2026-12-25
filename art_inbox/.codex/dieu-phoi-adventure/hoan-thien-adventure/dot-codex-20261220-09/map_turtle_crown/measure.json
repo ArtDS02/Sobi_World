@@ -1,0 +1,36 @@
+{
+ "distances": {
+  "g_t3_a": 0.0,
+  "g_t3_b": 0.0,
+  "g_t3_c": 0.0,
+  "g_t3_d": 0.0,
+  "g_t3_e": 0.0,
+  "g_t3_f": 0.0,
+  "g_t3_g": 0.0,
+  "g_t3_h": 0.0,
+  "g_t3_boss": 0.0
+ },
+ "diff": {
+  "chest_t3_boss": 0.07084,
+  "chest_t3_hidden": 0.09145,
+  "chest_t3_a": 0.07483,
+  "map_turtle_crown": 0.33715,
+  "exit_t3_w": 0.18704,
+  "exit_t3_e": 0.26859
+ },
+ "points": 26,
+ "moves": [
+  {
+   "n": 606,
+   "moved": 68,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 606,
+   "moved": 68,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

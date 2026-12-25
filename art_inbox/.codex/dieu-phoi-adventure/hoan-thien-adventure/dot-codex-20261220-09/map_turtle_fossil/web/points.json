@@ -1,0 +1,193 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 580,
+  "y": 100
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1440,
+  "y": 820
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1440,
+  "y": 935
+ },
+ {
+  "name": "cover_t4_a",
+  "x": 920,
+  "y": 1160
+ },
+ {
+  "name": "gate_t4_vault · đóng",
+  "x": 1940,
+  "y": 1020,
+  "opened": false
+ },
+ {
+  "name": "gate_t4_vault · mở",
+  "x": 1940,
+  "y": 1020,
+  "opened": true
+ },
+ {
+  "name": "exit_t4_n · đóng",
+  "x": 560,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_t4_n · mở",
+  "x": 560,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 740,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 740,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "chest_t4_a · đóng",
+  "x": 900,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "chest_t4_a · mở",
+  "x": 900,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "chest_t4_b · đóng",
+  "x": 2340,
+  "y": 740,
+  "opened": false
+ },
+ {
+  "name": "chest_t4_b · mở",
+  "x": 2340,
+  "y": 740,
+  "opened": true
+ },
+ {
+  "name": "chest_t4_hidden · đóng",
+  "x": 900,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "chest_t4_hidden · mở",
+  "x": 900,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "chest_t4_c · đóng",
+  "x": 1620,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "chest_t4_c · mở",
+  "x": 1620,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "chest_t4_vault · đóng",
+  "x": 2020,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_t4_vault · mở",
+  "x": 2020,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "puzzle_t4_a · đóng",
+  "x": 1220,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "puzzle_t4_a · mở",
+  "x": 1220,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "puzzle_t4_b · đóng",
+  "x": 2060,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "puzzle_t4_b · mở",
+  "x": 2060,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "Bộ xương đá vảy",
+  "x": 1440,
+  "y": 880
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1460,
+  "y": 700
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1300,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1620,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 2340,
+  "y": 460
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1260,
+  "y": 1460
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1220,
+  "y": 660
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1020,
+  "y": 1460
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 500,
+  "y": 260
+ }
+]

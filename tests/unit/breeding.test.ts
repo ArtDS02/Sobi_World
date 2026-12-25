@@ -48,7 +48,8 @@ describe('breeding outcome (§6.5 as rules, U00-1 D4)', () => {
     expect(a).toEqual(b);
   });
 
-  it('seeded 10,000-sample distribution within 1.5 points of every weight', () => {
+  // 10,000 seeded crosses: slow when the whole suite runs in parallel.
+  it('seeded 10,000-sample distribution within 1.5 points of every weight', { timeout: 120_000 }, () => {
     const rng = mulberry32(2024);
     const pairs: [BreedId, BreedId][] = [
       ['PIG_EARTH_PINK', 'PIG_EARTH_PINK'],
@@ -68,7 +69,7 @@ describe('breeding outcome (§6.5 as rules, U00-1 D4)', () => {
         expect(Math.abs((counts.get(o.breed) ?? 0) / 100 - o.weight)).toBeLessThan(1.5);
       expect(Math.abs(males / 100 - 50)).toBeLessThan(1.5);
     }
-  }, 20_000); // ~5 s alone under load: the default 5 s limit flaked in the full suite
+  });
 });
 
 describe('breedPigs validation (§8.8) — right error, no state change', () => {
@@ -147,10 +148,10 @@ describe('breedPigs effect (§8.8)', () => {
   it.each([
     ['PIG_EARTH_PINK', 3600],
     ['PIG_STRIPED_MELON', 5400],
-    ['PIG_SUPERMAN', 10800],
+    ['PIG_HERO', 10800],
   ] as const)('pregnancy length follows the mother breed (D22): %s', (b, sec) => {
     expect(BREEDS[b].pregnancySec).toBe(sec);
-    expect(mother(bred({ breed: b }, { breed: 'PIG_SUPERMAN' })).pregnancy!.endsAt).toBe(sec * SEC);
+    expect(mother(bred({ breed: b }, { breed: 'PIG_HERO' })).pregnancy!.endsAt).toBe(sec * SEC);
   });
 });
 

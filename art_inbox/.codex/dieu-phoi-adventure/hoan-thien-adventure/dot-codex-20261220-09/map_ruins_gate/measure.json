@@ -1,0 +1,42 @@
+{
+ "distances": {
+  "g_r1_elite": 0.0,
+  "g_r1_a": 0.0,
+  "g_r1_b": 0.0,
+  "g_r1_c": 0.0,
+  "g_r1_d": 0.0,
+  "g_r1_e": 0.0,
+  "g_r1_f": 0.0,
+  "g_r1_g": 0.0,
+  "g_r1_h": 0.0,
+  "g_r1_i": 0.0,
+  "g_r1_j": 0.0
+ },
+ "diff": {
+  "chest_r1_crypt": 0.06442,
+  "chest_r1_hidden": 0.08838,
+  "chest_r1_court": 0.08119,
+  "chest_r1_corner": 0.0806,
+  "gate_r1_light": 0.17823,
+  "map_ruins_gate": 0.21528,
+  "exit_r1_back": 0.09066,
+  "exit_r1_east": 0.07127,
+  "exit_r1_side": 0.08608,
+  "exit_r1_pass": 0.10044
+ },
+ "points": 35,
+ "moves": [
+  {
+   "n": 2699,
+   "moved": 214,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2725,
+   "moved": 222,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

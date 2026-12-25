@@ -243,14 +243,14 @@ describe('achievements', () => {
     expect(fail(GOALS.claimAchievement('NOPE')(paid, ctx()))).toBe('INVALID_REQUEST');
   });
 
-  it('every achievement has a name, a Gem reward of 5-30 and a metric that exists', () => {
+  it('every achievement has a name, a Gem reward of 5-50 and a metric that exists', () => {
     const ids = ACHIEVEMENTS.map((d) => d.id);
     expect(new Set(ids).size).toBe(ids.length);
     const names = vi.achievements as Record<string, string>;
     for (const d of ACHIEVEMENTS) {
       expect(names[d.id], d.id).toBeTruthy();
       expect(d.gems).toBeGreaterThanOrEqual(5);
-      expect(d.gems).toBeLessThanOrEqual(30);
+      expect(d.gems).toBeLessThanOrEqual(50);
     }
     for (const id of Object.keys(DECORS)) expect(vi.decor[id as keyof typeof DECORS]).toBeTruthy();
   });
@@ -258,7 +258,7 @@ describe('achievements', () => {
   it("'ALL' targets come from what the Areas offer, and level / Codex metrics read the world", () => {
     const totals = GOALS.totals();
     expect(totals.codexBreed).toBeGreaterThan(50);
-    expect(totals.codexCrop).toBe(5);
+    expect(totals.codexCrop).toBe(13);
     expect(totals.codexItem).toBeGreaterThan(10);
     expect(totals.decorOwned).toBe(Object.keys(DECORS).length);
     const vm = achievementsVm(atLevel(base(), 5), GOALS);

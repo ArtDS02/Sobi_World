@@ -149,7 +149,6 @@ $_female-soft: #ffe8ef;
     grid-auto-rows: max-content; // a scrolling list never squeezes its tiles
     gap: $sp-2;
     max-height: 15rem;
-    overflow-y: auto;
     padding: 2px 2px $sp-1;
   }
 
@@ -228,6 +227,14 @@ $_female-soft: #ffe8ef;
   .c-breed__pick-hearts {
     font-size: $fs-xs;
     color: $c-primary;
+  }
+
+  // D5: the recommended partner / a shared-ancestry warning.
+  .c-breed__pick-suggest {
+    font-size: $fs-xs;
+    font-weight: 700;
+    color: $c-primary;
+    text-align: center;
   }
 
   // ---- results -----------------------------------------------------------------------------
@@ -332,6 +339,82 @@ $_female-soft: #ffe8ef;
     background: $c-pill;
     border: 1px solid $c-border;
     border-radius: 999px;
+  }
+}
+
+// Cozy frame (group 06): shared colours, nothing under 0.8rem, the chosen partner ringed and ticked.
+.c-dialog__panel--cozy .c-breed {
+  grid-auto-rows: max-content; // the scrolling partner grid must not be squeezed on short windows
+
+  .c-breed__pair {
+    margin-top: $sp-2;
+    border-color: #f7d9a6;
+    box-shadow: 0 3px 0 #f7d9a6;
+  }
+
+  .c-breed__heading {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .c-breed__gender,
+  .c-breed__heart-label,
+  .c-breed__pick-breed,
+  .c-breed__pick-hearts,
+  .c-breed__pick-suggest,
+  .c-breed__kid-name,
+  .c-breed__fact {
+    font-size: 0.8rem;
+  }
+
+  // About two rows and a peek at the third: the chances below stay close, however many partners there are.
+  .c-breed__partners {
+    max-height: 19rem;
+    padding: 0.25rem;
+    overflow-y: auto;
+    scrollbar-color: #d99a55 transparent;
+    scrollbar-width: thin;
+  }
+
+  .c-breed__pick {
+    position: relative;
+    background: #fff9ec;
+    border-color: #f7d9a6;
+    box-shadow: 0 3px 0 #f7d9a6;
+
+    &[aria-selected='true'] {
+      background: #fff;
+      border-color: #e04468;
+      box-shadow: 0 0 0 2px #e04468;
+
+      &::after {
+        position: absolute;
+        top: 0.25rem;
+        right: 0.5rem;
+        font-weight: 800;
+        color: #b82e52;
+        content: '✓';
+      }
+    }
+  }
+
+  .c-breed__result {
+    background: #fff9ec;
+    border-color: #f7d9a6;
+    box-shadow: 0 3px 0 #f7d9a6;
+  }
+
+  .c-breed__facts { justify-content: center; }
+
+  // Secondary: asking the Breeder leaves this popup.
+  .c-breed__ask {
+    justify-self: center;
+    min-height: $sp-touch-min;
+    padding-inline: $sp-6;
+    color: #68432e;
+    background: #fff9ec;
+    border: 2px solid #d99a55;
+    box-shadow: 0 3px 0 #f7d9a6;
   }
 }
 

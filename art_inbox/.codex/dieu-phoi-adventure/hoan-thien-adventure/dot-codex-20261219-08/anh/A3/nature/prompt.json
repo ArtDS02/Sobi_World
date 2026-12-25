@@ -1,0 +1,4 @@
+{
+ "prompt": "Create a single original white stencil glyph for a hand-painted fantasy spell UI: one plump leaf tapering diagonally up and right, broad negative-space curved vein opening at the base. A bold, solid pure white silhouette on real transparent RGBA background. Beautifully balanced handcrafted contour. Center it within a square, about 76 percent of the canvas, clear margins. It must read instantly at 18 pixels. Pure flat opaque white body, unbroken simple silhouette. Negative spaces are fully transparent. No outline, lettering, extra marks, shading, glow, drop shadow, decoration, watermark, backdrop or enclosing badge. Return isolated PNG.",
+ "transparent_background": true
+}

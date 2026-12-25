@@ -1,0 +1,222 @@
+{
+  "pure_calm_idle": {
+    "image": "cliff_hawk_pure_calm_idle.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "bounds": [
+      20,
+      105,
+      408,
+      492
+    ],
+    "gain": 0.38058,
+    "metric": 477,
+    "y": 492
+  },
+  "corr_master": {
+    "image": "cliff_hawk_corr_master.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      20,
+      98,
+      486,
+      386
+    ],
+    "gain": 0.30769,
+    "metric": 590,
+    "y": 285
+  },
+  "corr_idle": {
+    "image": "cliff_hawk_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      768,
+      512
+    ],
+    "bounds": [
+      20,
+      96,
+      487,
+      385
+    ],
+    "gain": 0.70362,
+    "metric": 258,
+    "y": 285
+  },
+  "corr_attack": {
+    "image": "cliff_hawk_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      0,
+      1536,
+      512
+    ],
+    "bounds": [
+      20,
+      99,
+      474,
+      378
+    ],
+    "gain": 0.66987,
+    "metric": 271,
+    "y": 285
+  },
+  "corr_cast": {
+    "image": "cliff_hawk_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      512,
+      768,
+      1024
+    ],
+    "bounds": [
+      40,
+      86,
+      482,
+      416
+    ],
+    "gain": 0.7147,
+    "metric": 254,
+    "y": 285
+  },
+  "corr_hurt": {
+    "image": "cliff_hawk_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      512,
+      1536,
+      1024
+    ],
+    "bounds": [
+      20,
+      73,
+      452,
+      412
+    ],
+    "gain": 0.73496,
+    "metric": 247,
+    "y": 285
+  },
+  "corr_ko": {
+    "image": "cliff_hawk_corr_ko.png",
+    "size": [
+      1774,
+      887
+    ],
+    "crop": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "bounds": [
+      20,
+      343,
+      490,
+      492
+    ],
+    "gain": 0.27631,
+    "metric": 657,
+    "y": 492
+  },
+  "corr_victory": {
+    "image": "cliff_hawk_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      0,
+      1536,
+      512
+    ],
+    "bounds": [
+      20,
+      74,
+      471,
+      397
+    ],
+    "gain": 0.69288,
+    "metric": 262,
+    "y": 285
+  },
+  "corr_prowl": {
+    "image": "cliff_hawk_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      512,
+      768,
+      1024
+    ],
+    "bounds": [
+      20,
+      141,
+      441,
+      358
+    ],
+    "gain": 0.67737,
+    "metric": 268,
+    "y": 285
+  },
+  "corr_sleep": {
+    "image": "cliff_hawk_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      512,
+      1536,
+      1024
+    ],
+    "bounds": [
+      25,
+      324,
+      406,
+      492
+    ],
+    "gain": 0.69024,
+    "metric": 263,
+    "y": 492
+  }
+}

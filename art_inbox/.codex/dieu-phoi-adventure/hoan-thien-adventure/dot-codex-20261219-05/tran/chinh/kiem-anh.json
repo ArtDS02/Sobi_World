@@ -1,0 +1,317 @@
+{
+ "enemy_gale_sparrow": {
+  "khung": 44,
+  "it_nhat": 8759,
+  "diem": 16,
+  "sai_so": 2.7430814793153045e-06,
+  "fps": 51,
+  "anh": "tran/chinh/enemy_gale_sparrow.jpg",
+  "sha": "5f1eab3d8b89f691f101c23eccb7ac5c92b7117b8ec40e10ae4dad5dd0091c0c"
+ },
+ "enemy_ember_fox": {
+  "khung": 44,
+  "it_nhat": 10237,
+  "diem": 16,
+  "sai_so": 2.7809874341088087e-06,
+  "fps": 31.421875,
+  "anh": "tran/chinh/enemy_ember_fox.jpg",
+  "sha": "841620207a57ff6ba5e806e387a958bf9deb68f99b261cc99743b019f006bf90"
+ },
+ "enemy_dew_frog": {
+  "khung": 44,
+  "it_nhat": 9654,
+  "diem": 16,
+  "sai_so": 2.537373567173359e-06,
+  "fps": 22.552978515625,
+  "anh": "tran/chinh/enemy_dew_frog.jpg",
+  "sha": "894f5e49928bbcade396ee6ee9de4127df1f2345c23026e9e5ca2e9a44d6a14d"
+ },
+ "enemy_forest_wolf": {
+  "khung": 44,
+  "it_nhat": 8801,
+  "diem": 16,
+  "sai_so": 2.8962378305178612e-06,
+  "fps": 20.342662811279297,
+  "anh": "tran/chinh/enemy_forest_wolf.jpg",
+  "sha": "515bbabe2ec0c9f21c77f2e4be5ff3b98c6bf0c827afaa4c4bcfec98dc11a183"
+ },
+ "enemy_bramble_boar": {
+  "khung": 44,
+  "it_nhat": 12677,
+  "diem": 16,
+  "sai_so": 3.1789665737582823e-06,
+  "fps": 19.066435873508453,
+  "anh": "tran/chinh/enemy_bramble_boar.jpg",
+  "sha": "81f1ce657d6e8da751c16c79da5b3d157e34fdc1c4a6a185ad3fe188955d478b"
+ },
+ "enemy_wolf_alpha": {
+  "khung": 44,
+  "it_nhat": 9010,
+  "diem": 16,
+  "sai_so": 2.799556656463187e-06,
+  "fps": 18.19990263413638,
+  "anh": "tran/chinh/enemy_wolf_alpha.jpg",
+  "sha": "94ad22635093440604e121a398d7af2069b79647e3509721f4aa85e708ab093e"
+ },
+ "enemy_old_treant": {
+  "khung": 44,
+  "it_nhat": 6923,
+  "diem": 12,
+  "sai_so": 2.8003640171630984e-06,
+  "fps": 18.412458923776285,
+  "anh": "tran/chinh/enemy_old_treant.jpg",
+  "sha": "1e490c6b67e3710e7d3a99dad30a2963df5d4bc78f5f9777810cb82ab3396221"
+ },
+ "enemy_old_treant_p2": {
+  "khung": 36,
+  "it_nhat": 10073,
+  "diem": 12,
+  "sai_so": 3.083932510179789e-06,
+  "fps": 15.40394208135109,
+  "anh": "tran/chinh/enemy_old_treant_p2.jpg",
+  "sha": "cc28f34f76c349202364f4e8c3fc485ae0a6e5d7b770f833babfcac643f4d25c"
+ },
+ "enemy_mimic_forest": {
+  "khung": 40,
+  "it_nhat": 12812,
+  "diem": 12,
+  "sai_so": 3.217121024897732e-06,
+  "fps": 16.424684799177495,
+  "anh": "tran/chinh/enemy_mimic_forest.jpg",
+  "sha": "345c66bb6d964a95f7a865fae9037279f67b92f33859818c97dc3c8e63ec22d8"
+ },
+ "enemy_rock_beetle": {
+  "khung": 44,
+  "it_nhat": 9842,
+  "diem": 16,
+  "sai_so": 2.9424466596448203e-06,
+  "fps": 16.929163899653005,
+  "anh": "tran/chinh/enemy_rock_beetle.jpg",
+  "sha": "c920cad69f62e28b6a7fc770467e73a086bed5f98b07d0fc85a07b8f2f18d2c5"
+ },
+ "enemy_cliff_hawk": {
+  "khung": 44,
+  "it_nhat": 5497,
+  "diem": 16,
+  "sai_so": 2.340077220600581e-06,
+  "fps": 17.360741020166113,
+  "anh": "tran/chinh/enemy_cliff_hawk.jpg",
+  "sha": "2d85481f2cd071895a1aad28b5718f6784914c0c9691a57c5fff1f65da0c5655"
+ },
+ "enemy_lava_newt": {
+  "khung": 44,
+  "it_nhat": 7956,
+  "diem": 16,
+  "sai_so": 2.834623558087104e-06,
+  "fps": 16.90218761788258,
+  "anh": "tran/chinh/enemy_lava_newt.jpg",
+  "sha": "991ed88df233387273ea521cb45d2a589863b84d5368bec356e3ee74754d631a"
+ },
+ "enemy_snow_goat": {
+  "khung": 44,
+  "it_nhat": 9444,
+  "diem": 16,
+  "sai_so": 2.8948390380393673e-06,
+  "fps": 17.318110401294213,
+  "anh": "tran/chinh/enemy_snow_goat.jpg",
+  "sha": "b1f9783d26c9f1477dfb06262c0c594bab8714edb34c4977be0f7fcc277b1a76"
+ },
+ "enemy_ore_golem": {
+  "khung": 44,
+  "it_nhat": 13177,
+  "diem": 16,
+  "sai_so": 2.580479576877693e-06,
+  "fps": 17.165452825545998,
+  "anh": "tran/chinh/enemy_ore_golem.jpg",
+  "sha": "5c3e3f63d19a0766215986c3adde4a03b30bd3afa03903271468b6c3f73cd4cb"
+ },
+ "enemy_thunder_ram": {
+  "khung": 44,
+  "it_nhat": 14364,
+  "diem": 16,
+  "sai_so": 3.082885377617529e-06,
+  "fps": 16.99167541077722,
+  "anh": "tran/chinh/enemy_thunder_ram.jpg",
+  "sha": "17a745e4dc56771b1da97a92810077b3e6ae9d6e38b2f6f877ca32ffc348abb4"
+ },
+ "enemy_magma_drake": {
+  "khung": 44,
+  "it_nhat": 6246,
+  "diem": 12,
+  "sai_so": 2.8970687409344318e-06,
+  "fps": 15.86455354794123,
+  "anh": "tran/chinh/enemy_magma_drake.jpg",
+  "sha": "b0e4e0014d587abd2396ba7678cbedf4a8b2104a27e8fb2ec0db5fe8fc1977cd"
+ },
+ "enemy_magma_drake_p2": {
+  "khung": 36,
+  "it_nhat": 8277,
+  "diem": 12,
+  "sai_so": 2.892107093695168e-06,
+  "fps": 13.94542514602828,
+  "anh": "tran/chinh/enemy_magma_drake_p2.jpg",
+  "sha": "ffb8176bec456cdee7bc3b86e07d4b94e69a54f4041fcfc56a06a8752593bc84"
+ },
+ "enemy_mimic_mountain": {
+  "khung": 40,
+  "it_nhat": 13972,
+  "diem": 12,
+  "sai_so": 3.154371158771035e-06,
+  "fps": 14.635486631332881,
+  "anh": "tran/chinh/enemy_mimic_mountain.jpg",
+  "sha": "0904bff3b761c49e084c34d9b6e8f15eb0750430d216ab0f22da5861d0a93b7b"
+ },
+ "enemy_reef_crab": {
+  "khung": 44,
+  "it_nhat": 5333,
+  "diem": 16,
+  "sai_so": 3.1270762080581503e-06,
+  "fps": 13.93997092259356,
+  "anh": "tran/chinh/enemy_reef_crab.jpg",
+  "sha": "ce46a9195fc57a968c076a00f4563055b9dba1e0e62818dc11322a2a80918169"
+ },
+ "enemy_salt_gull": {
+  "khung": 44,
+  "it_nhat": 8893,
+  "diem": 16,
+  "sai_so": 3.1114365639800905e-06,
+  "fps": 14.852100174726868,
+  "anh": "tran/chinh/enemy_salt_gull.jpg",
+  "sha": "c3d52c69e0fb710dfcc25e24d7ac02bf00d2c2261c146e2b7cc02d08fe780bbc"
+ },
+ "enemy_coral_eel": {
+  "khung": 44,
+  "it_nhat": 7029,
+  "diem": 16,
+  "sai_so": 3.255815940617353e-06,
+  "fps": 15.015729761212897,
+  "anh": "tran/chinh/enemy_coral_eel.jpg",
+  "sha": "5f0800b12cf468ad8abb696f2d0a781e6b16463e759ea76fa025e0bed59da793"
+ },
+ "enemy_mimic_coast": {
+  "khung": 40,
+  "it_nhat": 11517,
+  "diem": 12,
+  "sai_so": 2.2362954619213034e-06,
+  "fps": 15.047945744758769,
+  "anh": "tran/chinh/enemy_mimic_coast.jpg",
+  "sha": "2a21204a5a85b00e2460bb23324b09e637b0afadca1b68726d6f4fd49d9dd1ef"
+ },
+ "enemy_rune_wisp": {
+  "khung": 44,
+  "it_nhat": 1722,
+  "diem": 16,
+  "sai_so": 9.956857301703444e-07,
+  "fps": 14.707727111070106,
+  "anh": "tran/chinh/enemy_rune_wisp.jpg",
+  "sha": "232dcd634b74805f205d00e7b0218362d1daccf74ce333c9124c6ec6537b3427"
+ },
+ "enemy_drift_jelly": {
+  "khung": 44,
+  "it_nhat": 8756,
+  "diem": 16,
+  "sai_so": 3.1872201471025398e-06,
+  "fps": 15.083304281237027,
+  "anh": "tran/chinh/enemy_drift_jelly.jpg",
+  "sha": "546b5feca80a928c59e78e5ec4721b456050c55e13beb28eed30d5fc94d49fe7"
+ },
+ "enemy_mimic_ruins": {
+  "khung": 40,
+  "it_nhat": 5839,
+  "diem": 12,
+  "sai_so": 2.1417182759814703e-06,
+  "fps": 14.863268993646871,
+  "anh": "tran/chinh/enemy_mimic_ruins.jpg",
+  "sha": "6f98282428d831980bc51c9558d0b79b59e9fac3103d8fd9037277ede1b7d00c"
+ },
+ "enemy_brine_wraith": {
+  "khung": 44,
+  "it_nhat": 6305,
+  "diem": 16,
+  "sai_so": 2.797257326174467e-06,
+  "fps": 16.317316606694774,
+  "anh": "tran/chinh/enemy_brine_wraith.jpg",
+  "sha": "b0fc0d03e2e6368bf1684d2befe51e6bf29c52c8a7106307cc998009df4b5314"
+ },
+ "enemy_tide_wraith": {
+  "khung": 44,
+  "it_nhat": 2839,
+  "diem": 16,
+  "sai_so": 2.739741362381557e-06,
+  "fps": 18.069150957587016,
+  "anh": "tran/chinh/enemy_tide_wraith.jpg",
+  "sha": "5bc5191585643ee905d706d0379c0b9cc244c754c10d42d5c78a5779993348c0"
+ },
+ "enemy_ember_idol": {
+  "khung": 44,
+  "it_nhat": 5821,
+  "diem": 16,
+  "sai_so": 1.872505045719879e-06,
+  "fps": 16.794798060232022,
+  "anh": "tran/chinh/enemy_ember_idol.jpg",
+  "sha": "ae6eb0f34c95fe5c8f4dde58742cce48f95e9a00ebd539a167b0a1b6f25103ce"
+ },
+ "enemy_abyss_kraken": {
+  "khung": 44,
+  "it_nhat": 7456,
+  "diem": 12,
+  "sai_so": 3.0917502426628426e-06,
+  "fps": 15.493666573745287,
+  "anh": "tran/chinh/enemy_abyss_kraken.jpg",
+  "sha": "ae97391d929fc0d65c314a576e9fdff8b13308c1280e92d34e65117738e84897"
+ },
+ "enemy_abyss_kraken_p2": {
+  "khung": 36,
+  "it_nhat": 6121,
+  "diem": 12,
+  "sai_so": 2.145380775069023e-06,
+  "fps": 13.667917939349095,
+  "anh": "tran/chinh/enemy_abyss_kraken_p2.jpg",
+  "sha": "eeabd38d7cc295e513cded3f850e04c06abd7e8230cdd9fa9bcedcf0439f459a"
+ },
+ "enemy_shell_knight": {
+  "khung": 44,
+  "it_nhat": 11062,
+  "diem": 16,
+  "sai_so": 2.9968554841132004e-06,
+  "fps": 15.027739660497174,
+  "anh": "tran/chinh/enemy_shell_knight.jpg",
+  "sha": "06255f29adc705086a9cbb970ee953390d61e708d189318bff034e4f2e29934a"
+ },
+ "enemy_ancient_guardian": {
+  "khung": 44,
+  "it_nhat": 8194,
+  "diem": 12,
+  "sai_so": 2.828563102683793e-06,
+  "fps": 15.110339501954185,
+  "anh": "tran/chinh/enemy_ancient_guardian.jpg",
+  "sha": "c3b52cfc05c5e3ae7e14d45bd5db2df7794e2bdb2686f08bb933e0ec647f99a9"
+ },
+ "enemy_ancient_guardian_p2": {
+  "khung": 36,
+  "it_nhat": 9427,
+  "diem": 12,
+  "sai_so": 2.719218383385172e-06,
+  "fps": 15.585693358040192,
+  "anh": "tran/chinh/enemy_ancient_guardian_p2.jpg",
+  "sha": "bd603e3f232871ad46a028497049fb30dffa0eb77547d32d183f4c9c1570074f"
+ },
+ "enemy_thorn_sprout": {
+  "khung": 44,
+  "it_nhat": 16652,
+  "diem": 16,
+  "sai_so": 3.03599840892628e-06,
+  "fps": 14.262714385423207,
+  "anh": "tran/chinh/enemy_thorn_sprout.jpg",
+  "sha": "46d4aa34d9359a568889cf0289a5a7467e4bcea2b2be7cd4ce1b8473e60475a4"
+ },
+ "enemy_stone_sentinel": {
+  "khung": 44,
+  "it_nhat": 1996,
+  "diem": 16,
+  "sai_so": 3.0068431023147532e-06,
+  "fps": 15.672968223512811,
+  "anh": "tran/chinh/enemy_stone_sentinel.jpg",
+  "sha": "853bd2515fa2c0ca9b5b626681581cd8150005a82b9cc6d2f346578b5ea7853d"
+ }
+}

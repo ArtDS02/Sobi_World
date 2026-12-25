@@ -1,5 +1,6 @@
 // Button availability by dry-running the real action: the disabled reason always matches what
 // dispatch would answer. Pure (no DOM), unit-tested.
+import { maxAffordable } from '../../../core/inventory/quantity';
 import { buyDecor } from '../logic/actions/buyDecor';
 import { buyPig } from '../logic/actions/buyPig';
 import { buyProduct } from '../logic/actions/buyProduct';
@@ -8,19 +9,23 @@ import { cleanManure } from '../logic/actions/cleanManure';
 import { upgradeTrough } from '../logic/actions/upgradeTrough';
 import { nextTroughLevel, troughLevel } from '../logic/troughLevel';
 import { cleanAll, cleanPig } from '../logic/actions/cleanPig';
+import { feedAll } from '../logic/actions/feedAll';
+import { enterShow } from '../logic/show';
 import { feedPig } from '../logic/actions/feedPig';
 import { petPig } from '../logic/actions/petPig';
 import { pigFavorite } from '../logic/bond';
 import { fillTrough } from '../logic/actions/fillTrough';
+import { coinCost, type UpgradeInfo } from '../../../ui/components/popupParts';
+import { itemPicture } from '../../../ui/components/popupParts';
 import { sellPig } from '../logic/actions/sellPig';
-import { treatPig } from '../logic/actions/treatPig';
+import { sickPigs, treatAll, treatPig } from '../logic/actions/treatPig';
 import { usePotion } from '../logic/actions/usePotion';
 import { CREATURE_POTION_IDS } from '../../../core/config/items';
 import { BREEDS } from '../logic/config/breeds';
 import type { ErrorCode } from '../../../core/config/errors';
 import { BALANCE } from '../logic/config/balance';
 import { BREED_IDS } from '../logic/config/breeds';
-import type { Gender } from '../../../core/config/ids';
+import type { Gender, ItemId } from '../../../core/config/ids';
 import type { BreedId } from '../logic/config/ids';
 import { levelFromXp, slotUnlock } from '../logic/config/levels';
 import { rarityRank } from '../../../core/config/rarity';
@@ -55,6 +60,7 @@ const SHORT_REASON: Partial<Record<ErrorCode, string>> = {
   NO_PIG_SLOT: vi.disabled.noSlot,
   NURSERY_FULL: vi.disabled.nurseryFull,
   PET_LIMIT_REACHED: vi.disabled.petLimit,
+  ALREADY_CLAIMED: vi.show.entered, // the pig show: this pig already entered this season
 };
 
 /** Error code → short disabled reason; INSUFFICIENT_ITEM names the missing item. */
@@ -83,6 +89,8 @@ export function pigActions(save: FarmGame, pigId: string, now: number) {
     feedPremium: save.inventory.FOOD_PREMIUM > 0 ? vm(save, now, t(vi.action.feedPremium, { count: save.inventory.FOOD_PREMIUM }), (s, c) => feedPig(s, { ...args, itemId: 'FOOD_PREMIUM' }, c)) : null,
     feedGrass: save.inventory.item_grass > 0 ? vm(save, now, t(vi.action.feedGrass, { count: save.inventory.item_grass }), (s, c) => feedPig(s, { ...args, itemId: 'item_grass' }, c)) : null,
     pet: vm(save, now, vi.action.pet, (s, c) => petPig(s, args, c)),
+    /** D3: the seasonal pig show. */
+    show: vm(save, now, vi.show.enter, (s, c) => enterShow(s, args, c)),
     /** Its favourite crop, offered only while the bag holds one. */
     feedFavorite: (() => {
       const pig = save.pigs.find((p) => p.id === pigId);
@@ -104,9 +112,17 @@ export function pigActions(save: FarmGame, pigId: string, now: number) {
 /** Farm toolbar: bathe all, rake the pen. Buying moved to the shop (R03). */
 export function farmActions(save: FarmGame, now: number) {
   return {
+    feedAll: vm(save, now, vi.action.feedAll, (s, c) => feedAll(s, c), vi.disabled.noFood),
     cleanAll: vm(save, now, vi.action.cleanAll, (s, c) => cleanAll(s, c)),
     cleanManure: vm(save, now, vi.action.cleanManure, (s, c) => cleanManure(s, c)),
   };
+}
+
+/** The dock's treat-all card while some pig is ill (null when all are well); `sick` is how many. */
+export function treatAllAction(save: FarmGame, now: number): (ActionVm & { sick: number }) | null {
+  const sick = sickPigs(save).length;
+  if (sick === 0) return null;
+  return { ...vm(save, now, vi.action.treatAll, (s, c) => treatAll(s, c), vi.disabled.noMedicine), sick };
 }
 
 const goldText = (amount: number) => t(vi.hud.gold, { amount: formatInt(amount) });
@@ -168,6 +184,8 @@ export function productPurchase(save: FarmGame, productId: string, count: number
     total: t(vi.shop.total, { gold: formatInt((p?.priceGold ?? 0) * Math.max(0, count)) }),
     confirm: vm(save, now, vi.action.buy, (s, c) => buyProduct(s, { productId, count }, c)),
     max: BALANCE.SHOP_MAX_QUANTITY,
+    /** The most packs the coins pay for now (0 = none). */
+    affordable: maxAffordable(save.player.gold, p?.priceGold ?? 0, BALANCE.SHOP_MAX_QUANTITY),
   };
 }
 
@@ -245,8 +263,16 @@ export function troughUpgrade(save: FarmGame, now: number) {
   const next = nextTroughLevel(save.trough);
   return {
     level: t(vi.trough.level, { level: troughLevel(save.trough), capacity: save.trough.capacity }),
-    upgrade: next
-      ? vm(save, now, t(vi.trough.upgrade, { level: next.level, capacity: next.capacity, cost: costText(next.cost, next.materials) }), (s, c) => upgradeTrough(s, c))
+    upgrade: next ? vm(save, now, vi.popup.upgrade, (s, c) => upgradeTrough(s, c)) : null,
+    info: next
+      ? ({
+          title: t(vi.popup.troughTitle, { level: next.level }),
+          gain: t(vi.popup.troughGain, { capacity: next.capacity }),
+          costs: [
+            coinCost(save.player.gold, next.cost),
+            ...Object.entries(next.materials ?? {}).map(([id, n]) => ({ art: itemPicture(id), name: vi.shop[id as ItemId] ?? id, have: save.inventory[id as ItemId] ?? 0, need: n ?? 0 })),
+          ],
+        } satisfies UpgradeInfo)
       : null,
   };
 }

@@ -1,0 +1,14 @@
+{
+  "prompt": "Image 1 is terrain and palette context only. Other images are for angle and paint quality. Create an original new isolated world map prop. An open island pass marker seen from the side in an overhead game. PORTRAIT format. EXACTLY TWO separate short standing stone pillars aligned one directly ABOVE the other with a large horizontal empty gap between. TOP pillar CENTER X, top third. BOTTOM pillar identical x, bottom third. MIDDLE THIRD across the entire width must be completely TRANSPARENT. Together they flank an invisible road running left to right. Each squat upright pillar consists of three tightly stacked layers of dark smoky brown slate #55464a, subtle ochre upper edge, hint of olive lichen. Overlapping shell scute form with slanted blunt cap and distinctive notch, each pillar slightly different. Top surface clearly visible, lower face shadowed. BOTH stand upright. They never touch, NO side-by-side. No arch, no foundation, no ground, no connection.\nHand painted 2D adventure game art, three quarter overhead, with broad upper surfaces visible. Soft grouped brushwork, thin local dark edges, warm key from upper left, deep cool plum shadows to lower right, darkest at foot. Readable at game scale. Fully visible on real transparent alpha, centered, padding on every side. No floor, no soil, no ground platform, NO cast shadow, halo, haze, stray debris, text, letters, numbers, watermark, thick outline, frame, glossy 3D or flat vector. Reuse the slanted cap and notch carving motif of the last reference for visual continuity only. This view is vertical and from the side.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/rua-chung/stone__loi_dao_mai_rua_duong_mo_ngang/goc/stone__loi_dao_mai_rua_duong_mo_ngang-1.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__loi_dao_mai_rua_duong_mo_doc",
+  "attempt": 1
+}

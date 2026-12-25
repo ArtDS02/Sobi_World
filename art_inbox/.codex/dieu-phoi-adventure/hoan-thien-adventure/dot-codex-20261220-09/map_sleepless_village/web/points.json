@@ -1,0 +1,218 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 340
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1540,
+  "y": 340
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1540,
+  "y": 455
+ },
+ {
+  "name": "cover_v4_a",
+  "x": 1000,
+  "y": 200
+ },
+ {
+  "name": "cover_v4_b",
+  "x": 1880,
+  "y": 200
+ },
+ {
+  "name": "cover_v4_c",
+  "x": 2200,
+  "y": 380
+ },
+ {
+  "name": "gate_v4_dark · đóng",
+  "x": 1460,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "gate_v4_dark · mở",
+  "x": 1460,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "exit_v4_w · đóng",
+  "x": 20,
+  "y": 320,
+  "opened": false
+ },
+ {
+  "name": "exit_v4_w · mở",
+  "x": 20,
+  "y": 320,
+  "opened": true
+ },
+ {
+  "name": "npc_v4_a",
+  "x": 980,
+  "y": 380
+ },
+ {
+  "name": "npc_v4_b",
+  "x": 2020,
+  "y": 380
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 540,
+  "y": 260,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 540,
+  "y": 260,
+  "opened": true
+ },
+ {
+  "name": "chest_v4_a · đóng",
+  "x": 500,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "chest_v4_a · mở",
+  "x": 500,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "chest_v4_b · đóng",
+  "x": 2100,
+  "y": 1020,
+  "opened": false
+ },
+ {
+  "name": "chest_v4_b · mở",
+  "x": 2100,
+  "y": 1020,
+  "opened": true
+ },
+ {
+  "name": "chest_v4_c · đóng",
+  "x": 780,
+  "y": 980,
+  "opened": false
+ },
+ {
+  "name": "chest_v4_c · mở",
+  "x": 780,
+  "y": 980,
+  "opened": true
+ },
+ {
+  "name": "chest_v4_hidden · đóng",
+  "x": 2620,
+  "y": 1300,
+  "opened": false
+ },
+ {
+  "name": "chest_v4_hidden · mở",
+  "x": 2620,
+  "y": 1300,
+  "opened": true
+ },
+ {
+  "name": "chest_v4_vault · đóng",
+  "x": 1460,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_v4_vault · mở",
+  "x": 1460,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "puzzle_v4_a · đóng",
+  "x": 820,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "puzzle_v4_a · mở",
+  "x": 820,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "puzzle_v4_b · đóng",
+  "x": 2140,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "puzzle_v4_b · mở",
+  "x": 2140,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "Chòi ngủ treo",
+  "x": 1540,
+  "y": 400
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1380,
+  "y": 660
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1540,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 180,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1460,
+  "y": 420
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 2420,
+  "y": 380
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2220,
+  "y": 220
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 180,
+  "y": 620
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2700,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 20,
+  "y": 420
+ }
+]

@@ -1,0 +1,41 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 72 × 40 tiles. Exact proportions 72:40, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,18.09,[92,84,100]],[18.09,23,[206,178,140]],[23,40,[92,84,100]]],"E":[[0,29.66,[92,84,100]],[29.66,35.09,[206,178,140]],[35.09,40,[92,84,100]]],"N":[[0,19.88,[92,84,100]],[19.88,22.03,[214,84,40]],[22.03,34.25,[92,84,100]],[34.25,38.22,[214,84,40]],[38.22,44.16,[92,84,100]],[44.16,48.91,[206,178,140]],[48.91,72,[92,84,100]]],"S":[[0,33.12,[92,84,100]],[33.12,36.91,[214,84,40]],[36.91,65.12,[92,84,100]],[65.12,70,[206,178,140]],[70,72,[92,84,100]]]}. 
+# Đèo Gió (`map_mountain_pass`)
+
+Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 35% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Đèo Gió, khu thử thách của Núi: đèo cao lộng gió, vách và cao nguyên nhiều tầng, rạch dung nham. Hai cột thu lôi đố (đặt sau). Vật mốc: tượng cổ.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+- **mép bắc, cột 0–63:** giáp **Chân Núi** (`map_mountain_foot`). Lối nối ở cột 44–47: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 13–39:** giáp **Đỉnh Dung Nham** (`map_mountain_peak`). Lối nối ở hàng 30–33: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 56–71:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở cột 65–68: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–35:** giáp **Bến Gió Lên** (`map_storm_landing`). Lối nối ở hàng 18–21: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 36–39:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_mountain_foot` (trail) | 44, 0 (4×1) | đường đất chạm mép |
+| lối ra → `map_mountain_peak` (trail) | 71, 30 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_gate` (trail) | 65, 39 (4×1) | đường đất chạm mép |
+| lối ra → `map_storm_landing` (trail) | 0, 18 (1×4) | đường đất chạm mép |
+| chỗ đặt cầu | 32–38, 7–17 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 31–37, 21–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 33–37, 26–30 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHTNING | 58, 10 (1×2) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 62, 19 (9×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Tượng cổ | 17, 11 (3×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 16, 9 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 48, 7 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 19, 35 | nền phẳng |
+| suối hồi | 18, 20 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 49, 27 | nền phẳng 1 ô quanh |
+| vật đố | 50, 10 | nền phẳng 1 ô quanh |
+| vật đố | 46, 26 | nền phẳng 1 ô quanh |
+
+
+Rendering: Wind-worn muted blue violet slate irregular bedrock, dusty slightly warm compact beige soil, upper-left diffuse warm gray lighting, quiet dark orange cooling lava sinuous rifts in the central channel. Upper left plateau low matte olive gray only where coded. Four real route mouths only, west y18.09–23, east y29.66–35.09, north x44.16–48.91, south x65.12–70. Keep separate NORTH lava at x19.88–22.03 and x34.25–38.22, SOUTH main lava at x33.12–36.91. Above and below should not widen these lava ends. Between upper-lake-plateau and southwest land exact brief places earth steps, not freestanding cliffs. The road must retain both bridge approaches at y21–24 and y26–30, no painted bridge over lava. Edge mouths deliberately contained so land does not look passable elsewhere. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. 

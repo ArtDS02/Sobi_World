@@ -4,6 +4,7 @@ import { placementsInOrder } from '../../src/systems/layout/placements';
 import { aquariumArtIds } from '../../src/areas/aquarium/logic/art';
 import { adventureArtIds } from '../../src/areas/adventure/logic/art';
 import { cloudArtIds } from '../../src/areas/cloud/logic/art';
+import { plazaArtIds } from '../../src/areas/plaza/logic/art';
 import { gardenArtIds } from '../../src/areas/garden/logic/art';
 import manifestJson from '../../public/assets/manifest/assets.json';
 import { parseManifest, type AssetManifest } from '../../src/core/assets/manifestSchema';
@@ -50,7 +51,9 @@ describe('manifest v2 (art standard §7.2)', () => {
     // Outfits were removed in A2 (DECISIONS A2-1): pig rows are species art only — plus library
     // art registered by the admin before a species uses it (AD-1), always tagged "new".
     expect(m.pigs.length).toBeGreaterThanOrEqual(BREED_IDS.length);
-    expect(m.fx.map((f) => f.id).sort()).toEqual([...FX_IDS, ...SEASON_FX_ART_IDS].sort());
+    // Battle VFX (fx/battle/, decision 044) are drawn by the battle scene only; the map overlays (fx/adventure/, decision 045) by the Adventure.
+    const shared = m.fx.filter((f) => !f.asset.startsWith('fx/battle/') && !f.asset.startsWith('fx/adventure/'));
+    expect(shared.map((f) => f.id).sort()).toEqual([...FX_IDS, ...SEASON_FX_ART_IDS].sort());
     expect(m.audio.map((a) => a.id)).toEqual([...AUDIO_KEYS]);
     expect(FARM_LAYOUT.designSize).toEqual({ width: 1600, height: 900 });
   });
@@ -113,10 +116,13 @@ describe('asset registry (spec §11.4)', () => {
     const m = manifest();
     // GĐ3 art that is still a placeholder (docs/ASSET_TODO.md).
     // Placeholders that wait for real art (docs/ASSET_TODO.md): the plaza's signpost and the Garden's (GĐ5).
-    const todo = ['prop_plaza_signpost', ...gardenArtIds(), ...aquariumArtIds(), ...cloudArtIds(), ...adventureArtIds()];
+    // Decision 050: the rig-proof parts of the puppets (vector, `npm run rig:parts`) wait for their painted layers (art_inbox/rig_*.md).
+    const rigProof = m.props.filter((r) => r.id.startsWith('rig_')).map((r) => r.id);
+    const todo = ['prop_plaza_signpost', ...gardenArtIds(), ...aquariumArtIds(), ...cloudArtIds(), ...adventureArtIds(), ...plazaArtIds(), ...rigProof];
     for (const row of [...m.buildings, ...m.props]) {
       if (!todo.includes(row.id)) expect(row.status, row.id).not.toBe('placeholder');
-      if (!row.id.startsWith('chr_')) expect(reg.url(row.id, row.asset ? 'asset' : 'full'), row.id).not.toBeNull();
+      // A row of states (the trough, a chest, a portal) answers for its first state.
+      if (!row.id.startsWith('chr_')) expect(reg.url(row.id, row.asset ? 'asset' : Object.keys(('states' in row ? row.states : undefined) ?? { full: '' })[0]!), row.id).not.toBeNull();
     }
     for (const id of ['prop_red_tree', 'prop_sunflower', 'prop_bush', 'prop_mushroom'])
       expect(FARM_LAYOUT.placements.some((p) => p.id === id), id).toBe(true);

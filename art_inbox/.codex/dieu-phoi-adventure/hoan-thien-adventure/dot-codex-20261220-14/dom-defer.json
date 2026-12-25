@@ -1,0 +1,1475 @@
+{
+ "run": "browser",
+ "gpu": "high",
+ "rows": [
+  {
+   "tag": "map_forest_edge",
+   "heap": {
+    "usedSize": 43996264,
+    "totalSize": 91471872,
+    "embedderHeapUsedSize": 19850360,
+    "backingStorageSize": 70557671
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 2493,
+    "jsEventListeners": 4525
+   },
+   "byTag": {
+    "getParameter": 4,
+    "drawArrays": 16
+   },
+   "byStack": [
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "still",
+   "heap": {
+    "usedSize": 47069564,
+    "totalSize": 103268352,
+    "embedderHeapUsedSize": 21381160,
+    "backingStorageSize": 70557671
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 4482,
+    "jsEventListeners": 4717
+   },
+   "byTag": {
+    "getParameter": 1872,
+    "drawArrays": 7488,
+    "i": 129,
+    "span": 501,
+    "button": 186,
+    "div": 144,
+    "img": 243,
+    "b": 126,
+    "small": 129,
+    "nav": 9,
+    "p": 3,
+    "createElementNS": 9
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     56
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     18
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     18
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) hudLevel (areaHud.ts:21:241) renderHud (gardenUi.ts:100:114) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:11:9) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudLevel (areaHud.ts:21:5) renderHud (aquariumUi.ts:57:183) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "placed",
+   "heap": {
+    "usedSize": 47057448,
+    "totalSize": 104841216,
+    "embedderHeapUsedSize": 23166168,
+    "backingStorageSize": 70564569
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 7214,
+    "jsEventListeners": 4973
+   },
+   "byTag": {
+    "getParameter": 3756,
+    "drawArrays": 15024,
+    "i": 377,
+    "span": 1169,
+    "button": 434,
+    "div": 336,
+    "img": 567,
+    "b": 294,
+    "small": 301,
+    "nav": 21,
+    "p": 7,
+    "createElementNS": 21,
+    "cloneNode": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     113
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     37
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     37
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) hudLevel (areaHud.ts:21:241) renderHud (gardenUi.ts:100:114) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:11:9) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_deep",
+   "heap": {
+    "usedSize": 65490344,
+    "totalSize": 111132672,
+    "embedderHeapUsedSize": 26963760,
+    "backingStorageSize": 100550865
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 8013,
+    "jsEventListeners": 5068
+   },
+   "byTag": {
+    "getParameter": 4889,
+    "drawArrays": 15879,
+    "i": 462,
+    "span": 1342,
+    "button": 503,
+    "div": 408,
+    "img": 655,
+    "b": 339,
+    "small": 345,
+    "nav": 24,
+    "p": 9,
+    "createElementNS": 27,
+    "cloneNode": 14,
+    "createTexture": 999,
+    "texImage2D": 1019,
+    "getImageData": 729,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     120
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     37
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     8
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     2
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     2
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js",
+     2
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "still",
+   "heap": {
+    "usedSize": 67858348,
+    "totalSize": 113229824,
+    "embedderHeapUsedSize": 28422584,
+    "backingStorageSize": 100550865
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 10014,
+    "jsEventListeners": 5260
+   },
+   "byTag": {
+    "getParameter": 6761,
+    "drawArrays": 41619,
+    "i": 603,
+    "span": 1843,
+    "button": 689,
+    "div": 552,
+    "img": 898,
+    "b": 465,
+    "small": 474,
+    "nav": 33,
+    "p": 12,
+    "createElementNS": 36,
+    "cloneNode": 14,
+    "createTexture": 999,
+    "texImage2D": 1019,
+    "getImageData": 729,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     354
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     37
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     25
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     19
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     8
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     2
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "placed",
+   "heap": {
+    "usedSize": 65475900,
+    "totalSize": 113229824,
+    "embedderHeapUsedSize": 30441360,
+    "backingStorageSize": 100559061
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 12818,
+    "jsEventListeners": 5516
+   },
+   "byTag": {
+    "getParameter": 8629,
+    "drawArrays": 67304,
+    "i": 923,
+    "span": 2511,
+    "button": 937,
+    "div": 744,
+    "img": 1222,
+    "b": 633,
+    "small": 646,
+    "nav": 45,
+    "p": 16,
+    "createElementNS": 48,
+    "cloneNode": 18,
+    "createTexture": 999,
+    "texImage2D": 1019,
+    "getImageData": 729,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     588
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     48
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     37
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     8
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     8
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_heart",
+   "heap": {
+    "usedSize": 60001408,
+    "totalSize": 115064832,
+    "embedderHeapUsedSize": 32172168,
+    "backingStorageSize": 102415184
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 13000,
+    "jsEventListeners": 5540
+   },
+   "byTag": {
+    "getParameter": 8993,
+    "drawArrays": 67400,
+    "i": 986,
+    "span": 2523,
+    "button": 949,
+    "div": 773,
+    "img": 1236,
+    "b": 640,
+    "small": 647,
+    "nav": 45,
+    "p": 18,
+    "createElementNS": 51,
+    "cloneNode": 26,
+    "createTexture": 1306,
+    "texImage2D": 1347,
+    "getImageData": 885,
+    "canvas": 5,
+    "kbd": 1
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     588
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     48
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     39
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     9
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     3
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js TextureSource.init (phaser.js",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "still",
+   "heap": {
+    "usedSize": 59423744,
+    "totalSize": 115589120,
+    "embedderHeapUsedSize": 33700160,
+    "backingStorageSize": 102420570
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 15016,
+    "jsEventListeners": 5732
+   },
+   "byTag": {
+    "getParameter": 9933,
+    "drawArrays": 72570,
+    "i": 1109,
+    "span": 3027,
+    "button": 1135,
+    "div": 925,
+    "img": 1482,
+    "b": 769,
+    "small": 773,
+    "nav": 54,
+    "p": 21,
+    "createElementNS": 60,
+    "cloneNode": 30,
+    "createTexture": 1306,
+    "texImage2D": 1347,
+    "getImageData": 885,
+    "canvas": 5,
+    "kbd": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     635
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     48
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     43
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     11
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     9
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     3
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js TextureSource.init (phaser.js",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "placed",
+   "heap": {
+    "usedSize": 57873068,
+    "totalSize": 116899840,
+    "embedderHeapUsedSize": 35511024,
+    "backingStorageSize": 102432287
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 17800,
+    "jsEventListeners": 5993
+   },
+   "byTag": {
+    "getParameter": 10873,
+    "drawArrays": 77740,
+    "i": 1364,
+    "span": 3700,
+    "button": 1388,
+    "div": 1130,
+    "img": 1812,
+    "b": 940,
+    "small": 946,
+    "nav": 66,
+    "p": 26,
+    "createElementNS": 72,
+    "cloneNode": 36,
+    "createTexture": 1306,
+    "texImage2D": 1347,
+    "getImageData": 885,
+    "canvas": 5,
+    "kbd": 4
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     682
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     48
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     48
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     20
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     9
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     9
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     3
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js TextureSource.init (phaser.js",
+     3
+    ]
+   ]
+  },
+  {
+   "tag": "map_mountain_foot",
+   "heap": {
+    "usedSize": 60442212,
+    "totalSize": 116899840,
+    "embedderHeapUsedSize": 42451768,
+    "backingStorageSize": 104649965
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 18005,
+    "jsEventListeners": 6029
+   },
+   "byTag": {
+    "getParameter": 11731,
+    "drawArrays": 77867,
+    "i": 1425,
+    "span": 3712,
+    "button": 1400,
+    "div": 1159,
+    "img": 1826,
+    "b": 947,
+    "small": 947,
+    "nav": 66,
+    "p": 28,
+    "createElementNS": 75,
+    "cloneNode": 44,
+    "createTexture": 2095,
+    "texImage2D": 2161,
+    "getImageData": 1294,
+    "canvas": 29,
+    "kbd": 5
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     683
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     48
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     48
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     39
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     20
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     11
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     6
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js Text.setText (phaser.js",
+     6
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js TextureSource.init (phaser.js",
+     4
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js",
+     4
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js",
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "still",
+   "heap": {
+    "usedSize": 70277952,
+    "totalSize": 117686272,
+    "embedderHeapUsedSize": 43586608,
+    "backingStorageSize": 104655261
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 20018,
+    "jsEventListeners": 6221
+   },
+   "byTag": {
+    "getParameter": 13591,
+    "drawArrays": 86237,
+    "i": 1545,
+    "span": 4216,
+    "button": 1586,
+    "div": 1311,
+    "img": 2072,
+    "b": 1076,
+    "small": 1073,
+    "nav": 75,
+    "p": 31,
+    "createElementNS": 84,
+    "cloneNode": 48,
+    "createTexture": 2095,
+    "texImage2D": 2161,
+    "getImageData": 1294,
+    "canvas": 29,
+    "kbd": 8
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     758
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     57
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     48
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     39
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     11
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     9
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     6
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     6
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js Text.setText (phaser.js",
+     6
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "placed",
+   "heap": {
+    "usedSize": 75999272,
+    "totalSize": 119259136,
+    "embedderHeapUsedSize": 45015768,
+    "backingStorageSize": 104660486
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 22075,
+    "jsEventListeners": 6418
+   },
+   "byTag": {
+    "getParameter": 15463,
+    "drawArrays": 94661,
+    "i": 1695,
+    "span": 4722,
+    "button": 1777,
+    "div": 1469,
+    "img": 2321,
+    "b": 1205,
+    "small": 1203,
+    "nav": 84,
+    "p": 35,
+    "createElementNS": 93,
+    "cloneNode": 50,
+    "createTexture": 2095,
+    "texImage2D": 2161,
+    "getImageData": 1294,
+    "canvas": 29,
+    "kbd": 8
+   },
+   "byStack": [
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setBlendMode (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     832
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     67
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PipelineManager.setMulti (phaser.js WebGLRenderer.preRenderCamera (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js",
+     57
+    ],
+    [
+     "drawArrays MultiPipeline.flush (phaser.js PipelineManager.flush (phaser.js WebGLRenderer.flush (phaser.js WebGLRenderer.setProgram (phaser.js WebGLShader.setUniform1 (phaser.js WebGLShader.set1f (phaser.js",
+     48
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js Graphics.GraphicsWebGLRenderer [as renderWebGL] (phaser.js WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     39
+    ],
+    [
+     "getParameter MultiPipeline.bind (phaser.js PipelineManager.set (phaser.js PackImage.renderWebGL (packImage.ts:25:22) WebGLRenderer.render (phaser.js CameraManager.render (phaser.js Systems.render (phaser.js",
+     38
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js",
+     11
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.createTextureFromSource (phaser.js TextureSource.init (phaser.js new TextureSource (phaser.js",
+     11
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     10
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     8
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     7
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20)",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>)",
+     6
+    ],
+    [
+     "texImage2D WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "createTexture WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js Text.updateText (phaser.js Text.setText (phaser.js",
+     6
+    ],
+    [
+     "getParameter WebGLTextureWrapper._processTexture (phaser.js WebGLTextureWrapper.createResource (phaser.js new WebGLTextureWrapper (phaser.js WebGLRenderer.createTexture2D (phaser.js WebGLRenderer.canvasToTexture (phaser.js WebGLRenderer.createCanvasTexture (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16)",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15)",
+     4
+    ]
+   ]
+  }
+ ],
+ "loop": 0.799,
+ "power": "Online",
+ "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

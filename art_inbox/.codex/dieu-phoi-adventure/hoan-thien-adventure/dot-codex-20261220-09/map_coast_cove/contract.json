@@ -1,0 +1,36 @@
+{
+ "name": "Vịnh Đắm Tàu",
+ "focus": "sườn tàu gãy",
+ "landmark": {
+  "id": "prop_adv_lm_c3",
+  "nameVi": "Xác tàu đắm",
+  "art": "adv_map_coast_landmark_shipwreck",
+  "w": 4,
+  "h": 3,
+  "scale": 1,
+  "prop": "prop_adv_lm_c3",
+  "x": 42,
+  "y": 21
+ },
+ "water": "nước quanh bãi và hõm tàu trôi về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 10,
+  "chests": 4,
+  "nodes": 0,
+  "gates": 0,
+  "exits": 2,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

@@ -19,6 +19,8 @@ export function gardenWorldEvents(e: GardenEvent): WorldEvent[] {
       const sown: WorldEvent[] = e.plots.map((i) => ({ type: 'crop.planted', area, plotId: `plot_${i}`, cropId: e.cropId }));
       return [...sown, ...(crop ? removed(crop.seedItem, e.plots.length - e.bought) : []), ...coins(-e.gold)];
     }
+    case 'GARDEN_WATERED':
+      return coins(e.tip ?? 0);
     case 'GARDEN_FERTILIZED':
       return removed('item_fertilizer', e.plots.length);
     case 'GARDEN_HARVESTED': {
@@ -40,6 +42,12 @@ export function gardenWorldEvents(e: GardenEvent): WorldEvent[] {
       const recipe = RECIPES[e.recipeId];
       return recipe ? each(recipe.outputs, e.batches, added) : [];
     }
+    case 'GARDEN_SHOP_BOUGHT':
+      return [...coins(-e.gold), ...added(e.itemId, e.count)];
+    case 'GARDEN_ZONE_UPGRADED':
+      return [{ type: 'plot.tierUpgraded', area, group: e.group, tier: e.tier }, ...coins(-e.gold), ...Object.entries(e.items).flatMap(([id, n]) => removed(id, n))];
+    case 'GARDEN_SKIN_APPLIED':
+      return [{ type: 'plot.skinApplied', area, group: e.group, skinId: e.skinId }];
     case 'GARDEN_LEVEL_UP':
       return [{ type: 'area.levelUp', area, level: e.level }];
     default:

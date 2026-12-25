@@ -1,0 +1,2027 @@
+{
+ "maps": [
+  {
+   "id": "map_forest_edge",
+   "name": "Bìa Rừng",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "y26,27 lối ẩn 1,58 và 1,52 ô. U7-3 tây bắc 3,69, thêm lối giả",
+    "Ranh tranh và lưới · 44 ô cần soi, đầu tiên [[35, 0], [36, 0], [22, 1]].",
+    "Hai mặt cầu sát nhau ở dòng suối phía đông điểm xuất phát."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "27 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "8 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "4544 vị trí cũ · dời 178 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1124 tâm ô · 32/32 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.039 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.933, Cầu chính 0.832 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_forest_deep",
+   "name": "Rừng Sâu",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "Có khung trên 25 ms khi đo FPS. Mở số liệu N13–N14 bên dưới."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "12/12 nhóm · lệch tối đa 0.3 ô · thiếu 0 vật",
+    "30 điểm · 0 lỗi đường đi",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.105 · 0 cờ · Rừng Sâu đã thử đổi trạng thái, tải lại và so classic",
+    "Electron · báo vị trí ngay khi dừng. Đã kiểm ghi tự động và đóng nhanh trong thư mục tạm.",
+    "Camera 1600 × 900 · hở 0 px trên 1128 tâm ô · 34/34 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Electron · không cắt đội tại các mép, góc và màn rộng đã thử",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu · 8 chỗ rậm đã thử Electron",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.893, Xuất phát 0.889, Cầu chính 0.916 · ngưỡng AUC 0,65",
+    "Trình duyệt RTX 3050 · tối thiểu / khung chậm nhất · 127.9 fps / 72.3 ms · 136.3 fps / 21.6 ms · 124.7 fps / 65.7 ms · 102.3 fps / 65.2 ms · 113.9 fps / 36.7 ms",
+    "Electron RTX 3050 · 1600 × 894 · 136 fps / 14.4 ms · 135.4 fps / 15.1 ms · 132 fps / 73.5 ms · 135.8 fps / 14.7 ms · 135.8 fps / 30.8 ms",
+    "6/6 lần tháo còn 0 texture. Đo riêng 767 ms, quay lại 564–893 ms. Lượt đo đồng thời có lần vào đầu 3.395 ms.",
+    "Electron không cờ · không khởi tạo bộ vẽ 2D"
+   ]
+  },
+  {
+   "id": "map_forest_heart",
+   "name": "Lõi Rừng",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
+    "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[15, 0], [16, 0], [17, 0]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "27 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.069 · 0 cờ",
+    "2253 vị trí cũ · dời 291 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 513 tâm ô · 32/32 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Không có lớp nước",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.832, Xuất phát 0.812 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_mountain_foot",
+   "name": "Chân Núi",
+   "zone": "Núi",
+   "draft": false,
+   "notes": [
+    "Cận dưới cửa nam 4,478 ô. Lệch màu mép bắc",
+    "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[36, 0], [37, 0], [5, 1]].",
+    "7 vị trí cần xem chân · g_mountain_foot_20, g_mountain_foot_15, g_mountain_foot_21",
+    "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Xem đoạn sàn đá cạnh dòng dung nham và chỗ đặt cầu."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "22/22 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
+    "4122 vị trí cũ · dời 472 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1010 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.87, Xuất phát 0.837, Cầu chính 0.925 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_mountain_mine",
+   "name": "Mỏ Quặng Bỏ Hoang",
+   "zone": "Núi",
+   "draft": false,
+   "notes": [
+    "Viền dung nham và mặt cầu dưới.",
+    "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[32, 3], [40, 5], [40, 6]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "30 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "2609 vị trí cũ · dời 404 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 600 tâm ô · 35/35 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.875, Xuất phát 0.888, Cầu chính 0.884 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_mountain_peak",
+   "name": "Đỉnh Dung Nham",
+   "zone": "Núi",
+   "draft": false,
+   "notes": [
+    "Cột 287",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[14, 11], [21, 12], [22, 12]].",
+    "1 vị trí cần xem chân · g_m3_f, g_m3_boss, g_m3_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "23 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "8 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "2098 vị trí cũ · dời 292 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 492 tâm ô · 31/31 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.842, Xuất phát 0.773, Cầu chính 0.817 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_ruins_gate",
+   "name": "Cổng Tàn Tích",
+   "zone": "Tàn tích",
+   "draft": false,
+   "notes": [
+    "y24,5 lối tây 1,39 ô. U7-3 rộng 3,54, lệch 1,66",
+    "Ranh tranh và lưới · 26 ô cần soi, đầu tiên [[32, 0], [33, 0], [1, 1]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "29 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
+    "5424 vị trí cũ · dời 436 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1325 tâm ô · 35/35 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Không có lớp nước",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.851, Xuất phát 0.887 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_ruins_hall",
+   "name": "Hành Lang Rune",
+   "zone": "Tàn tích",
+   "draft": false,
+   "notes": [
+    "Hõm tối cửa bắc và màu ghép mép tây.",
+    "Ranh tranh và lưới · 3 ô cần soi, đầu tiên [[22, 27], [22, 28], [22, 29]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "30 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
+    "3543 vị trí cũ · dời 583 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 854 tâm ô · 37/37 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Không có lớp nước",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.839, Xuất phát 0.768 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_ruins_sanctum",
+   "name": "Điện Phong Ấn",
+   "zone": "Tàn tích",
+   "draft": false,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 85 ô cần soi, đầu tiên [[1, 1], [2, 1], [3, 1]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "22 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
+    "3083 vị trí cũ · dời 242 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 755 tâm ô · 28/28 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Không có lớp nước",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.742, Xuất phát 0.713 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_forest_hollow",
+   "name": "Thung Nấm",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 191 ô cần soi, đầu tiên [[31, 1], [32, 1], [50, 3]].",
+    "4 vị trí cần xem chân · g_n1_f, g_n1_h, g_n1_j",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.051 · 0 cờ",
+    "4130 vị trí cũ · dời 256 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1020 tâm ô · 37/37 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.025 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.877, Cầu chính 0.725 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_forest_falls",
+   "name": "Thác Rêu",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
+    "Ranh tranh và lưới · 44 ô cần soi, đầu tiên [[39, 1], [39, 2], [32, 3]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
+    "4741 vị trí cũ · dời 331 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1147 tâm ô · 35/35 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.127 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.909, Xuất phát 0.899, Cầu chính 0.867 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_forest_marsh",
+   "name": "Đầm Sương",
+   "zone": "Rừng",
+   "draft": false,
+   "notes": [
+    "x42 nam hồ 3,48 ô. U7-3 còn 4,37",
+    "Ranh tranh và lưới · 14 ô cần soi, đầu tiên [[14, 1], [78, 1], [53, 3]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "19/19 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "6826 vị trí cũ · dời 310 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1666 tâm ô · 35/35 ảnh",
+    "3200 × 900 · dư ngang 0 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.045 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.905, Cầu chính 0.949 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_mountain_pass",
+   "name": "Đèo Gió",
+   "zone": "Núi",
+   "draft": false,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 300 ô cần soi, đầu tiên [[50, 0], [51, 0], [1, 1]].",
+    "2 vị trí cần xem chân · g_n4_h, g_n4_mimic, g_n4_g",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "35 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.061 · 0 cờ",
+    "4790 vị trí cũ · dời 657 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1101 tâm ô · 37/37 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.771, Xuất phát 0.688, Cầu chính 0.739 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_mountain_tunnels",
+   "name": "Đường Hầm Cổ",
+   "zone": "Núi",
+   "draft": false,
+   "notes": [],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "35 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.050 · 0 cờ",
+    "2255 vị trí cũ · dời 446 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 528 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.064 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.807 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_ruins_crypt",
+   "name": "Hầm Mộ Rune",
+   "zone": "Tàn tích",
+   "draft": false,
+   "notes": [
+    "Cổ bắc. Cận dưới ban đầu 4,493 ô, đo bổ sung được 4,405 ô. Chưa thể xác nhận 4,5 ô.",
+    "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[7, 1], [8, 1], [9, 1]].",
+    "1 vị trí cần xem chân · g_n6_a, g_n6_boss, g_n6_elite",
+    "Kiểm cổ hẹp dưới 4,5 ô · 4,405 ô",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "18/18 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "35 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "4021 vị trí cũ · dời 223 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1065 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Không có lớp nước",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.91, Xuất phát 0.871 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_coast_beach",
+   "name": "Bãi Vỏ Sò",
+   "zone": "Biển",
+   "draft": false,
+   "notes": [
+    "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
+    "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[16, 1], [17, 1], [70, 9]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "29 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.067 · 0 cờ",
+    "6439 vị trí cũ · dời 340 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1590 tâm ô · 33/33 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.9, Xuất phát 0.945 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_coast_reef",
+   "name": "Rạn San Hô",
+   "zone": "Biển",
+   "draft": false,
+   "notes": [
+    "Ranh tranh và lưới · 25 ô cần soi, đầu tiên [[41, 5], [40, 6], [41, 6]].",
+    "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "30 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
+    "3678 vị trí cũ · dời 699 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 820 tâm ô · 33/33 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.987 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.725, Xuất phát 0.708, Cầu chính 0.687 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_coast_cove",
+   "name": "Vịnh Đắm Tàu",
+   "zone": "Biển",
+   "draft": false,
+   "notes": [
+    "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[36, 0], [37, 0], [13, 6]].",
+    "Soát chân sát mép nước ở giữa vịnh."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "10/10 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "23 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
+    "3450 vị trí cũ · dời 646 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 739 tâm ô · 29/29 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.062 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.886, Xuất phát 0.885 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_darklamp_clock",
+   "name": "Phố Đồng Hồ Tắt",
+   "zone": "Đèn tối",
+   "draft": true,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 73 ô cần soi, đầu tiên [[42, 0], [31, 1], [32, 1]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "36 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "11 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
+    "2479 vị trí cũ · dời 190 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1158 tâm ô · 39/39 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.065 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.918, Xuất phát 0.903, Cầu chính 0.93 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_darklamp_fountain",
+   "name": "Quảng Trường Đài Cạn",
+   "zone": "Đèn tối",
+   "draft": true,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[25, 1], [26, 1], [55, 1]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "32 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.059 · 0 cờ",
+    "2409 vị trí cũ · dời 70 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1195 tâm ô · 34/34 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.040 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.93, Xuất phát 0.929, Cầu chính 0.9 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_darklamp_citadel",
+   "name": "Cổng Thành Lớn",
+   "zone": "Đèn tối",
+   "draft": true,
+   "notes": [
+    "Cửa phía đông hào lệch hàng, 3,30–3,53 ô.",
+    "Ranh tranh và lưới · 19 ô cần soi, đầu tiên [[20, 2], [21, 4], [21, 5]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "20 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "5 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
+    "1098 vị trí cũ · dời 24 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 551 tâm ô · 25/25 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.049 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.92, Xuất phát 0.892, Cầu chính 0.89 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_darklamp_library",
+   "name": "Thư Viện Chìm",
+   "zone": "Đèn tối",
+   "draft": true,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[32, 3], [31, 4], [62, 7]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "33 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.053 · 0 cờ",
+    "2678 vị trí cũ · dời 25 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1378 tâm ô · 35/35 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.965, Cầu chính 0.873 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_darklamp_lighthouse",
+   "name": "Tháp Hải Đăng",
+   "zone": "Đèn tối",
+   "draft": true,
+   "notes": [
+    "Bậc sát chuẩn",
+    "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[48, 17], [44, 18], [45, 18]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "29 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
+    "1486 vị trí cũ · dời 46 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 720 tâm ô · 28/28 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.046 · cos 0.985 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.973, Xuất phát 0.984 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_coast_sunken",
+   "name": "Thành Chìm",
+   "zone": "Biển",
+   "draft": true,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 262 ô cần soi, đầu tiên [[23, 3], [24, 3], [48, 3]].",
+    "5 vị trí cần xem chân · g_c4_j, g_c4_elite, g_c4_b",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "31 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
+    "2194 vị trí cũ · dời 214 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1043 tâm ô · 29/29 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.74, Xuất phát 0.794 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_coast_whirl",
+   "name": "Hang Xoáy Nước",
+   "zone": "Biển",
+   "draft": true,
+   "notes": [
+    "Ranh cát và đá có thể lệch hơn 1 ô.",
+    "Ranh tranh và lưới · 167 ô cần soi, đầu tiên [[14, 5], [15, 5], [8, 6]].",
+    "2 vị trí cần xem chân · g_c5_l, g_c5_elite, g_c5_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "31 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
+    "2404 vị trí cũ · dời 100 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1152 tâm ô · 30/30 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.993 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.98, Xuất phát 0.972, Cầu chính 0.977 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_ruins_workshop",
+   "name": "Xưởng Tượng",
+   "zone": "Tàn tích",
+   "draft": true,
+   "notes": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 45 ô cần soi, đầu tiên [[55, 0], [23, 4], [41, 4]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "31 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
+    "2830 vị trí cũ · dời 92 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1373 tâm ô · 30/30 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.055 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.964, Xuất phát 0.987, Cầu chính 0.988 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_sleepless_gate",
+   "name": "Cửa Thung Mộng",
+   "zone": "Không ngủ",
+   "draft": true,
+   "notes": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[15, 7], [16, 7], [17, 7]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "32 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.056 · 0 cờ",
+    "2054 vị trí cũ · dời 26 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1055 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.060 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.931, Xuất phát 0.909, Cầu chính 0.909 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_sleepless_loom",
+   "name": "Bãi Khung Dệt",
+   "zone": "Không ngủ",
+   "draft": true,
+   "notes": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 53 ô cần soi, đầu tiên [[20, 9], [21, 9], [22, 9]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
+    "2076 vị trí cũ · dời 36 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1047 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.061 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.944, Cầu chính 0.934 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_sleepless_hill",
+   "name": "Đồi Đồng Hồ Cát",
+   "zone": "Không ngủ",
+   "draft": true,
+   "notes": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[14, 7], [31, 11], [31, 16]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "18 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "5 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
+    "1190 vị trí cũ · dời 34 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 586 tâm ô · 24/24 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây · cos bước nguyên 0,879, kiểm hướng ở dải hẹp",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.945, Xuất phát 0.921 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_sleepless_village",
+   "name": "Làng Mộng",
+   "zone": "Không ngủ",
+   "draft": true,
+   "notes": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 35 ô cần soi, đầu tiên [[23, 8], [22, 9], [23, 9]].",
+    "1 vị trí cần xem chân · g_v4_e, g_v4_c, g_v4_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "36 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.053 · 0 cờ",
+    "2501 vị trí cũ · dời 6 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1269 tâm ô · 39/39 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.041 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "3 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.879, Cầu chính 0.887 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_sleepless_shade",
+   "name": "Rừng Bóng",
+   "zone": "Không ngủ",
+   "draft": true,
+   "notes": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[39, 12]].",
+    "1 vị trí cần xem chân · g_v5_night, g_v5_a, g_v5_b",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "31 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.059 · 0 cờ",
+    "2602 vị trí cũ · dời 14 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1299 tâm ô · 31/31 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "3 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.955, Xuất phát 0.934, Cầu chính 0.953 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_storm_landing",
+   "name": "Bến Gió Lên",
+   "zone": "Bão",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 25 ô cần soi, đầu tiên [[8, 5], [42, 7], [48, 8]].",
+    "8 vị trí cần xem chân · g_s1_j, g_s1_m, g_s1_c",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
+    "1976 vị trí cũ · dời 22 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 996 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.73, Xuất phát 0.853, Cầu chính 0.849 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_storm_isles",
+   "name": "Quần Đảo Neo Xích",
+   "zone": "Bão",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 27 ô cần soi, đầu tiên [[50, 3], [21, 4], [54, 4]].",
+    "3 vị trí cần xem chân · g_s2_e, g_s2_m, g_s2_k",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "33 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.062 · 0 cờ",
+    "1658 vị trí cũ · dời 25 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 837 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.066 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.812, Xuất phát 0.838, Cầu chính 0.793 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_storm_eyrie",
+   "name": "Đài Chim Gió",
+   "zone": "Bão",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 88 ô cần soi, đầu tiên [[19, 1], [20, 1], [4, 2]].",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "18 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "5 cặp ảnh · diffCell trên nền thấp nhất 0.073 · 0 cờ",
+    "1206 vị trí cũ · dời 164 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 525 tâm ô · 24/24 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.072 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.781, Xuất phát 0.862 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_storm_nest",
+   "name": "Tổ Mây",
+   "zone": "Bão",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 68 ô cần soi, đầu tiên [[64, 6], [51, 7], [46, 8]].",
+    "2 vị trí cần xem chân · g_s4_c, g_s4_a, g_s4_f",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "34 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.061 · 0 cờ",
+    "1973 vị trí cũ · dời 77 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 975 tâm ô · 37/37 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.084 · cos 0.994 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.729, Xuất phát 0.77, Cầu chính 0.771 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_storm_rods",
+   "name": "Cột Thu Lôi",
+   "zone": "Bão",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 92 ô cần soi, đầu tiên [[48, 0], [35, 1], [38, 1]].",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "29 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.062 · 0 cờ",
+    "1992 vị trí cũ · dời 170 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 911 tâm ô · 28/28 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.714, Xuất phát 0.78 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_turtle_shore",
+   "name": "Bờ Mai Nứt",
+   "zone": "Rùa",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 130 ô cần soi, đầu tiên [[27, 8], [36, 8], [25, 9]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "13/13 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "32 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
+    "1857 vị trí cũ · dời 140 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 886 tâm ô · 36/36 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.83, Xuất phát 0.816, Cầu chính 0.835 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_turtle_ridge",
+   "name": "Sống Lưng Rùa",
+   "zone": "Rùa",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 2 ô cần soi, đầu tiên [[0, 12], [63, 22]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "33 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.067 · 0 cờ",
+    "1978 vị trí cũ · dời 20 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1023 tâm ô · 34/34 ảnh",
+    "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.076 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.927, Xuất phát 0.952 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_turtle_crown",
+   "name": "Ngọn Cây Mai",
+   "zone": "Rùa",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[43, 1], [44, 1], [17, 2]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "20 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "6 cặp ảnh · diffCell trên nền thấp nhất 0.071 · 0 cờ",
+    "1212 vị trí cũ · dời 136 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 544 tâm ô · 26/26 ảnh",
+    "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.838 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_turtle_fossil",
+   "name": "Hốc Hóa Thạch",
+   "zone": "Rùa",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 42 ô cần soi, đầu tiên [[16, 0], [16, 1], [15, 7]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "33 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "10 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
+    "2158 vị trí cũ · dời 118 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1058 tâm ô · 34/34 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.091 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.941, Xuất phát 0.954 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  },
+  {
+   "id": "map_turtle_slide",
+   "name": "Vực Sạt Lở",
+   "zone": "Rùa",
+   "draft": true,
+   "notes": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[45, 21]]."
+   ],
+   "checks": [
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
+    "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
+    "30 điểm · 0 lỗi đường đi · 0 lỗi map",
+    "7 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
+    "2196 vị trí cũ · dời 6 · lỗi 0 · cần so lưu Electron",
+    "Camera 1600 × 900 · hở 0 px trên 1110 tâm ô · 29/29 ảnh",
+    "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
+    "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.080 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+    "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
+    "Đối chiếu nhãn với HUD thật",
+    "Ảnh chụp xám · Toàn cảnh 0.963, Xuất phát 0.98, Cầu chính 0.965 · ngưỡng AUC 0,65",
+    "Chưa chứng nhận 5 lượt trình duyệt",
+    "Chưa chứng nhận 5 lượt Electron",
+    "Cần so tải và thu hồi 6 lượt",
+    "Chỉ bật m2d khi dev · không đổi cờ mặc định"
+   ]
+  }
+ ],
+ "creatures": [
+  {
+   "id": "enemy_mossling",
+   "name": "Rêu Con",
+   "zone": "Rừng",
+   "element": "NATURE",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_thorn_sprout",
+   "name": "Mầm Gai",
+   "zone": "Rừng",
+   "element": "NATURE",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_gale_sparrow",
+   "name": "Chim Sẻ Sấm",
+   "zone": "Rừng",
+   "element": "LIGHTNING",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_ember_fox",
+   "name": "Cáo Lửa",
+   "zone": "Rừng",
+   "element": "FIRE",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_dew_frog",
+   "name": "Ếch Sương",
+   "zone": "Rừng",
+   "element": "WATER",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_forest_wolf",
+   "name": "Sói Đêm",
+   "zone": "Rừng",
+   "element": "DARK",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_bramble_boar",
+   "name": "Heo Rừng Gai",
+   "zone": "Rừng",
+   "element": "EARTH",
+   "rank": "mạnh",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_wolf_alpha",
+   "name": "Sói Đầu Đàn",
+   "zone": "Rừng",
+   "element": "DARK",
+   "rank": "mạnh",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_mushroom_lurker",
+   "name": "Nấm Rình Mồi",
+   "zone": "Rừng",
+   "element": "NATURE",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_old_treant",
+   "name": "Cổ Thụ Giận Dữ",
+   "zone": "Rừng",
+   "element": "NATURE",
+   "rank": "trùm khu",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_rock_beetle",
+   "name": "Bọ Giáp Thép",
+   "zone": "Núi",
+   "element": "METAL",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_cliff_hawk",
+   "name": "Ưng Vách Đá",
+   "zone": "Núi",
+   "element": "LIGHTNING",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_lava_newt",
+   "name": "Kỳ Nhông Dung Nham",
+   "zone": "Núi",
+   "element": "FIRE",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_snow_goat",
+   "name": "Dê Tuyết",
+   "zone": "Núi",
+   "element": "WATER",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_ore_golem",
+   "name": "Người Đá Quặng",
+   "zone": "Núi",
+   "element": "EARTH",
+   "rank": "mạnh",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_thunder_ram",
+   "name": "Cừu Sừng Sấm",
+   "zone": "Núi",
+   "element": "LIGHTNING",
+   "rank": "mạnh",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_cinder_vulture",
+   "name": "Kền Kền Tro",
+   "zone": "Núi",
+   "element": "FIRE",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_magma_drake",
+   "name": "Rồng Dung Nham",
+   "zone": "Núi",
+   "element": "FIRE",
+   "rank": "trùm khu",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_reef_crab",
+   "name": "Cua Rạn",
+   "zone": "Biển",
+   "element": "WATER",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_salt_gull",
+   "name": "Mòng Biển Muối",
+   "zone": "Biển",
+   "element": "LIGHTNING",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_coral_eel",
+   "name": "Lươn San Hô",
+   "zone": "Biển",
+   "element": "WATER",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_drift_jelly",
+   "name": "Sứa Trôi",
+   "zone": "Biển",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_brine_wraith",
+   "name": "Hồn Nước Mặn",
+   "zone": "Biển",
+   "element": "DARK",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_shell_knight",
+   "name": "Hiệp Sĩ Vỏ Ốc",
+   "zone": "Biển",
+   "element": "METAL",
+   "rank": "mạnh",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_bell_angler",
+   "name": "Cá Chuông Chìm",
+   "zone": "Biển",
+   "element": "DARK",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_abyss_kraken",
+   "name": "Bạch Tuộc Vực Thẳm",
+   "zone": "Biển",
+   "element": "WATER",
+   "rank": "trùm khu",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_stone_sentinel",
+   "name": "Lính Gác Đá",
+   "zone": "Tàn Tích",
+   "element": "EARTH",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_rune_wisp",
+   "name": "Hồn Rune",
+   "zone": "Tàn Tích",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_tide_wraith",
+   "name": "Hồn Ma Thủy Triều",
+   "zone": "Tàn Tích",
+   "element": "DARK",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_ember_idol",
+   "name": "Tượng Lửa",
+   "zone": "Tàn Tích",
+   "element": "FIRE",
+   "rank": "thường",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_shadow_priest",
+   "name": "Thầy Tế Bóng Tối",
+   "zone": "Tàn Tích",
+   "element": "DARK",
+   "rank": "mạnh",
+   "live": true,
+   "notes": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép, bị đánh và dùng tuyệt kỹ."
+   ]
+  },
+  {
+   "id": "enemy_chain_censer",
+   "name": "Lư Xích",
+   "zone": "Tàn Tích",
+   "element": "METAL",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép và vung xích."
+   ]
+  },
+  {
+   "id": "enemy_ancient_guardian",
+   "name": "Hộ Pháp Cổ Đại",
+   "zone": "Tàn Tích",
+   "element": "METAL",
+   "rank": "trùm khu",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_pebble_mole",
+   "name": "Chuột Chũi Sỏi",
+   "zone": "Đảo Mai Rùa",
+   "element": "EARTH",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_shale_lizard",
+   "name": "Thằn Lằn Phiến",
+   "zone": "Đảo Mai Rùa",
+   "element": "EARTH",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_fossil_snail",
+   "name": "Ốc Hóa Thạch",
+   "zone": "Đảo Mai Rùa",
+   "element": "METAL",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_root_crawler",
+   "name": "Rễ Bò",
+   "zone": "Đảo Mai Rùa",
+   "element": "NATURE",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_cairn_spirit",
+   "name": "Hồn Đá Chồng",
+   "zone": "Đảo Mai Rùa",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_cliff_rhino",
+   "name": "Tê Giác Vách Đá",
+   "zone": "Đảo Mai Rùa",
+   "element": "EARTH",
+   "rank": "mạnh",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_rooted_colossus",
+   "name": "Cự Thạch Mọc Rễ",
+   "zone": "Đảo Mai Rùa",
+   "element": "EARTH",
+   "rank": "trùm khu",
+   "live": false,
+   "notes": [
+    "Dáng map · Bốn chân đá, lõi ngực và hai sừng rễ còn rõ ở 960."
+   ]
+  },
+  {
+   "id": "enemy_spark_squirrel",
+   "name": "Sóc Tĩnh Điện",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "LIGHTNING",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_cloud_puffer",
+   "name": "Mây Phồng",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "WATER",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_kite_ray",
+   "name": "Đuối Diều",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "LIGHTNING",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_rod_crane",
+   "name": "Hạc Cột Thu Lôi",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "METAL",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_floating_mantis",
+   "name": "Bọ Ngựa Đá Bay",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "EARTH",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_storm_yak",
+   "name": "Bò Rừng Giông",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "LIGHTNING",
+   "rank": "mạnh",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_blind_stormbird",
+   "name": "Chim Bão Mù",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "LIGHTNING",
+   "rank": "trùm khu",
+   "live": false,
+   "notes": [
+    "Dáng map · Mây che trán, khe mắt hồng, lõi rõ, đầu cánh vàng dịu. Thân lượn thấp."
+   ]
+  },
+  {
+   "id": "enemy_insomnia_bat",
+   "name": "Dơi Thức Đêm",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "DARK",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_lantern_snail",
+   "name": "Ốc Đèn Mơ",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_web_weaver",
+   "name": "Nhện Dệt Mộng",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "DARK",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_yawn_toad",
+   "name": "Cóc Ngáp",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "WATER",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_thistle_hedgehog",
+   "name": "Nhím Mất Giấc",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "NATURE",
+   "rank": "thường",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_nightmare_stag",
+   "name": "Hươu Ác Mộng",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "DARK",
+   "rank": "mạnh",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_sleepless_moth",
+   "name": "Bướm Đêm Mất Ngủ",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "DARK",
+   "rank": "trùm khu",
+   "live": false,
+   "notes": [
+    "Dáng map · Giữ khóa theo yêu cầu của chủ."
+   ]
+  },
+  {
+   "id": "enemy_wick_mouse",
+   "name": "Chuột Bấc",
+   "zone": "Thành Đèn Tắt",
+   "element": "FIRE",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_glass_moth",
+   "name": "Ngài Kính",
+   "zone": "Thành Đèn Tắt",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_lamp_post_stork",
+   "name": "Cò Cột Đèn",
+   "zone": "Thành Đèn Tắt",
+   "element": "LIGHT",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_soot_cat",
+   "name": "Mèo Muội",
+   "zone": "Thành Đèn Tắt",
+   "element": "DARK",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_bell_tortoise",
+   "name": "Rùa Chuông",
+   "zone": "Thành Đèn Tắt",
+   "element": "METAL",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_dark_lamp_knight",
+   "name": "Kỵ Sĩ Đèn Tắt",
+   "zone": "Thành Đèn Tắt",
+   "element": "LIGHT",
+   "rank": "mạnh",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_lamp_eater",
+   "name": "Kẻ Nuốt Đèn",
+   "zone": "Thành Đèn Tắt",
+   "element": "LIGHT",
+   "rank": "trùm khu",
+   "live": false,
+   "notes": [
+    "Dáng map · Hai cột đèn gãy, mắt và lõi rõ. Chân sau xa bị bụng che, đèn trong họng mờ khi thu nhỏ."
+   ]
+  },
+  {
+   "id": "enemy_chimera_thornfang",
+   "name": "Nanh Gai",
+   "zone": "Rừng",
+   "element": "NATURE",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_forgewing",
+   "name": "Cánh Lò",
+   "zone": "Núi",
+   "element": "FIRE",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_wreckmaw",
+   "name": "Hàm Tàu Đắm",
+   "zone": "Biển",
+   "element": "WATER",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_idol_warden",
+   "name": "Tượng Ba Mặt",
+   "zone": "Tàn Tích",
+   "element": "METAL",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_quakeback",
+   "name": "Lưng Địa Chấn",
+   "zone": "Đảo Mai Rùa",
+   "element": "EARTH",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_tempest",
+   "name": "Quái Thú Giông",
+   "zone": "Đỉnh Giông Trôi",
+   "element": "LIGHTNING",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_nightterror",
+   "name": "Cơn Mộng Dữ",
+   "zone": "Thung Lũng Không Ngủ",
+   "element": "DARK",
+   "rank": "chimera",
+   "live": false,
+   "notes": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  },
+  {
+   "id": "enemy_chimera_blackout",
+   "name": "Bóng Tắt Đèn",
+   "zone": "Thành Đèn Tắt",
+   "element": "LIGHT",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_chimera_hollow_pack",
+   "name": "Bầy Hợp Thể",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "chimera",
+   "live": false,
+   "notes": [
+    "Dáng map · Lượt riêng 1/1 sau 3/3. Còn đủ bốn móng, hai đầu và mặt nạ. Mắt nhỏ trên nền tối. Đặt trên phần đất sáng."
+   ]
+  },
+  {
+   "id": "enemy_chimera_first_wound",
+   "name": "Vết Nứt Đầu Tiên",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "chimera",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_void_mite",
+   "name": "Ký Sinh Hư Không",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "thường",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_void_stalker",
+   "name": "Kẻ Rình Hư Không",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "mạnh",
+   "live": false,
+   "notes": []
+  },
+  {
+   "id": "enemy_guard_hollow_armor",
+   "name": "Giáp Rỗng",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "cận vệ",
+   "live": false,
+   "notes": [
+    "Dáng map · Giáp hai chân tách, mắt nhỏ nhưng còn đọc ở 960. Đặt trên đất, tránh nền vực tối."
+   ]
+  },
+  {
+   "id": "enemy_guard_one_voice",
+   "name": "Đàn Một Giọng",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "cận vệ",
+   "live": false,
+   "notes": [
+    "Dáng map · Bầy tụ thành một đầu, mắt chính và khe rõ khi thu, rìa ảnh sạch."
+   ]
+  },
+  {
+   "id": "enemy_guard_crooked_mirror",
+   "name": "Gương Méo",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "cận vệ",
+   "live": false,
+   "notes": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi bị đánh.",
+    "Dáng map · Hai chân tách, mắt và vành gương rõ. Cần đặt toàn bộ trên đất để phân biệt đá đen."
+   ]
+  },
+  {
+   "id": "enemy_umbra_vessel",
+   "name": "Vỏ Chứa Của Umbra",
+   "zone": "Hồi cuối",
+   "element": "VOID",
+   "rank": "trùm cuối",
+   "live": false,
+   "notes": [
+    "Dáng map · Bốn móng tách, có mắt và kén rõ ở 960. Nền trống dễ lẫn đuôi trái, nên đặt trên đất."
+   ]
+  },
+  {
+   "id": "enemy_mimic_forest",
+   "name": "Rương Giả (Rừng)",
+   "zone": "Rừng",
+   "element": "EARTH",
+   "rank": "rương giả",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_mimic_mountain",
+   "name": "Rương Giả (Núi)",
+   "zone": "Núi",
+   "element": "EARTH",
+   "rank": "rương giả",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_mimic_ruins",
+   "name": "Rương Giả (Tàn Tích)",
+   "zone": "Tàn Tích",
+   "element": "EARTH",
+   "rank": "rương giả",
+   "live": true,
+   "notes": []
+  },
+  {
+   "id": "enemy_mimic_coast",
+   "name": "Rương Giả (Biển)",
+   "zone": "Biển",
+   "element": "WATER",
+   "rank": "rương giả",
+   "live": true,
+   "notes": []
+  }
+ ],
+ "backgrounds": [
+  {
+   "name": "Biển",
+   "path": "/assets/environment/bg_battle_coast.png"
+  },
+  {
+   "name": "Biển · Trùm",
+   "path": "/assets/environment/bg_battle_coast_boss.png"
+  },
+  {
+   "name": "Rừng",
+   "path": "/assets/environment/bg_battle_forest.png"
+  },
+  {
+   "name": "Rừng · Trùm",
+   "path": "/assets/environment/bg_battle_forest_boss.png"
+  },
+  {
+   "name": "Núi",
+   "path": "/assets/environment/bg_battle_mountain.png"
+  },
+  {
+   "name": "Núi · Trùm",
+   "path": "/assets/environment/bg_battle_mountain_boss.png"
+  },
+  {
+   "name": "Tàn tích",
+   "path": "/assets/environment/bg_battle_ruins.png"
+  },
+  {
+   "name": "Tàn tích · Trùm",
+   "path": "/assets/environment/bg_battle_ruins_boss.png"
+  },
+  {
+   "name": "Rùa · Thường",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_thuong.webp"
+  },
+  {
+   "name": "Rùa · Trùm",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_trum.webp"
+  },
+  {
+   "name": "Bão · Thường",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_thuong.webp"
+  },
+  {
+   "name": "Bão · Trùm",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_trum.webp"
+  },
+  {
+   "name": "Không ngủ · Thường",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_thuong.webp"
+  },
+  {
+   "name": "Không ngủ · Trùm",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_trum.webp"
+  },
+  {
+   "name": "Đèn tối · Thường",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_thuong.webp"
+  },
+  {
+   "name": "Đèn tối · Trùm",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_trum.webp"
+  },
+  {
+   "name": "Hư Không · Cận vệ",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_canve.webp"
+  },
+  {
+   "name": "Hư Không · Trùm cuối",
+   "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_trumcuoi.webp"
+  }
+ ]
+}

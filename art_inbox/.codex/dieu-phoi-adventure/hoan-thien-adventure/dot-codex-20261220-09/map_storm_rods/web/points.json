@@ -1,0 +1,157 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 2020,
+  "y": 180
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2060,
+  "y": 1014
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2060,
+  "y": 1129
+ },
+ {
+  "name": "cover_s5_a",
+  "x": 2420,
+  "y": 980
+ },
+ {
+  "name": "exit_s5_n · đóng",
+  "x": 2000,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_s5_n · mở",
+  "x": 2000,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1740,
+  "y": 100,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1740,
+  "y": 100,
+  "opened": true
+ },
+ {
+  "name": "chest_s5_a · đóng",
+  "x": 340,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_s5_a · mở",
+  "x": 340,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "chest_s5_b · đóng",
+  "x": 2580,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "chest_s5_b · mở",
+  "x": 2580,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "chest_s5_hidden · đóng",
+  "x": 1540,
+  "y": 1500,
+  "opened": false
+ },
+ {
+  "name": "chest_s5_hidden · mở",
+  "x": 1540,
+  "y": 1500,
+  "opened": true
+ },
+ {
+  "name": "chest_s5_c · đóng",
+  "x": 1700,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "chest_s5_c · mở",
+  "x": 1700,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "chest_s5_boss · đóng",
+  "x": 1460,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "chest_s5_boss · mở",
+  "x": 1460,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "Bệ cột thu lôi chủ",
+  "x": 1460,
+  "y": 920
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 900,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1380,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 2100,
+  "y": 940
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1580,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 740,
+  "y": 940
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1620,
+  "y": 980
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2700,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1100,
+  "y": 380
+ }
+]

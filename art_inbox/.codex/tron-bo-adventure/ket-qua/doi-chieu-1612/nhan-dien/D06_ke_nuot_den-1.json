@@ -1,0 +1,20 @@
+{
+  "id": "D06_ke_nuot_den",
+  "attempt": 1,
+  "prompt": "Original creature identity concept board for our original 2D game Sobi World. One wide horizontal landscape image, 1920x960 or larger. Exactly TWO complete figures side by side on one perfectly flat uniform opaque RGB (200,200,200) #C8C8C8 light grey background. Same individual in two states, each entirely contained in its own half with ample margin on all sides and clear empty gap between them. Both full body in 3/4 side view, both face RIGHT. Left form calm, right form dangerous with a sharply transformed silhouette. Adult proportions, small head and eyes, large body, no baby mascot.\nDesign the LAMP EATER, elemental accent pale gold, the great guardian of an old lamplit city. Same full grown olive toad in both forms. Broad low head, small eyes high on the head, enormous round body with irregular olive bumps, an expanse of pale belly easily visible in three-quarter view. Two powerful folded hind legs, two heavy forelimbs on the ground, four limbs total. Several warm amber lights with tiny lantern silhouettes glow WITHIN the pale translucent belly in both forms.\nLEFT: purified, healthy, dignified, tranquil and massive. Warm olive green, gentle small half-lidded amber eyes, broad closed mouth. Its full ivory belly lit from within by golden street lantern lights. Patches of dull ochre flecks on its back. No black stone, magenta, cracks, chains or equipment.\nRIGHT: the same toad as a colossal and dangerous corrupted phase one beast. Dark muted olive, huge angular hunched shoulders. Low-browed skull, narrow small burning magenta slit eyes high on the head, no friendly highlights or blush. Enormous hinged mouth agape in a roar, jaws opening wider than the body, several irregular rows of blunt ivory teeth. Keep pale, translucent cracked abdomen very visible BELOW the mouth, trapped lanterns flickering harsh pale gold within. Two broken old lamp posts embedded in the black stone ridge of its back, one with a shattered lantern frame, heavy chains tangled on the posts, hanging close to the back. Rough uneven black stone shards erupt asymmetrically through the near shoulder, small exposed corruption core with luminous violet-magenta cracks radiating from it. Heavy clawed forelimbs brace the beast. Only one mouth, intact belly, no teeth on belly. Keep all illumination on or inside the creature.\nUse references only for the original game art direction: first pair illustrates gentle purified vs dangerous corrupted boss styling, second pair the corresponding local region brushwork and colour accents. Do not depict any creature from references. Rich hand-painted volume, distinct soft brush strokes and textured detail, fine locally tinted contours, no thick black outline. Main light upper left. No background texture, no grey gradient, ground, panel divisions, cast shadows, frame, text, letters, logos, characters in the margins or watermark. All ages, no blood, open wounds, gore or exposed organs. Original designs only.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/08/dark_lamp_knight/cat/dark_lamp_knight_pure_calm_idle.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/08/dark_lamp_knight/cat/dark_lamp_knight_corr_master.png"
+  ],
+  "hashes": [
+    "c3c06047509e60bfc896ed2f834f7baa47bac8a218b8a0d8cc7d7bf4e66b5d19",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94",
+    "535709a0290431be46ebfe85408fae6b03d91aa7992f94bcbc3e5e968cfcf114",
+    "c918a499e0df8d42fe75d1a1c8224449ac9eac994d5eeb44eb12930dd85efc1d"
+  ],
+  "change": "không",
+  "tool": "image_gen.imagegen",
+  "transparent_background": false
+}

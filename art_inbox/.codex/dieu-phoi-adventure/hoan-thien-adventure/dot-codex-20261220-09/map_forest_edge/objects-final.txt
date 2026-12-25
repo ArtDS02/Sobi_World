@@ -1,0 +1,26 @@
+objects of map_forest_edge (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_f1_hidden        closed   vat/obj-chest_f1_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_f1_hidden        open     vat/obj-chest_f1_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_f1_pocket        closed   vat/obj-chest_f1_pocket-closed.png     78x62    wood__chung__ruong_bac x1
+chest   chest_f1_pocket        open     vat/obj-chest_f1_pocket-open.png       78x64    wood__chung__ruong_bac_mo x1
+chest   chest_f1_grove         closed   vat/obj-chest_f1_grove-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_f1_grove         open     vat/obj-chest_f1_grove-open.png        80x66    wood__chung__ruong_go_mo x1
+chest   chest_f1_meadow        closed   vat/obj-chest_f1_meadow-closed.png     80x65    wood__chung__ruong_go x1
+chest   chest_f1_meadow        open     vat/obj-chest_f1_meadow-open.png       80x66    wood__chung__ruong_go_mo x1
+node    herb_f1_a              default  vat/obj-herb_f1_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    herb_f1_b              default  vat/obj-herb_f1_b-default.png          59x52    foliage__chung__diem_thao_moc x1
+gate    gate_f1_bramble        closed   vat/obj-gate_f1_bramble-closed.png    282x117   foliage__chung__cong_lua_doan_ngang x6
+gate    gate_f1_bramble        open     vat/obj-gate_f1_bramble-open.png      256x34    foliage__chung__cong_lua_mo_ngang x6
+spring  spring_f1              default  vat/obj-spring_f1-default.png          88x65    magic__chung__suoi_hoi_rung x1
+npc     npc_f1_herbalist       default  vat/obj-npc_f1_herbalist-default.png   62x62    character__chung__traveler x1
+lore    lore_f1_sapling        default  vat/obj-lore_f1_sapling-default.png    62x84    stone__chung__bia_rung x1
+portal  map_forest_edge        off      vat/obj-map_forest_edge-off.png       144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_forest_edge        on       vat/obj-map_forest_edge-on.png        144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_f1_east           locked   vat/obj-exit_f1_east-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_f1_east           open     vat/obj-exit_f1_east-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+exit    exit_f1_north          locked   vat/obj-exit_f1_north-locked.png      138x74    wood__chung__loi_rung_duong_khoa_ngang x1
+exit    exit_f1_north          open     vat/obj-exit_f1_north-open.png        137x73    wood__chung__loi_rung_duong_mo_ngang x1
+prop    prop_adv_lm_f1@46,6    default  vat/v032.png                          168x172   scene piece moc (retouched game art)
+22 pictures, 0 missing
+contact sheet 1680x2100 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_forest_edge\contact-sheet.png

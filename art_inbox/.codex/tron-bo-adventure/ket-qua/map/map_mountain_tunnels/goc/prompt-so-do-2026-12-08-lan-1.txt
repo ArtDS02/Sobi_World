@@ -1,0 +1,31 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 72 × 40 tiles. Exact proportions 72:40, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,18.91,[92,84,100]],[18.91,24.03,[206,178,140]],[24.03,40,[92,84,100]]],"E":[[0,23,[92,84,100]],[23,28.06,[206,178,140]],[28.06,40,[92,84,100]]],"N":[[0,35.28,[92,84,100]],[35.28,40.38,[206,178,140]],[40.38,72,[92,84,100]]],"S":[[0,72,[92,84,100]]]}. 
+# Đường Hầm Cổ (`map_mountain_tunnels`)
+
+Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 45% · **map ngầm** (không nằm trên đại bản đồ mặt đất)
+
+Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, lối hẹp nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_forest_deep` (tunnel) | 0, 20 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_mountain_mine` (tunnel) | 36, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_ruins_hall` (tunnel) | 71, 24 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| cổng nguyên tố EARTH | 55, 26 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố METAL | 56, 14 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 10, 20 (14×11) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Cửa đá phong ấn | 51, 21 (3×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 60, 12 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 54, 18 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 21 | nền phẳng |
+| suối hồi | 51, 16 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 22, 9 | nền phẳng 1 ô quanh |
+| vật đố | 50, 19 | nền phẳng 1 ô quanh |
+
+
+Rendering: quiet dry volcanic underground, charcoal gray-violet slate on impassable bedrock, medium umber-gray level walkable ash ground, muted warm beige worn path and two tiny burnt-orange lava puddles where color-coded. The texture is soft natural 2D painterly, with moderate ambient clarity and low standing faces only.. 72×40, entire single canvas crop. Trace current ground map; three true openings W y18.91–24.03, E y23–28.06, N x35.28–40.38. All three are uninterrupted walkable floor at edge and first six slices. Tunnel stones gently flank edge, any dark interior is off-camera, no tunnel-mouth arch prop and no dark line across the road. South entirely charcoaled blocked rock with embedded fine slate texture, no accessible dark pockets on the rim. The main old tunnel is the visible continuous mid-brown floor along roughly y13–20 from left to center then slanting to the east lower entrance. All mid-brown areas remain flat and navigable where drawn, disconnected little rooms stay disconnected. Exactly two small separated lava pools near x35–42 y28–31, no other lava, no stream, no shadows reaching the playable room. Leave open arena at x60 y12, x54 y18, and hidden place x10–24 y20–31.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. No forge building, anvil, gate, wooden beams, wheels, tracks, ore props, graphics, giant stones, inserted objects or glows. Keep all mountains manageable rough masses differentiated from the flat navigation with a clear low gentle edge.

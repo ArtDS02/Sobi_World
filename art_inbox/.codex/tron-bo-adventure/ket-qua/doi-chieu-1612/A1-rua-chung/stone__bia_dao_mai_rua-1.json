@@ -1,0 +1,13 @@
+{
+  "prompt": "Image 1 is terrain and palette context only. Other images are for angle and paint quality. Create an original new isolated world map prop. One low memorial stele rising vertically, height 1.6 times width. A naturally blunt pentagonal dark plum slate slab #58484C, slightly broken corners and a few thin warm ochre lit chipped edges. A single clear incised pictorial relief high on the front face depicts a simplified turtle carapace with a large central scute and ridged margin, entirely carved in same material with shadows, absolutely no writing, letters, runes or rows of markings. One tiny olive sprig wedged at the foot. Solid compact stone silhouette. No steps or pedestal.\nHand painted 2D adventure game art, three quarter overhead, with broad upper surfaces visible. Soft grouped brushwork, thin local dark edges, warm key from upper left, deep cool plum shadows to lower right, darkest at foot. Readable at game scale. Fully visible on real transparent alpha, centered, padding on every side. No floor, no soil, no ground platform, NO cast shadow, halo, haze, stray debris, text, letters, numbers, watermark, thick outline, frame, glossy 3D or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__bia_dao_mai_rua",
+  "attempt": 1
+}

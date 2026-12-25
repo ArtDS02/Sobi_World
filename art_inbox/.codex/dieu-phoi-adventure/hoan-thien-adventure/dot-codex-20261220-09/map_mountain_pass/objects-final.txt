@@ -1,0 +1,31 @@
+objects of map_mountain_pass (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_n4_shelf         closed   vat/obj-chest_n4_shelf-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_n4_shelf         open     vat/obj-chest_n4_shelf-open.png        80x62    wood__chung__ruong_vang_mo x1
+chest   chest_n4_nook          closed   vat/obj-chest_n4_nook-closed.png       78x62    wood__chung__ruong_bac x1
+chest   chest_n4_nook          open     vat/obj-chest_n4_nook-open.png         78x64    wood__chung__ruong_bac_mo x1
+chest   chest_n4_hidden        closed   vat/obj-chest_n4_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_n4_hidden        open     vat/obj-chest_n4_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_n4_ledge         closed   vat/obj-chest_n4_ledge-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_n4_ledge         open     vat/obj-chest_n4_ledge-open.png        80x66    wood__chung__ruong_go_mo x1
+node    ore_n4_a               default  vat/obj-ore_n4_a-default.png           53x42    stone__chung__diem_quang x1
+node    ore_n4_b               default  vat/obj-ore_n4_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_n4_lightning      closed   vat/obj-gate_n4_lightning-closed.png   62x155   magic__chung__cong_sam_doan_doc x2
+gate    gate_n4_lightning      open     vat/obj-gate_n4_lightning-open.png     48x72    magic__chung__cong_sam_mo_doc x2
+puzzle  puzzle_n4_rod_a        off      vat/obj-puzzle_n4_rod_a-off.png        72x92    magic__chung__cot_thu_loi_tat x1
+puzzle  puzzle_n4_rod_a        on       vat/obj-puzzle_n4_rod_a-on.png         98x143   magic__chung__cot_thu_loi_sang x1
+puzzle  puzzle_n4_rod_b        off      vat/obj-puzzle_n4_rod_b-off.png        72x92    magic__chung__cot_thu_loi_tat x1
+puzzle  puzzle_n4_rod_b        on       vat/obj-puzzle_n4_rod_b-on.png         98x143   magic__chung__cot_thu_loi_sang x1
+spring  spring_n4              default  vat/obj-spring_n4-default.png          96x86    magic__chung__suoi_hoi_nui x1
+lore    lore_n4                default  vat/obj-lore_n4-default.png            64x62    stone__chung__bia_nui x1
+portal  map_mountain_pass      off      vat/obj-map_mountain_pass-off.png     144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_mountain_pass      on       vat/obj-map_mountain_pass-on.png      144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n4_south          locked   vat/obj-exit_n4_south-locked.png      139x76    stone__chung__loi_nui_duong_khoa_ngang x1
+exit    exit_n4_south          open     vat/obj-exit_n4_south-open.png        139x76    stone__chung__loi_nui_duong_mo_ngang x1
+exit    exit_n4_east           locked   vat/obj-exit_n4_east-locked.png       116x108   stone__chung__loi_nui_duong_khoa_doc x1
+exit    exit_n4_east           open     vat/obj-exit_n4_east-open.png         116x114   stone__chung__loi_nui_duong_mo_doc x1
+exit    exit_n4_north          locked   vat/obj-exit_n4_north-locked.png      139x76    stone__chung__loi_nui_duong_khoa_ngang x1
+exit    exit_n4_north          open     vat/obj-exit_n4_north-open.png        139x76    stone__chung__loi_nui_duong_mo_ngang x1
+prop    prop_adv_lm_n4@17,11   default  vat/v040.png                          168x162   scene piece moc (retouched game art)
+27 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_mountain_pass\contact-sheet.png

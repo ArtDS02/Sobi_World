@@ -8,7 +8,7 @@
 - Cuối mỗi phiên: cập nhật `docs/PROGRESS.md` (đã làm gì, đang dở gì, quyết định đã đưa ra, vấn đề còn mở).
 - Quyết định kỹ thuật quan trọng: ghi một file ngắn trong `docs/decisions/` (bối cảnh, lựa chọn, lý do), đánh số tiếp theo.
 - `docs/decisions/` thắng `GAME_BALANCE.md` và tài liệu cũ khi mâu thuẫn về con số đã chốt.
-- `docs/archive/sobi-farm/` chỉ để tham khảo lịch sử (spec v4, DECISIONS cũ). Không làm theo nếu mâu thuẫn với tài liệu Sobi World.
+- `docs/archive/plans/` (kế hoạch cũ đã xong) và tài liệu Sobi Farm cũ (tag git `sobi-farm-final`: spec v4, DECISIONS cũ) chỉ để tham khảo lịch sử. Không làm theo nếu mâu thuẫn với tài liệu Sobi World.
 
 ## 2. An toàn
 - Làm trên nhánh git riêng cho từng giai đoạn: `phase-XX-<ten>`, tách từ `main`; xong giai đoạn thì merge về `main` và gắn tag `phase-XX`.
@@ -57,3 +57,17 @@ Cuối mỗi bước lớn và cuối giai đoạn, báo theo mẫu:
 - Nhu cầu art mới ghi vào `docs/ASSET_TODO.md`; **không làm art/animation/VFX/polish UI ngoài GĐ14** và không quay lại phase đã nghiệm thu chỉ vì việc đó.
 - Vẫn được sửa phase cũ khi có **lỗi gameplay, lỗi kiến trúc hoặc vấn đề tích hợp thật**: đánh giá ảnh hưởng, sửa phần cần thiết, ghi vào `PROGRESS.md`. Không dùng nguyên tắc này để bỏ qua lỗi.
 - Khi gắn tag hoặc merge: kiểm tra tag đã tồn tại chưa, không force-push, không tạo tag trùng.
+
+## 9. Bản quyền / IP (decision 048) — LUẬT QUAN TRỌNG
+- **Cấm** tạo, đặt tên, thêm hoặc mô tả bất kỳ asset/nội dung nào có hình ảnh, tên, thiết kế, câu thoại, âm thanh hoặc đặc trưng nhận diện của nhân vật, sinh vật, địa danh, sản phẩm, thương hiệu có bản quyền/nhãn hiệu của bên thứ ba (game, phim, anime, truyện, hãng đồ chơi, thương hiệu thật…). Gồm cả "lấy cảm hứng sát", "phiên bản nhái", viết lệch tên, đổi màu để né.
+- Áp dụng cho: id, tên hiển thị, i18n, prompt tạo ảnh (Gemini, `image-to-asset`, `image-to-prompt`), tên file asset, content JSON, comment, ảnh reference mới đưa vào `asset/`.
+- Sinh vật/nhân vật/vật phẩm phải là **thiết kế gốc**: dựa trên động vật có thật, thần thoại dân gian phổ thông (rồng, phượng hoàng, kỳ lân… ở dạng chung chung) hoặc sáng tạo riêng. Không copy dáng, bảng màu và đặc điểm nhận diện của một IP cụ thể.
+- Nghi ngờ một tên/hình có thể trùng IP → **không dùng**, chọn phương án gốc và ghi vào `PROGRESS.md`; thay đổi lớn thì hỏi chủ dự án.
+- Phần mềm, font, âm thanh, thư viện bên thứ ba phải có giấy phép cho phép dùng thương mại; ghi nguồn + license vào `docs/THIRD_PARTY.md`.
+- Nội dung vi phạm có từ trước rule đã được xử lý ngày 2026-11-05 (`docs/IP_AUDIT_REPORT.md` mục G): Thor → Heo Sấm, Superman → Heo Anh Hùng, Battlebot → Heo Chiến Giáp, 2 loài cá đổi màu, Loki bỏ khỏi danh mục, Treant / Mimic đổi tên hiển thị. Id cũ được alias trong save (`src/core/save/retiredIds.ts`). Không thêm nội dung mới cùng kiểu.
+- Rà soát toàn game theo `docs/IP_AUDIT_PROMPT.md` trước mỗi lần phát hành/tag giai đoạn và khi nghi ngờ.
+
+## 10. Animation skill (decision 059, 060)
+- Mọi animation skill mới hoặc sửa lại phải theo `docs/SKILL_ANIMATION_STANDARD.md`: hợp đồng nhìn thấy trước khi code, bộ phần của hệ, quy tắc hình §3, chụp sau lần sửa cuối, tự chấm ≥ 7, ghi `docs/animation/vfx3d/SCORES.md`.
+- Mức chủ dự án đã duyệt (2026-11-15, 134 skill) là chuẩn tối thiểu; không nhận skill thấp hơn mức skill cùng hệ, cùng loại đòn.
+- Thêm skill là đổi gameplay: cần decision trước khi sửa `content/` (mẫu decision 060) và bot cân bằng trước / sau.

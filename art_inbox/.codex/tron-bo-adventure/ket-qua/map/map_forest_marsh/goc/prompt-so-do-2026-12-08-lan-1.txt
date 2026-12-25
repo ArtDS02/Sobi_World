@@ -1,0 +1,41 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 80 × 45 tiles. Exact proportions 80:45, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[29.19,34.06,[206,178,140]]],"E":[[14.94,20.19,[206,178,140]],[36.12,40.06,[66,108,160]]],"N":[],"S":[]}. 
+# Đầm Sương (`map_forest_marsh`)
+
+Khu **Rừng Thì Thầm** · 80 × 45 ô · tha hóa 35% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Đầm Sương, đường nối từ Rừng sang Biển: đầm lầy rộng, sương thấp, nhiều mặt nước nông và bãi bùn đi được. Mép đông chuyển dần sang cát bờ biển. Vật mốc: chòi đổ nát.
+
+**Không khí khu:** rừng đang bị Umbraflux đe dọa: đất mùn, lá mục, rêu, cỏ dày; không phải đồng cỏ nắng vui, không phải đêm.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
+- **mép đông, hàng 0–39:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–39:** giáp **Lõi Rừng** (`map_forest_heart`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép nam, cột 40–79:** giáp **Chân Núi** (`map_mountain_foot`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép tây, hàng 5–44:** giáp **Thác Rêu** (`map_forest_falls`). Lối nối ở hàng 29–32: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_forest_falls` (trail) | 0, 29 (1×4) | đường đất chạm mép |
+| lối ra → `map_coast_beach` (shore) | 79, 15 (1×4) | bờ cát / bến chạm mép |
+| chỗ đặt cầu | 37–38, 29–31 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 41–41, 29–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 44–45, 30–31 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 37–37, 33–33 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 39–42, 33–38 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 45–45, 33–33 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố WATER | 40, 35 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (canopy) | 28, 8 (8×7) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Chòi đổ nát | 51, 39 (3×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 41, 31 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 49, 22 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 27 | nền phẳng |
+| suối hồi | 44, 38 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 45, 17 | nền phẳng 1 ô quanh |
+| vật đố | 45, 21 | nền phẳng 1 ô quanh |
+
+
+Rendering: Dull warm brown level muddy earth, dark olive compact moss mat in areas coded blocked, soft upper-left light, calm slate-blue shallow swamp water; difference between forest humid mud and pale dry compact sand increases toward east gate. Preserve the large central-lower oval lake and its completely enclosed walkable low oval muddy island, small NE split lake, NW isolated pool, SE pool and narrow east-edge water slit below route. Preserve tiny isolated upper pockets precisely. No vapor, fog, reeds, trees or fallen limbs. West entrance y29.19–34.06 to Thác Rêu, east y14.94–20.19 to Bãi Vỏ Sò. All other dry edges unambiguously blocked. The extremely broad brown region is flat and readable supporting traversal and bridge approaches, not grassy blocked terrain. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. 

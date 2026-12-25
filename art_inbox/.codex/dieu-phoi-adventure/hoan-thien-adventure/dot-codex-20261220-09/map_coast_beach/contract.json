@@ -1,0 +1,36 @@
+{
+ "name": "Bãi Vỏ Sò",
+ "focus": "vỏ sò ven bờ",
+ "landmark": {
+  "id": "prop_adv_lm_c1",
+  "nameVi": "Hải đăng cũ",
+  "art": "adv_map_coast_landmark_lighthouse",
+  "w": 3,
+  "h": 4,
+  "scale": 1,
+  "prop": "prop_adv_lm_c1",
+  "x": 13,
+  "y": 3
+ },
+ "water": "vịnh nam, vũng giữa bãi và mép đông trôi về đông",
+ "direction": [
+  1,
+  1
+ ],
+ "count": {
+  "groups": 12,
+  "chests": 4,
+  "nodes": 1,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

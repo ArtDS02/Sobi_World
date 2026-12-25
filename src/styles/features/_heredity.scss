@@ -158,6 +158,53 @@
   &__chips { display: flex; flex-wrap: wrap; gap: $sp-2; }
 }
 
+.c-chip__art { width: 1.75rem; height: 1.75rem; object-fit: contain; }
+
+// Cozy frame (group 06): the flowers form an even grid, the chosen one ringed and ticked.
+.c-dialog__panel--cozy .c-boost {
+  padding: $sp-3;
+  background: #fff9ec;
+  border: 2px solid #f7d9a6;
+  border-radius: 1.1rem;
+
+  &__chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  }
+
+  .c-chip {
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    min-width: 0;
+    padding: $sp-1 $sp-2;
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    line-height: 1.2;
+    color: #68432e;
+    text-align: left;
+    background: #fff2d9;
+    border: 2px solid #d99a55;
+    border-radius: 1rem;
+
+    > span { flex: 1; }
+
+    .c-chip__art { flex: none; }
+
+    &.is-active {
+      background: #fff;
+      border-color: #e04468;
+      box-shadow: 0 0 0 2px #e04468;
+
+      &::after {
+        font-weight: 800;
+        color: #b82e52;
+        content: '✓';
+      }
+    }
+  }
+}
+
 .c-chip {
   min-height: $sp-touch-min;
   padding: 0 $sp-3;
@@ -172,4 +219,48 @@
   &:hover { filter: brightness(1.04); }
   &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
   &.is-active { background: #efe6ff; border-color: #8a6cd6; font-weight: $fw-bold; }
+}
+
+// ---- Cozy frame (group 08) -------------------------------------------------------------------------------------
+// The family tree: ivory cards, the pig itself ringed in honey, one labelled row per generation back.
+.c-dialog__panel.c-dialog__panel--cozy .pedigree {
+  gap: $sp-3;
+  padding: $sp-1 0 $sp-2;
+
+  .pedigree__card {
+    @include pu-card;
+
+    align-content: start;
+    min-width: 7.5rem;
+    max-width: 10rem;
+    line-height: 1.25;
+  }
+
+  .pedigree__level--self .pedigree__card {
+    border-color: $pu-honey;
+    box-shadow: 0 3px 0 $pu-honey;
+  }
+
+  .pedigree__title {
+    @include pu-chip($pu-reward);
+
+    justify-self: center;
+    padding: 0 $sp-4;
+  }
+
+  .pedigree__empty,
+  .pedigree__breed,
+  .pedigree__gen {
+    color: $pu-ink-soft;
+  }
+
+  .pedigree__traits {
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    color: $pu-action-deep;
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy:has(.pedigree) {
+  max-height: min(86vh, calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})));
 }

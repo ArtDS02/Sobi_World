@@ -1,0 +1,3 @@
+ground  median=82 p90=122 saturation=97
+wood__guong_nuoc_quay.png          wood     (86, 121, 76) -> (86, 121, 76)  ok
+1 files, 0 failing

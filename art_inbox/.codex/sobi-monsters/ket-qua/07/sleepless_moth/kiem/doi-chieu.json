@@ -1,0 +1,2658 @@
+{
+ "thong_ke": {
+  "dir": "art_inbox/.codex/sobi-monsters/ket-qua/07/sleepless_moth",
+  "frames": 80,
+  "points": 24,
+  "other": {
+   "sleepless_moth_corr_p1_map.png": "e0d8a0e745cf19c048fcfb2f8da2c390e0d7ef677b0e7ed159bc0765c60bc0fc"
+  },
+  "master": "sleepless_moth_corr_p1_master.png",
+  "status": "Đạt tĩnh",
+  "note": "Giữ ô 1, 3, 4 của thanh tẩy lần 3 và ảnh vui đơn 1/1 được chủ cho phép. Sheet lượt 1 thiếu mô tả tư thế do đọc thiếu prompt. Hai lần sau sai số chân ô vui. MASTER và ô vui đủ sáu chân. Pha 2 có góc co, nghiêng mạnh của guard, hurt, stun, idle ô 2 và ko ô 2 chỉ thấy năm móc, chân xa bị khuất. Điểm đánh đặt tại móc, cast và tuyệt kỹ tại miệng.",
+  "record": {
+   "id": "sleepless_moth",
+   "ten": "Bướm Đêm Mất Ngủ",
+   "goi": "07",
+   "so_anh_goc": 40,
+   "so_anh_thanh_tay": 4,
+   "master": "sleepless_moth_corr_p1_master.png",
+   "hanh_dong_dat": [
+    "p1_intro",
+    "p1_idle",
+    "p1_attack",
+    "p1_guard",
+    "p1_cast",
+    "p1_hurt",
+    "p1_stun",
+    "p1_dodge",
+    "p1_ultimate",
+    "p1_victory",
+    "p1_ko",
+    "p2_transform",
+    "p2_idle",
+    "p2_attack",
+    "p2_guard",
+    "p2_cast",
+    "p2_hurt",
+    "p2_stun",
+    "p2_ultimate",
+    "p2_ko"
+   ],
+   "hanh_dong_thieu": [],
+   "ngoai_tran_dat": [
+    "p1_map"
+   ],
+   "ngoai_tran_thieu": [],
+   "so_anh_cat_tran": 81,
+   "luot_tao": {
+    "pure_sheet": 3,
+    "corr_master": 3,
+    "corr_p1_map": 1,
+    "corr_p2_master": 2,
+    "corr_p1_intro_sheet": 1,
+    "corr_p1_idle_sheet": 2,
+    "corr_p1_attack_sheet": 1,
+    "corr_p1_guard_sheet": 1,
+    "corr_p1_cast_sheet": 1,
+    "corr_p1_hurt_sheet": 1,
+    "corr_p1_stun_sheet": 1,
+    "corr_p1_dodge_sheet": 1,
+    "corr_p1_ultimate_sheet": 1,
+    "corr_p1_victory_sheet": 1,
+    "corr_p1_ko_sheet": 1,
+    "corr_p2_transform_sheet": 1,
+    "corr_p2_idle_sheet": 1,
+    "corr_p2_attack_sheet": 3,
+    "corr_p2_guard_sheet": 3,
+    "corr_p2_cast_sheet": 1,
+    "corr_p2_hurt_sheet": 3,
+    "corr_p2_stun_sheet": 1,
+    "corr_p2_ultimate_sheet": 3,
+    "corr_p2_ko_sheet": 2,
+    "pure_joyful": 1
+   }
+  }
+ },
+ "kiem": [
+  {
+   "file": "sleepless_moth_corr_p1_intro_1.png",
+   "hanh_dong": "p1_intro",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    255,
+    488,
+    728,
+    820
+   ],
+   "sha256": "f55e00b31399110fcef163338eecee3f9f38c5341014ff3076144ab36754933b",
+   "ty_le": 0.8649524640655916,
+   "chieu_cao": 332
+  },
+  {
+   "file": "sleepless_moth_corr_p1_intro_2.png",
+   "hanh_dong": "p1_intro",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    250,
+    455,
+    740,
+    855
+   ],
+   "sha256": "d9ea21eb693f9e6d92f16c8c2fef9191c427123f62c4d13860c022751d9be4e1",
+   "ty_le": 0.8649524640655916,
+   "chieu_cao": 400
+  },
+  {
+   "file": "sleepless_moth_corr_p1_intro_3.png",
+   "hanh_dong": "p1_intro",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    238,
+    415,
+    726,
+    886
+   ],
+   "sha256": "a111149ed999d371bf46238fccb42be4ef4f837d034bc771b14353099a7998f7",
+   "ty_le": 0.8649524640655916,
+   "chieu_cao": 471
+  },
+  {
+   "file": "sleepless_moth_corr_p1_intro_4.png",
+   "hanh_dong": "p1_intro",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    244,
+    473,
+    734,
+    839
+   ],
+   "sha256": "61f92f15df549af3c3e3e3e0340f56bde54e41fc88310379efa6d7856475557f",
+   "ty_le": 0.8649524640655916,
+   "chieu_cao": 366
+  },
+  {
+   "file": "sleepless_moth_corr_p1_idle_1.png",
+   "hanh_dong": "p1_idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    253,
+    475,
+    737,
+    846
+   ],
+   "sha256": "4519222fc014eeb9529b673a5c19d023df88a613eea0e404abec970861e37af1",
+   "ty_le": 0.82550546521514,
+   "chieu_cao": 371
+  },
+  {
+   "file": "sleepless_moth_corr_p1_idle_2.png",
+   "hanh_dong": "p1_idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    264,
+    424,
+    725,
+    870
+   ],
+   "sha256": "b88978969a16499670380181438b0392f6e35b8a11394a20236c61a78575ef21",
+   "ty_le": 0.82550546521514,
+   "chieu_cao": 446
+  },
+  {
+   "file": "sleepless_moth_corr_p1_idle_3.png",
+   "hanh_dong": "p1_idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    245,
+    490,
+    734,
+    828
+   ],
+   "sha256": "a089c8f59ebf7e8a0ea7fea99284ede91e68b77a770b382d9fc9478f9e9b0457",
+   "ty_le": 0.82550546521514,
+   "chieu_cao": 338
+  },
+  {
+   "file": "sleepless_moth_corr_p1_idle_4.png",
+   "hanh_dong": "p1_idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    254,
+    471,
+    734,
+    849
+   ],
+   "sha256": "7c3c6a0a3b6ceec9430eed9691fb2397761ed57dbcff674dd700b0fff41b4063",
+   "ty_le": 0.82550546521514,
+   "chieu_cao": 378
+  },
+  {
+   "file": "sleepless_moth_corr_p1_attack_1.png",
+   "hanh_dong": "p1_attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    688,
+    779
+   ],
+   "bbox": [
+    278,
+    411,
+    695,
+    887
+   ],
+   "sha256": "d58d100753807e938223a39ff2d053be4442a50306cb872b6be6741bbcb58ab2",
+   "ty_le": 0.8670979408850713,
+   "chieu_cao": 476
+  },
+  {
+   "file": "sleepless_moth_corr_p1_attack_2.png",
+   "hanh_dong": "p1_attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    757,
+    759
+   ],
+   "bbox": [
+    211,
+    479,
+    766,
+    803
+   ],
+   "sha256": "37b5088c04443c25ec24d0fe77596a2f28fa630d32f41ab4d60f1ab3bb294bc6",
+   "ty_le": 0.8670979408850713,
+   "chieu_cao": 324
+  },
+  {
+   "file": "sleepless_moth_corr_p1_attack_3.png",
+   "hanh_dong": "p1_attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    793,
+    717
+   ],
+   "bbox": [
+    231,
+    478,
+    806,
+    794
+   ],
+   "sha256": "472511c435e19c2de73a8b5b667fd478826b332fe6d068b14e75b4ca064c8c9c",
+   "ty_le": 0.8670979408850713,
+   "chieu_cao": 316
+  },
+  {
+   "file": "sleepless_moth_corr_p1_attack_4.png",
+   "hanh_dong": "p1_attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    673,
+    786
+   ],
+   "bbox": [
+    271,
+    429,
+    713,
+    889
+   ],
+   "sha256": "90ea22368f495f126c5c4286cf06daa9b3bb4dc6b1dba64db59d25c2a5103e54",
+   "ty_le": 0.8670979408850713,
+   "chieu_cao": 460
+  },
+  {
+   "file": "sleepless_moth_corr_p1_guard_1.png",
+   "hanh_dong": "p1_guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    259,
+    457,
+    721,
+    856
+   ],
+   "sha256": "03e754aac3e129b8cf9f7bafb5851fdd55ccbd627d68e5787e8361378e66d3d1",
+   "ty_le": 0.7954331517435632,
+   "chieu_cao": 399
+  },
+  {
+   "file": "sleepless_moth_corr_p1_guard_2.png",
+   "hanh_dong": "p1_guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    271,
+    442,
+    697,
+    836
+   ],
+   "sha256": "e163a3fd29abd74a4f9b175fb232f6b689e6d37efb0e3247bb610a16547ac9b0",
+   "ty_le": 0.7954331517435632,
+   "chieu_cao": 394
+  },
+  {
+   "file": "sleepless_moth_corr_p1_guard_3.png",
+   "hanh_dong": "p1_guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    255,
+    435,
+    712,
+    845
+   ],
+   "sha256": "3aec1899af64c457c39b58ab761e2cbceafaf200817ed16b9f8150f73c9f0342",
+   "ty_le": 0.7954331517435632,
+   "chieu_cao": 410
+  },
+  {
+   "file": "sleepless_moth_corr_p1_guard_4.png",
+   "hanh_dong": "p1_guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    251,
+    457,
+    728,
+    857
+   ],
+   "sha256": "2f9cc04686e518e2b3322f8e87e092d5f373c137faa9f37faaa87c0a3825fa3c",
+   "ty_le": 0.7954331517435632,
+   "chieu_cao": 400
+  },
+  {
+   "file": "sleepless_moth_corr_p1_cast_1.png",
+   "hanh_dong": "p1_cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    692,
+    733
+   ],
+   "bbox": [
+    246,
+    469,
+    766,
+    832
+   ],
+   "sha256": "6406768125001599b3b8b0f37a718828ab6242f3e565e68322aeb30df4139926",
+   "ty_le": 0.868839927825633,
+   "chieu_cao": 363
+  },
+  {
+   "file": "sleepless_moth_corr_p1_cast_2.png",
+   "hanh_dong": "p1_cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    689,
+    667
+   ],
+   "bbox": [
+    255,
+    413,
+    748,
+    887
+   ],
+   "sha256": "82f92a51b84bd89aee9a21b2408db06a0271938fe8de973cd982d0df0c7a0a6c",
+   "ty_le": 0.868839927825633,
+   "chieu_cao": 474
+  },
+  {
+   "file": "sleepless_moth_corr_p1_cast_3.png",
+   "hanh_dong": "p1_cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    692,
+    666
+   ],
+   "bbox": [
+    262,
+    472,
+    794,
+    846
+   ],
+   "sha256": "83946fa96abafbac2cca1a5ef6fb413d24bed633a1e75dff9b3c7d7e2706baee",
+   "ty_le": 0.868839927825633,
+   "chieu_cao": 374
+  },
+  {
+   "file": "sleepless_moth_corr_p1_cast_4.png",
+   "hanh_dong": "p1_cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    688,
+    721
+   ],
+   "bbox": [
+    260,
+    468,
+    748,
+    845
+   ],
+   "sha256": "710b5cf029c98bc0a22713f1532fe0da79eb512447128fe61223d9b55bf1bb1f",
+   "ty_le": 0.868839927825633,
+   "chieu_cao": 377
+  },
+  {
+   "file": "sleepless_moth_corr_p1_hurt_1.png",
+   "hanh_dong": "p1_hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    267,
+    425,
+    736,
+    887
+   ],
+   "sha256": "88c229d4a45eb201040553fd03113e96a95da1c42bb3817d883be327ba53645c",
+   "ty_le": 0.8175983526461987,
+   "chieu_cao": 462
+  },
+  {
+   "file": "sleepless_moth_corr_p1_hurt_2.png",
+   "hanh_dong": "p1_hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    289,
+    429,
+    762,
+    889
+   ],
+   "sha256": "8d09cf54186d37fea9e9e20c461fd686e90d8d081c8019bd9651af3fac71decc",
+   "ty_le": 0.8175983526461987,
+   "chieu_cao": 460
+  },
+  {
+   "file": "sleepless_moth_corr_p1_hurt_3.png",
+   "hanh_dong": "p1_hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    278,
+    486,
+    731,
+    883
+   ],
+   "sha256": "39f318be6f81cb8a956c80b06a689136ead6fc36606f949779595a7ae7111bf6",
+   "ty_le": 0.8175983526461987,
+   "chieu_cao": 397
+  },
+  {
+   "file": "sleepless_moth_corr_p1_hurt_4.png",
+   "hanh_dong": "p1_hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    257,
+    467,
+    734,
+    873
+   ],
+   "sha256": "1f9630d56e04d3552a32c50131d69111743c1700700f85aa8e60758c25aa0ca0",
+   "ty_le": 0.8175983526461987,
+   "chieu_cao": 406
+  },
+  {
+   "file": "sleepless_moth_corr_p1_stun_1.png",
+   "hanh_dong": "p1_stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    256,
+    439,
+    716,
+    854
+   ],
+   "sha256": "cc19aaf6ea88a68cd41819012c25a036fde9b1798ca4f57e6d30e72effcf6fd8",
+   "ty_le": 0.8162895798844471,
+   "chieu_cao": 415
+  },
+  {
+   "file": "sleepless_moth_corr_p1_stun_2.png",
+   "hanh_dong": "p1_stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    280,
+    490,
+    735,
+    829
+   ],
+   "sha256": "dc02f72fb442261cdc8524daabf050deb7998b1afc06075f1cbf05caf2d3a56a",
+   "ty_le": 0.8162895798844471,
+   "chieu_cao": 339
+  },
+  {
+   "file": "sleepless_moth_corr_p1_stun_3.png",
+   "hanh_dong": "p1_stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    269,
+    448,
+    734,
+    855
+   ],
+   "sha256": "c74a9ee4d3f76110dc344688022287b4c01aeac9ac9087cda1377649e12746ed",
+   "ty_le": 0.8162895798844471,
+   "chieu_cao": 407
+  },
+  {
+   "file": "sleepless_moth_corr_p1_stun_4.png",
+   "hanh_dong": "p1_stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    247,
+    477,
+    716,
+    837
+   ],
+   "sha256": "d3e4b9eed4a2f055d39c107652881651a7abea8116ae310529110022aae0ab3f",
+   "ty_le": 0.8162895798844471,
+   "chieu_cao": 360
+  },
+  {
+   "file": "sleepless_moth_corr_p1_dodge_1.png",
+   "hanh_dong": "p1_dodge",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    278,
+    476,
+    708,
+    827
+   ],
+   "sha256": "4034f1df544185a3b0d2f7fc9fdd59168495237b0428d06dc23c28b0ce1bb936",
+   "ty_le": 0.8617903422128408,
+   "chieu_cao": 351
+  },
+  {
+   "file": "sleepless_moth_corr_p1_dodge_2.png",
+   "hanh_dong": "p1_dodge",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    266,
+    426,
+    721,
+    914
+   ],
+   "sha256": "33be2e42259f63fa45be68831cc12a0fa41b6cdc5142a94ebefbb1b570281a07",
+   "ty_le": 0.8617903422128408,
+   "chieu_cao": 488
+  },
+  {
+   "file": "sleepless_moth_corr_p1_dodge_3.png",
+   "hanh_dong": "p1_dodge",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    242,
+    430,
+    726,
+    875
+   ],
+   "sha256": "e4a6776755689cc0163b13c87f38634231a5556470685a571c80ce106bcf3f67",
+   "ty_le": 0.8617903422128408,
+   "chieu_cao": 445
+  },
+  {
+   "file": "sleepless_moth_corr_p1_dodge_4.png",
+   "hanh_dong": "p1_dodge",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    259,
+    463,
+    726,
+    851
+   ],
+   "sha256": "4b13052f2d6ff4d74853d876b483988afa38dc331e5340756b353edbafb2a178",
+   "ty_le": 0.8617903422128408,
+   "chieu_cao": 388
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ultimate_1.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    672,
+    636
+   ],
+   "bbox": [
+    280,
+    416,
+    728,
+    881
+   ],
+   "sha256": "09a682b0430159034c4dc4134776c3a98c3fa5eb85917e59497e59b775a1e021",
+   "ty_le": 0.7862893934047336,
+   "chieu_cao": 465
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ultimate_2.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    620,
+    535
+   ],
+   "bbox": [
+    302,
+    450,
+    698,
+    838
+   ],
+   "sha256": "510cd466b12767ba45fd298135cafa0bd8055d41044c48bf3332d531ac9c2bb3",
+   "ty_le": 0.7862893934047336,
+   "chieu_cao": 388
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ultimate_3.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    711,
+    703
+   ],
+   "bbox": [
+    246,
+    460,
+    739,
+    837
+   ],
+   "sha256": "040eda894da044bd5c467da1fb9a4c89b25b258a2dfe7e4fafed2501afe2796e",
+   "ty_le": 0.7862893934047336,
+   "chieu_cao": 377
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ultimate_4.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    649,
+    689
+   ],
+   "bbox": [
+    312,
+    503,
+    722,
+    795
+   ],
+   "sha256": "6d3462047638f1e2318482e26fda4f831de57afd7b736779ee356c3caf7cc0d5",
+   "ty_le": 0.7862893934047336,
+   "chieu_cao": 292
+  },
+  {
+   "file": "sleepless_moth_corr_p1_victory_1.png",
+   "hanh_dong": "p1_victory",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    270,
+    505,
+    715,
+    776
+   ],
+   "sha256": "82b9904a61a08e2aa16e6ac3aa1d6d7fc9d19b288d0e733d258c840931273f07",
+   "ty_le": 0.8830433632184544,
+   "chieu_cao": 271
+  },
+  {
+   "file": "sleepless_moth_corr_p1_victory_2.png",
+   "hanh_dong": "p1_victory",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    252,
+    449,
+    724,
+    883
+   ],
+   "sha256": "59baf87fe6eaebd59ccab608be8a46812af47bfd6c3125aa1d9bf8ffe0d46c08",
+   "ty_le": 0.8830433632184544,
+   "chieu_cao": 434
+  },
+  {
+   "file": "sleepless_moth_corr_p1_victory_3.png",
+   "hanh_dong": "p1_victory",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    234,
+    416,
+    737,
+    896
+   ],
+   "sha256": "2117c0294b139484e38d6e1de5a5ca31fefc9bfaccabf56b041ff5c71460ccbc",
+   "ty_le": 0.8830433632184544,
+   "chieu_cao": 480
+  },
+  {
+   "file": "sleepless_moth_corr_p1_victory_4.png",
+   "hanh_dong": "p1_victory",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    231,
+    483,
+    735,
+    838
+   ],
+   "sha256": "8b98b57d618582074cbf99b4761c0760790f4cafe731621579206a05adb40e30",
+   "ty_le": 0.8830433632184544,
+   "chieu_cao": 355
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ko_1.png",
+   "hanh_dong": "p1_ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    237,
+    431,
+    731,
+    889
+   ],
+   "sha256": "3efcb0d6ab2cd60ad00de0a797d4d1acd1b0da40dc9138db3e0f65a212f8b331",
+   "ty_le": 0.9027818719340001,
+   "chieu_cao": 458
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ko_2.png",
+   "hanh_dong": "p1_ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    244,
+    480,
+    765,
+    821
+   ],
+   "sha256": "0477fd9381c97b894d906a9a938a9f5b5e3b9b9361ef3d488bd27eee65cd55ef",
+   "ty_le": 0.9027818719340001,
+   "chieu_cao": 341
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ko_3.png",
+   "hanh_dong": "p1_ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    534,
+    830
+   ],
+   "bbox": [
+    274,
+    701,
+    794,
+    960
+   ],
+   "sha256": "28231335d9cee1022c5586f13b3adc7cfc09333b2b2b4c3d462f53d89e89e2fc",
+   "ty_le": 0.9027818719340001,
+   "chieu_cao": 259
+  },
+  {
+   "file": "sleepless_moth_corr_p1_ko_4.png",
+   "hanh_dong": "p1_ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    560,
+    871
+   ],
+   "bbox": [
+    302,
+    782,
+    818,
+    960
+   ],
+   "sha256": "d4a5621a23386691e7ff8ebe8999e0c0cffc969bc3e144c8471c7ea1084d55d0",
+   "ty_le": 0.9027818719340001,
+   "chieu_cao": 178
+  },
+  {
+   "file": "sleepless_moth_corr_p2_transform_1.png",
+   "hanh_dong": "p2_transform",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    285,
+    486,
+    705,
+    824
+   ],
+   "sha256": "f377a313e49e09a60c136201df8deec3998b0485ac578fea64672c3109efddcf",
+   "ty_le": 0.7859288091077692,
+   "chieu_cao": 338
+  },
+  {
+   "file": "sleepless_moth_corr_p2_transform_2.png",
+   "hanh_dong": "p2_transform",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    271,
+    446,
+    721,
+    859
+   ],
+   "sha256": "da934a17f9644f9380704e8485b2e35627ae48fe39f0fb88d869f05314598937",
+   "ty_le": 0.7859288091077692,
+   "chieu_cao": 413
+  },
+  {
+   "file": "sleepless_moth_corr_p2_transform_3.png",
+   "hanh_dong": "p2_transform",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    271,
+    455,
+    717,
+    861
+   ],
+   "sha256": "d3106504dae8aba2df070088130d9a40d3358cff5e8ad78e60341043285c9711",
+   "ty_le": 0.7859288091077692,
+   "chieu_cao": 406
+  },
+  {
+   "file": "sleepless_moth_corr_p2_transform_4.png",
+   "hanh_dong": "p2_transform",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    279,
+    459,
+    747,
+    845
+   ],
+   "sha256": "d3c7d0bdeb046eb370b36299abb7cc5b3559c98bfe521d0c7da6d895d708825f",
+   "ty_le": 0.7859288091077692,
+   "chieu_cao": 386
+  },
+  {
+   "file": "sleepless_moth_corr_p2_idle_1.png",
+   "hanh_dong": "p2_idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    273,
+    486,
+    741,
+    821
+   ],
+   "sha256": "ac768455967ac638204c0033b6f9db2d8d3bd10620ebbd8e7f369a2eba6804aa",
+   "ty_le": 0.8014468765504233,
+   "chieu_cao": 335
+  },
+  {
+   "file": "sleepless_moth_corr_p2_idle_2.png",
+   "hanh_dong": "p2_idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    286,
+    447,
+    715,
+    841
+   ],
+   "sha256": "f22a63b7a0e66962c5d9ad0a992cb79dada6d7dd4e9a66de9a6317f17c2c6677",
+   "ty_le": 0.8014468765504233,
+   "chieu_cao": 394
+  },
+  {
+   "file": "sleepless_moth_corr_p2_idle_3.png",
+   "hanh_dong": "p2_idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    275,
+    481,
+    741,
+    823
+   ],
+   "sha256": "29d50e075e6afdc683f23f872cd2c168001a3f74e8e9d33966b6652e84ca6b84",
+   "ty_le": 0.8014468765504233,
+   "chieu_cao": 342
+  },
+  {
+   "file": "sleepless_moth_corr_p2_idle_4.png",
+   "hanh_dong": "p2_idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    275,
+    483,
+    737,
+    825
+   ],
+   "sha256": "75b84b2d2c9ed1d0c525f60dd723bdf29509c72dff387687f329f06f7f3cc69e",
+   "ty_le": 0.8014468765504233,
+   "chieu_cao": 342
+  },
+  {
+   "file": "sleepless_moth_corr_p2_attack_1.png",
+   "hanh_dong": "p2_attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    653,
+    764
+   ],
+   "bbox": [
+    308,
+    441,
+    710,
+    883
+   ],
+   "sha256": "d15e1cf699a920dbb176691fa2d06eb097bbcd6fffe8e0d0b3a0a8e50a7b1279",
+   "ty_le": 0.9065958289133806,
+   "chieu_cao": 442
+  },
+  {
+   "file": "sleepless_moth_corr_p2_attack_2.png",
+   "hanh_dong": "p2_attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    767,
+    719
+   ],
+   "bbox": [
+    256,
+    488,
+    773,
+    843
+   ],
+   "sha256": "d41494d4f039991b1808f7407b8111cd76b46a6746ef1f141ff4366adcbac15a",
+   "ty_le": 0.9065958289133806,
+   "chieu_cao": 355
+  },
+  {
+   "file": "sleepless_moth_corr_p2_attack_3.png",
+   "hanh_dong": "p2_attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    779,
+    672
+   ],
+   "bbox": [
+    262,
+    514,
+    789,
+    821
+   ],
+   "sha256": "03797877208d06952f164536fccc46fb6f4e0050105113036398abce824bb13c",
+   "ty_le": 0.9065958289133806,
+   "chieu_cao": 307
+  },
+  {
+   "file": "sleepless_moth_corr_p2_attack_4.png",
+   "hanh_dong": "p2_attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    621,
+    817
+   ],
+   "bbox": [
+    307,
+    433,
+    706,
+    900
+   ],
+   "sha256": "1a9b57f9957bb11f043d8b5375172bfa49c4616242e324b17ac7156cf920f23f",
+   "ty_le": 0.9065958289133806,
+   "chieu_cao": 467
+  },
+  {
+   "file": "sleepless_moth_corr_p2_guard_1.png",
+   "hanh_dong": "p2_guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    259,
+    468,
+    745,
+    816
+   ],
+   "sha256": "d0f7d3f454a8622e38bdecfbcf5e5635fa241285abe21d6fe376b7353180f3f7",
+   "ty_le": 0.8416440767497708,
+   "chieu_cao": 348
+  },
+  {
+   "file": "sleepless_moth_corr_p2_guard_2.png",
+   "hanh_dong": "p2_guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    264,
+    481,
+    714,
+    821
+   ],
+   "sha256": "a397fba5cee82c70018f496385a6dc531577db1944f2eef9b960351d636378e9",
+   "ty_le": 0.8416440767497708,
+   "chieu_cao": 340
+  },
+  {
+   "file": "sleepless_moth_corr_p2_guard_3.png",
+   "hanh_dong": "p2_guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    295,
+    466,
+    734,
+    829
+   ],
+   "sha256": "5aa39fab30d6aeac2b80c82339ebc7f72a4b9026ce8088d192d940727f298012",
+   "ty_le": 0.8416440767497708,
+   "chieu_cao": 363
+  },
+  {
+   "file": "sleepless_moth_corr_p2_guard_4.png",
+   "hanh_dong": "p2_guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    263,
+    468,
+    732,
+    869
+   ],
+   "sha256": "3dbde69e27e167e67b3dd241f3dcb3f2fb616e9e61f25be3affe569975f03ef1",
+   "ty_le": 0.8416440767497708,
+   "chieu_cao": 401
+  },
+  {
+   "file": "sleepless_moth_corr_p2_cast_1.png",
+   "hanh_dong": "p2_cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    675,
+    707
+   ],
+   "bbox": [
+    277,
+    477,
+    767,
+    839
+   ],
+   "sha256": "ae342e9c6839fb0c57de5361b8df75c408fabb700ed1a517f7359b371431e492",
+   "ty_le": 0.8818097782364098,
+   "chieu_cao": 362
+  },
+  {
+   "file": "sleepless_moth_corr_p2_cast_2.png",
+   "hanh_dong": "p2_cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    654,
+    588
+   ],
+   "bbox": [
+    286,
+    469,
+    762,
+    851
+   ],
+   "sha256": "4922b3bcb4883b3e2c82b57803a07113b68b679202b714f494d6c9df51cf1edb",
+   "ty_le": 0.8818097782364098,
+   "chieu_cao": 382
+  },
+  {
+   "file": "sleepless_moth_corr_p2_cast_3.png",
+   "hanh_dong": "p2_cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    693,
+    681
+   ],
+   "bbox": [
+    267,
+    476,
+    775,
+    836
+   ],
+   "sha256": "2e13396e9587f0a713cdfaa6371f38b9a82cd5864a77e012e43d2dc0f2a14fa9",
+   "ty_le": 0.8818097782364098,
+   "chieu_cao": 360
+  },
+  {
+   "file": "sleepless_moth_corr_p2_cast_4.png",
+   "hanh_dong": "p2_cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    689,
+    707
+   ],
+   "bbox": [
+    271,
+    479,
+    750,
+    826
+   ],
+   "sha256": "bd9282c0dde04bd59ee1f6c4d3f50a20f4d08c12f610975fc1c661be097c2148",
+   "ty_le": 0.8818097782364098,
+   "chieu_cao": 347
+  },
+  {
+   "file": "sleepless_moth_corr_p2_hurt_1.png",
+   "hanh_dong": "p2_hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    279,
+    472,
+    746,
+    844
+   ],
+   "sha256": "fa7d5ff8e55ed7ca023e6a8483bd3c43a5f531f934f65a37aa56b3d64d13841b",
+   "ty_le": 0.8415797442333854,
+   "chieu_cao": 372
+  },
+  {
+   "file": "sleepless_moth_corr_p2_hurt_2.png",
+   "hanh_dong": "p2_hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    315,
+    412,
+    747,
+    845
+   ],
+   "sha256": "6f9915ac922f2a124dd5523da4d2a79d9978a7109cb6e8d0e98e9a7350ca3fcf",
+   "ty_le": 0.8415797442333854,
+   "chieu_cao": 433
+  },
+  {
+   "file": "sleepless_moth_corr_p2_hurt_3.png",
+   "hanh_dong": "p2_hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    283,
+    447,
+    719,
+    865
+   ],
+   "sha256": "3a85c65f37bb106011b4b650677bcb597db1ad5de7f102ef72360b166cbdb3df",
+   "ty_le": 0.8415797442333854,
+   "chieu_cao": 418
+  },
+  {
+   "file": "sleepless_moth_corr_p2_hurt_4.png",
+   "hanh_dong": "p2_hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    275,
+    478,
+    740,
+    842
+   ],
+   "sha256": "fd841457a454a42118947800c49f9ded5aaf3a807cc6d70875356a0b241b9e64",
+   "ty_le": 0.8415797442333854,
+   "chieu_cao": 364
+  },
+  {
+   "file": "sleepless_moth_corr_p2_stun_1.png",
+   "hanh_dong": "p2_stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    267,
+    477,
+    740,
+    829
+   ],
+   "sha256": "c80511e2340f30db5cf299d596af7d862bb7af60b5fecc8086bf93a5e85c1596",
+   "ty_le": 0.899482374868988,
+   "chieu_cao": 352
+  },
+  {
+   "file": "sleepless_moth_corr_p2_stun_2.png",
+   "hanh_dong": "p2_stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    275,
+    444,
+    732,
+    884
+   ],
+   "sha256": "0ac433a3413f10583a380a8f224c57e5e3ab9325502f53500e845b0f5ea11673",
+   "ty_le": 0.899482374868988,
+   "chieu_cao": 440
+  },
+  {
+   "file": "sleepless_moth_corr_p2_stun_3.png",
+   "hanh_dong": "p2_stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    284,
+    475,
+    753,
+    848
+   ],
+   "sha256": "3b846041cc99dc4d205e342240d6070d53bef0b8d115b9a6f6fa10bd18afba3d",
+   "ty_le": 0.899482374868988,
+   "chieu_cao": 373
+  },
+  {
+   "file": "sleepless_moth_corr_p2_stun_4.png",
+   "hanh_dong": "p2_stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    267,
+    483,
+    754,
+    828
+   ],
+   "sha256": "57c1c8db0db1dec759243bcbc3f4fec09597938e75b24336f24c6994853ce262",
+   "ty_le": 0.899482374868988,
+   "chieu_cao": 345
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ultimate_1.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    629,
+    726
+   ],
+   "bbox": [
+    292,
+    431,
+    760,
+    870
+   ],
+   "sha256": "8f17d7aac7fe15eb0d7c27e6b4282f88f3385ee207247f5762bbbfef2bc39cd9",
+   "ty_le": 0.8642353065047056,
+   "chieu_cao": 439
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ultimate_2.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    675,
+    603
+   ],
+   "bbox": [
+    277,
+    460,
+    715,
+    851
+   ],
+   "sha256": "2204bb4c1206447f29f9c2a301f7ef59ac69cdd5f5728de367b6b2f2b62d27c5",
+   "ty_le": 0.8642353065047056,
+   "chieu_cao": 391
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ultimate_3.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    690,
+    695
+   ],
+   "bbox": [
+    280,
+    458,
+    780,
+    835
+   ],
+   "sha256": "ab97d2f4004ab66580edce0be6fec3e15bbe2f09810d2e7e279b5e9d79e908c7",
+   "ty_le": 0.8642353065047056,
+   "chieu_cao": 377
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ultimate_4.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    668,
+    728
+   ],
+   "bbox": [
+    271,
+    472,
+    730,
+    845
+   ],
+   "sha256": "acc30ff068f526416f5a10b6236cf6f6eaecd5be4e8501a0c239038b597c47ba",
+   "ty_le": 0.8642353065047056,
+   "chieu_cao": 373
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ko_1.png",
+   "hanh_dong": "p2_ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    242,
+    458,
+    744,
+    847
+   ],
+   "sha256": "b9e19b07b46ed47e9f3635a5ba2dfdfc1bca20806140b6b5b850fabf7f13cf0f",
+   "ty_le": 1.0,
+   "chieu_cao": 389
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ko_2.png",
+   "hanh_dong": "p2_ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    263,
+    379,
+    745,
+    870
+   ],
+   "sha256": "86c7cfeb0bff7a25e582642d045b68ea874287e3ecc2b62147d055bd48b8ed64",
+   "ty_le": 1.0,
+   "chieu_cao": 491
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ko_3.png",
+   "hanh_dong": "p2_ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    479,
+    819
+   ],
+   "bbox": [
+    237,
+    679,
+    721,
+    960
+   ],
+   "sha256": "5accca4ac305684557221e0f69dcb9b75a71372e2deb360d34445c398fe624c3",
+   "ty_le": 1.0,
+   "chieu_cao": 281
+  },
+  {
+   "file": "sleepless_moth_corr_p2_ko_4.png",
+   "hanh_dong": "p2_ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    487,
+    847
+   ],
+   "bbox": [
+    234,
+    735,
+    740,
+    960
+   ],
+   "sha256": "78bdad11cdc0807df5d5d3c0b45212ae9d416943390babaf5a77443b4b433d9f",
+   "ty_le": 1.0,
+   "chieu_cao": 225
+  }
+ ],
+ "can_xem": [],
+ "so_sanh": [
+  [
+   0.27316,
+   "p2_idle",
+   1,
+   3
+  ],
+  [
+   0.33937,
+   "p2_idle",
+   1,
+   4
+  ],
+  [
+   0.39191,
+   "p2_idle",
+   3,
+   4
+  ],
+  [
+   0.39271,
+   "p1_idle",
+   1,
+   4
+  ],
+  [
+   0.52424,
+   "p2_cast",
+   1,
+   4
+  ],
+  [
+   0.58062,
+   "p1_guard",
+   1,
+   4
+  ],
+  [
+   0.63426,
+   "p1_cast",
+   3,
+   4
+  ],
+  [
+   0.71618,
+   "p2_stun",
+   1,
+   4
+  ],
+  [
+   0.72868,
+   "p2_hurt",
+   1,
+   4
+  ],
+  [
+   0.7434,
+   "p1_intro",
+   2,
+   4
+  ],
+  [
+   0.76793,
+   "p2_attack",
+   1,
+   4
+  ],
+  [
+   0.77371,
+   "p2_cast",
+   1,
+   3
+  ],
+  [
+   0.79664,
+   "p2_cast",
+   3,
+   4
+  ],
+  [
+   0.82183,
+   "p1_cast",
+   1,
+   4
+  ],
+  [
+   0.82315,
+   "p2_transform",
+   3,
+   4
+  ],
+  [
+   0.84269,
+   "p1_cast",
+   1,
+   3
+  ],
+  [
+   0.89117,
+   "p2_guard",
+   1,
+   4
+  ],
+  [
+   0.9018,
+   "p1_attack",
+   2,
+   3
+  ],
+  [
+   0.90376,
+   "p2_idle",
+   2,
+   4
+  ],
+  [
+   0.91285,
+   "p1_attack",
+   1,
+   4
+  ],
+  [
+   0.9158,
+   "p2_guard",
+   1,
+   3
+  ],
+  [
+   0.91774,
+   "p2_idle",
+   2,
+   3
+  ],
+  [
+   0.92626,
+   "p2_idle",
+   1,
+   2
+  ],
+  [
+   0.94476,
+   "p2_ultimate",
+   3,
+   4
+  ],
+  [
+   0.94999,
+   "p2_hurt",
+   1,
+   3
+  ],
+  [
+   0.95101,
+   "p1_stun",
+   3,
+   4
+  ],
+  [
+   0.95748,
+   "p2_attack",
+   2,
+   3
+  ],
+  [
+   0.96233,
+   "p2_hurt",
+   3,
+   4
+  ],
+  [
+   0.96746,
+   "p1_victory",
+   1,
+   4
+  ],
+  [
+   0.9685,
+   "p1_ultimate",
+   2,
+   3
+  ],
+  [
+   0.96854,
+   "p2_cast",
+   1,
+   2
+  ],
+  [
+   0.96921,
+   "p1_idle",
+   1,
+   3
+  ],
+  [
+   0.97747,
+   "p2_transform",
+   2,
+   3
+  ],
+  [
+   0.98463,
+   "p2_ultimate",
+   2,
+   4
+  ],
+  [
+   0.9866,
+   "p2_stun",
+   3,
+   4
+  ],
+  [
+   0.99125,
+   "p1_dodge",
+   1,
+   4
+  ],
+  [
+   0.99858,
+   "p2_guard",
+   2,
+   3
+  ],
+  [
+   0.99864,
+   "p1_hurt",
+   1,
+   2
+  ],
+  [
+   0.99946,
+   "p2_cast",
+   2,
+   4
+  ],
+  [
+   0.9996,
+   "p1_stun",
+   1,
+   4
+  ],
+  [
+   1.00016,
+   "p1_idle",
+   3,
+   4
+  ],
+  [
+   1.00199,
+   "p1_victory",
+   2,
+   4
+  ],
+  [
+   1.01956,
+   "p1_ultimate",
+   2,
+   4
+  ],
+  [
+   1.02136,
+   "p1_idle",
+   2,
+   4
+  ],
+  [
+   1.02222,
+   "p2_transform",
+   2,
+   4
+  ],
+  [
+   1.02266,
+   "p2_stun",
+   1,
+   2
+  ],
+  [
+   1.02295,
+   "p2_guard",
+   3,
+   4
+  ],
+  [
+   1.0244,
+   "p2_cast",
+   2,
+   3
+  ],
+  [
+   1.02471,
+   "p2_stun",
+   1,
+   3
+  ],
+  [
+   1.02679,
+   "p2_guard",
+   1,
+   2
+  ],
+  [
+   1.02791,
+   "p1_idle",
+   1,
+   2
+  ],
+  [
+   1.03531,
+   "p2_attack",
+   1,
+   2
+  ],
+  [
+   1.03899,
+   "p1_hurt",
+   2,
+   4
+  ],
+  [
+   1.045,
+   "p1_intro",
+   2,
+   3
+  ],
+  [
+   1.04789,
+   "p1_ko",
+   1,
+   2
+  ],
+  [
+   1.05158,
+   "p2_ultimate",
+   2,
+   3
+  ],
+  [
+   1.05252,
+   "p1_stun",
+   1,
+   2
+  ],
+  [
+   1.05374,
+   "p1_hurt",
+   1,
+   4
+  ],
+  [
+   1.05436,
+   "p1_stun",
+   2,
+   4
+  ],
+  [
+   1.05917,
+   "p1_hurt",
+   3,
+   4
+  ],
+  [
+   1.06032,
+   "p2_guard",
+   2,
+   4
+  ],
+  [
+   1.06793,
+   "p1_ultimate",
+   1,
+   2
+  ],
+  [
+   1.07579,
+   "p1_guard",
+   1,
+   2
+  ],
+  [
+   1.07955,
+   "p1_guard",
+   2,
+   4
+  ],
+  [
+   1.08223,
+   "p2_stun",
+   2,
+   4
+  ],
+  [
+   1.08321,
+   "p1_cast",
+   2,
+   4
+  ],
+  [
+   1.09189,
+   "p1_dodge",
+   2,
+   4
+  ],
+  [
+   1.09638,
+   "p2_ultimate",
+   1,
+   4
+  ],
+  [
+   1.1063,
+   "p2_attack",
+   2,
+   4
+  ],
+  [
+   1.10906,
+   "p1_cast",
+   2,
+   3
+  ],
+  [
+   1.11052,
+   "p2_stun",
+   2,
+   3
+  ],
+  [
+   1.11097,
+   "p2_ultimate",
+   1,
+   3
+  ],
+  [
+   1.11649,
+   "p2_ko",
+   3,
+   4
+  ],
+  [
+   1.11833,
+   "p1_cast",
+   1,
+   2
+  ],
+  [
+   1.12097,
+   "p1_stun",
+   1,
+   3
+  ],
+  [
+   1.12245,
+   "p1_stun",
+   2,
+   3
+  ],
+  [
+   1.12391,
+   "p1_intro",
+   3,
+   4
+  ],
+  [
+   1.12395,
+   "p1_guard",
+   1,
+   3
+  ],
+  [
+   1.1242,
+   "p2_ultimate",
+   1,
+   2
+  ],
+  [
+   1.12601,
+   "p1_ultimate",
+   1,
+   3
+  ],
+  [
+   1.13696,
+   "p1_victory",
+   2,
+   3
+  ],
+  [
+   1.14218,
+   "p1_guard",
+   2,
+   3
+  ],
+  [
+   1.14424,
+   "p1_guard",
+   3,
+   4
+  ],
+  [
+   1.14495,
+   "p1_victory",
+   1,
+   2
+  ],
+  [
+   1.14567,
+   "p1_idle",
+   2,
+   3
+  ],
+  [
+   1.14955,
+   "p2_ko",
+   1,
+   2
+  ],
+  [
+   1.15236,
+   "p2_hurt",
+   1,
+   2
+  ],
+  [
+   1.15732,
+   "p2_transform",
+   1,
+   2
+  ],
+  [
+   1.16119,
+   "p1_dodge",
+   1,
+   2
+  ],
+  [
+   1.17183,
+   "p1_hurt",
+   1,
+   3
+  ],
+  [
+   1.17927,
+   "p1_victory",
+   3,
+   4
+  ],
+  [
+   1.19324,
+   "p2_hurt",
+   2,
+   4
+  ],
+  [
+   1.19565,
+   "p1_hurt",
+   2,
+   3
+  ],
+  [
+   1.19854,
+   "p2_attack",
+   1,
+   3
+  ],
+  [
+   1.19889,
+   "p2_transform",
+   1,
+   4
+  ],
+  [
+   1.20554,
+   "p1_ultimate",
+   3,
+   4
+  ],
+  [
+   1.21011,
+   "p1_dodge",
+   1,
+   3
+  ],
+  [
+   1.2107,
+   "p2_transform",
+   1,
+   3
+  ],
+  [
+   1.22685,
+   "p2_hurt",
+   2,
+   3
+  ],
+  [
+   1.25009,
+   "p1_attack",
+   2,
+   4
+  ],
+  [
+   1.25676,
+   "p1_intro",
+   1,
+   4
+  ],
+  [
+   1.26539,
+   "p2_attack",
+   3,
+   4
+  ],
+  [
+   1.27902,
+   "p1_dodge",
+   3,
+   4
+  ],
+  [
+   1.29223,
+   "p1_intro",
+   1,
+   2
+  ],
+  [
+   1.29715,
+   "p1_ultimate",
+   1,
+   4
+  ],
+  [
+   1.29837,
+   "p1_attack",
+   1,
+   2
+  ],
+  [
+   1.31758,
+   "p1_victory",
+   1,
+   3
+  ],
+  [
+   1.3342,
+   "p1_attack",
+   3,
+   4
+  ],
+  [
+   1.33924,
+   "p1_ko",
+   3,
+   4
+  ],
+  [
+   1.40174,
+   "p1_dodge",
+   2,
+   3
+  ],
+  [
+   1.43659,
+   "p1_attack",
+   1,
+   3
+  ],
+  [
+   1.44202,
+   "p1_intro",
+   1,
+   3
+  ],
+  [
+   1.81286,
+   "p2_ko",
+   1,
+   3
+  ],
+  [
+   1.82334,
+   "p2_ko",
+   2,
+   3
+  ],
+  [
+   2.00552,
+   "p2_ko",
+   2,
+   4
+  ],
+  [
+   2.02207,
+   "p1_ko",
+   1,
+   3
+  ],
+  [
+   2.02967,
+   "p2_ko",
+   1,
+   4
+  ],
+  [
+   2.08244,
+   "p1_ko",
+   2,
+   3
+  ],
+  [
+   2.23585,
+   "p1_ko",
+   1,
+   4
+  ],
+  [
+   2.28661,
+   "p1_ko",
+   2,
+   4
+  ]
+ ],
+ "canh_bao": []
+}

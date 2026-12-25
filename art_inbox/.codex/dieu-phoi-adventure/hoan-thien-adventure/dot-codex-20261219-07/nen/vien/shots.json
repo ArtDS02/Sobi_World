@@ -1,0 +1,890 @@
+[
+ {
+  "k": "mossling",
+  "tag": "o",
+  "pass": 0,
+  "ms": 4901,
+  "first": 1889.6000000014901,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "png",
+    225761
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "png",
+    229907
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "png",
+    220468
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "png",
+    221657
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.371856689453125,
+    0.371856689453125
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "mossling",
+  "tag": "c",
+  "pass": 0,
+  "ms": 4945.800000000745,
+  "first": 1940.1000000014901,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "webp",
+    52594
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "webp",
+    54484
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "webp",
+    53020
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "webp",
+    52658
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.371856689453125,
+    0.371856689453125
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "o",
+  "pass": 0,
+  "ms": 4980,
+  "first": 1967,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "png",
+    169806
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "png",
+    173577
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "png",
+    169714
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "png",
+    170872
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "c",
+  "pass": 0,
+  "ms": 4996.70000000298,
+  "first": 1993.6000000014901,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "webp",
+    37560
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "webp",
+    39526
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "webp",
+    38896
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "webp",
+    39268
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "o",
+  "pass": 0,
+  "ms": 4990.800000000745,
+  "first": 1979.1000000014901,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "png",
+    744131
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "png",
+    770006
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "png",
+    743008
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "png",
+    749957
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5172948105031197,
+    0.5172948105031197
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "c",
+  "pass": 0,
+  "ms": 4427.199999999255,
+  "first": 1413.9000000022352,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "webp",
+    191100
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "webp",
+    196516
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "webp",
+    190020
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "webp",
+    190918
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5172948105031197,
+    0.5172948105031197
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "shadow_priest",
+  "tag": "o",
+  "pass": 0,
+  "ms": 5017.699999999255,
+  "first": 2005.9000000022352,
+  "box": [
+   252,
+   252
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_shadow_priest_idle_1",
+    "png",
+    229991
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_shadow_priest_idle_2",
+    "png",
+    237972
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_shadow_priest_idle_3",
+    "png",
+    220777
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_shadow_priest_idle_4",
+    "png",
+    226400
+   ]
+  ],
+  "pose": {
+   "id": "enemy_shadow_priest#0",
+   "key": "adv_enemy_shadow_priest_idle_1",
+   "art": "enemy_shadow_priest",
+   "box": [
+    252,
+    252
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.4921875,
+    0.4921875
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "shadow_priest",
+  "tag": "c",
+  "pass": 0,
+  "ms": 5010.900000002235,
+  "first": 2005,
+  "box": [
+   252,
+   252
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_shadow_priest_idle_1",
+    "webp",
+    54452
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_shadow_priest_idle_2",
+    "webp",
+    53974
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_shadow_priest_idle_3",
+    "webp",
+    49314
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_shadow_priest_idle_4",
+    "webp",
+    51442
+   ]
+  ],
+  "pose": {
+   "id": "enemy_shadow_priest#0",
+   "key": "adv_enemy_shadow_priest_idle_1",
+   "art": "enemy_shadow_priest",
+   "box": [
+    252,
+    252
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.4921875,
+    0.4921875
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "salt_gull",
+  "tag": "o",
+  "pass": 0,
+  "ms": 4977.800000000745,
+  "first": 1967.699999999255,
+  "box": [
+   184,
+   184
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_salt_gull_idle_1",
+    "png",
+    246476
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_salt_gull_idle_2",
+    "png",
+    225357
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_salt_gull_idle_3",
+    "png",
+    184054
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_salt_gull_idle_4",
+    "png",
+    195473
+   ]
+  ],
+  "pose": {
+   "id": "enemy_salt_gull#0",
+   "key": "adv_enemy_salt_gull_idle_1",
+   "art": "enemy_salt_gull",
+   "box": [
+    184,
+    184
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.359375,
+    0.359375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "salt_gull",
+  "tag": "c",
+  "pass": 0,
+  "ms": 5003.699999999255,
+  "first": 1991,
+  "box": [
+   184,
+   184
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_salt_gull_idle_1",
+    "webp",
+    60856
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_salt_gull_idle_2",
+    "webp",
+    52184
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_salt_gull_idle_3",
+    "webp",
+    42388
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_salt_gull_idle_4",
+    "webp",
+    45264
+   ]
+  ],
+  "pose": {
+   "id": "enemy_salt_gull#0",
+   "key": "adv_enemy_salt_gull_idle_1",
+   "art": "enemy_salt_gull",
+   "box": [
+    184,
+    184
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.359375,
+    0.359375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "abyss_kraken",
+  "tag": "o",
+  "pass": 0,
+  "ms": 5004.599999997765,
+  "first": 2003.3999999985099,
+  "box": [
+   376.796875,
+   376.796875
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_abyss_kraken_idle_1",
+    "png",
+    882019
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_abyss_kraken_idle_2",
+    "png",
+    919601
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_abyss_kraken_idle_3",
+    "png",
+    745524
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_abyss_kraken_idle_4",
+    "png",
+    717807
+   ]
+  ],
+  "pose": {
+   "id": "enemy_abyss_kraken#0",
+   "key": "adv_enemy_abyss_kraken_idle_1",
+   "art": "enemy_abyss_kraken",
+   "box": [
+    376.796875,
+    376.796875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5281793886552243,
+    0.5281793886552243
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "abyss_kraken",
+  "tag": "c",
+  "pass": 0,
+  "ms": 5007.800000000745,
+  "first": 2000,
+  "box": [
+   376.796875,
+   376.796875
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_abyss_kraken_idle_1",
+    "webp",
+    163368
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_abyss_kraken_idle_2",
+    "webp",
+    169564
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_abyss_kraken_idle_3",
+    "webp",
+    126890
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_abyss_kraken_idle_4",
+    "webp",
+    124450
+   ]
+  ],
+  "pose": {
+   "id": "enemy_abyss_kraken#0",
+   "key": "adv_enemy_abyss_kraken_idle_1",
+   "art": "enemy_abyss_kraken",
+   "box": [
+    376.796875,
+    376.796875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5281793886552243,
+    0.5281793886552243
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ }
+]

@@ -1,0 +1,1349 @@
+{
+ "thong_ke": {
+  "dir": "art_inbox/.codex/sobi-monsters/ket-qua/10/guard_one_voice",
+  "frames": 40,
+  "points": 12,
+  "other": {
+   "guard_one_voice_corr_prowl.png": "eddaf615c59c6cf9e6e659d379d7a5aa53a64a35268a1249953f9943c3e300a0",
+   "guard_one_voice_corr_sleep.png": "ab933f33b1d0debbe7b5d494beace7ffe18399be13c1188c76b96ec71e238b13"
+  },
+  "master": "guard_one_voice_corr_idle_master.png",
+  "status": "Đạt tĩnh",
+  "note": "Giữ tâm thân trong lúc bầy tách hàm. Điểm phát ở khớp hàm, không dùng chóp mõm.",
+  "record": {
+   "id": "guard_one_voice",
+   "ten": "Đàn Một Giọng",
+   "goi": "10",
+   "so_anh_goc": 13,
+   "so_anh_thanh_tay": 0,
+   "master": "guard_one_voice_corr_idle_master.png",
+   "hanh_dong_dat": [
+    "idle",
+    "attack",
+    "guard",
+    "cast",
+    "hurt",
+    "stun",
+    "dodge",
+    "ultimate",
+    "ko",
+    "victory"
+   ],
+   "hanh_dong_thieu": [],
+   "ngoai_tran_dat": [
+    "prowl",
+    "sleep"
+   ],
+   "ngoai_tran_thieu": [],
+   "so_anh_cat_tran": 42,
+   "luot_tao": {
+    "corr_master": 1,
+    "corr_idle_sheet": 1,
+    "corr_attack_sheet": 1,
+    "corr_guard_sheet": 1,
+    "corr_cast_sheet": 1,
+    "corr_hurt_sheet": 1,
+    "corr_stun_sheet": 1,
+    "corr_dodge_sheet": 1,
+    "corr_ultimate_sheet": 2,
+    "corr_ko_sheet": 1,
+    "corr_victory_sheet": 1,
+    "corr_prowl_sleep_sheet": 1
+   }
+  }
+ },
+ "kiem": [
+  {
+   "file": "guard_one_voice_corr_idle_1.png",
+   "hanh_dong": "idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    241,
+    461,
+    774,
+    830
+   ],
+   "sha256": "67125beb26ec9015ef19a2a8ec82b3a3572904c0f26cd4b7d9f2c24ec5d1121f",
+   "ty_le": 0.9432052815544533,
+   "chieu_cao": 369
+  },
+  {
+   "file": "guard_one_voice_corr_idle_2.png",
+   "hanh_dong": "idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    243,
+    439,
+    766,
+    874
+   ],
+   "sha256": "f3a7dac863b138600fdacb0bb049896f70dea0ceef9a0a5d127d4b1c9d077cce",
+   "ty_le": 0.9432052815544533,
+   "chieu_cao": 435
+  },
+  {
+   "file": "guard_one_voice_corr_idle_3.png",
+   "hanh_dong": "idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    238,
+    464,
+    771,
+    826
+   ],
+   "sha256": "1e63c00db369fdeebb38c3db264e03a00d3445dcead5102aa6fa987ea64c5148",
+   "ty_le": 0.9432052815544533,
+   "chieu_cao": 362
+  },
+  {
+   "file": "guard_one_voice_corr_idle_4.png",
+   "hanh_dong": "idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    248,
+    457,
+    771,
+    828
+   ],
+   "sha256": "d1f92ec593b95368969a558920c1f30bc1a4faa0f971c49ab0b1d6e8de6a6c9e",
+   "ty_le": 0.9432052815544533,
+   "chieu_cao": 371
+  },
+  {
+   "file": "guard_one_voice_corr_attack_1.png",
+   "hanh_dong": "attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    667,
+    734
+   ],
+   "bbox": [
+    241,
+    448,
+    756,
+    821
+   ],
+   "sha256": "53119a8eade5b5ea22a89436294e88e505e2c48f72968038adc7ba90036a577b",
+   "ty_le": 0.9383048326972028,
+   "chieu_cao": 373
+  },
+  {
+   "file": "guard_one_voice_corr_attack_2.png",
+   "hanh_dong": "attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    546,
+    690
+   ],
+   "bbox": [
+    235,
+    435,
+    764,
+    887
+   ],
+   "sha256": "9fcaa19f06a273a3310d744be31a3b8b8bf8878b29de25f6cb49ca18bbaf7263",
+   "ty_le": 0.9383048326972028,
+   "chieu_cao": 452
+  },
+  {
+   "file": "guard_one_voice_corr_attack_3.png",
+   "hanh_dong": "attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    740,
+    693
+   ],
+   "bbox": [
+    231,
+    482,
+    786,
+    792
+   ],
+   "sha256": "a5a21f7b98d3dde2f9e159f6e692c282f508f6430fbbc908783a38908aae353f",
+   "ty_le": 0.9383048326972028,
+   "chieu_cao": 310
+  },
+  {
+   "file": "guard_one_voice_corr_attack_4.png",
+   "hanh_dong": "attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    580,
+    720
+   ],
+   "bbox": [
+    246,
+    427,
+    769,
+    872
+   ],
+   "sha256": "4c41970978c3f1aafa22d22d085324089e7b1d143e4d808a2beac3f62a06b116",
+   "ty_le": 0.9383048326972028,
+   "chieu_cao": 445
+  },
+  {
+   "file": "guard_one_voice_corr_guard_1.png",
+   "hanh_dong": "guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    248,
+    465,
+    762,
+    812
+   ],
+   "sha256": "c1435ae83e520f1b092826bf4263f3fa55bb6c68790521b6f069b23dc02114a7",
+   "ty_le": 0.9105691035807596,
+   "chieu_cao": 347
+  },
+  {
+   "file": "guard_one_voice_corr_guard_2.png",
+   "hanh_dong": "guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    257,
+    451,
+    741,
+    834
+   ],
+   "sha256": "c26ce75de55e6191ecb6774a21287cf58b54c8473c4ee3beae00d29735fecd52",
+   "ty_le": 0.9105691035807596,
+   "chieu_cao": 383
+  },
+  {
+   "file": "guard_one_voice_corr_guard_3.png",
+   "hanh_dong": "guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    270,
+    468,
+    743,
+    843
+   ],
+   "sha256": "3976df32fa79cbc633d88c7e59b285b233df9383da2a16acec7dc11bc89a6443",
+   "ty_le": 0.9105691035807596,
+   "chieu_cao": 375
+  },
+  {
+   "file": "guard_one_voice_corr_guard_4.png",
+   "hanh_dong": "guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    257,
+    456,
+    764,
+    839
+   ],
+   "sha256": "938fa22b22b8b69f9f8a42a6c726c7d7641a9568cff380841ef2c726825362b3",
+   "ty_le": 0.9105691035807596,
+   "chieu_cao": 383
+  },
+  {
+   "file": "guard_one_voice_corr_cast_1.png",
+   "hanh_dong": "cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    586,
+    707
+   ],
+   "bbox": [
+    248,
+    454,
+    776,
+    849
+   ],
+   "sha256": "df1ba5fd440d501c65fe609b44b01c6dbc6f29300505e1e076dfe93edb558fc4",
+   "ty_le": 0.9747096248171014,
+   "chieu_cao": 395
+  },
+  {
+   "file": "guard_one_voice_corr_cast_2.png",
+   "hanh_dong": "cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    555,
+    693
+   ],
+   "bbox": [
+    246,
+    462,
+    771,
+    865
+   ],
+   "sha256": "461ff7c6acbe652f9ab481185911d0a2b7b78ca649979e771dea70156f9d4c60",
+   "ty_le": 0.9747096248171014,
+   "chieu_cao": 403
+  },
+  {
+   "file": "guard_one_voice_corr_cast_3.png",
+   "hanh_dong": "cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    545,
+    700
+   ],
+   "bbox": [
+    240,
+    461,
+    798,
+    879
+   ],
+   "sha256": "2b56985a3bfe045925af266311112dc77bc390ec55200204b8d34f662897091b",
+   "ty_le": 0.9747096248171014,
+   "chieu_cao": 418
+  },
+  {
+   "file": "guard_one_voice_corr_cast_4.png",
+   "hanh_dong": "cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    602,
+    722
+   ],
+   "bbox": [
+    247,
+    423,
+    773,
+    864
+   ],
+   "sha256": "77dbb9904b0df25d338674d68b69aba2cc095294d631f9a4ddce87f8ec653635",
+   "ty_le": 0.9747096248171014,
+   "chieu_cao": 441
+  },
+  {
+   "file": "guard_one_voice_corr_hurt_1.png",
+   "hanh_dong": "hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    251,
+    458,
+    768,
+    803
+   ],
+   "sha256": "73ebd65298f56de0c509aac8e87de485b750348cbf1f35cd68275fc575e54f8e",
+   "ty_le": 0.9321727832973106,
+   "chieu_cao": 345
+  },
+  {
+   "file": "guard_one_voice_corr_hurt_2.png",
+   "hanh_dong": "hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    250,
+    448,
+    746,
+    863
+   ],
+   "sha256": "2f9f73fc5e079ad2502a9d988eec40c793967e9ea4cb3b327b9657086fb875f5",
+   "ty_le": 0.9321727832973106,
+   "chieu_cao": 415
+  },
+  {
+   "file": "guard_one_voice_corr_hurt_3.png",
+   "hanh_dong": "hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    243,
+    380,
+    739,
+    853
+   ],
+   "sha256": "2b35565e7807038aaa434d6c534e0d595e486e9e9c171d1284d5db1e7c043b5e",
+   "ty_le": 0.9321727832973106,
+   "chieu_cao": 473
+  },
+  {
+   "file": "guard_one_voice_corr_hurt_4.png",
+   "hanh_dong": "hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    252,
+    453,
+    764,
+    832
+   ],
+   "sha256": "6f16236591a277c4c9d6b2af38109e401e8c2dbd16c211263095f42cadb04070",
+   "ty_le": 0.9321727832973106,
+   "chieu_cao": 379
+  },
+  {
+   "file": "guard_one_voice_corr_stun_1.png",
+   "hanh_dong": "stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    245,
+    445,
+    773,
+    837
+   ],
+   "sha256": "ce1ae1dd8a2996d36841287f94475492320f45147e1407341e228b6565dd53d8",
+   "ty_le": 0.9409444037301293,
+   "chieu_cao": 392
+  },
+  {
+   "file": "guard_one_voice_corr_stun_2.png",
+   "hanh_dong": "stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    255,
+    391,
+    713,
+    894
+   ],
+   "sha256": "a7b3358d7482e87d02eecc1b56aa5699c5fb301b503789b848e890b835f4989d",
+   "ty_le": 0.9409444037301293,
+   "chieu_cao": 503
+  },
+  {
+   "file": "guard_one_voice_corr_stun_3.png",
+   "hanh_dong": "stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    255,
+    480,
+    758,
+    813
+   ],
+   "sha256": "7f5edecb3be390d98087e642eb19dcb1dfed7947e09c788b2de4fd76404b585b",
+   "ty_le": 0.9409444037301293,
+   "chieu_cao": 333
+  },
+  {
+   "file": "guard_one_voice_corr_stun_4.png",
+   "hanh_dong": "stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    243,
+    459,
+    777,
+    828
+   ],
+   "sha256": "51f3badbeb644a56d2d602c798860da458b65138af26d3350de9876eee3f49b5",
+   "ty_le": 0.9409444037301293,
+   "chieu_cao": 369
+  },
+  {
+   "file": "guard_one_voice_corr_dodge_1.png",
+   "hanh_dong": "dodge",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    238,
+    434,
+    762,
+    824
+   ],
+   "sha256": "345382b93c536aba4a323ea1960498d8e1e6cd0ba3ff6cb34e0022d23489a72a",
+   "ty_le": 0.9834439625411487,
+   "chieu_cao": 390
+  },
+  {
+   "file": "guard_one_voice_corr_dodge_2.png",
+   "hanh_dong": "dodge",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    240,
+    474,
+    748,
+    819
+   ],
+   "sha256": "de5d1f68e6626fe7c2b48b6e19c5c075746fdd42997baddbe08f03684ebed7ea",
+   "ty_le": 0.9834439625411487,
+   "chieu_cao": 345
+  },
+  {
+   "file": "guard_one_voice_corr_dodge_3.png",
+   "hanh_dong": "dodge",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    254,
+    415,
+    767,
+    881
+   ],
+   "sha256": "5629e895bb002227c50af45b65add43b8f1356bc24961abcfbee958821dc5e15",
+   "ty_le": 0.9834439625411487,
+   "chieu_cao": 466
+  },
+  {
+   "file": "guard_one_voice_corr_dodge_4.png",
+   "hanh_dong": "dodge",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    241,
+    469,
+    780,
+    821
+   ],
+   "sha256": "24924e85c4c1710c75817fbcb08133b2492278b1a26c814f8e931be818c7ebd6",
+   "ty_le": 0.9834439625411487,
+   "chieu_cao": 352
+  },
+  {
+   "file": "guard_one_voice_corr_ultimate_1.png",
+   "hanh_dong": "ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    636,
+    734
+   ],
+   "bbox": [
+    270,
+    428,
+    742,
+    840
+   ],
+   "sha256": "fb9688ce3173c7b3be0e89967bda20d1fe32b57249c9b15abe80f429d6eceeef",
+   "ty_le": 0.861003131648302,
+   "chieu_cao": 412
+  },
+  {
+   "file": "guard_one_voice_corr_ultimate_2.png",
+   "hanh_dong": "ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    550,
+    687
+   ],
+   "bbox": [
+    278,
+    427,
+    739,
+    860
+   ],
+   "sha256": "68c84d991412d4ee18ccab9616393f4e2fb0d585a6f9aa18c30f10379d44f998",
+   "ty_le": 0.861003131648302,
+   "chieu_cao": 433
+  },
+  {
+   "file": "guard_one_voice_corr_ultimate_3.png",
+   "hanh_dong": "ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    578,
+    630
+   ],
+   "bbox": [
+    251,
+    437,
+    742,
+    872
+   ],
+   "sha256": "9c23d26bcbf217bfb7f9cf85162c9a4cd0e44311fa770f7597f4ea5fac6b8c83",
+   "ty_le": 0.861003131648302,
+   "chieu_cao": 435
+  },
+  {
+   "file": "guard_one_voice_corr_ultimate_4.png",
+   "hanh_dong": "ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "diem_phat": [
+    692,
+    745
+   ],
+   "bbox": [
+    278,
+    447,
+    749,
+    825
+   ],
+   "sha256": "32838a63eeb5cde79f3d7459e7f21f79b789787745418ef6a1346e31f1106958",
+   "ty_le": 0.861003131648302,
+   "chieu_cao": 378
+  },
+  {
+   "file": "guard_one_voice_corr_ko_1.png",
+   "hanh_dong": "ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    227,
+    443,
+    750,
+    876
+   ],
+   "sha256": "100dc342e89aa826eee01ac2b6e6ffe91bb99f3de85cb4853372884cb8b214ff",
+   "ty_le": 1.0,
+   "chieu_cao": 433
+  },
+  {
+   "file": "guard_one_voice_corr_ko_2.png",
+   "hanh_dong": "ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    238,
+    415,
+    754,
+    881
+   ],
+   "sha256": "7f16561bd3c260d60b53f5c14ce214503f526fbf2bd378024f90d64b3832f649",
+   "ty_le": 1.0,
+   "chieu_cao": 466
+  },
+  {
+   "file": "guard_one_voice_corr_ko_3.png",
+   "hanh_dong": "ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    493,
+    811
+   ],
+   "bbox": [
+    216,
+    662,
+    770,
+    960
+   ],
+   "sha256": "b32d3ee59ed36f6b9d306b341b74de0177ab28f02165f43e73d35f9b0907239a",
+   "ty_le": 1.0,
+   "chieu_cao": 298
+  },
+  {
+   "file": "guard_one_voice_corr_ko_4.png",
+   "hanh_dong": "ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    502,
+    834
+   ],
+   "bbox": [
+    222,
+    709,
+    783,
+    960
+   ],
+   "sha256": "35d923975bf199c364f3174a31af0064e9b813b8fb0fd296f8a9c31a274bef50",
+   "ty_le": 1.0,
+   "chieu_cao": 251
+  },
+  {
+   "file": "guard_one_voice_corr_victory_1.png",
+   "hanh_dong": "victory",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    250,
+    460,
+    774,
+    812
+   ],
+   "sha256": "d61d4b92ce22bb0cecc20d7c8a16123b6699105b722b4b4757055cf7e9f1d2e8",
+   "ty_le": 0.9461219374777999,
+   "chieu_cao": 352
+  },
+  {
+   "file": "guard_one_voice_corr_victory_2.png",
+   "hanh_dong": "victory",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    248,
+    450,
+    764,
+    869
+   ],
+   "sha256": "58e08e558ea14a86c948700fa9d035e59679bc5ef69ebe336ddae3aa40747142",
+   "ty_le": 0.9461219374777999,
+   "chieu_cao": 419
+  },
+  {
+   "file": "guard_one_voice_corr_victory_3.png",
+   "hanh_dong": "victory",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    267,
+    415,
+    766,
+    934
+   ],
+   "sha256": "037f54a5d748ef1e855104b883e02631bbfbf7e1d96f6442dfd543c906d1a448",
+   "ty_le": 0.9461219374777999,
+   "chieu_cao": 519
+  },
+  {
+   "file": "guard_one_voice_corr_victory_4.png",
+   "hanh_dong": "victory",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "tam_than": [
+    512,
+    638
+   ],
+   "bbox": [
+    248,
+    462,
+    774,
+    799
+   ],
+   "sha256": "606f8bb4cf560cc4de0f908393646691f6d9829fa4fb23b0bba032d2968ce76d",
+   "ty_le": 0.9461219374777999,
+   "chieu_cao": 337
+  }
+ ],
+ "can_xem": [],
+ "so_sanh": [
+  [
+   0.27847,
+   "idle",
+   1,
+   3
+  ],
+  [
+   0.32085,
+   "idle",
+   1,
+   4
+  ],
+  [
+   0.42216,
+   "idle",
+   3,
+   4
+  ],
+  [
+   0.72075,
+   "hurt",
+   1,
+   4
+  ],
+  [
+   0.72707,
+   "guard",
+   1,
+   4
+  ],
+  [
+   0.76351,
+   "cast",
+   2,
+   3
+  ],
+  [
+   0.77662,
+   "guard",
+   2,
+   3
+  ],
+  [
+   0.79193,
+   "ultimate",
+   1,
+   4
+  ],
+  [
+   0.80563,
+   "cast",
+   1,
+   4
+  ],
+  [
+   0.82739,
+   "stun",
+   1,
+   4
+  ],
+  [
+   0.83268,
+   "guard",
+   1,
+   2
+  ],
+  [
+   0.83641,
+   "guard",
+   2,
+   4
+  ],
+  [
+   0.83874,
+   "ultimate",
+   2,
+   4
+  ],
+  [
+   0.8412,
+   "attack",
+   1,
+   4
+  ],
+  [
+   0.86109,
+   "dodge",
+   1,
+   3
+  ],
+  [
+   0.86907,
+   "victory",
+   1,
+   4
+  ],
+  [
+   0.87289,
+   "guard",
+   1,
+   3
+  ],
+  [
+   0.87936,
+   "ultimate",
+   1,
+   2
+  ],
+  [
+   0.88264,
+   "ko",
+   3,
+   4
+  ],
+  [
+   0.89061,
+   "dodge",
+   1,
+   4
+  ],
+  [
+   0.90079,
+   "idle",
+   2,
+   4
+  ],
+  [
+   0.9021,
+   "attack",
+   1,
+   3
+  ],
+  [
+   0.91063,
+   "guard",
+   3,
+   4
+  ],
+  [
+   0.93538,
+   "hurt",
+   3,
+   4
+  ],
+  [
+   0.93953,
+   "dodge",
+   2,
+   4
+  ],
+  [
+   0.94188,
+   "idle",
+   2,
+   3
+  ],
+  [
+   0.95086,
+   "stun",
+   1,
+   2
+  ],
+  [
+   0.95166,
+   "idle",
+   1,
+   2
+  ],
+  [
+   0.95415,
+   "cast",
+   2,
+   4
+  ],
+  [
+   0.95562,
+   "victory",
+   1,
+   2
+  ],
+  [
+   0.95645,
+   "ultimate",
+   2,
+   3
+  ],
+  [
+   0.96022,
+   "ultimate",
+   1,
+   3
+  ],
+  [
+   0.96227,
+   "dodge",
+   3,
+   4
+  ],
+  [
+   0.97134,
+   "dodge",
+   1,
+   2
+  ],
+  [
+   0.97439,
+   "cast",
+   1,
+   3
+  ],
+  [
+   0.98301,
+   "hurt",
+   2,
+   4
+  ],
+  [
+   0.98598,
+   "attack",
+   3,
+   4
+  ],
+  [
+   0.98635,
+   "hurt",
+   2,
+   3
+  ],
+  [
+   0.99028,
+   "hurt",
+   1,
+   3
+  ],
+  [
+   0.99051,
+   "cast",
+   3,
+   4
+  ],
+  [
+   0.99392,
+   "cast",
+   1,
+   2
+  ],
+  [
+   0.99978,
+   "ko",
+   1,
+   2
+  ],
+  [
+   1.0288,
+   "ultimate",
+   3,
+   4
+  ],
+  [
+   1.03205,
+   "stun",
+   2,
+   4
+  ],
+  [
+   1.04469,
+   "stun",
+   3,
+   4
+  ],
+  [
+   1.04489,
+   "dodge",
+   2,
+   3
+  ],
+  [
+   1.04632,
+   "stun",
+   1,
+   3
+  ],
+  [
+   1.05342,
+   "victory",
+   2,
+   4
+  ],
+  [
+   1.07,
+   "hurt",
+   1,
+   2
+  ],
+  [
+   1.09349,
+   "victory",
+   2,
+   3
+  ],
+  [
+   1.10595,
+   "attack",
+   1,
+   2
+  ],
+  [
+   1.10642,
+   "attack",
+   2,
+   4
+  ],
+  [
+   1.11642,
+   "victory",
+   1,
+   3
+  ],
+  [
+   1.17377,
+   "stun",
+   2,
+   3
+  ],
+  [
+   1.19321,
+   "victory",
+   3,
+   4
+  ],
+  [
+   1.19827,
+   "attack",
+   2,
+   3
+  ],
+  [
+   1.65788,
+   "ko",
+   1,
+   3
+  ],
+  [
+   1.70224,
+   "ko",
+   2,
+   3
+  ],
+  [
+   1.73925,
+   "ko",
+   1,
+   4
+  ],
+  [
+   1.74011,
+   "ko",
+   2,
+   4
+  ]
+ ],
+ "canh_bao": []
+}

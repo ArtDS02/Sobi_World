@@ -1,0 +1,20 @@
+{
+  "id": "stone__phu_c2_a",
+  "attempt": 2,
+  "prompt": "Use case: stylized-concept. Image 1 is coastal color context only. Remaining images provide warm lighting and soft brushwork examples. Paint ONE large solid overhanging rocky cave roof, like a broad low bluff of tide-eroded stone seen from above. Use the LAST reference for the dense unbroken coverage and naturally irregular silhouette ONLY. Replace all foliage entirely with rocks. Almost rectangular mass with asymmetric rocky edges. Fill the whole interior SOLID with broad slabs of layered windswept rock. A curving rim of boulders along the front with a thin dark bottom edge. No doorway or visible cave interior, no detached rocks or trees. Subtle salt crusts and patches of muted dull olive lichen. Most of this object should be DARK weathered slate with mauve-gray shadows (#443949), muted stone midtones (#514951), sparse warm bevels (#947862). Wide landscape 6:5. Fully visible subject at least 1100 px wide and 915 px tall.\nHand-painted fantasy world map object, 3/4 overhead with the front facing the viewer and the upper plane visible. A few broad rounded groups of brush strokes with thin darker local edges. Low-key lighting with warm soft upper left ridges, violet cool shadows lower right and deeply shaded underside. Muted colors. True transparent PNG. One complete isolated subject only, clear margins on every side. Absolutely no ground, surrounding debris, shadow cast underneath, aura, fog, thick outlines, lettering, emblem, frame or watermark. No photorealism, shiny 3D, vector graphics or pixel art.\nDarken the entire stone mass by twenty percent from standard rock references. Most of the rock planes in muted deep plum grey, understated sunlight on few sharp edges only.",
+  "refs": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/phu_khu_an.png"
+  ],
+  "hashes": [
+    "8DA1BF63E6AFFE3654237506DC0485D6C3FEB9110BC23167E4E94002E4122928",
+    "F2662860E9B39AF1CC2F232C0CF2B48F7EB17D3F44DD0257A20ABCB93D541B13",
+    "1F96CDAF36DF2ECF9069C47FEF2F254A292C9A7E87C8880C02C5E21719609488",
+    "6908FFFB89586527232CB2F6738F8092AD1379967A3C8E45B2D42E030D81DBF3"
+  ],
+  "change": "Darken the entire stone mass by twenty percent from standard rock references. Most of the rock planes in muted deep plum grey, understated sunlight on few sharp edges only.",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}

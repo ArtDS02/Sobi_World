@@ -1,0 +1,16 @@
+{
+  "prompt": "One original isolated bitmap sprite, one subject only, on true alpha transparency. Top-down three-quarter orthographic view for a cozy adventure game, camera tilts down by approximately sixty degrees. Match the muted color of the supplied new map terrain image and the hand-painted local asset reference. Take only painterly contrast, texture and viewpoint from the style reference; do not copy its shapes. Painted in matte volumetric brushwork with soft lighting from the upper-left, no linework, no vector, no 3D-render look. No cast shadow, no pedestal, floor or terrain island, no ground marks, no bloom and no border, text, characters or symbols unless stated. Transparent all the way around the exact silhouette and in every visible hole. Full subject in frame, maximal usable native size, generous clear margin. Subject: A low dense tuft of broad ribbon-like marsh sedge leaves arranged into two small contrasting fans, scattered brown aged leaf tips and silent pine-smoke green midtone. Strongly different silhouette, wider and lower, no seed heads. Roots invisible, no substrate, seashells, flowers or surface beneath. Target on-map design footprint approximately 1.5 by 1.2 tiles; use it to determine object's aspect ratio and proportions, not as a drawn background. Make the two leaf fans climb nearly as high as the plant is wide. Actual opaque silhouette width-to-height about 1.25:1; several bold upright curved leaves rise from both fans, one noticeably high near the left. Unlike a rosette it does not lie low or flat. Dark green-black olive main blades #3e4930 and #49533b, faint tips not lighter than #62634d. Display original asset in the center of an art canvas with visible blank margins. Exposure only: make the broad main leaves substantially darker than the two attached existing variants. Keep the main mass around RGB (60,65,51), visibly dark grayish forest olive. Restrict tiny brown tips to the extremes. Desired median 65/255. The final two references show existing variants to distinguish this one from.",
+  "change": " Exposure only: make the broad main leaves substantially darker than the two attached existing variants. Keep the main mass around RGB (60,65,51), visibly dark grayish forest olive. Restrict tiny brown tips to the extremes. Desired median 65/255. The final two references show existing variants to distinguish this one from.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/map/map_forest_marsh/chon/nen-5120.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/lau_say_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/lau_say_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/rung/foliage__co_dam_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/rung/foliage__co_dam_b.png"
+  ],
+  "transparent_background": true,
+  "id": "foliage__co_dam_c",
+  "attempt": 1,
+  "old_attempts": 3,
+  "limit": 1
+}

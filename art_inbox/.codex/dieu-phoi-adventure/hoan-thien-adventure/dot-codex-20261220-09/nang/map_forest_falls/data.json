@@ -1,0 +1,18 @@
+{
+ "before": "98aac7ee0cfe9cdfe177303c18fc11d04e1817b13ab95e8b454195363c9c6716",
+ "source": "d4498522349711d17939614cc1309123607ea46620dd52c6da8e242f55750a7e",
+ "extra": 4,
+ "changes": {},
+ "values": {
+  "chest_n2_shelf": 0.05713,
+  "chest_n2_cave": 0.09191,
+  "chest_n2_nook": 0.05547,
+  "chest_n2_glade": 0.06828,
+  "chest_n2_bank": 0.06902,
+  "gate_n2_boulder": 0.20065,
+  "map_forest_falls": 0.21548,
+  "exit_n2_west": 0.25964,
+  "exit_n2_south": 0.10789,
+  "exit_n2_east": 0.2076
+ }
+}

@@ -4,12 +4,15 @@
 // coins and materials on technologies in a fixed order. It never uses potions in a battle, so the numbers it prints are a floor.
 // Imports only src/.
 import { claimStarter, collectLoot, equipItem } from '../../src/areas/adventure/logic/actions/camp';
-import { battleAct, closeRun, enterNode, startRun } from '../../src/areas/adventure/logic/actions/run';
+import { closeRun, startRun } from '../../src/areas/adventure/logic/actions/run';
+import { spendSp, walkTrip } from './adventureTrip';
 import { EQUIPMENT_DEFS, PREP_ITEMS, ZONE_LIST } from '../../src/areas/adventure/logic/config/content';
 import { adventureOf, hasAdventure } from '../../src/areas/adventure/logic/save/lens';
 import { hatchEgg } from '../../src/areas/farm/logic/actions/hatchEgg';
 import { sellItem } from '../../src/areas/farm/logic/actions/sellItem';
 import { setPurpose } from '../../src/areas/farm/logic/actions/setPurpose';
+import { buyPig } from '../../src/areas/farm/logic/actions/buyPig';
+import { BREEDS, BREED_IDS } from '../../src/areas/farm/logic/config/breeds';
 import { liftFarmAction } from '../../src/areas/farm/logic/world';
 import { collectCraft, startCraft } from '../../src/areas/garden/logic/actions/buildings';
 import { gardenOf, hasGarden } from '../../src/areas/garden/logic/save/lens';
@@ -61,10 +64,21 @@ const stat = (_b: Bot, item: string, slot: (typeof EQUIPMENT_SLOTS)[number]): nu
 function raiseParty(b: Bot) {
   const have = b.farm().pigs.filter((p) => p.purpose === 'ADVENTURE').length;
   let need = PARTY - have;
+  // Only combat animals fight (adventure-big-update-1 §14): the bot raises the ones it has, and buys the cheapest one it can.
   for (const p of b.farm().pigs) {
     if (need <= 0) break;
-    if (p.purpose === 'ADVENTURE' || p.pregnancy !== null || p.growthProgress < 50) continue;
+    if (p.purpose === 'ADVENTURE' || p.pregnancy !== null || p.growthProgress < 50 || !BREEDS[p.breed]?.fighter) continue;
     if (b.act('adventure', liftFarmAction((s, c) => setPurpose(s, { pigId: p.id, purpose: 'ADVENTURE' }, c)))) need -= 1;
+  }
+  const waiting = b.farm().pigs.filter((p) => p.purpose !== 'ADVENTURE' && BREEDS[p.breed]?.fighter).length;
+  if (need > 0 && waiting === 0) {
+    // A mixed team fares better: the cheapest breed it does not have yet first.
+    const owned = new Set(b.farm().pigs.map((p) => p.breed));
+    const buyable = BREED_IDS.filter((id) => BREEDS[id].fighter && BREEDS[id].buyGold !== null && BREEDS[id].enabled).sort((x, y) => Number(owned.has(x)) - Number(owned.has(y)) || BREEDS[x].buyGold! - BREEDS[y].buyGold!);
+    for (const breed of buyable) {
+      if (b.coins() < RESERVE + BREEDS[breed].buyGold!) continue;
+      if (b.act('pigs bought', liftFarmAction((s, c) => buyPig(s, { breed, gender: 'MALE' }, c)))) break;
+    }
   }
 }
 
@@ -109,14 +123,6 @@ function prepFor(b: Bot): string[] {
   return Object.keys(PREP_ITEMS).filter((id) => b.bag(id) > 0).slice(0, slots);
 }
 
-function playRun(b: Bot) {
-  for (let guard = 0; guard < 120; guard += 1) {
-    const run = adventureOf(b.world).run;
-    if (!run || run.phase === 'done') return;
-    if (!b.act('adventure', run.phase === 'battle' ? (w, c) => battleAct(w, { action: 'auto' }, c) : (w, c) => enterNode(w, c))) return;
-  }
-}
-
 function goOut(b: Bot) {
   const roster = AREAS.roster(b.world);
   for (let round = 0; round < 6; round += 1) {
@@ -142,7 +148,7 @@ function goOut(b: Bot) {
       if (started) break;
     }
     if (!started) return;
-    playRun(b);
+    walkTrip(b);
     const run = adventureOf(b.world).run;
     if (run?.result === 'win') {
       b.adv.wins += 1;
@@ -164,6 +170,7 @@ export function adventureRoutine(b: Bot) {
   if (!adventureOf(b.world).starterClaimed) b.act('adventure', (w, c) => claimStarter(w, { give: (x, g, cc) => AREAS.give(x, g, cc) }, c));
   b.act('adventure', (w, c) => collectLoot(w, c));
   raiseParty(b);
+  spendSp(b);
   buyTechs(b);
   kitchen(b);
   goOut(b);
@@ -174,7 +181,7 @@ export function adventureRoutine(b: Bot) {
 }
 
 /** What a tidy player keeps of each item; the rest of what can be sold is sold (a bag of 40 slots is for what is used). */
-const KEEP: Record<string, number> = { item_ancient_cog: 40, item_ancient_rune: 12, item_mountain_ore: 40, item_forest_herb: 40, item_beast_fang: 40, item_pure_water: 12, item_flower_rainbow_rose: 6, item_potion_battle: 3, item_potion_healing: 3, item_potion_mood: 3 };
+const KEEP: Record<string, number> = { item_ancient_cog: 40, item_ancient_rune: 12, item_mountain_ore: 40, item_forest_herb: 40, item_beast_fang: 40, item_pure_water: 12, item_flower_rainbow_rose: 12, item_potion_battle: 3, item_potion_healing: 3, item_potion_mood: 3 };
 
 function declutter(b: Bot) {
   for (const [id, item] of Object.entries(ITEMS)) {

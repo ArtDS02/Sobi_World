@@ -1,0 +1,610 @@
+{
+ "I/nen_turtle_thuong": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_turtle_thuong.png",
+  "sha": "a00d516f46b0e18d0d7659d3eb6ea7c9bc0a9099024a6537fcd959ac7ac93b95",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/nen/goc/nen_turtle_thuong-1.png",
+   "sha256": "8698957670974c04ee234ddd35c09c5706c9e16fa8c83b4b41d6185e279f08d5"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     8.28832319591033,
+     52.40454590768617
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     12.908654901347553,
+     46.41588527302813
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     7.992990328715936,
+     51.68473001741823
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_turtle_trum": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_turtle_trum.png",
+  "sha": "fd75e7f9638081b536a0f27f4c3489b5ce93f609439b3e23a129009dd2a77510",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/nen/goc/nen_turtle_trum-1.png",
+   "sha256": "6c72093d36c74db0c4c0b046430ee8751e0b7f743569020dcf35dc1d13aa8ff1"
+  },
+  "cat": [
+   36,
+   16,
+   1636,
+   916
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     6.867022254521929,
+     48.006479912271956
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     12.227313402385361,
+     48.282499409030024
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     6.167359364652107,
+     50.40584478420747
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_storm_thuong": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_storm_thuong.png",
+  "sha": "ebbee38b5dbdd2dd3ce1882c9453534307b915c87ced9a49e99e264f0778aae9",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/nen/goc/nen_storm_thuong-1.png",
+   "sha256": "d72edf25656a4c14a2c0c59ff7aa4bb11e1b48b70cae273cb702151608738772"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     9.841762592587147,
+     28.960422689662046
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     19.28996861385956,
+     25.048916555039003
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     11.192847083797993,
+     29.742403715889296
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_storm_trum": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_storm_trum.png",
+  "sha": "182c104e5beb0ffad5eadb5b7132e221f5e7299b4c0eda9f9d70b0b56b1ff802",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/nen/goc/nen_storm_trum-1.png",
+   "sha256": "35b1e9f4e42b4ccc30f852b52021b435398423685581d79fba1b466bfc4ab1bb"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     9.858879600073852,
+     20.24155119130695
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     17.114929412054224,
+     22.93262942242534
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     12.523518565883748,
+     24.397232436616992
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_darklamp_thuong": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_darklamp_thuong.png",
+  "sha": "710db20129eaa6fc3e1605d6faa9ba73cb80343d01091a4dabc2bc54b332b8a2",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/nen/goc/nen_darklamp_thuong-1.png",
+   "sha256": "f287f6ecb5be36ba28046578d67de4816f6283d3813e67a24a881a6b14f2f2fb"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     7.424686266054479,
+     78.12690658957233
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     21.043432175162316,
+     72.10981010164684
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     8.514767182088878,
+     76.82436616992452
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_darklamp_trum": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_darklamp_trum.png",
+  "sha": "29178f40fade824cda09c9817ef0fe0c2b77e2c1caef6dd98280218c782c91e5",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/nen/goc/nen_darklamp_trum-2.png",
+   "sha256": "9dcfde72973f2adc5c11f1994867e2df243dba2d19cb9e334e840efdd0b31eab"
+  },
+  "cat": [
+   36,
+   33,
+   1636,
+   933
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     9.176587550823713,
+     31.714784169075866
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     17.05688846152361,
+     49.11562524623749
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     12.86825134387982,
+     51.38368492355332
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_hollow_canve": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_hollow_canve.png",
+  "sha": "ff95f14961512635f146ff7f1d2ef5ca7746dc840ecda3d2479d1357382a055a",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/nen/goc/nen_hollow_canve-3.png",
+   "sha256": "b3344a125fcfe6d320e97ea1747d3bc791697121712b92ee5c040f97b0d798da"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     6.241761875639972,
+     59.24384408334164
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     25.154013045952226,
+     50.083397683397685
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     9.759126843320516,
+     56.853203019160055
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ },
+ "I/nen_hollow_trumcuoi": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_hollow_trumcuoi.png",
+  "sha": "d7e167f1e722fd9350b03d2611148743507aad67bd696611b17d40ab5823c326",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/nen/goc/nen_hollow_trumcuoi-2.png",
+   "sha256": "55f652cc1217047a2a2f8284741bb839b3b2689c4f8ccaad34d4ee73b9a82a0f"
+  },
+  "cat": [
+   36,
+   5,
+   1636,
+   905
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     8.454547649182224,
+     60.6241650882265
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     15.820307540132651,
+     55.6869277440706
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     8.33039853468041,
+     56.971550222566286
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ }
+}

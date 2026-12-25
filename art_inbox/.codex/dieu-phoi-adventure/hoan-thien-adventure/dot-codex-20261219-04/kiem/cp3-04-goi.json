@@ -1,0 +1,101 @@
+{
+ "version": "ca097d8b47f58434c7cf898dbf36c6c606e721a6588d5829a7827db1df81bfac",
+ "hashes": {
+  "../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png": "3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39",
+  "../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+  "../dot-codex-20261219-04/map/map_mountain_foot/va-cham.png": "0f4d839cef72213236fb971514c21337f9e1d79806ce267b4c29db4ea05e90ac",
+  "../dot-codex-20261219-02/map/map_mountain_foot/truoc.png": "a6232c938406ac33385ef50df9235db12e2741c414a9c25335d9a4105a663d10",
+  "../dot-codex-20261219-04/map/map_mountain_foot/sau.png": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "../dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png": "04a0f83148d499f8bed6aa6d82a18d0311f3e6b3538af04df4febb7ecc9c0817",
+  "../dot-codex-20261219-04/map/map_mountain_foot/soi-toi.jpg": "7829549648fbc76a2ff51cee67c14bfd5b543b2e7ac973f91beaeebae6ffd9e1",
+  "../dot-codex-20261219-04/map/map_mountain_foot/soi-sang.jpg": "a855f1a84e005a271aed2f4700e546ecb5fd228c2adff7520589479525c44883",
+  "../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png": "08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9",
+  "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+  "../dot-codex-20261219-04/map/map_coast_cove/va-cham.png": "ec056fc272d54e7bb4497eaf52b8ac0ce12fbfde338da85e4c4a55492a96f66a",
+  "../dot-codex-20261219-02/map/map_coast_cove/truoc.png": "b0f606034018b93e9a16614092c8890390dc2fc67e5d08ec8a733b6d0da8718f",
+  "../dot-codex-20261219-04/map/map_coast_cove/sau.png": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "../dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+  "../dot-codex-20261219-04/map/map_coast_cove/soi-toi.jpg": "b553bac12729d9450c9f91a3b8f5605e9217f1421ee850c2eb1859836ea05151",
+  "../dot-codex-20261219-04/map/map_coast_cove/soi-sang.jpg": "d83443bd7f722d9fcf229fd00e9755cb7f4c3060ef7207467769dd374ad8c25b"
+ },
+ "items": [
+  {
+   "id": "B/map_mountain_foot",
+   "title": "Chân Núi · lượt 3",
+   "desc": "Chỉ đổi bờ đá để gờ và bóng nằm trọn về phía đá, giữ đủ sàn. §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
+   "pics": [
+    [
+     "Mới · lượt 3",
+     "../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png"
+    ],
+    [
+     "Trước · lượt 2",
+     "../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png"
+    ],
+    [
+     "Xám · biên theo sơ đồ",
+     "../dot-codex-20261219-04/map/map_mountain_foot/va-cham.png"
+    ],
+    [
+     "Trước nới",
+     "../dot-codex-20261219-02/map/map_mountain_foot/truoc.png"
+    ],
+    [
+     "Sau nới",
+     "../dot-codex-20261219-04/map/map_mountain_foot/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png"
+    ],
+    [
+     "Kiểm nền tối",
+     "../dot-codex-20261219-04/map/map_mountain_foot/soi-toi.jpg"
+    ],
+    [
+     "Kiểm nền sáng",
+     "../dot-codex-20261219-04/map/map_mountain_foot/soi-sang.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_coast_cove",
+   "title": "Vịnh Đắm Tàu · lượt 4",
+   "desc": "Chỉ giữ đủ bề rộng cát ở đầu túi tây bằng cách thu gờ đá về phía đá. Giữ nguyên hõm và tuyến. Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới.",
+   "pics": [
+    [
+     "Mới · lượt 4",
+     "../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png"
+    ],
+    [
+     "Trước · lượt 3",
+     "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png"
+    ],
+    [
+     "Xám · biên theo sơ đồ",
+     "../dot-codex-20261219-04/map/map_coast_cove/va-cham.png"
+    ],
+    [
+     "Trước nới",
+     "../dot-codex-20261219-02/map/map_coast_cove/truoc.png"
+    ],
+    [
+     "Sau nới",
+     "../dot-codex-20261219-04/map/map_coast_cove/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png"
+    ],
+    [
+     "Kiểm nền tối",
+     "../dot-codex-20261219-04/map/map_coast_cove/soi-toi.jpg"
+    ],
+    [
+     "Kiểm nền sáng",
+     "../dot-codex-20261219-04/map/map_coast_cove/soi-sang.jpg"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+  "art": "enemy_lamp_eater_p2",
+  "realKey": "adv_enemy_lamp_eater_p2_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_lamp_eater_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_attack_1",
+      "pt": {
+        "x": 92.44140625,
+        "y": 744.7890625
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_attack_2",
+      "pt": {
+        "x": 332.52734375,
+        "y": 711.19140625
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_attack_3",
+      "pt": {
+        "x": 595.48828125,
+        "y": 733.828125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_attack_4",
+      "pt": {
+        "x": 847.25,
+        "y": 732.16015625
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_cast_1",
+      "pt": {
+        "x": 132.47265625,
+        "y": 1266.45703125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_cast_2",
+      "pt": {
+        "x": 380.421875,
+        "y": 1253.11328125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_cast_3",
+      "pt": {
+        "x": 621.9375,
+        "y": 1258.59375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_cast_4",
+      "pt": {
+        "x": 885.8515625,
+        "y": 1263.59765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ultimate_1",
+      "pt": {
+        "x": 122.703125,
+        "y": 2042.16796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ultimate_2",
+      "pt": {
+        "x": 378.0390625,
+        "y": 2038.83203125
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ultimate_3",
+      "pt": {
+        "x": 617.6484375,
+        "y": 2052.17578125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ultimate_4",
+      "pt": {
+        "x": 882.0390625,
+        "y": 2051.4609375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_lamp_eater_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.0000016783079015481703,
+  "fps": 17.98276122927684,
+  "ms": [
+    48.19999999925494,
+    32.09999999962747,
+    26.90000000037253,
+    27,
+    32.80000000074506,
+    27.199999999254942,
+    26.699999999254942,
+    34.40000000037253,
+    27.09999999962747,
+    25.800000000745058,
+    30.300000000745058,
+    29.699999999254942,
+    26.59999999962747
+  ]
+}

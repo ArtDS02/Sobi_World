@@ -1,0 +1,63 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_storm_nest.png",
+ "sha": "3c824df7e77759e8889ffba72535573537afb3e6f101400618ad417408aa07ac",
+ "mau": {
+  "ced8e8": "cbd6e3",
+  "9e8668": "a3a2a0",
+  "787e96": "545e74",
+  "462c22": "5f5264",
+  "ceb28c": "a8a7a5"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  0
+ ],
+ "lat": 235,
+ "hep": [
+  [
+   68.875,
+   0.125,
+   0,
+   4,
+   4.0625
+  ],
+  [
+   68.875,
+   0.375,
+   0,
+   4,
+   4.25
+  ],
+  [
+   16.875,
+   18.375,
+   130.93,
+   4.5,
+   4.59375
+  ],
+  [
+   17.125,
+   18.625,
+   129.35,
+   4.5,
+   4.5625
+  ],
+  [
+   29.375,
+   28.875,
+   110.82,
+   4.5,
+   4.546875
+  ],
+  [
+   29.625,
+   29.125,
+   110.82,
+   4.5,
+   4.75
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_storm_nest.md"
+}

@@ -1,0 +1,93 @@
+# Phiên A · 15/12/2026
+
+[Rà 41 sơ đồ U7 và tình trạng tranh nền](kiem-nen-U7.md). Không còn lượt hợp lệ. Kiểm riêng vị trí mép Phố Đồng Hồ Tắt – Tháp Hải Đăng, chưa có nền Phố đạt để ghép hai tranh. Chuyển sang Rương Giả Biển và Tàn Tích theo phân công.
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 11 | [mimic_coast_corr_idle_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_idle_sheet.png) | ĐẠT | 8.4/10. 1254×1254. Hít nâng nắp, ô 3 tắt mắt, ô 4 hạ nắp hé. Ô 1 dùng lại idle cũ. |
+| 11 | [mimic_coast_corr_attack_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_attack_sheet.png) | ĐẠT | 8.5/10. 1254×1254. Co thấp, đạp vút, rướn cắn chúc nắp, bốn chân ghìm đà. Góc cắn khác tư thế đơn. |
+| 11 | [mimic_coast_corr_guard_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_guard_sheet.png) | CHƯA ĐẠT | 6.3/10. 1254×1254. Ô 3 khi lật nắp ra sau lộ 5 mũi chân thay vì 4. Giữ được ô 1, 2 và 4. |
+| 11 | [mimic_coast_corr_guard_sheet-2.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_guard_sheet-2.png) | CHƯA ĐẠT | 6.4/10. 1254×1254. Ô 3 lộ móng thứ 5 nhỏ dưới bụng giữa đôi chân phải. Không chọn. |
+| 11 | [mimic_coast_corr_guard_sheet-3.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_guard_sheet-3.png) | ĐẠT | 8.4/10. 1254×1254. Chọn lượt 3. Nắp khép kín, thân lệch trái chịu lực trên đúng bốn chân, hé nắp trở lại. |
+| 11 | [mimic_coast_corr_cast_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_cast_sheet.png) | ĐẠT | 8.5/10. 1254×1254. Ô 1 co thấp cuộn lưỡi, 2 sáng xanh trong họng, 3 há đẩy thân ra, 4 rút lưỡi. Không vẽ vòng. |
+| 11 | [mimic_coast_corr_hurt_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_hurt_sheet.png) | ĐẠT | 8.5/10. 1254×1254. Sập nắp, giật lùi nhắm nghiền mắt, chống thấp rồi mở mắt trở lại. Bốn chân đủ. |
+| 11 | [mimic_coast_corr_stun_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_stun_sheet.png) | ĐẠT | 8.3/10. 1254×1254. Ô 2–3 nghiêng về hai phía, mắt tắt, mũi chân gần trùng vị trí. Ô 4 mở mắt. |
+| 11 | [mimic_coast_corr_dodge_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_dodge_sheet.png) | CHƯA ĐẠT | 6.3/10. 1254×1254. Ô 2 có hai mũi nhỏ ở gầm thay vì một. Ô 1, 3, 4 dùng được. |
+| 11 | [mimic_coast_corr_dodge_sheet-2.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_dodge_sheet-2.png) | ĐẠT | 8.3/10. 1254×1254. Lượt 2 đủ bốn chân. Chân cuộn, ngả bật sang trái, đáp thấp và duỗi lại. |
+| 11 | [mimic_coast_corr_ultimate_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_ultimate_sheet.png) | ĐẠT | 8.5/10. 1254×1254. Ô 1 ngửa nắp cuộn lưỡi cao, ô 2 dồn sáng xanh, ô 3 gầm rướn lưỡi ngang, ô 4 sập nắp. |
+| 11 | [mimic_coast_corr_ko_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_ko_sheet.png) | ĐẠT | 1254×1254. 8.1/10. Ô 1 còn 10 px tới biên giữa nhưng nắp nguyên. Khuỵu, chân xoè chạm đất, nằm im. Ô 4 dùng lại ko cũ. |
+| 11 | [mimic_coast_corr_victory_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_victory_sheet.png) | ĐẠT | 1254×1254. 8.4/10. Ép chân, duỗi chân bật, gầm lưỡi cuộn ở đỉnh rồi choãi đáp. Dáng đỉnh co chân khác victory cũ. |
+| 11 | [mimic_coast_corr_prowl_sleep_sheet.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_prowl_sleep_sheet.png) | CHƯA ĐẠT | 1774×887. 6.9/10. Dáng ngủ đúng nhưng dưới chân bên rình có bốn vệt bóng xám. |
+| 11 | [mimic_coast_corr_prowl_sleep_sheet-2.png](bo-tran/11/mimic_coast/goc/mimic_coast_corr_prowl_sleep_sheet-2.png) | ĐẠT | 1774×887. 8.6/10. Rình chân xoè thấp lộ mắt hẹp, ngủ đóng kín nắp thu hết chân. Không còn bóng dưới chân. |
+
+[Rương Giả Biển](bo-tran/11/mimic_coast/kiem/mimic_coast_day-khung-245.png) · 15 ảnh gốc, 10/10 động tác, 40 khung có 12 điểm phát, thêm hai dáng ngoài trận. Dùng lại idle 1 và ko 4 từng byte. Giữ nguyên MASTER hiện có. Căn theo độ dài từ bản lề tới mép đai trước, đối chiếu móng trụ. Đã xem dải 245 px và 96 px trên nền tối, hồng và bóng đen. Tự chấm, chờ duyệt.
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 11 | [mimic_ruins_corr_idle_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_idle_sheet.png) | ĐẠT | 1254×1254. 8.5/10. Ô 1 dùng lại idle cũ, mái nâng, tắt mắt, hạ trong lúc mở mắt. Ba chân trụ thẳng hàng. |
+| 11 | [mimic_ruins_corr_attack_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_attack_sheet.png) | ĐẠT | 1254×1254. 8.3/10. Thu chân nén, bật dài lao phải, kẹp răng khối, chống chân hãm. Ô 2 chân trước nâng hẳn, khác attack cũ. |
+| 11 | [mimic_ruins_corr_guard_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_guard_sheet.png) | ĐẠT | 1254×1254. 8.2/10. Khép mái chắn, trước rương chúc xuống chịu lực, thân lùi nhẹ trên trụ rồi hé nắp. |
+| 11 | [mimic_ruins_corr_cast_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_cast_sheet.png) | ĐẠT | 1254×1254. 8.5/10. Co trụ, ô 2 sáng màu hổ phách trong họng, ô 3 bung lưỡi ngang, thả lưỡi hạ mái. |
+| 11 | [mimic_ruins_corr_hurt_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_hurt_sheet.png) | ĐẠT | 1254×1254. 8.4/10. Trúng đòn cúi đầu, giật lùi mắt nhắm, chân xoè chống và hồi. Dáng cũ nhấc chân sau nên không trùng. |
+| 11 | [mimic_ruins_corr_stun_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_stun_sheet.png) | ĐẠT | 1254×1254. 8.5/10. Lắc người trên ba trụ, lưỡi rũ và mắt tắt giữa hai chiều nghiêng, tỉnh ở ô 4. |
+| 11 | [mimic_ruins_corr_dodge_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_dodge_sheet.png) | CHƯA ĐẠT | 1254×1254. 6.5/10. Ô 1, 3 nhô thêm một bàn chân thứ tư dưới gầm. Ô 2 né lùi và 4 giữ được. |
+| 11 | [mimic_ruins_corr_dodge_sheet-2.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_dodge_sheet-2.png) | ĐẠT | 1254×1254. 8.3/10. Chọn ô 1, 3, 4 lượt 2 có đúng ba chân. Ô 2 dùng lượt 1 tránh nét nhỏ trên đỉnh mái lượt 2. |
+| 11 | [mimic_ruins_corr_ultimate_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_ultimate_sheet.png) | CHƯA ĐẠT | 1254×1254. 6.8/10. Đáy rương uốn cong và chân dài bất thường khi giữ lực ở ô 2. Ô 1, 3, 4 dùng được. |
+| 11 | [mimic_ruins_corr_ultimate_sheet-2.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_ultimate_sheet-2.png) | ĐẠT | 1254×1254. 8.6/10. Chọn lượt 2, chân về đúng tỷ lệ, thân cứng. Nhấc trụ và ngửa nắp, giữ ánh sáng hổ phách trong họng, gầm lao trước, khuỵu. |
+| 11 | [mimic_ruins_corr_ko_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_ko_sheet.png) | ĐẠT | 1254×1254. 8.3/10. Ô 1 dùng hurt cũ có chân sau nhấc khi mất thăng bằng. Chân khuỵu, cằm chạm đất, dùng ko cũ ở ô 4. |
+| 11 | [mimic_ruins_corr_victory_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_victory_sheet.png) | ĐẠT | 1254×1254. 8.2/10. Hạ thấp, nâng chân phải, gầm ở đỉnh, hạ trên ba trụ. Ô 3 chừa 6 px phía trên, không cắt mái. Dáng victory cũ lộ thêm chân nên không dùng. |
+| 11 | [mimic_ruins_corr_prowl_sleep_sheet.png](bo-tran/11/mimic_ruins/goc/mimic_ruins_corr_prowl_sleep_sheet.png) | ĐẠT | 1774×887. 8.1/10. Rình chân phải nhấc nhẹ, ngủ đóng mái, mắt và chân ẩn. Hoa văn ngủ kéo cả sang mặt phải. |
+
+[Rương Giả Tàn Tích](bo-tran/11/mimic_ruins/kiem/mimic_ruins_day-khung-245.png) · 13 ảnh gốc, 10/10 động tác, 40 khung có 12 điểm phát, thêm hai dáng ngoài trận. Dùng lại idle 1, ko 1 (hurt cũ) và ko 4 từng byte. Giữ nguyên MASTER hiện có. Căn theo bề ngang thân rương từ bản lề đến đầu bên phải và bàn chân giữa. Đã xem dải 245 px và 96 px trên nền tối, hồng và bóng đen. Tự chấm, chờ duyệt.
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | [abyss_kraken_corr_p1_intro_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_intro_sheet.png) | ĐẠT | 1536×1024. 8.6/10. Từ cuộn ép thấp nhô lên, ngẩng gầm, xuống thế chiến. Ô 3 dùng intro cũ. |
+| 03 | [abyss_kraken_corr_p1_idle_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_idle_sheet.png) | ĐẠT | 1536×1024. 8.3/10. Ô 1 dùng MASTER, ô 2 dùng idle cũ có đầu nâng vừa hơn và tránh đỉnh móc sát mép. Ô 3 chớp, 4 hạ móc. |
+| 03 | [abyss_kraken_corr_p1_attack_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_attack_sheet.png) | ĐẠT | 1536×1024. 8.5/10. Móc lớn vung cao rồi quất ngang sang phải qua mỏ, thu khuỷu. Dáng tấn công cũ giương tay phía sau nên không trùng. |
+| 03 | [abyss_kraken_corr_p1_guard_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_guard_sheet.png) | ĐẠT | 1536×1024. 8.6/10. Móc lớn cuộn che mặt, nén thấp khi chịu đòn rồi hé mở. Xích và vòng xúc tu dưới ở nguyên. |
+| 03 | [abyss_kraken_corr_p1_cast_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_cast_sheet.png) | ĐẠT | 1536×1024. 8.4/10. Cúi ép ngực, ô 2 sáng xanh sát mỏ, ô 3 vươn đầu há mỏ và thu. Móc lớn còn nguyên. |
+| 03 | [abyss_kraken_corr_p1_hurt_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_hurt_sheet.png) | ĐẠT | 1536×1024. 8.3/10. Gập đầu, ngửa trái, chống bằng vòng xúc tu, ngẩng hồi. Ô 2 còn hé mắt, dáng giật lùi rõ. |
+| 03 | [abyss_kraken_corr_p1_stun_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_stun_sheet.png) | ĐẠT | 1536×1024. 8.6/10. Ô 2, 3 tắt mắt, rũ đầu rồi ngả lùi. Xích thấp giữ đúng điểm tựa để lặp hai chiều. |
+| 03 | [abyss_kraken_corr_p1_dodge_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_dodge_sheet.png) | CHƯA ĐẠT | 1536×1024. 6.6/10. Ô 2 kéo dài đầu, mắt không lùi theo thân. Giữ được ô 1, 3 và 4. |
+| 03 | [abyss_kraken_corr_p1_dodge_sheet-2.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_dodge_sheet-2.png) | CHƯA ĐẠT | 1536×1024. 6.5/10. Ô 2 đầu lùi nhưng lộ thêm một cung tay sau đầu, sát mép ô. Ô 3, 4 rõ. |
+| 03 | [abyss_kraken_corr_p1_dodge_sheet-3.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_dodge_sheet-3.png) | ĐẠT | 1536×1024. 8.0/10 sau tách theo khoảng trống. Mắt rụt sang trái 95 px gốc. Chóp tóc ô 2 tới x=765, vượt đường giữa 3 px. Hai dáng nguyên, khe xám trên 90 px. Cắt hàng trên tại x=718 giữa khe, không sửa hình. |
+| 03 | [abyss_kraken_corr_p1_ultimate_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_ultimate_sheet.png) | CHƯA ĐẠT | 1536×1024. 6.9/10. Ô 3 đầu móc tách đôi và vượt đường giữa 6 px, chưa chọn. Ô 1 và 2 dùng được. |
+| 03 | [abyss_kraken_corr_p1_ultimate_sheet-2.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_ultimate_sheet-2.png) | CHƯA ĐẠT | 1536×1024. 7.1/10. Hết tách đầu móc nhưng ô 3 vẫn vượt vạch hàng, ánh ô 2 có tia nhỏ trong mỏ. Giữ 1 và 4. |
+| 03 | [abyss_kraken_corr_p1_ultimate_sheet-3.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_ultimate_sheet-3.png) | ĐẠT | 1536×1024. 8.5/10. Ô 3 móc liền nguyên, đủ lề. Siết tay trước ngực, giữ sáng trong họng, bung mỏ vươn mạnh rồi ép thân hồi. |
+| 03 | [abyss_kraken_corr_p1_ko_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_ko_sheet.png) | ĐẠT | 1536×1024. 8.4/10. Đầu ngửa, hạ thấp, mỏ chạm cánh tay, móc lớn rũ. Ô cuối giữ ko pha 1 cũ mắt nhắm. |
+| 03 | [abyss_kraken_corr_p1_victory_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_victory_sheet.png) | CHƯA ĐẠT | 1536×1024. 6.9/10. Móc ô 3 vượt vạch giữa 7 px. Ô 2 và 4 giữ được. |
+| 03 | [abyss_kraken_corr_p1_victory_sheet-2.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_victory_sheet-2.png) | ĐẠT | 1536×1024. 8.5/10. Lượt 2 đủ lề, lấy đà cuộn thấp, nhô lên, duỗi cao gầm, hạ. Cùng điểm neo xích. |
+| 03 | [abyss_kraken_corr_p1_map.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p1_map.png) | ĐẠT | 1254×1254. 8.6/10. Dáng phục riêng trong bộ trận, đầu cúi mắt tối, móc vẫn giương. Không thay dáng map thế giới. |
+| 03 | [abyss_kraken_corr_p2_transform_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_transform_sheet.png) | ĐẠT | 1536×1024. 8.3/10 cho dải kết hợp. Lấy ô 1, 2 lượt 1 tới nứt lưng. Ô 3, 4 gốc lấn hàng trên nên dùng dáng transform cũ ngẩng lộ dạng và MASTER pha 2 hạ về thế chiến, giữ nguyên tỷ lệ. |
+| 03 | [abyss_kraken_corr_p2_idle_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_idle_sheet.png) | ĐẠT | 1254×1254. 8.6/10. Ô 1 dùng MASTER pha 2, ô 2 nâng ngực, ô 3 chớp, 4 cúi. Khe móc không dính. |
+| 03 | [abyss_kraken_corr_p2_attack_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_attack_sheet.png) | ĐẠT | 1254×1254. 8.3/10. Trụ trái co, quét vòng cao, ô 3 dùng attack pha 2 cũ vươn ra trúng đích thay cho móc rơi sát mỏ, ô 4 thu về. |
+| 03 | [abyss_kraken_corr_p2_guard_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_guard_sheet.png) | ĐẠT | 1254×1254. 8.2/10. Móc phải chắn mỏ, móc trái hạ che trên đầu, hai xúc tu chồng nhau khi chịu đòn rồi tách ra. |
+| 03 | [abyss_kraken_corr_p2_cast_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_cast_sheet.png) | CHƯA ĐẠT | 1254×1254. 6.9/10. Ô đầu hai đầu móc chạm nhau khi cúi. Giữ được ô 2 đến 4. |
+| 03 | [abyss_kraken_corr_p2_cast_sheet-2.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_cast_sheet-2.png) | CHƯA ĐẠT | 1254×1254. 7.0/10. Ô 1 hai móc tách rõ nhưng quá gần idle, cần tư thế vận lực riêng. |
+| 03 | [abyss_kraken_corr_p2_cast_sheet-3.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_cast_sheet-3.png) | ĐẠT | 1254×1254. 8.5/10. Ô 1 cúi thấp, 3, 4 dang móc rồi thu. Riêng ô 2 dùng lượt 1, sáng xanh sát mỏ. |
+| 03 | [abyss_kraken_corr_p2_hurt_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_hurt_sheet.png) | ĐẠT | 1254×1254. 8.4/10. Đầu giật ngửa trái, tay lớn co, hạ xuống vòng tay trước rồi hồi. Hai đầu xích trụ đúng vị trí. |
+| 03 | [abyss_kraken_corr_p2_stun_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_stun_sheet.png) | ĐẠT | 1254×1254. 8.5/10. Đôi móc khác cao, tắt mắt ô 2–3, chao về hai hướng. Xích và vòng tay thấp giữ yên. |
+| 03 | [abyss_kraken_corr_p2_ultimate_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_ultimate_sheet.png) | ĐẠT | 1254×1254. 8.6/10. Hai móc co thấp, ngẩng cao dồn sáng trong mỏ, ô 3 bật toàn thân gầm, chống thấp khi đáp. |
+| 03 | [abyss_kraken_corr_p2_ko_sheet.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_ko_sheet.png) | CHƯA ĐẠT | 1254×1254. 7.1/10. Ô cuối mắt còn hồng, thân bẹt hơn tỷ lệ mục tiêu 1,8. Giữ được ô 1 đến 3. |
+| 03 | [abyss_kraken_corr_p2_ko_sheet-2.png](bo-tran/03/abyss_kraken/goc/abyss_kraken_corr_p2_ko_sheet-2.png) | ĐẠT | 1254×1254. 8.6/10. Lượt 2 gục dần, đầu chạm tay, mắt và khe nứt tắt hẳn ở ô cuối, bóng đủ khối. |
+
+[Bạch Tuộc Vực Thẳm](bo-tran/03/abyss_kraken/kiem/abyss_kraken_day-khung-245.png) · 29 ảnh gốc. Hoàn tất 11 động tác pha 1 và 9 động tác pha 2, 80 khung RGBA 1024², 24 điểm phát có alpha ≥230, thêm dáng mai phục p1_map. Lề trái, phải và trên tối thiểu 52 px, đường chân y=960. Tám ô tái sử dụng nguyên ảnh cũ theo hồ sơ. Đã soi hai nền và bóng đen. [Khe ô né](bo-tran/03/abyss_kraken/kiem/p1_dodge-3.md) đủ lề tách riêng dù lệch vạch giữa. Transform hàng đầu cắt đến y=470 giữa hai hàng để tránh móc của hàng không dùng. Ảnh nháp chờ duyệt.
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 04 | [ancient_guardian_corr_p1_intro_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_intro_sheet.png) | ĐẠT | 1254×1254. 8,7/10. Thức dậy chống tay rồi ngẩng cao, ô 3 dùng intro cũ gầm và ô 4 về idle cũ giơ nắm tay. |
+| 04 | [ancient_guardian_corr_p1_idle_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_idle_sheet.png) | ĐẠT | 1254×1254. 8,9/10. Ô 1 giữ MASTER cũ, ô 2 nâng ngực và khiên, ô 3 nhắm mắt, ô 4 thở chùng xuống. |
+| 04 | [ancient_guardian_corr_p1_attack_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_attack_sheet.png) | ĐẠT | 1254×1254. 8,6/10. Nắm tay phải kéo cao, đạp chân, nện thấp rồi thu khuỷu. Ô 3 chạm sát đất, trụ sau duỗi khác ảnh đơn cũ. |
+| 04 | [ancient_guardian_corr_p1_guard_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_guard_sheet.png) | ĐẠT | 1254×1254. 8,7/10. Cúi đầu, che lõi bằng khiên, ngả lùi chịu lực, hạ khiên. |
+| 04 | [ancient_guardian_corr_p1_cast_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_cast_sheet.png) | ĐẠT | 1254×1254. 8,7/10. Mở ngửa tay ngang hông, dồn lực ô 2, dùng lại ô bung cast cũ, thu tay. Điểm phát trên bàn tay. |
+| 04 | [ancient_guardian_corr_p1_hurt_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_hurt_sheet.png) | ĐẠT | 1254×1254. 8,4/10 dải chọn. Vừa trúng, dùng lại hurt cũ ở ô 2 giật lùi (khiên ô 2 thô sát lưới, bỏ), chống chân tay, hồi sức. |
+| 04 | [ancient_guardian_corr_p1_stun_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_stun_sheet.png) | ĐẠT | 1254×1254. 8,6/10. Tay buông, chao về trước, chao ngược rồi nắm tay tỉnh lại. Chân khép hơn dáng chờ, không trượt trong vòng lặp. |
+| 04 | [ancient_guardian_corr_p1_dodge_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_dodge_sheet.png) | ĐẠT | 1254×1254. 8,7/10. Hạ trọng tâm, nhấc chân phải và ngả tránh, chạm chân rộng rồi đứng ngang. Lề thô tối thiểu 13 px, dải cắt 49 px. |
+| 04 | [ancient_guardian_corr_p1_ultimate_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_ultimate_sheet.png) | ĐẠT | 1254×1254. 9,0/10. Hạ hẳn người, hai tay giương cao, nện thẳng xuống rồi chống bàn tay. Sáng thép bám tay ô 2. |
+| 04 | [ancient_guardian_corr_p1_ko_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_ko_sheet.png) | ĐẠT | 1254×1254. 8,7/10. Rũ tay, quỵ gối, ngã sấp chùng hông, nằm bất động và khiên rời. Ô 4 dùng lại KO cũ. |
+| 04 | [ancient_guardian_corr_p1_victory_sheet.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_victory_sheet.png) | CHƯA ĐẠT | 1254×1254. 7,2/10. Đỉnh nắm tay ô 3 vượt đường giữa ngang khoảng 14 px. Lưu nguyên, tạo lại với dải trống rộng giữa hai hàng. |
+| 04 | [ancient_guardian_corr_p1_victory_sheet-2.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_victory_sheet-2.png) | ĐẠT | 1254×1254. 8,8/10. Chùng chân, bật lên nhón hai chân, giương nắm tay và gối cao, hạ đất. Nắm tay ô 3 cách lưới hơn 50 px. |
+| 04 | [ancient_guardian_corr_p1_map.png](bo-tran/04/ancient_guardian/goc/ancient_guardian_corr_p1_map.png) | ĐẠT | 1254×1254. 8,7/10. Dáng phục riêng quay phải gói 04. Chống nắm tay, gối thấp, tay còn lại tì khiên. Dáng map thế giới là việc khác đang chờ nền. |
+
+**Hộ Pháp Cổ Đại, pha 1** · [Hồ sơ](bo-tran/04/ancient_guardian/ho-so-khung.json) · [Dải 245](bo-tran/04/ancient_guardian/kiem/ancient_guardian_day-khung-245.png) · [Bóng 96](bo-tran/04/ancient_guardian/kiem/ancient_guardian_kiem-96-bong.png) · [Prompt](bo-tran/04/ancient_guardian/prompt-da-dung.txt). 13 ảnh gốc, 44 khung chiến đấu và 1 dáng phục trong hang. Đã kiểm RGBA 1024², neo [512,960], lề nhỏ nhất 49 px, 12 điểm phát trên thân và 6 khung dùng lại nguyên tệp. Lượt 2 victory đủ lề, dùng trọn dải này. Dáng phục p1_map quay phải theo gói 04, tách riêng tác vụ bản đồ thế giới. Session chính phụ trách pha 2. Chưa có duyệt cuối của chủ dự án.

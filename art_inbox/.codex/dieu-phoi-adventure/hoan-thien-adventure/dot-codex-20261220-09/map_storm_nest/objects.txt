@@ -1,0 +1,64 @@
+objects of map_storm_nest (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_s4_a             closed   vat/obj-chest_s4_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_s4_a             open     vat/obj-chest_s4_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_s4_b             closed   vat/obj-chest_s4_b-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_s4_b             open     vat/obj-chest_s4_b-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_s4_hidden        closed   vat/obj-chest_s4_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_s4_hidden        open     vat/obj-chest_s4_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_s4_c             closed   vat/obj-chest_s4_c-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_s4_c             open     vat/obj-chest_s4_c-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_s4_vault         closed   vat/obj-chest_s4_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_s4_vault         open     vat/obj-chest_s4_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_s4_a              default  vat/obj-herb_s4_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_s4_b               default  vat/obj-ore_s4_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_s4_storm          closed   vat/obj-gate_s4_storm-closed.png      102x275   magic__chung__cong_sam_doan_doc x10
+gate    gate_s4_storm          open     vat/obj-gate_s4_storm-open.png         88x192   magic__chung__cong_sam_mo_doc x10
+puzzle  puzzle_s4_a            off      vat/obj-puzzle_s4_a-off.png            72x92    magic__chung__cot_thu_loi_tat x1
+puzzle  puzzle_s4_a            on       vat/obj-puzzle_s4_a-on.png             98x143   magic__chung__cot_thu_loi_sang x1
+puzzle  puzzle_s4_b            off      vat/obj-puzzle_s4_b-off.png            72x92    magic__chung__cot_thu_loi_tat x1
+puzzle  puzzle_s4_b            on       vat/obj-puzzle_s4_b-on.png             98x143   magic__chung__cot_thu_loi_sang x1
+spring  spring_s4              default  vat/obj-spring_s4-default.png          88x84    magic__dinh_giong__suoi_hoi_dinh_giong x1
+npc     npc_s4_herder          default  vat/obj-npc_s4_herder-default.png      62x62    character__chung__traveler x1
+lore    lore_s4_nest           default  vat/obj-lore_s4_nest-default.png       75x88    stone__dinh_giong__bia_dinh_giong x1
+portal  map_storm_nest         off      vat/obj-map_storm_nest-off.png        144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_storm_nest         on       vat/obj-map_storm_nest-on.png         144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_s4_e              locked   vat/obj-exit_s4_e-locked.png          142x636   wood__dinh_giong__loi_dinh_giong_duong_khoa_doc x1
+exit    exit_s4_e              open     vat/obj-exit_s4_e-open.png            142x650   wood__dinh_giong__loi_dinh_giong_duong_mo_doc x1
+25 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_storm_nest\contact-sheet.png
+g_s4_a           closed=True  open=True  ok
+g_s4_b           closed=True  open=True  ok
+g_s4_c           closed=True  open=True  ok
+g_s4_d           closed=True  open=True  ok
+g_s4_e           closed=True  open=True  ok
+g_s4_f           closed=True  open=True  ok
+g_s4_g           closed=True  open=True  ok
+g_s4_h           closed=True  open=True  ok
+g_s4_i           closed=True  open=True  ok
+g_s4_j           closed=True  open=True  ok
+g_s4_k           closed=True  open=True  ok
+g_s4_l           closed=True  open=True  ok
+g_s4_elite       closed=True  open=True  ok
+g_s4_boss        closed=True  open=True  ok
+g_s4_night       closed=True  open=True  ok
+g_s4_mut         closed=True  open=True  ok
+gate_s4_storm    closed=False open=True  ok
+exit_s4_e        closed=True  open=True  ok
+npc_s4_herder    closed=True  open=True  ok
+chest_s4_a       closed=True  open=True  ok
+chest_s4_b       closed=True  open=True  ok
+chest_s4_hidden  closed=True  open=True  ok
+chest_s4_c       closed=True  open=True  ok
+chest_s4_vault   closed=False open=True  ok
+spring_s4        closed=True  open=True  ok
+puzzle_s4_a      closed=True  open=True  ok
+puzzle_s4_b      closed=True  open=True  ok
+herb_s4_a        closed=True  open=True  ok
+ore_s4_b         closed=True  open=True  ok
+lore_s4_nest     closed=False open=True  ok
+cover_s4_a       closed=True  open=True  ok
+cover_s4_b       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_storm_landing closed=True  open=True  ok
+walk check: 34 places, 0 failing

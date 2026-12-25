@@ -1,0 +1,436 @@
+{
+ "version": "b106bc0048a01809b17ff1a7762a47fa298133080da28e8a36c51cf814677acb",
+ "hashes": {
+  "../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+  "../dot-codex-20261219-02/map/map_mountain_foot/va-cham.png": "5e43c68d03cf73665cf13f7d8c306fbc6d0548232e60982a187ecc436c5c426b",
+  "../dot-codex-20261219-02/map/map_mountain_foot/truoc.png": "a6232c938406ac33385ef50df9235db12e2741c414a9c25335d9a4105a663d10",
+  "../dot-codex-20261219-02/map/map_mountain_foot/sau.png": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "../dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png": "04a0f83148d499f8bed6aa6d82a18d0311f3e6b3538af04df4febb7ecc9c0817",
+  "../dot-codex-20261219-02/map/map_mountain_foot/xam.png": "fa53df77e91037eead1153383d6244e4c2cb068b1a75d89274c89b0d9a435a64",
+  "../dot-codex-20261219-02/map/map_mountain_foot/toi.png": "be5dd2af94dca321d27d95893693285bd96b6d354e15cdff8b579516203aa195",
+  "../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+  "../dot-codex-20261219-02/map/map_coast_beach/va-cham.png": "6d04946305f2f16a76f6cc223c01264ad61a18ed816d3e9a14ef804f61579a60",
+  "../dot-codex-20261219-02/map/map_coast_beach/truoc.png": "3927e8bb8412f1bd043d2613b0021d574fafabd7653935ea8a7b2824644744dc",
+  "../dot-codex-20261219-02/map/map_coast_beach/sau.png": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "../dot-codex-20261219-02/map/map_coast_beach/vat-lieu.png": "6a9e197fab5e5211a1e8a539df9da8ec03be73195dc3bdb520f93c7da329d5ee",
+  "../dot-codex-20261219-02/map/map_coast_beach/xam.png": "0f44784a1fca7d74ee1cfc4d0e475860c4aa686bc546322682af26838d8e309a",
+  "../dot-codex-20261219-02/map/map_coast_beach/toi.png": "f5d3a0473b0f10a5633bdd782c31a0d2f8d0cc87d5c33146ccf1d746ffe380c0",
+  "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+  "../dot-codex-20261219-02/map/map_coast_cove/va-cham.png": "38ddf5ab0e10de52e7c5302b851c1442d9a33407df997ef19edcbcdabb4690fa",
+  "../dot-codex-20261219-02/map/map_coast_cove/truoc.png": "b0f606034018b93e9a16614092c8890390dc2fc67e5d08ec8a733b6d0da8718f",
+  "../dot-codex-20261219-02/map/map_coast_cove/sau.png": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "../dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+  "../dot-codex-20261219-02/map/map_coast_cove/xam.png": "64882dbd8caf0114e33f052408552f95fcb79f5c1f674bfbcd7849ab52f2923a",
+  "../dot-codex-20261219-02/map/map_coast_cove/toi.png": "40b6734074d2dcefd34a89e8125ba64b84e9a1f4cf5721e70309d63531e926c6",
+  "../dot-codex-20261219-02/map/map_coast_sunken-b/truoc.png": "10294dafe5ca7c54f67bf2b78b82a3378714e3d89affd49d85c4fb6ca661b56d",
+  "../dot-codex-20261219-02/map/map_coast_sunken-b/sau.png": "a9d4aeed9e74ec2eebc0a278dc3e46114d05cbfe261f452cd8e3668bdf83ca44",
+  "../dot-codex-20261219-02/map/map_coast_sunken-b/toi.png": "31c2dfccdaf84ccc2a615af719642a883cdcacdfb7b0292bef74351ad83eaa9f",
+  "../dot-codex-20261219-02/map/map_darklamp_fountain/truoc.png": "fc4f1aa2db8ecd430074749e53dc5687d8664b762ab8c9203d6c7560eeff9c0a",
+  "../dot-codex-20261219-02/map/map_darklamp_fountain/sau.png": "2899ba948e7370d297f0fa271e5c0e7a7b9abf9df3bfe2408117d97d12f59707",
+  "../dot-codex-20261219-02/map/map_darklamp_fountain/toi.png": "10e7b75be701f49d591a6ac20f95b98c7963e21cd6e39e92ec0ec25954910696",
+  "../dot-codex-20261219-02/map/map_darklamp_library/truoc.png": "099c63f2f356c9462ce3f369e04e9b52064f0157642f673daaf7d47090ca81d0",
+  "../dot-codex-20261219-02/map/map_darklamp_library/sau.png": "2bd0098fc58fea22891c9b92ee045081c34b53f49d4bff3238d09a190ec15768",
+  "../dot-codex-20261219-02/map/map_darklamp_library/toi.png": "d8cfdae393d9d284135081b12ddebf7ac126b192dfe6d20058e77bce00c903f3",
+  "../dot-codex-20261219-02/map/map_forest_heart/truoc.png": "0b1504fcbf41910497c85aec5d58a5656706a9bfd5ce2ecc013cd4e28750fde7",
+  "../dot-codex-20261219-02/map/map_forest_heart/sau.png": "2f799094452938a39e5bcb95cfe36f9a075d6cd1a3d513cb527828dad35a2da0",
+  "../dot-codex-20261219-02/map/map_forest_heart/toi.png": "d66ab9031c24a99582aea2706f6a2d229ab94755200c6754a2d3842492f040bd",
+  "../dot-codex-20261219-02/map/map_mountain_tunnels/truoc.png": "c8d38012109a46be25fd23fa41d9f3cdcbb90a43f6bdc81b06d3c66c6e3c94cd",
+  "../dot-codex-20261219-02/map/map_mountain_tunnels/sau.png": "af4805bd046254391c3a8e8cab24d2ac3f9ff1ea83e418b63f49379f75a22678",
+  "../dot-codex-20261219-02/map/map_mountain_tunnels/toi.png": "a75519066f098cb6c74253ca4f712fb6a9649f51d70acaf1d5c905c8138b03a5",
+  "../dot-codex-20261219-02/map/map_ruins_sanctum/truoc.png": "0b6364d4ab5d2ed393b2febdac1e03a8571a86749d43ac46008b41d938d5ebd8",
+  "../dot-codex-20261219-02/map/map_ruins_sanctum/sau.png": "6a67f89a404eb41c6cafeb8aec1ab5e0475f334b08cd1cfa8cadc529eb400854",
+  "../dot-codex-20261219-02/map/map_ruins_sanctum/toi.png": "6ebc326d5fdc4a1ee9683c6b704441ccebb2928e00b1de80dabcb989300b0797",
+  "../dot-codex-20261219-02/map/map_sleepless_gate/truoc.png": "8ab3ca56350ea3043b72e56a931c9a072c4e527ae9c1853a90348e6764e45735",
+  "../dot-codex-20261219-02/map/map_sleepless_gate/sau.png": "06c5da9651ba3042bc32b397280cc3f045c4aca7743c25742d39a64c6555bde0",
+  "../dot-codex-20261219-02/map/map_sleepless_gate/toi.png": "f0d91e94b54561d23966aea00147648aea77a93e8036da12deb87606d3a51a04",
+  "../dot-codex-20261219-02/map/map_sleepless_shade/truoc.png": "24d1aed282a610dd917f32f7b47a70c5a393e39bf1813370d63fb9515bd593c7",
+  "../dot-codex-20261219-02/map/map_sleepless_shade/sau.png": "c0d6e3729c4b00d0bb7d8936865988683aa2e6bf01289f7c52959624623244ee",
+  "../dot-codex-20261219-02/map/map_sleepless_shade/toi.png": "4d5577ac5db558d158d414bc6ecd13b6d2fdddab049c12c0311430d1300ad4df",
+  "../dot-codex-20261219-02/map/map_turtle_fossil/truoc.png": "8db56ea8e8be0c85e0c71a573f201a4b62539da5bc1258e1081f6ef299260dd2",
+  "../dot-codex-20261219-02/map/map_turtle_fossil/sau.png": "7d06ffb62a459ebf2088c2a4915a351f6acc3441346c4936590c51cf62b29de2",
+  "../dot-codex-20261219-02/map/map_turtle_fossil/toi.png": "ee009a25cda9ff9ef1098ca8d28d63d7fe57766ec3ee4afeabca361ccffc4dbc",
+  "../dot-codex-20261219-02/map/map_turtle_ridge/truoc.png": "8350c68a5dd3490e9972db16e0dd626c56cc60ac177f9a1af4f8abcfb9dc6efe",
+  "../dot-codex-20261219-02/map/map_turtle_ridge/sau.png": "9a7ebc7b35d05daaa46a6a1776bc626292cbdca0891348b0b44377653c727a5a",
+  "../dot-codex-20261219-02/map/map_turtle_ridge/toi.png": "bdc21766299222930d883026b424603e40ec767a8597c28a4729bd80234fdafb",
+  "../dot-codex-20261219-02/map/map_turtle_shore/truoc.png": "0cb2e1adc8da698cbdfaba3ca6b0e987b1fc063194eb4950fb5322b2402e88d3",
+  "../dot-codex-20261219-02/map/map_turtle_shore/sau.png": "8c24d3002394e70eb032b1c349ef9e6cd1d7fdfa4dd98230ad92c190c0e48de9",
+  "../dot-codex-20261219-02/map/map_turtle_shore/toi.png": "3c9f45936a60673077bf6612e309b1e13ef33883c6d2b2ba77fb9e812316bf37"
+ },
+ "items": [
+  {
+   "id": "B/map_mountain_foot",
+   "title": "Chân Núi · tranh thử 2/3",
+   "desc": "M4 chưa đạt. Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4. ['exit_m1_north [46.0, 35.98087141339001, 0] px [1201.75, 940.5000000000001] = 4.329694976076555 < 4.5', 'chuẩn [56.875, 32.875, 97.97] px [1485.859375, 859.3159722222223] = 4.079694976076555 < 4.5', 'exit_m1_east [63.44497607655502, 9.0, 90] px [1657.5, 235.25] = 4.251569976076555 < 4.5'] Chỉ ghi ý kiến, không vượt cổng.",
+   "pics": [
+    [
+     "Tranh",
+     "../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png"
+    ],
+    [
+     "Xám · viền đi được",
+     "../dot-codex-20261219-02/map/map_mountain_foot/va-cham.png"
+    ],
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_mountain_foot/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_mountain_foot/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png"
+    ],
+    [
+     "Xám",
+     "../dot-codex-20261219-02/map/map_mountain_foot/xam.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_mountain_foot",
+   "title": "Chân Núi · hình học",
+   "desc": "map_mountain_foot · 19 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (12.125, 13.875) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_mountain_foot/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_mountain_foot/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_mountain_foot/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_coast_beach",
+   "title": "Bãi Vỏ Sò · tranh thử 3/3",
+   "desc": "M4 chưa đạt. Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng. ['cam >1%'] Chỉ ghi ý kiến, không vượt cổng.",
+   "pics": [
+    [
+     "Tranh",
+     "../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png"
+    ],
+    [
+     "Xám · viền đi được",
+     "../dot-codex-20261219-02/map/map_coast_beach/va-cham.png"
+    ],
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_coast_beach/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_coast_beach/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_coast_beach/vat-lieu.png"
+    ],
+    [
+     "Xám",
+     "../dot-codex-20261219-02/map/map_coast_beach/xam.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_coast_beach",
+   "title": "Bãi Vỏ Sò · hình học",
+   "desc": "map_coast_beach · 135 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (46.875, 5.875) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_coast_beach/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_coast_beach/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_coast_beach/vat-lieu.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_coast_beach/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_coast_cove",
+   "title": "Vịnh Đắm Tàu · tranh thử 3/3",
+   "desc": "M4 chưa đạt. Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát. ['chuẩn [1.25, 10.5, 90] px [32.65625, 274.4583333333333] = 3.407819976076555 < 4', 'cam >1%'] Chỉ ghi ý kiến, không vượt cổng.",
+   "pics": [
+    [
+     "Tranh",
+     "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png"
+    ],
+    [
+     "Xám · viền đi được",
+     "../dot-codex-20261219-02/map/map_coast_cove/va-cham.png"
+    ],
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_coast_cove/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_coast_cove/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png"
+    ],
+    [
+     "Xám",
+     "../dot-codex-20261219-02/map/map_coast_cove/xam.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_coast_cove",
+   "title": "Vịnh Đắm Tàu · hình học và hõm",
+   "desc": "map_coast_cove · 137 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (1.25, 10.5) đạt 4.3125 / cần 4.3 ô. Xác nhận vị trí hõm theo A1. Ô kích hoạt x=12–13 y=31, hõm ở vách bên dưới y=33,25 để giữ bãi đi được.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_coast_cove/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_coast_cove/sau.png"
+    ],
+    [
+     "Hướng dẫn vật liệu",
+     "../dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_coast_cove/toi.png"
+    ],
+    [
+     "Hõm trong tranh",
+     "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_coast_sunken",
+   "title": "Thành Chìm · hình học",
+   "desc": "map_coast_sunken · 42 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (61.875, 23.625) đạt 4.84375 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_coast_sunken-b/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_coast_sunken-b/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_coast_sunken-b/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_darklamp_fountain",
+   "title": "Quảng Trường Đài Cạn · hình học",
+   "desc": "map_darklamp_fountain · 412 px trên 5 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (16.625, 3.875) đạt 4.0 / cần 4.3 ô. Giữ nguồn. Cầu dài 6 ô, lòng cầu 4 ô. Nới tiếp sẽ đụng mặt cầu trên nước.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_darklamp_fountain/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_darklamp_fountain/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_darklamp_fountain/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_darklamp_library",
+   "title": "Thư Viện Chìm · hình học",
+   "desc": "map_darklamp_library · 187 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (3.875, 29.875) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_darklamp_library/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_darklamp_library/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_darklamp_library/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_forest_heart",
+   "title": "Lõi Rừng · hình học",
+   "desc": "map_forest_heart · 135 px trên 3 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (24.125, 5.125) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_forest_heart/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_forest_heart/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_forest_heart/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_mountain_tunnels",
+   "title": "Đường Hầm Cổ · hình học",
+   "desc": "map_mountain_tunnels · 260 px trên 4 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (56.875, 14.125) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_mountain_tunnels/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_mountain_tunnels/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_mountain_tunnels/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_ruins_sanctum",
+   "title": "Điện Phong Ấn · hình học",
+   "desc": "map_ruins_sanctum · 136 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (44.625, 13.125) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_ruins_sanctum/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_ruins_sanctum/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_ruins_sanctum/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_sleepless_gate",
+   "title": "Cửa Thung Mộng · hình học",
+   "desc": "map_sleepless_gate · 124 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (54.375, 29.875) đạt 4.84375 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_sleepless_gate/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_sleepless_gate/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_sleepless_gate/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_sleepless_shade",
+   "title": "Rừng Bóng · hình học",
+   "desc": "map_sleepless_shade · 27 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (35.875, 6.875) đạt 4.8125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_sleepless_shade/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_sleepless_shade/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_sleepless_shade/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_turtle_fossil",
+   "title": "Hốc Hóa Thạch · hình học",
+   "desc": "map_turtle_fossil · 22 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (42.375, 24.125) đạt 4.828125 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_turtle_fossil/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_turtle_fossil/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_turtle_fossil/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_turtle_ridge",
+   "title": "Sống Lưng Rùa · hình học",
+   "desc": "map_turtle_ridge · 480 px trên 8 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (54.875, 7.875) đạt 4.3125 / cần 4.3 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_turtle_ridge/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_turtle_ridge/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_turtle_ridge/toi.png"
+    ]
+   ]
+  },
+  {
+   "id": "A/map_turtle_shore",
+   "title": "Bờ Mai Nứt · hình học",
+   "desc": "map_turtle_shore · 22 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (24.875, 21.875) đạt 4.875 / cần 4.8 ô.",
+   "pics": [
+    [
+     "Trước",
+     "../dot-codex-20261219-02/map/map_turtle_shore/truoc.png"
+    ],
+    [
+     "Sau · bản sao",
+     "../dot-codex-20261219-02/map/map_turtle_shore/sau.png"
+    ],
+    [
+     "Phóng đoạn đầu đã đổi",
+     "../dot-codex-20261219-02/map/map_turtle_shore/toi.png"
+    ]
+   ]
+  }
+ ]
+}

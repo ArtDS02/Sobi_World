@@ -1,0 +1,17 @@
+{
+ "before": "63ef69fe7e08fa3ec54fedb2dce985a6c393b18b8045ac2abe686a6ab93a601a",
+ "source": "01ba3df720da013eba996ed0dc341942eebfadb3970a18a84190f3d36cebb514",
+ "extra": 2,
+ "changes": {},
+ "values": {
+  "chest_l2_a": 0.06977,
+  "chest_l2_b": 0.07394,
+  "chest_l2_c": 0.06267,
+  "chest_l2_hidden": 0.07953,
+  "chest_l2_pocket": 0.05921,
+  "gate_l2_door": 0.18548,
+  "map_darklamp_fountain": 0.1784,
+  "exit_l2_s": 0.10574,
+  "exit_l2_e": 0.07203
+ }
+}

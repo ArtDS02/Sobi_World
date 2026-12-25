@@ -1,0 +1,3 @@
+ground  median=82 p90=122 saturation=97
+foliage__co_dam_b.png              foliage  (102, 150, 90) -> (77, 112, 89)  ok
+1 files, 0 failing

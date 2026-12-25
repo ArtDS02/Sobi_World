@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+stone__ghe_da_b.png                stone    (104, 141, 55) -> (104, 141, 55)  ok
+1 files, 0 failing

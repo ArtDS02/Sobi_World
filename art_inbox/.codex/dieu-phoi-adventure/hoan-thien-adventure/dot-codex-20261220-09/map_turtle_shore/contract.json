@@ -1,0 +1,33 @@
+{
+ "name": "Bờ Mai Nứt",
+ "focus": "vảy nứt",
+ "landmark": {
+  "nameVi": "Mảng mai nứt",
+  "x": 31,
+  "y": 6,
+  "w": 4,
+  "h": 5,
+  "map": "map_turtle_shore"
+ },
+ "water": "hai lạch song song chảy về nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 13,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

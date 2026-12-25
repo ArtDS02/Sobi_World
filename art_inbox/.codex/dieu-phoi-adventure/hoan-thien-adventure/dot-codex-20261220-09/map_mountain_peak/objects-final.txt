@@ -1,0 +1,24 @@
+objects of map_mountain_peak (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_m3_island        closed   vat/obj-chest_m3_island-closed.png     80x65    wood__chung__ruong_go x1
+chest   chest_m3_island        open     vat/obj-chest_m3_island-open.png       80x66    wood__chung__ruong_go_mo x1
+chest   chest_m3_hidden        closed   vat/obj-chest_m3_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_m3_hidden        open     vat/obj-chest_m3_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_m3_boss          closed   vat/obj-chest_m3_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_m3_boss          open     vat/obj-chest_m3_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+gate    gate_m3_boulder        closed   vat/obj-gate_m3_boulder-closed.png    122x117   stone__chung__cong_dat_doan_ngang x2
+gate    gate_m3_boulder        open     vat/obj-gate_m3_boulder-open.png       98x35    stone__chung__cong_dat_mo_ngang x2
+spring  spring_m3              default  vat/obj-spring_m3-default.png          96x86    magic__chung__suoi_hoi_nui x1
+lore    lore_m3_drake          default  vat/obj-lore_m3_drake-default.png      64x62    stone__chung__bia_nui x1
+shrine  shrine_m3              default  vat/obj-shrine_m3-default.png         118x113   magic__chung__shrine x1
+portal  map_mountain_peak      off      vat/obj-map_mountain_peak-off.png     144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_mountain_peak      on       vat/obj-map_mountain_peak-on.png      144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_m3_west           locked   vat/obj-exit_m3_west-locked.png       116x108   stone__chung__loi_nui_duong_khoa_doc x1
+exit    exit_m3_west           open     vat/obj-exit_m3_west-open.png         116x114   stone__chung__loi_nui_duong_mo_doc x1
+exit    exit_m3_north          locked   vat/obj-exit_m3_north-locked.png      139x76    stone__chung__loi_nui_duong_khoa_ngang x1
+exit    exit_m3_north          open     vat/obj-exit_m3_north-open.png        139x76    stone__chung__loi_nui_duong_mo_ngang x1
+exit    exit_m3_next           locked   vat/obj-exit_m3_next-locked.png       116x108   stone__chung__loi_nui_duong_khoa_doc x1
+exit    exit_m3_next           open     vat/obj-exit_m3_next-open.png         116x114   stone__chung__loi_nui_duong_mo_doc x1
+prop    prop_adv_lm_m3@27,8    default  vat/v027.png                          168x139   scene piece moc (retouched game art)
+20 pictures, 0 missing
+contact sheet 1680x2100 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_mountain_peak\contact-sheet.png

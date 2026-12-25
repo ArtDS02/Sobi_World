@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.8107346038380522,
+  "normalizedMetric": 164.5791245791246,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "ember_fox_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        490,
+        373
+      ],
+      "metric": 202,
+      "factor": 0.81475,
+      "anchorY": 492,
+      "bounds": [
+        30,
+        188,
+        429,
+        492
+      ]
+    },
+    "attack": {
+      "source": "ember_fox_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        594,
+        309
+      ],
+      "metric": 208,
+      "factor": 0.79125,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        248,
+        490,
+        492
+      ]
+    },
+    "cast": {
+      "source": "ember_fox_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        491,
+        374
+      ],
+      "metric": 201,
+      "factor": 0.8188,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        186,
+        422,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "ember_fox_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        457,
+        382
+      ],
+      "metric": 197,
+      "factor": 0.83543,
+      "anchorY": 492,
+      "bounds": [
+        24,
+        173,
+        406,
+        492
+      ]
+    },
+    "ko": {
+      "source": "ember_fox_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        577,
+        211
+      ],
+      "metric": 204,
+      "factor": 0.80676,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        322,
+        486,
+        492
+      ]
+    },
+    "victory": {
+      "source": "ember_fox_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        528,
+        410
+      ],
+      "metric": 211,
+      "factor": 0.78,
+      "anchorY": 492,
+      "bounds": [
+        24,
+        172,
+        436,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "ember_fox_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        535,
+        382
+      ],
+      "metric": 209,
+      "factor": 0.78746,
+      "anchorY": 492,
+      "bounds": [
+        21,
+        191,
+        442,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "ember_fox_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        400,
+        277
+      ],
+      "metric": 195,
+      "factor": 0.844,
+      "anchorY": 492,
+      "bounds": [
+        64,
+        258,
+        402,
+        492
+      ]
+    }
+  }
+}

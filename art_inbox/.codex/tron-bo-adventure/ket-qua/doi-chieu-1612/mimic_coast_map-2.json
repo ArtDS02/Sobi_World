@@ -1,0 +1,22 @@
+{
+  "id": "mimic_coast_map",
+  "attempt": 2,
+  "change": "Darken the entire creature's midtones considerably, with dim cool reflected light and richer plum shadows on all four legs. Target median luminance 73/255, 90th percentile below 145/255. Keep only the eyes and fissures luminous.",
+  "prompt": "Use case: identity-preserve. Paint ONE new overworld creature sprite for our original game, isolated on genuine transparent PNG. Reference 1 is the exact creature identity only. Image 2 is the coastal map for color relationship only. Match the soft brushwork, simple big shapes, overhead camera and restrained contrast of the final three approved creature sprites. Do not paint their species or the map.\nA barnacled treasure chest predator, in a stationary alert guard pose facing RIGHT. Three quarters viewed from above, see plenty of curved lid top and its left end. All FOUR short armored crab legs planted on one horizontal ground plane, each ending in a single curved point, far feet higher up in the image. Lid just cracked open in a snarl, not roaring: two fierce slanted glowing magenta eyes under its rim clearly visible even at icon size, some big hooked ivory teeth, a short olive kelp tongue curling out to the right. Preserve the muted blue-teal planks, old copper bands, front ring clasp, barnacles and one seashell, the small jagged dark stone cluster erupting from the left hinge with a few broad magenta cracks. No extra limbs. Keep silhouette clean and bold.\nHand painted, soft compact masses rather than minute detail. Thin local dark outlines, warm muted light from upper left, cool violet shadows on lower right of each form. No bright rim. Only eyes and cracks glow. No ground, no shadow under feet, no particles, no aura, no scenery, no gore, text, logos or frame. Entire subject inside square canvas with clear transparent margins, subject at least 800 pixels across.\nDarken the entire creature's midtones considerably, with dim cool reflected light and richer plum shadows on all four legs. Target median luminance 73/255, 90th percentile below 145/255. Keep only the eyes and fissures luminous.",
+  "refs": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/11/mimic_coast/cat/mimic_coast_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/dew_frog_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png"
+  ],
+  "tool": "image_gen.imagegen",
+  "transparent_background": true,
+  "hashes": [
+    "9B8FD0431FD601B40540B2041B3FB3F2E816741BEDA3C29FEB2C09706054875E",
+    "8DA1BF63E6AFFE3654237506DC0485D6C3FEB9110BC23167E4E94002E4122928",
+    "E9ED9ECD2C871A64C5711BB483E76F7EE85BC1762D8D6726592F50B5C86818D0",
+    "FA539213D95E46EFB4007DA8957A305EC700B6C1151656BEF7A5D5C146CB7F67",
+    "6C41CB56A5A6A902E4F00889A0DEE2A70AAF6A95BB667560F86E50502E639E0F"
+  ]
+}

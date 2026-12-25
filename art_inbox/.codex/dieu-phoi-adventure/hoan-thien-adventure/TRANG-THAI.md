@@ -1,0 +1,535 @@
+# Sobi Adventure
+## Toàn bộ · PROMPT-CODEX-HOAN-THIEN-TOAN-BO.txt · 93111487 · U8.2 bc1730b4 chỉ đọc
+- 19/12 20:32 · A · Đã kiểm mốc 332 SHA, đọc §2. Giữ 17 nền và 2 bản xuất cũ của E theo A4. Tiếp A1, 24 nền U8.2 chưa có bản chọn.
+- 19/12 20:33 · A · B/map_forest_hollow đã ghi trước lượt 1.
+- 19/12 20:34 · A · B/map_forest_hollow đã nhận (1672, 941).
+- 19/12 20:34 · A · B/map_ruins_sanctum đã ghi trước lượt 1.
+- 19/12 20:35 · A · B/map_ruins_sanctum đã nhận (1672, 941).
+- 19/12 20:35 · A · B/map_mountain_pass đã ghi trước lượt 1.
+- 19/12 20:36 · A · B/map_mountain_pass đã nhận (1683, 935).
+- 19/12 20:36 · A · B/map_darklamp_clock đã ghi trước lượt 1.
+- 19/12 20:37 · A · B/map_darklamp_clock đã nhận (1672, 941).
+- 19/12 20:37 · A · B/map_coast_sunken đã ghi trước lượt 1.
+- 19/12 20:37 · A · B/map_coast_sunken đã nhận (1683, 935).
+- 19/12 20:38 · A · B/map_sleepless_gate đã ghi trước lượt 1.
+- 19/12 20:39 · A · B/map_sleepless_gate đã nhận (1672, 941).
+- 19/12 20:39 · A · B/map_storm_landing đã ghi trước lượt 1.
+- 19/12 20:40 · A · B/map_storm_landing đã nhận (1672, 941).
+- 19/12 20:40 · A · B/map_turtle_shore đã ghi trước lượt 1.
+- 19/12 20:40 · A · B/map_turtle_shore quá 5 tham chiếu, chưa tạo, gộp dải mép.
+- 19/12 20:40 · A · B/map_turtle_shore đã ghi trước lượt 1.
+- 19/12 20:41 · A · B/map_turtle_shore đã nhận (1672, 941).
+- 19/12 20:41 · A · B/map_ruins_workshop đã ghi trước lượt 1.
+- 19/12 20:42 · A · B/map_ruins_workshop đã nhận (1683, 935).
+- 19/12 20:42 · A · B/map_darklamp_fountain đã ghi trước lượt 1.
+- 19/12 20:43 · A · B/map_darklamp_fountain đã nhận (1672, 941).
+- 19/12 20:43 · A · B/map_mountain_peak đã ghi trước lượt 1.
+- 19/12 20:44 · A · B/map_mountain_peak đã nhận (1672, 941).
+- 19/12 20:44 · A · B/map_darklamp_library đã ghi trước lượt 1.
+- 19/12 20:45 · A · B/map_darklamp_library đã nhận (1683, 935).
+- 19/12 20:45 · A · B/map_sleepless_village đã ghi trước lượt 1.
+- 19/12 20:46 · A · B/map_sleepless_village đã nhận (1683, 935).
+- 19/12 20:46 · A · B/map_sleepless_loom đã ghi trước lượt 1.
+- 19/12 20:47 · A · B/map_sleepless_loom đã nhận (1672, 941).
+- 19/12 20:47 · A · B/map_storm_isles đã ghi trước lượt 1.
+- 19/12 20:47 · A · B/map_storm_isles đã nhận (1672, 941).
+- 19/12 20:47 · A · B/map_turtle_ridge đã ghi trước lượt 1.
+- 19/12 20:48 · A · B/map_turtle_ridge đã nhận (1672, 941).
+- 19/12 20:48 · A · B/map_turtle_fossil đã ghi trước lượt 1.
+- 19/12 20:49 · A · B/map_turtle_fossil đã nhận (1683, 935).
+- 19/12 20:49 · A · B/map_sleepless_shade đã ghi trước lượt 1.
+- 19/12 20:50 · A · B/map_sleepless_shade đã nhận (1683, 935).
+- 19/12 20:50 · A · B/map_storm_rods đã ghi trước lượt 1.
+- 19/12 20:51 · A · B/map_storm_rods đã nhận (1683, 935).
+- 19/12 20:51 · A · B/map_turtle_slide đã ghi trước lượt 1.
+- 19/12 20:52 · A · B/map_turtle_slide đã nhận (1683, 935).
+- 19/12 20:52 · A · B/map_storm_nest đã ghi trước lượt 1.
+- 19/12 20:52 · A · B/map_storm_nest đã nhận (1683, 935).
+- 19/12 20:54 · A · B/map_sleepless_hill đã ghi trước lượt 1.
+- 19/12 20:55 · A · B/map_sleepless_hill đã nhận (1672, 941).
+- 19/12 20:55 · A · B/map_storm_eyrie đã ghi trước lượt 1.
+- 19/12 20:56 · A · B/map_storm_eyrie đã nhận (1672, 941).
+- 19/12 20:56 · A · B/map_turtle_crown đã ghi trước lượt 1.
+- 19/12 20:57 · A · B/map_turtle_crown đã nhận (1672, 941).
+- 19/12 20:58 · A1 · 41/41 nền có ảnh (17 giữ, 24 mới), 15 ghi chú hình học và chất liệu trong danh-muc.json. Chưa nghiệm thu lưới. Tiếp A2 D → E → G → I.
+- 19/12 20:59 · A · D/rung/bark__cay_chet_a đã ghi trước lượt 1.
+- 19/12 20:59 · A · D/rung/bark__cay_chet_a đã nhận (1312, 1199).
+- 19/12 21:00 · A · D/rung/bark__cay_chet_b đã ghi trước lượt 1.
+- 19/12 21:00 · A · D/rung/bark__re_troi_a đã ghi trước lượt 1.
+- 19/12 21:00 · A · D/rung/bark__re_troi_b đã ghi trước lượt 1.
+- 19/12 21:02 · A · D/rung/bark__cay_chet_b đã nhận (1127, 1396).
+- 19/12 21:02 · A · D/rung/bark__re_troi_a đã nhận (1983, 793).
+- 19/12 21:02 · A · D/rung/bark__re_troi_b đã nhận (1983, 793).
+- 19/12 21:02 · A · D/rung/accent__nam_phat_sang_a đã ghi trước lượt 1.
+- 19/12 21:03 · A · D/rung/accent__nam_phat_sang_a đã nhận (1536, 1024).
+- 19/12 21:03 · A · D/rung/accent__nam_phat_sang_b đã ghi trước lượt 1.
+- 19/12 21:04 · A · D/rung/accent__nam_phat_sang_b đã nhận (1774, 887).
+- 19/12 21:04 · A · D/rung/accent__nam_phat_sang_c đã ghi trước lượt 1.
+- 19/12 21:04 · A · D/rung/accent__nam_phat_sang_c đã nhận (1774, 887).
+- 19/12 21:04 · A · D/rung/sapling__nam_cao_a đã ghi trước lượt 1.
+- 19/12 21:05 · A · D/rung/sapling__nam_cao_a đã nhận (1168, 1346).
+- 19/12 21:05 · A · D/rung/sapling__nam_cao_b đã ghi trước lượt 1.
+- 19/12 21:06 · A · D/rung/sapling__nam_cao_b đã nhận (1095, 1437).
+- 19/12 21:06 · A · D/rung/stone__da_reu_uot_a đã ghi trước lượt 1.
+- 19/12 21:07 · A · D/rung/stone__da_reu_uot_a đã nhận (1672, 941).
+- 19/12 21:07 · A · D/rung/stone__da_reu_uot_b đã ghi trước lượt 1.
+- 19/12 21:07 · A · D/rung/stone__da_reu_uot_b đã nhận (1774, 887).
+- 19/12 21:07 · A · D/rung/stone__da_reu_uot_c đã ghi trước lượt 1.
+- 19/12 21:08 · A · D/rung/stone__da_reu_uot_c đã nhận (1774, 887).
+- 19/12 21:08 · A · D/rung/stone__bac_da_thac đã ghi trước lượt 1.
+- 19/12 21:09 · A · D/rung/stone__bac_da_thac đã nhận (1536, 1024).
+- 19/12 21:09 · A · D/rung/bark__vat_moc_f3 đã ghi trước lượt 1.
+- 19/12 21:10 · A · D/rung/bark__vat_moc_f3 đã nhận (1199, 1312).
+- 19/12 21:10 · A · D/rung/sapling__vat_moc_n1 đã ghi trước lượt 1.
+- 19/12 21:11 · A · D/rung/sapling__vat_moc_n1 đã nhận (1312, 1199).
+- 19/12 21:11 · A · D/rung/bark__vat_moc_n2 đã ghi trước lượt 1.
+- 19/12 21:12 · A · D/rung/bark__vat_moc_n2 đã nhận (1536, 1024).
+- 19/12 21:12 · A · D/rung/foliage__phu_f3_a đã ghi trước lượt 1.
+- 19/12 21:13 · A · D/rung/foliage__phu_f3_a đã nhận (1536, 1024).
+- 19/12 21:13 · A · D/rung/foliage__phu_n1_a đã ghi trước lượt 1.
+- 19/12 21:14 · A · D/rung/foliage__phu_n1_a đã nhận (1672, 941).
+- 19/12 21:14 · A · D/rung/foliage__phu_n2_a đã ghi trước lượt 1.
+- 19/12 21:15 · A · D/rung/foliage__phu_n2_a đã nhận (2167, 726).
+- 19/12 21:15 · A2 · D/rung/stone__da_reu_uot_a sai chủ đề, giữ thác nguyên gốc. Cho vẽ vật riêng lần 2 theo §1.
+- 19/12 21:15 · A2 · D/rung/stone__da_reu_uot_b sai chủ đề, giữ thác nguyên gốc. Cho vẽ vật riêng lần 2 theo §1.
+- 19/12 21:15 · A2 · D/rung/stone__da_reu_uot_c sai chủ đề, giữ thác nguyên gốc. Cho vẽ vật riêng lần 2 theo §1.
+- 19/12 21:15 · A · D/rung/stone__da_reu_uot_a đã ghi trước lượt 2.
+- 19/12 21:16 · A · D/rung/stone__da_reu_uot_a đã nhận (1536, 1024).
+- 19/12 21:16 · A · D/rung/stone__da_reu_uot_b đã ghi trước lượt 2.
+- 19/12 21:17 · A · D/rung/stone__da_reu_uot_b đã nhận (1312, 1199).
+- 19/12 21:17 · A · D/rung/stone__da_reu_uot_c đã ghi trước lượt 2.
+- 19/12 21:18 · A · D/rung/stone__da_reu_uot_c đã nhận (1536, 1024).
+- 19/12 21:18 · D/rung · 19 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-D-rung.json.
+- 19/12 21:19 · A · D/tan-tich/stone__bac_da_a đã ghi trước lượt 1.
+- 19/12 21:19 · A · D/tan-tich/stone__bac_da_a đã nhận (1774, 887).
+- 19/12 21:19 · A · D/tan-tich/stone__bac_da_b đã ghi trước lượt 1.
+- 19/12 21:20 · A · D/tan-tich/stone__bac_da_b đã nhận (1774, 887).
+- 19/12 21:20 · A · D/tan-tich/stone__vat_moc_r2 đã ghi trước lượt 1.
+- 19/12 21:21 · A · D/tan-tich/stone__vat_moc_r2 đã nhận (1536, 1024).
+- 19/12 21:21 · A · D/tan-tich/magic__vat_moc_r3 đã ghi trước lượt 1.
+- 19/12 21:22 · A · D/tan-tich/magic__vat_moc_r3 đã nhận (1448, 1086).
+- 19/12 21:22 · A · D/tan-tich/stone__vat_moc_n6 đã ghi trước lượt 1.
+- 19/12 21:23 · A · D/tan-tich/stone__vat_moc_n6 đã nhận (1448, 1086).
+- 19/12 21:23 · A · D/tan-tich/stone__phu_r2_a đã ghi trước lượt 1.
+- 19/12 21:24 · A · D/tan-tich/stone__phu_r2_a đã nhận (1205, 1306).
+- 19/12 21:24 · A · D/tan-tich/stone__phu_r3_a đã ghi trước lượt 1.
+- 19/12 21:25 · A · D/tan-tich/stone__phu_r3_a đã nhận (1374, 1145).
+- 19/12 21:25 · A · D/tan-tich/stone__phu_n6_a đã ghi trước lượt 1.
+- 19/12 21:26 · A · D/tan-tich/stone__phu_n6_a đã nhận (1363, 1154).
+- 19/12 21:27 · D/tan-tich · 8 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-D-tan-tich.json.
+- 19/12 21:27 · A · D/bien/bark__co_than_a đã ghi trước lượt 1.
+- 19/12 21:28 · A · D/bien/bark__co_than_a đã nhận (1024, 1536).
+- 19/12 21:28 · A · D/bien/foliage__co_tan_a đã ghi trước lượt 1.
+- 19/12 21:29 · A · D/bien/foliage__co_tan_a đã nhận (1655, 950).
+- 19/12 21:29 · A · D/bien/bark__co_than_b đã ghi trước lượt 1.
+- 19/12 21:30 · A · D/bien/bark__co_than_b đã nhận (1024, 1536).
+- 19/12 21:30 · A · D/bien/foliage__co_tan_b đã ghi trước lượt 1.
+- 19/12 21:30 · A · D/bien/foliage__co_tan_b đã nhận (1774, 887).
+- 19/12 21:30 · A · D/bien/foliage__bui_bien_a đã ghi trước lượt 1.
+- 19/12 21:31 · A · D/bien/foliage__bui_bien_a đã nhận (1536, 1024).
+- 19/12 21:31 · A · D/bien/foliage__bui_bien_b đã ghi trước lượt 1.
+- 19/12 21:32 · A · D/bien/foliage__bui_bien_b đã nhận (1756, 896).
+- 19/12 21:32 · A · D/bien/foliage__bui_bien_c đã ghi trước lượt 1.
+- 19/12 21:33 · A · D/bien/foliage__bui_bien_c đã nhận (1774, 887).
+- 19/12 21:33 · A · D/bien/stone__da_bo_a đã ghi trước lượt 1.
+- 19/12 21:34 · A · D/bien/stone__da_bo_a đã nhận (1774, 887).
+- 19/12 21:34 · A · D/bien/stone__da_bo_b đã ghi trước lượt 1.
+- 19/12 21:35 · A · D/bien/stone__da_bo_b đã nhận (1774, 887).
+- 19/12 21:35 · A · D/bien/stone__da_bo_c đã ghi trước lượt 1.
+- 19/12 21:36 · A · D/bien/stone__da_bo_c đã nhận (1774, 887).
+- 19/12 21:36 · A · D/bien/stone__da_ha_a đã ghi trước lượt 1.
+- 19/12 21:36 · A · D/bien/stone__da_ha_a đã nhận (1774, 887).
+- 19/12 21:36 · A · D/bien/stone__da_ha_b đã ghi trước lượt 1.
+- 19/12 21:37 · A · D/bien/stone__da_ha_b đã nhận (1774, 887).
+- 19/12 21:37 · A · D/bien/accent__vo_so_a đã ghi trước lượt 1.
+- 19/12 21:38 · A · D/bien/accent__vo_so_a đã nhận (1536, 1024).
+- 19/12 21:38 · A · D/bien/accent__vo_so_b đã ghi trước lượt 1.
+- 19/12 21:39 · A · D/bien/accent__vo_so_b đã nhận (1536, 1024).
+- 19/12 21:39 · A · D/bien/accent__rong_kho_a đã ghi trước lượt 1.
+- 19/12 21:40 · A · D/bien/accent__rong_kho_a đã nhận (1536, 1024).
+- 19/12 21:40 · A · D/bien/wood__go_troi_a đã ghi trước lượt 1.
+- 19/12 21:40 · A · D/bien/wood__go_troi_a đã nhận (1774, 887).
+- 19/12 21:40 · A · D/bien/wood__go_troi_b đã ghi trước lượt 1.
+- 19/12 21:41 · A · D/bien/wood__go_troi_b đã nhận (1774, 887).
+- 19/12 21:41 · A · D/bien/wood__coc_cau_van đã ghi trước lượt 1.
+- 19/12 21:42 · A · D/bien/wood__coc_cau_van đã nhận (887, 1774).
+- 19/12 21:42 · A · D/bien/wood__neo đã ghi trước lượt 1.
+- 19/12 21:42 · A · D/bien/wood__neo đã nhận (1305, 1206).
+- 19/12 21:42 · A · D/bien/wood__phao đã ghi trước lượt 1.
+- 19/12 21:43 · A · D/bien/wood__phao đã nhận (1312, 1199).
+- 19/12 21:43 · A · D/bien/wood__thung_hang đã ghi trước lượt 1.
+- 19/12 21:44 · A · D/bien/wood__thung_hang đã nhận (1312, 1199).
+- 19/12 21:44 · A · D/bien/wood__choi_ca đã ghi trước lượt 1.
+- 19/12 21:45 · A · D/bien/wood__choi_ca đã nhận (1341, 1173).
+- 19/12 21:45 · A · D/bien/stone__vat_moc_c1 đã ghi trước lượt 1.
+- 19/12 21:46 · A · D/bien/stone__vat_moc_c1 đã nhận (1165, 1350).
+- 19/12 21:46 · A · D/bien/wood__vat_moc_c3 đã ghi trước lượt 1.
+- 19/12 21:47 · A · D/bien/wood__vat_moc_c3 đã nhận (1448, 1086).
+- 19/12 21:47 · A · D/bien/foliage__phu_c1_a đã ghi trước lượt 1.
+- 19/12 21:48 · A · D/bien/foliage__phu_c1_a đã nhận (1536, 1024).
+- 19/12 21:48 · A · D/bien/stone__phu_c3_a đã ghi trước lượt 1.
+- 19/12 21:49 · A · D/bien/stone__phu_c3_a đã nhận (1354, 1161).
+- 19/12 21:49 · D/bien · 26 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-D-bien.json.
+- 19/12 21:49 · A · D/nui/stone__da_tang_a đã ghi trước lượt 1.
+- 19/12 21:50 · A · D/nui/stone__da_tang_a đã nhận (1774, 887).
+- 19/12 21:50 · A · D/nui/stone__da_tang_b đã ghi trước lượt 1.
+- 19/12 21:51 · A · D/nui/stone__da_tang_b đã nhận (1774, 887).
+- 19/12 21:51 · A · D/nui/stone__da_tang_c đã ghi trước lượt 1.
+- 19/12 21:52 · A · D/nui/stone__da_tang_c đã nhận (1774, 887).
+- 19/12 21:52 · A · D/nui/stone__cot_da_a đã ghi trước lượt 1.
+- 19/12 21:52 · A · D/nui/stone__cot_da_a đã nhận (1159, 1356).
+- 19/12 21:52 · A · D/nui/stone__cot_da_b đã ghi trước lượt 1.
+- 19/12 21:53 · A · D/nui/stone__cot_da_b đã nhận (1035, 1520).
+- 19/12 21:53 · A · D/nui/stone__vach_doan_a đã ghi trước lượt 1.
+- 19/12 21:54 · A · D/nui/stone__vach_doan_a đã nhận (1586, 992).
+- 19/12 21:54 · A · D/nui/stone__vach_doan_b đã ghi trước lượt 1.
+- 19/12 21:55 · A · D/nui/stone__vach_doan_b đã nhận (1586, 992).
+- 19/12 21:55 · A · D/nui/stone__vach_doan_c đã ghi trước lượt 1.
+- 19/12 21:56 · A · D/nui/stone__vach_doan_c đã nhận (1586, 992).
+- 19/12 21:56 · A · D/nui/stone__vach_dau_trai đã ghi trước lượt 1.
+- 19/12 21:57 · A · D/nui/stone__vach_dau_trai đã nhận (1586, 992).
+- 19/12 21:57 · A · D/nui/stone__vach_dau_phai đã ghi trước lượt 1.
+- 19/12 21:58 · A · D/nui/stone__vach_dau_phai đã nhận (1586, 992).
+- 19/12 21:58 · A · D/nui/sapling__thong_kho_a đã ghi trước lượt 1.
+- 19/12 21:59 · A · D/nui/sapling__thong_kho_a đã nhận (1150, 1368).
+- 19/12 21:59 · A · D/nui/sapling__thong_kho_b đã ghi trước lượt 1.
+- 19/12 22:00 · A · D/nui/sapling__thong_kho_b đã nhận (1145, 1374).
+- 19/12 22:00 · A · D/nui/foliage__bui_kho_a đã ghi trước lượt 1.
+- 19/12 22:01 · A · D/nui/foliage__bui_kho_a đã nhận (1536, 1024).
+- 19/12 22:01 · A · D/nui/foliage__bui_kho_b đã ghi trước lượt 1.
+- 19/12 22:02 · A · D/nui/foliage__bui_kho_b đã nhận (1536, 1024).
+- 19/12 22:02 · A · D/nui/foliage__bui_kho_c đã ghi trước lượt 1.
+- 19/12 22:03 · A · D/nui/foliage__bui_kho_c đã nhận (1536, 1024).
+- 19/12 22:03 · A · D/nui/stone__soi_nui_a đã ghi trước lượt 1.
+- 19/12 22:04 · A · D/nui/stone__soi_nui_a đã nhận (1619, 972).
+- 19/12 22:04 · A · D/nui/stone__soi_nui_b đã ghi trước lượt 1.
+- 19/12 22:04 · A · D/nui/stone__soi_nui_b đã nhận (1619, 971).
+- 19/12 22:04 · A · D/nui/magic__tinh_the_quang_a đã ghi trước lượt 1.
+- 19/12 22:05 · A · D/nui/magic__tinh_the_quang_a đã nhận (1672, 941).
+- 19/12 22:05 · A · D/nui/magic__tinh_the_quang_b đã ghi trước lượt 1.
+- 19/12 22:06 · A · D/nui/magic__tinh_the_quang_b đã nhận (1672, 941).
+- 19/12 22:06 · A · D/nui/magic__tinh_the_quang_c đã ghi trước lượt 1.
+- 19/12 22:07 · A · D/nui/magic__tinh_the_quang_c đã nhận (1671, 941).
+- 19/12 22:07 · A · D/nui/wood__ray_mo_ngang đã ghi trước lượt 1.
+- 19/12 22:07 · A · D/nui/wood__ray_mo_ngang đã nhận (2172, 724).
+- 19/12 22:07 · A · D/nui/wood__ray_mo_doc đã ghi trước lượt 1.
+- 19/12 22:08 · A · D/nui/wood__ray_mo_doc đã nhận (717, 2194).
+- 19/12 22:08 · A · D/nui/wood__xe_gooong đã ghi trước lượt 1.
+- 19/12 22:09 · A · D/nui/wood__xe_gooong đã nhận (2172, 724).
+- 19/12 22:09 · A · D/nui/stone__cau_da_mat đã ghi trước lượt 1.
+- 19/12 22:10 · A · D/nui/stone__cau_da_mat đã nhận (1536, 1024).
+- 19/12 22:10 · A · D/nui/stone__cau_da_lan_can_sau đã ghi trước lượt 1.
+- 19/12 22:11 · A · D/nui/stone__cau_da_lan_can_sau đã nhận (2172, 724).
+- 19/12 22:11 · A · D/nui/stone__cau_da_lan_can_truoc đã ghi trước lượt 1.
+- 19/12 22:11 · A · D/nui/stone__cau_da_lan_can_truoc đã nhận (2172, 724).
+- 19/12 22:11 · A · D/nui/wood__cau_go_nui đã ghi trước lượt 1.
+- 19/12 22:13 · A · D/nui/wood__cau_go_nui đã nhận (1536, 1024).
+- 19/12 22:13 · A · D/nui/wood__vat_moc_m1 đã ghi trước lượt 1.
+- 19/12 22:14 · A · D/nui/wood__vat_moc_m1 đã nhận (1312, 1199).
+- 19/12 22:14 · A · D/nui/wood__vat_moc_m2 đã ghi trước lượt 1.
+- 19/12 22:15 · A · D/nui/wood__vat_moc_m2 đã nhận (1086, 1448).
+- 19/12 22:15 · A · D/nui/stone__vat_moc_m3 đã ghi trước lượt 1.
+- 19/12 22:16 · A · D/nui/stone__vat_moc_m3 đã nhận (1536, 1024).
+- 19/12 22:16 · A · D/nui/stone__vat_moc_n4 đã ghi trước lượt 1.
+- 19/12 22:18 · A · D/nui/stone__vat_moc_n4 đã nhận (1292, 1218).
+- 19/12 22:18 · A · D/nui/stone__phu_m1_a đã ghi trước lượt 1.
+- 19/12 22:19 · A · D/nui/stone__phu_m1_a đã nhận (1448, 1086).
+- 19/12 22:19 · A · D/nui/stone__phu_m2_a đã ghi trước lượt 1.
+- 19/12 22:20 · A · D/nui/stone__phu_m2_a đã nhận (1448, 1086).
+- 19/12 22:20 · A · D/nui/stone__phu_m3_a đã ghi trước lượt 1.
+- 19/12 22:21 · A · D/nui/stone__phu_m3_a đã nhận (1484, 1060).
+- 19/12 22:21 · A · D/nui/stone__phu_n4_a đã ghi trước lượt 1.
+- 19/12 22:22 · A · D/nui/stone__phu_n4_a đã nhận (1536, 1024).
+- 19/12 22:22 · A4 · 40/149 mục D là nhóm đã có đủ 63 tệp con đúng SHA ở Đảo Mai Rùa và Đỉnh Giông. Không vẽ lại.
+- 19/12 22:22 · D/nui · 35 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-D-nui.json.
+- 19/12 22:23 · A2 · Thung Lũng Không Ngủ tách 8 nhóm thành 22 ảnh theo quy cách, mỗi nhóm hai dáng, tán/thân và lan can/mặt riêng.
+- 19/12 22:23 · A · D/thung_khong_ngu/moc-1 đã ghi trước lượt 1.
+- 19/12 22:24 · A · D/thung_khong_ngu/moc-1 đã nhận (1312, 1199).
+- 19/12 22:24 · A · D/thung_khong_ngu/moc-2 đã ghi trước lượt 1.
+- 19/12 22:25 · A · D/thung_khong_ngu/moc-2 đã nhận (1312, 1199).
+- 19/12 22:25 · A · D/thung_khong_ngu/moc-3 đã ghi trước lượt 1.
+- 19/12 22:26 · A · D/thung_khong_ngu/moc-3 đã nhận (1024, 1536).
+- 19/12 22:26 · A · D/thung_khong_ngu/moc-4 đã ghi trước lượt 1.
+- 19/12 22:27 · A · D/thung_khong_ngu/moc-4 đã nhận (1024, 1536).
+- 19/12 22:27 · A · D/thung_khong_ngu/moc-5 đã ghi trước lượt 1.
+- 19/12 22:28 · A · D/thung_khong_ngu/moc-5 đã nhận (1448, 1086).
+- 19/12 22:28 · A · D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu đã ghi trước lượt 1.
+- 19/12 22:29 · A · D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu đã nhận (1536, 1024).
+- 19/12 22:29 · A · D/thung_khong_ngu/stone__bia_thung_khong_ngu đã ghi trước lượt 1.
+- 19/12 22:30 · A · D/thung_khong_ngu/stone__bia_thung_khong_ngu đã nhận (1426, 1103).
+- 19/12 22:30 · A · D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu đã ghi trước lượt 1.
+- 19/12 22:31 · A · D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu đã nhận (1536, 1024).
+- 19/12 22:31 · A · D/thung_khong_ngu/loi_mo_ngang đã ghi trước lượt 1.
+- 19/12 22:32 · A · D/thung_khong_ngu/loi_mo_ngang đã nhận (1983, 793).
+- 19/12 22:32 · A · D/thung_khong_ngu/loi_mo_doc đã ghi trước lượt 1.
+- 19/12 22:33 · A · D/thung_khong_ngu/loi_mo_doc đã nhận (1536, 1024).
+- 19/12 22:33 · A · D/thung_khong_ngu/phu đã ghi trước lượt 1.
+- 19/12 22:34 · A · D/thung_khong_ngu/phu đã nhận (1448, 1086).
+- 19/12 22:34 · A · D/thung_khong_ngu/bark__cay_mong_a_than đã ghi trước lượt 1.
+- 19/12 22:34 · A · D/thung_khong_ngu/bark__cay_mong_a_than đã nhận (1536, 1024).
+- 19/12 22:34 · A · D/thung_khong_ngu/sapling__cay_con_a đã ghi trước lượt 1.
+- 19/12 22:35 · A · D/thung_khong_ngu/sapling__cay_con_a đã nhận (1536, 1024).
+- 19/12 22:35 · A · D/thung_khong_ngu/foliage__bui_cham_a đã ghi trước lượt 1.
+- 19/12 22:36 · A · D/thung_khong_ngu/foliage__bui_cham_a đã nhận (1774, 887).
+- 19/12 22:36 · A · D/thung_khong_ngu/accent__nam_den_a đã ghi trước lượt 1.
+- 19/12 22:36 · A · D/thung_khong_ngu/accent__nam_den_a đã nhận (1774, 887).
+- 19/12 22:36 · A · D/thung_khong_ngu/accent__to_bac_a đã ghi trước lượt 1.
+- 19/12 22:37 · A · D/thung_khong_ngu/accent__to_bac_a đã nhận (1774, 887).
+- 19/12 22:37 · A · D/thung_khong_ngu/stone__da_reu_cham_a đã ghi trước lượt 1.
+- 19/12 22:38 · A · D/thung_khong_ngu/stone__da_reu_cham_a đã nhận (1774, 887).
+- 19/12 22:38 · A · D/thung_khong_ngu/wood__den_mong_a đã ghi trước lượt 1.
+- 19/12 22:39 · A · D/thung_khong_ngu/wood__den_mong_a đã nhận (1536, 1024).
+- 19/12 22:39 · A · D/thung_khong_ngu/foliage__cay_mong_a_tan đã ghi trước lượt 1.
+- 19/12 22:40 · A · D/thung_khong_ngu/foliage__cay_mong_a_tan đã nhận (1620, 971).
+- 19/12 22:40 · A · D/thung_khong_ngu/wood__cau_mong_a_mat đã ghi trước lượt 1.
+- 19/12 22:40 · A · D/thung_khong_ngu/wood__cau_mong_a_mat đã nhận (2172, 724).
+- 19/12 22:40 · A · D/thung_khong_ngu/wood__cau_mong_a_lan_can_sau đã ghi trước lượt 1.
+- 19/12 22:41 · A · D/thung_khong_ngu/wood__cau_mong_a_lan_can_sau đã nhận (2172, 724).
+- 19/12 22:41 · A · D/thung_khong_ngu/wood__cau_mong_a_lan_can_truoc đã ghi trước lượt 1.
+- 19/12 22:42 · A · D/thung_khong_ngu/wood__cau_mong_a_lan_can_truoc đã nhận (2172, 724).
+- 19/12 22:42 · A · D/thung_khong_ngu/bark__cay_mong_b_than đã ghi trước lượt 1.
+- 19/12 22:43 · A · D/thung_khong_ngu/bark__cay_mong_b_than đã nhận (1177, 1336).
+- 19/12 22:43 · A · D/thung_khong_ngu/sapling__cay_con_b đã ghi trước lượt 1.
+- 19/12 22:43 · A · D/thung_khong_ngu/sapling__cay_con_b đã nhận (1146, 1372).
+- 19/12 22:43 · A · D/thung_khong_ngu/foliage__bui_cham_b đã ghi trước lượt 1.
+- 19/12 22:44 · A · D/thung_khong_ngu/foliage__bui_cham_b đã nhận (1536, 1024).
+- 19/12 22:44 · A · D/thung_khong_ngu/accent__nam_den_b đã ghi trước lượt 1.
+- 19/12 22:45 · A · D/thung_khong_ngu/accent__nam_den_b đã nhận (1254, 1254).
+- 19/12 22:45 · A · D/thung_khong_ngu/accent__to_bac_b đã ghi trước lượt 1.
+- 19/12 22:46 · A · D/thung_khong_ngu/accent__to_bac_b đã nhận (1054, 1493).
+- 19/12 22:46 · A · D/thung_khong_ngu/stone__da_reu_cham_b đã ghi trước lượt 1.
+- 19/12 22:47 · A · D/thung_khong_ngu/stone__da_reu_cham_b đã nhận (1312, 1199).
+- 19/12 22:47 · A · D/thung_khong_ngu/wood__den_mong_b đã ghi trước lượt 1.
+- 19/12 22:48 · A · D/thung_khong_ngu/wood__den_mong_b đã nhận (1024, 1536).
+- 19/12 22:48 · A · D/thung_khong_ngu/foliage__cay_mong_b_tan đã ghi trước lượt 1.
+- 19/12 22:49 · A · D/thung_khong_ngu/foliage__cay_mong_b_tan đã nhận (1122, 1402).
+- 19/12 22:49 · A · D/thung_khong_ngu/wood__cau_mong_b_mat đã ghi trước lượt 1.
+- 19/12 22:50 · A · D/thung_khong_ngu/wood__cau_mong_b_mat đã nhận (2172, 724).
+- 19/12 22:50 · A · D/thung_khong_ngu/wood__cau_mong_b_lan_can_sau đã ghi trước lượt 1.
+- 19/12 22:50 · A · D/thung_khong_ngu/wood__cau_mong_b_lan_can_sau đã nhận (2172, 724).
+- 19/12 22:50 · A · D/thung_khong_ngu/wood__cau_mong_b_lan_can_truoc đã ghi trước lượt 1.
+- 19/12 22:51 · A · D/thung_khong_ngu/wood__cau_mong_b_lan_can_truoc đã nhận (2172, 724).
+- 19/12 22:51 · A · D/thung_khong_ngu/loi_khoa_ngang đã ghi trước lượt 1.
+- 19/12 22:52 · A · D/thung_khong_ngu/loi_khoa_ngang đã nhận (1983, 793).
+- 19/12 22:52 · A · D/thung_khong_ngu/loi_khoa_doc đã ghi trước lượt 1.
+- 19/12 22:52 · A · D/thung_khong_ngu/loi_khoa_doc đã nhận (1536, 1024).
+- 19/12 22:53 · D/thung_khong_ngu · 35 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-D-thung_khong_ngu.json.
+- 19/12 22:53 · A · E/chung/wood__loi_rung_duong_khoa_doc đã ghi trước lượt 1.
+- 19/12 22:54 · A · E/chung/wood__loi_rung_duong_khoa_doc đã nhận (1402, 1122).
+- 19/12 22:54 · A · E/chung/stone__loi_nui_duong_mo_ngang đã ghi trước lượt 1.
+- 19/12 22:55 · A · E/chung/stone__loi_nui_duong_mo_ngang đã nhận (1752, 897).
+- 19/12 22:55 · A · E/chung/stone__loi_nui_duong_mo_doc đã ghi trước lượt 1.
+- 19/12 22:56 · A · E/chung/stone__loi_nui_duong_mo_doc đã nhận (1536, 1024).
+- 19/12 22:56 · A · E/chung/wood__loi_nui_ham_mo_ngang đã ghi trước lượt 1.
+- 19/12 22:57 · A · E/chung/wood__loi_nui_ham_mo_ngang đã nhận (1536, 1024).
+- 19/12 22:57 · A · E/chung/wood__loi_nui_ham_mo_doc đã ghi trước lượt 1.
+- 19/12 22:58 · A · E/chung/wood__loi_nui_ham_mo_doc đã nhận (1536, 1024).
+- 19/12 22:58 · A · E/chung/wood__loi_bien_duong_mo_ngang đã ghi trước lượt 1.
+- 19/12 22:59 · A · E/chung/wood__loi_bien_duong_mo_ngang đã nhận (1774, 887).
+- 19/12 22:59 · A · E/chung/wood__loi_bien_duong_mo_doc đã ghi trước lượt 1.
+- 19/12 22:59 · A · E/chung/wood__loi_bien_duong_mo_doc đã nhận (1024, 1536).
+- 19/12 22:59 · A · E/chung/wood__loi_bien_ben_mo_ngang đã ghi trước lượt 1.
+- 19/12 23:00 · A · E/chung/wood__loi_bien_ben_mo_ngang đã nhận (1774, 887).
+- 19/12 23:00 · A · E/chung/wood__loi_bien_ben_mo_doc đã ghi trước lượt 1.
+- 19/12 23:01 · A · E/chung/wood__loi_bien_ben_mo_doc đã nhận (1536, 1024).
+- 19/12 23:01 · A · E/chung/magic__suoi_hoi_nui đã ghi trước lượt 1.
+- 19/12 23:02 · A · E/chung/magic__suoi_hoi_nui đã nhận (1536, 1024).
+- 19/12 23:02 · A · E/chung/magic__suoi_hoi_bien đã ghi trước lượt 1.
+- 19/12 23:03 · A · E/chung/magic__suoi_hoi_bien đã nhận (1536, 1024).
+- 19/12 23:03 · A · E/chung/stone__bia_nui đã ghi trước lượt 1.
+- 19/12 23:04 · A · E/chung/stone__bia_nui đã nhận (1426, 1103).
+- 19/12 23:04 · A · E/chung/stone__bia_bien đã ghi trước lượt 1.
+- 19/12 23:05 · A · E/chung/stone__bia_bien đã nhận (1426, 1103).
+- 19/12 23:05 · A · E/chung/accent__goi_y_loi_an_nui đã ghi trước lượt 1.
+- 19/12 23:05 · A · E/chung/accent__goi_y_loi_an_nui đã nhận (1536, 1024).
+- 19/12 23:05 · A · E/chung/accent__goi_y_loi_an_bien đã ghi trước lượt 1.
+- 19/12 23:06 · A · E/chung/accent__goi_y_loi_an_bien đã nhận (1536, 1024).
+- 19/12 23:06 · A · E/chung/magic__lo_lua_tat đã ghi trước lượt 1.
+- 19/12 23:07 · A · E/chung/magic__lo_lua_tat đã nhận (1312, 1199).
+- 19/12 23:07 · A · E/chung/magic__cot_thu_loi_tat đã ghi trước lượt 1.
+- 19/12 23:08 · A · E/chung/magic__cot_thu_loi_tat đã nhận (1024, 1536).
+- 19/12 23:08 · A · E/chung/stone__phien_sang_tat đã ghi trước lượt 1.
+- 19/12 23:09 · A · E/chung/stone__phien_sang_tat đã nhận (1536, 1024).
+- 19/12 23:09 · A · E/chung/stone__loi_nui_duong_khoa_ngang đã ghi trước lượt 1.
+- 19/12 23:10 · A · E/chung/stone__loi_nui_duong_khoa_ngang đã nhận (1754, 897).
+- 19/12 23:10 · A · E/chung/stone__loi_nui_duong_khoa_doc đã ghi trước lượt 1.
+- 19/12 23:11 · A · E/chung/stone__loi_nui_duong_khoa_doc đã nhận (1536, 1024).
+- 19/12 23:11 · A · E/chung/wood__loi_nui_ham_khoa_ngang đã ghi trước lượt 1.
+- 19/12 23:12 · A · E/chung/wood__loi_nui_ham_khoa_ngang đã nhận (1536, 1024).
+- 19/12 23:12 · A · E/chung/wood__loi_nui_ham_khoa_doc đã ghi trước lượt 1.
+- 19/12 23:13 · A · E/chung/wood__loi_nui_ham_khoa_doc đã nhận (1536, 1024).
+- 19/12 23:13 · A · E/chung/wood__loi_bien_duong_khoa_ngang đã ghi trước lượt 1.
+- 19/12 23:14 · A · E/chung/wood__loi_bien_duong_khoa_ngang đã nhận (1774, 887).
+- 19/12 23:14 · A · E/chung/wood__loi_bien_duong_khoa_doc đã ghi trước lượt 1.
+- 19/12 23:15 · A · E/chung/wood__loi_bien_duong_khoa_doc đã nhận (1024, 1536).
+- 19/12 23:15 · A · E/chung/wood__loi_bien_ben_khoa_ngang đã ghi trước lượt 1.
+- 19/12 23:16 · A · E/chung/wood__loi_bien_ben_khoa_ngang đã nhận (1774, 887).
+- 19/12 23:16 · A · E/chung/wood__loi_bien_ben_khoa_doc đã ghi trước lượt 1.
+- 19/12 23:17 · A · E/chung/wood__loi_bien_ben_khoa_doc đã nhận (1536, 1024).
+- 19/12 23:17 · A · E/chung/magic__lo_lua_chay đã ghi trước lượt 1.
+- 19/12 23:18 · A · E/chung/magic__lo_lua_chay đã nhận (1312, 1199).
+- 19/12 23:18 · A · E/chung/magic__cot_thu_loi_sang đã ghi trước lượt 1.
+- 19/12 23:19 · A · E/chung/magic__cot_thu_loi_sang đã nhận (1024, 1536).
+- 19/12 23:19 · A · E/chung/magic__phien_sang_bat đã ghi trước lượt 1.
+- 19/12 23:20 · A · E/chung/magic__phien_sang_bat đã nhận (1536, 1024).
+- 19/12 23:20 · E/chung · 29 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-E-chung.json.
+- 19/12 23:20 · A · G/mushroom_lurker đã ghi trước lượt 1.
+- 19/12 23:21 · A · G/mushroom_lurker đã nhận (1448, 1086).
+- 19/12 23:21 · A · G/rock_beetle đã ghi trước lượt 1.
+- 19/12 23:22 · A · G/rock_beetle đã nhận (1478, 1064).
+- 19/12 23:22 · A · G/cliff_hawk đã ghi trước lượt 1.
+- 19/12 23:23 · A · G/cliff_hawk đã nhận (1620, 971).
+- 19/12 23:23 · A · G/lava_newt đã ghi trước lượt 1.
+- 19/12 23:24 · A · G/lava_newt đã nhận (1618, 972).
+- 19/12 23:24 · A · G/snow_goat đã ghi trước lượt 1.
+- 19/12 23:25 · A · G/snow_goat đã nhận (1536, 1024).
+- 19/12 23:25 · A · G/ore_golem đã ghi trước lượt 1.
+- 19/12 23:26 · A · G/ore_golem đã nhận (1387, 1134).
+- 19/12 23:26 · A · G/thunder_ram đã ghi trước lượt 1.
+- 19/12 23:27 · A · G/thunder_ram đã nhận (1448, 1086).
+- 19/12 23:27 · A · G/cinder_vulture đã ghi trước lượt 1.
+- 19/12 23:28 · A · G/cinder_vulture đã nhận (1536, 1024).
+- 19/12 23:28 · A · G/magma_drake đã ghi trước lượt 1.
+- 19/12 23:29 · A · G/magma_drake đã nhận (1536, 1024).
+- 19/12 23:29 · A · G/reef_crab đã ghi trước lượt 1.
+- 19/12 23:30 · A · G/reef_crab đã nhận (1536, 1024).
+- 19/12 23:30 · A · G/salt_gull đã ghi trước lượt 1.
+- 19/12 23:31 · A · G/salt_gull đã nhận (1629, 966).
+- 19/12 23:31 · A · G/coral_eel đã ghi trước lượt 1.
+- 19/12 23:32 · A · G/coral_eel đã nhận (1448, 1086).
+- 19/12 23:32 · A · G/drift_jelly đã ghi trước lượt 1.
+- 19/12 23:41 · A2 · G/drift_jelly HTTP 429 usage_limit_reached, không có ảnh. Hủy giữ lượt, lưu sự cố vào so-luot.json.
+- 19/12 23:41 · G · 12 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-G.json.
+- 19/12 23:42 · DỪNG §4 · A2 G ảnh 13/34, G/drift_jelly chưa nhận ảnh vì HTTP 429 usage_limit_reached (mốc dự kiến 01:29:15 ngày 20/12/2026 UTC+7), chưa dùng lượt. HEAD 93111487 ui-popup-standard, chưa commit A. B nền 41/41, D 149/149 mục, E 31/31, G 59/81, còn 22 G + 2 I + 9 A3. B–E chưa làm. Tiếp tục đọc chỉ thị PROMPT-CODEX-HOAN-THIEN-TOAN-BO.txt, kiểm Git và cong-cu/so8.py verify, theo dot-codex-20261219-08/danh-muc.json lọc file rỗng. Dùng C:\Users\Admin\AppData\Local\Temp\sobi-cdx-1912-01\Scripts\python.exe với -B -X utf8, chạy từ gốc. Xem tham chiếu bằng xrefs8.py <ID ...> → kiem/refs.jpg. Từng ID so8.py before <ID>, dùng công cụ tạo ảnh với anh/<ID>/prompt.json, so8.py after <ID> <đường dẫn ảnh>. G xong chạy cat8.py G, soiquai8.py, xem kiem/cat-G.jpg, chot8.py G rồi kho8.py. I chạy sonen8.py. A3 chạy cat8.py A3 và chot8.py A3. Soát kiemA8.py --chot, luu8.py A dry, kiểm danh sách, check8.py A, luu8.py A commit nếu xanh. 23 map U8.2 chỉ dựng duyệt riêng vì maps.json có 18. Không thêm gameplay. Tiếp theo B đến E.
+- 20/12 00:42 · A · G/drift_jelly đã ghi trước lượt 1.
+- 20/12 00:43 · A · G/drift_jelly đã nhận (1513, 1040).
+- 20/12 00:43 · A · G/brine_wraith đã ghi trước lượt 1.
+- 20/12 00:44 · A · G/brine_wraith đã nhận (1536, 1024).
+- 20/12 00:44 · A · G/shell_knight đã ghi trước lượt 1.
+- 20/12 00:45 · A · G/shell_knight đã nhận (1477, 1065).
+- 20/12 00:45 · A · G/bell_angler đã ghi trước lượt 1.
+- 20/12 00:45 · A · G/bell_angler đã nhận (1606, 979).
+- 20/12 00:45 · A · G/abyss_kraken đã ghi trước lượt 1.
+- 20/12 00:46 · A · G/abyss_kraken đã nhận (1470, 1070).
+- 20/12 00:46 · A · G/shadow_priest đã ghi trước lượt 1.
+- 20/12 00:48 · A · G/shadow_priest đã nhận (1477, 1065).
+- 20/12 00:48 · A · G/chain_censer đã ghi trước lượt 1.
+- 20/12 00:48 · A · G/chain_censer đã nhận (1457, 1080).
+- 20/12 00:49 · A · G/ancient_guardian đã ghi trước lượt 1.
+- 20/12 00:50 · A · G/ancient_guardian đã nhận (1448, 1086).
+- 20/12 00:50 · A · G/insomnia_bat đã ghi trước lượt 1.
+- 20/12 00:50 · A · G/insomnia_bat đã nhận (1619, 972).
+- 20/12 00:51 · A · G/lantern_snail đã ghi trước lượt 1.
+- 20/12 00:52 · A · G/lantern_snail đã nhận (1478, 1064).
+- 20/12 00:52 · A · G/web_weaver đã ghi trước lượt 1.
+- 20/12 00:53 · A · G/web_weaver đã nhận (1478, 1064).
+- 20/12 00:53 · A · G/yawn_toad đã ghi trước lượt 1.
+- 20/12 00:54 · A · G/yawn_toad đã nhận (1478, 1064).
+- 20/12 00:54 · A · G/thistle_hedgehog đã ghi trước lượt 1.
+- 20/12 00:55 · A · G/thistle_hedgehog đã nhận (1478, 1064).
+- 20/12 00:55 · A · G/nightmare_stag đã ghi trước lượt 1.
+- 20/12 00:56 · A · G/nightmare_stag đã nhận (1536, 1024).
+- 20/12 00:56 · A · G/sleepless_moth đã ghi trước lượt 1.
+- 20/12 00:57 · A · G/sleepless_moth đã nhận (1619, 972).
+- 20/12 00:57 · A · G/chimera_forgewing đã ghi trước lượt 1.
+- 20/12 00:58 · A · G/chimera_forgewing đã nhận (1672, 941).
+- 20/12 00:58 · A · G/chimera_wreckmaw đã ghi trước lượt 1.
+- 20/12 00:59 · A · G/chimera_wreckmaw đã nhận (1536, 1024).
+- 20/12 00:59 · A · G/chimera_idol_warden đã ghi trước lượt 1.
+- 20/12 01:00 · A · G/chimera_idol_warden đã nhận (1470, 1070).
+- 20/12 01:00 · A · G/chimera_nightterror đã ghi trước lượt 1.
+- 20/12 01:01 · A · G/chimera_nightterror đã nhận (1536, 1024).
+- 20/12 01:01 · A · G/mimic_forest đã ghi trước lượt 1.
+- 20/12 01:02 · A · G/mimic_forest đã nhận (1448, 1086).
+- 20/12 01:02 · A · G/mimic_mountain đã ghi trước lượt 1.
+- 20/12 01:03 · A · G/mimic_mountain đã nhận (1448, 1086).
+- 20/12 01:03 · A · G/mimic_ruins đã ghi trước lượt 1.
+- 20/12 01:04 · A · G/mimic_ruins đã nhận (1479, 1064).
+- 20/12 01:05 · G · 34 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-G.json.
+- 20/12 01:05 · A · I/nen_sleepless_thuong đã ghi trước lượt 1.
+- 20/12 01:05 · A · I/nen_sleepless_trum đã ghi trước lượt 1.
+- 20/12 01:07 · A · I/nen_sleepless_thuong đã nhận (1672, 941).
+- 20/12 01:07 · A · I/nen_sleepless_trum đã nhận (1672, 941).
+- 20/12 01:07 · A2 · Nền trận 1600 × 900 I/nen_sleepless_thuong, I/nen_sleepless_trum
+- 20/12 01:07 · I · Giữ bố cục nền trùm có điểm nhấn bên phải, thêm cờ xem khi ghép trận.
+- 20/12 01:07 · A · A3/water đã ghi trước lượt 1.
+- 20/12 01:07 · A · A3/fire đã ghi trước lượt 1.
+- 20/12 01:07 · A · A3/nature đã ghi trước lượt 1.
+- 20/12 01:09 · A · A3/water đã nhận (1254, 1254).
+- 20/12 01:09 · A · A3/fire đã nhận (1254, 1254).
+- 20/12 01:09 · A · A3/nature đã nhận (1254, 1254).
+- 20/12 01:09 · A · A3/earth đã ghi trước lượt 1.
+- 20/12 01:09 · A · A3/metal đã ghi trước lượt 1.
+- 20/12 01:09 · A · A3/thunder đã ghi trước lượt 1.
+- 20/12 01:11 · A · A3/earth đã nhận (1254, 1254).
+- 20/12 01:11 · A · A3/metal đã nhận (1254, 1254).
+- 20/12 01:11 · A · A3/thunder đã nhận (1254, 1254).
+- 20/12 01:11 · A · A3/dark đã ghi trước lượt 1.
+- 20/12 01:11 · A · A3/light đã ghi trước lượt 1.
+- 20/12 01:11 · A · A3/void đã ghi trước lượt 1.
+- 20/12 01:14 · A · A3/dark đã nhận (1254, 1254).
+- 20/12 01:14 · A · A3/light đã nhận (1254, 1254).
+- 20/12 01:14 · A · A3/void đã nhận (1254, 1254).
+- 20/12 01:14 · A3 · 9 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-A3.json.
+- 20/12 01:14 · A · 41 nền, 389 vật D, 113 vật E, 81 dáng map, 10 nền trận, 9 ký hiệu. Đã kiểm SHA, khung và tông. Chờ kiểm mã và commit A, sau đó B.
+- 20/12 01:18 · A · Commit e54d2d01. npm run check 235 tệp, 2899 test qua. Đủ 33 ảnh nối phiên, không dùng ký hiệu tạm. B · 40 hợp đồng tại dot-codex-20261220-09/map_*/design.md. Giữ 18 map game, 23 bản U8.2 riêng để duyệt.
+- 20/12 01:29 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
+- 20/12 01:37 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
+- 20/12 01:52 · B · mountain · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 5edebc53.
+- 20/12 02:01 · B · ruins · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước fa2968bb.
+- 20/12 02:06 · B · ruins · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước fa2968bb.
+- 20/12 02:09 · B · coast · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 65b1b509.
+- 20/12 02:12 · B · darklamp · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 435ace16.
+- 20/12 02:14 · B · sleepless · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 2c7b44b2.
+- 20/12 02:17 · B · storm · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 146754d2.
+- 20/12 02:20 · B · turtle · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 72723465.
+- 20/12 02:23 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
+- 20/12 02:29 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
+- 20/12 02:42 · D · N12 đạt 107/107 sau khi chỉnh lớp tối ngoài đường 6 map. Báo vị trí lúc dừng m2d dev ngay. 41 map, 1347 ảnh điểm duyệt, 81 loài. Phiếu tại tools/admin/data/adventure-review, không kèm phiếu cá nhân trong Git. Đã kiểm lại 4122 vị trí giả lập. Mốc trước 59dfd341.
+- 20/12 02:55 · E · C 59dfd341, D be13fc4a. Đã kiểm build, assets:release, E2E 2/2, admin, 107 ảnh xám, 36 mẫu nước, save tạm. Chưa chứng nhận đủ N1–N16 cho 41 map. Có khung chậm trên 25 ms. Duyệt tại /admin.html#/adventure-review. Số đo trong dot-codex-20261220-09/kiem/ket-qua.json. Mốc trước be13fc4a.
+- 20/12 11:11 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:15 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:16 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:17 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:20 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:24 · 23 map · ruins · Map Builder đã kiểm 3 map thêm, 0 khu mới, 4 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước 85f537be.
+- 20/12 11:26 · 23 map · darklamp · Map Builder đã kiểm 8 map thêm, 1 khu mới, 12 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e2e178b7.
+- 20/12 11:30 · 23 map · darklamp · Map Builder đã kiểm 8 map thêm, 1 khu mới, 12 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e2e178b7.
+- 20/12 11:34 · 23 map · sleepless · Map Builder đã kiểm 13 map thêm, 2 khu mới, 20 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước 161c0db8.
+- 20/12 11:38 · 23 map · storm · Map Builder đã kiểm 18 map thêm, 3 khu mới, 28 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước ac317423.
+- 20/12 11:41 · 23 map · turtle · Map Builder đã kiểm 23 map thêm, 4 khu mới, 36 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e9cb5908.
+- 20/12 12:47 · 23 map · duyệt cả 41 map qua npm run admin, đủ 8 khu 69 quái dev. 40 map đạt 14/16, 1 map đạt 13/16. Còn 1.139 ô, N13–14 cần đo đúng GPU, N15 Rừng Sâu còn lần 1.783 ms. Chi tiết tại dot-codex-20261220-10/NGHIEM-THU.md. Không mở bản thường, không push. Mốc trước 97e4dc10.
+- 20/12 12:50 · Đã lọc hiệu ứng của bốn trùm khỏi chế độ thường sau khi kiểm battleFx. Đối chiếu N1–N16 và 4.122 vị trí trong dot-codex-20261220-10/NGHIEM-THU.md. Mốc trước 97e4dc10.
+- 20/12 13:19 · Lưới dev · xử lý 1.139 ô trên 37 map. Chặn thêm 312 ô, nối mặt đi 254 ô, giữ 542 ô nền/cầu và 31 ô bị vật chặn. Đã so 78 tổ hợp cổng, 4.122 vị trí mỗi chế độ. Xem dot-codex-20261220-11/cells.json. Tiếp theo N13–N15. Mốc trước 5c035987.
+- 20/12 14:04 · Đã đo N13–N15 · 5 phiên riêng mỗi môi trường, 1.347 điểm/phiên. RTX 3050 dựng tối đa 649 ms, 41/41 map trong 1.500 ms. 246/246 lần rời map còn 0 texture. N13–14 còn mẫu vượt 25 ms, thiếu RTX 2060 và GPU tích hợp. Đã xử lý 1.139 ô. Duyệt qua npm run admin, xem dot-codex-20261220-11/NGHIEM-THU.md. Giữ cờ dev, không push. Mốc trước 125aef3f.
+- 20/12 14:08 · Đã bổ sung 28 điểm ưu tiên kiểm N13–N14 và số liệu N15 trong dot-codex-20261220-11/NGHIEM-THU.md. Xem So khớp lưới và Chơi thử qua npm run admin. Đã kiểm assets:release và 2 E2E. Không push. Mốc trước 8f922afc.
+- 20/12 15:23 · Từ 46203faf · Tối ưu N13–N14 ở bản thử. Gộp ô bản đồ nhỏ, giữ dữ liệu theo trạng thái và thời tiết, dùng hẹn giờ Phaser 165 FPS trong adventureReview. Đo khung postrender. Tiếp theo chốt số liệu tại dot-codex-20261220-12. Mốc trước 46203faf.
+- 20/12 15:29 · RTX 3050 · Đã đo 41 map, 5 phiên/môi trường, 13.470 mẫu có di chuyển. 25/41 đạt cả N13–N14 trên máy hiện tại. 15/28 hết cờ, 13 còn cờ và 3 map mới ghi nhận. Trace lại 25 điểm chỉ Chân Núi lặp khung trên 25 ms, có MajorGC 87,3 ms. Không xóa cờ theo lượt đo riêng. Xem dot-codex-20261220-12/NGHIEM-THU.md và memory.json. Tiếp theo cần giảm cấp phát trong vòng vẽ và đo lại 16 map. Giữ cờ dev, không push. Mốc trước 8b077135.
+- 20/12 18:06 · Từ 80f43f3a, tối ưu bộ đệm đỉnh Phaser trong chế độ duyệt dev và giữ lại dữ liệu ít đổi. CDP ước tính giảm 56,7–63,5% byte cấp phát mỗi khung khi đứng trên 4 map mẫu. So 111.475 lượt vẽ trên 41 map không lệch dữ liệu đỉnh. Xem dot-codex-20261220-13, chờ kết quả N13–N14. Mốc trước 80f43f3a.
+- 20/12 19:22 · Sau edc0f8f9, tái sử dụng nền nhãn quái trong bộ ảnh map duyệt, giảm cấp phát khi đọc gốc và tỉ lệ ảnh. Đo khi đi ở cả 16 map cũ giảm 40,6–78,6% byte/khung so với 80f43f3a, trung vị 58,6%. Viền bo có khác biệt khử răng cưa nhỏ, chữ và biểu tượng giữ nguyên. Kiểm 111.475 lượt vẽ trên bản cuối không lệch đỉnh. Số liệu hai đợt ở dot-codex-20261220-13. Mốc trước edc0f8f9.
+- 20/12 19:28 · N13–N14 trên RTX 3050, bản cuối f6ee3b03, 5 phiên Edge + 5 Electron, 13.470 mẫu. Đạt 21/41, Edge 32, Electron 25. Hết 8/16 cờ cũ, còn 8 cũ và 12 mới, 32 mẫu trượt. Đo riêng lặp lại 4 điểm Electron đều trùng MajorGC. N15 kiểm thêm 246 lần thoát đều về 0 texture. Xem dot-codex-20261220-13/NGHIEM-THU.md, DO-LAN-DAU.md và summary.json. Chưa chốt N13–N14. Giữ cờ dev, không push. Mốc trước f6ee3b03.
+- 20/12 19:44 · Từ mốc 553c2151. Kiểm SHA đạt. Trong phiên duyệt dev, hoãn 87 MiB ảnh dự phòng Farm, dừng dựng lại HUD ẩn, dùng lại ô bản đồ nhỏ. Đã đối chiếu cả bản mở rộng trên 41 map và vào Farm hai lượt đủ 87 ảnh. Chờ đo N13–N14. Hồ sơ dot-codex-20261220-14. Mốc trước 553c2151.
+- 20/12 19:52 · Đã kiểm 164 góc nhìn, 38.330 lần loại ảnh đều ngoài khung, sai số màu tối đa 1 như khi vẽ đối chứng. Khớp 21.532.493 giá trị alpha trên 41 map. Chưa chốt N13–N14, số liệu tại dot-codex-20261220-14. Mốc trước 7a93fc78.
+- 20/12 21:14 · Từ 553c2151, mã 7a93fc78 và 696cf465. Đạt 23/41 trên RTX 3050, N13 Edge 37/41, N14 Electron 25/41. 13/20 map hết cờ, 7 cũ và 11 mới còn 26 mẫu trượt. Đo lại trùng MajorGC tại Đường Hầm Cổ và Lõi Rừng. Trong phép đo riêng 20 map, đỉnh MajorGC khi chơi giảm trên cả hai môi trường, đỉnh khi vào map tăng lên 174,5 và 205,3 ms. 246 lần rời map đều còn 0 texture. Chưa chốt N13–N14. Xem dot-codex-20261220-14/NGHIEM-THU.md và summary.json. Giữ cờ dev, không push. Mốc trước 696cf465.
+- 20/12 21:34 · Đợt 15 từ 701bcfac, duyệt 41 map sau cờ dev. Đội thử lấy giữa dải cấp chơi được. SP mô phỏng theo chuỗi boss tiên quyết. Đang đo cân bằng và hiệu năng 18 map tại dot-codex-20261220-15. Không push. Mốc trước 701bcfac.
+- 20/12 21:40 · Đợt 15, giảm tạo lại HUD trong phiên duyệt, chỉ dựng nền cổ điển khi gói map chưa sẵn sàng sau 500 ms hoặc bị lỗi. Ghi thời gian khung theo vòng 900 mẫu. Đã kiểm 41 bản đồ nhỏ và đường dự phòng trước khi chấm N13–N14. Mốc trước ae567f56.
+- 20/12 22:42 · DỪNG đợt 15 tại dot-codex-20261220-15 sau khi chấm RTX 3050. NGHIEM-THU.md và summary.json ghi 29/41 map đạt cả hai môi trường, 12 map có cờ gồm 6 cũ và 6 mới, 18/13.470 mẫu trượt và cả 18 đều đạt khi thử lại riêng. Giữ nguyên cờ. CAN-BANG.md ghi 327.310 trận ở 8 khu và Khe Nứt, lưu ý cấp trần 30, giới hạn thắng nhanh và các trận hết vòng tại Thành Đèn Tắt. Không chỉnh sức mạnh, kinh tế hoặc mở phát hành. Kiểm tiếp nhịp Electron dưới 80 FPS nếu có. Không push. Mốc trước a8b8ea8b.
+- 20/12 23:26 · Đợt 16 từ c9e47269. Thử cân bằng sau cờ dev, giới hạn cấp 30, tránh hồi máu kéo dài ở Thành Đèn Tắt và thay đội hộ tống. Hồ sơ dot-codex-20261220-16. Đang đo lại trước khi chốt. Không push. Mốc trước c9e47269.
+- 20/12 23:30 · Đợt 16 tối ưu vùng chạm và vẽ các lớp map. Kiểm 164 góc nhìn với bộ vẽ chuẩn Phaser, chênh kênh màu tối đa 1 như đối chứng. Sắp đo đủ 10 phiên trên RTX 3050. Không đổi chuẩn và cờ dev. Mốc trước cf9309d8.
+- 20/12 23:35 · Đợt 16 chỉnh tiếp bốn trùm phụ trên nhánh sau khi chấm 323.196 trận. Mô phỏng lại đủ 80 hạt giống mỗi nhóm và 9.600 trận đối chiếu. Mọi chỉnh dữ liệu giới hạn trong đồ thị duyệt. Không push. Mốc trước ce997427.
+- 21/12 00:37 · DỪNG đợt 16, hồ sơ dot-codex-20261220-16. Sau cf9309d8, ce997427 và 70cd940e giữ cờ dev. CAN-BANG.md ghi 333.436 trận, đội chuẩn thắng trọn Tàn Tích 43,8% và Thành Đèn Tắt 58,8% ở cấp giữa. Đội Chơi thử tại Điện Phong Ấn còn khó, 2/80. NGHIEM-THU.md và summary.json ghi 31/41 map đạt cả N13 và N14, 10/12 map cũ hết cờ, còn 2 cũ và 8 mới. 15/13.470 mẫu trượt nhưng thử riêng 15/15 và đổi map 328/328 đều đạt. Chưa xác định nguyên nhân, ưu tiên ghi đồng thời GPU và luồng chính trong phiên dài tại Bờ Mai Nứt, Xưởng Tượng. Đã qua 115 bài Adventure, assets:release và hai E2E. Không push. Mốc trước 70cd940e.
+- 21/12 07:16 · Đợt 17 từ e38e78ea. Mô phỏng 16 đội × 240 trận, đổi Hiệp Sĩ thành Valkyrie riêng cho Tàn Tích Cổ ở cấp 17, giữ trang bị. Đang đo cả GPU và luồng chính trên 41 map. Giữ cờ dev, không push. Mốc trước e38e78ea.
+- 21/12 07:32 · Đợt 17 gom ô nước và dùng tác vụ hẹn giờ của trình duyệt sau cờ dev. Đã so 164 góc nhìn và ghi phiên dài GPU cùng luồng chính trên RTX 3050. Tiếp tục chấm độc lập N13–N15. Mốc trước 2453252f.
+- 21/12 20:58 · Đợt 17 tiếp sau 145d94a9. Giữ riêng số đo 6 lượt và một phần lượt 7 của bộ hẹn đầu, có mẫu dưới 60 FPS. Bù thời gian trễ khi hẹn khung, giữ nhịp mục tiêu và thời gian thực. Đo lại toàn bộ trước khi cập nhật cờ. Mốc trước 145d94a9.
+- 21/12 22:14 · DỪNG đợt 17, hồ sơ dot-codex-20261221-17/NGHIEM-THU.md và summary.json. Từ e38e78ea đã commit đội 2453252f, nước và hẹn khung 145d94a9, bù trễ 5ac5a635. Điện Phong Ấn thắng 73/80 khi thử riêng, trước đó 2/80. RTX 3050 đạt 38/41 N13–N14, 9/10 cờ cũ đã hết. Giữ Cổng Tàn Tích, Hầm Mộ Rune, Tổ Mây. 4/13.470 mẫu vượt 25 ms, đỉnh 60,4 ms, không mẫu nào dưới 60 FPS. Cả 4 điểm thử riêng đạt. Ghi riêng Đầm Sương 29 ms ở phiên bị ngắt. Sáu phiên GPU và luồng chính, một phiên V8 liên tục chưa tái hiện trễ ở giây 111 của Hầm Mộ Rune. 246 lần ra vào, 190 bài Adventure, assets:release và hai E2E đều qua. Giữ cờ dev, không push. Mốc trước 5ac5a635.
+- 21/12 22:27 · Đợt 18 từ 3e1a89d2. Giảm đọc thuộc tính Phaser và tính tương tác lặp, dùng chung chỉ mục ảnh, giải phóng vùng nhớ mặt nạ lúc rời map. Hồ sơ dot-codex-20261221-18. Đang kiểm V8 và 10 phiên RTX 3050, ưu tiên Hầm Mộ Rune. Giữ cờ dev, không push. Mốc trước 3e1a89d2.
+- 21/12 23:39 · DỪNG đợt 18 sau ce4adc86, hồ sơ dot-codex-20261221-18/NGHIEM-THU.md và summary.json. Cả 3 map cũ đạt 1.080/1.080 mẫu N13–N14. Tổng 37/41 đạt trên RTX 3050, 4 cờ mới tại Đỉnh Dung Nham, Đầm Sương, Rạn San Hô và Quần Đảo Neo Xích. 4/13.470 mẫu vượt 25 ms, không mẫu dưới 60 FPS. Đo riêng 4/4 đạt. Hầm Mộ Rune vẫn giật trong hai lượt dài ô (36,18), mỗi lượt 2 khung trùng GC cách nhau khoảng 106 giây. Lượt bỏ dấu khung vẫn thấy V8.GCFinalizeMCReduceMemory. Xem hold-electron-bush.json và lean-electron-bush.json. Cần giảm độ trễ này mà không đổi cấu hình toàn game. Giữ cờ dev, không push. Mốc trước ce4adc86.
+## SHA-256
+b207e44e3b78ee7681c6e451b33fe39f1c2887f3566dc649daac7f87ed33b5a6  so-trang-thai.json
+805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
+a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
+357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json
+fbf6eff5814b6459688238c3a8a08ef2fa415329adcaab4019c979ee463900da  ../PROMPT-CODEX-HOAN-THIEN-TOAN-BO.txt
+
+## Lượt dùng
+Chi tiết theo ID trong so-luot.json, trường toan_bo. Tiếp tục theo danh-muc.json, kiểm bản gốc trước khi gọi lại.

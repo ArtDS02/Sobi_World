@@ -1,0 +1,424 @@
+{
+  "art": "enemy_rock_beetle",
+  "realKey": "adv_enemy_rock_beetle_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_rock_beetle_attack_1",
+      "pt": {
+        "x": 67.421875,
+        "y": 196.671875
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_attack_2",
+      "pt": {
+        "x": 288.921875,
+        "y": 165.21875
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_attack_3",
+      "pt": {
+        "x": 540.921875,
+        "y": 161.40625
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_attack_4",
+      "pt": {
+        "x": 807.21875,
+        "y": 169.03125
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ultimate_1",
+      "pt": {
+        "x": 41.6875,
+        "y": 494.796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ultimate_2",
+      "pt": {
+        "x": 304.171875,
+        "y": 449.046875
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ultimate_3",
+      "pt": {
+        "x": 557.125,
+        "y": 390.90625
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ultimate_4",
+      "pt": {
+        "x": 805.3125,
+        "y": 454.765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_sacrifice_1",
+      "pt": {
+        "x": 53.125,
+        "y": 2038.59375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_sacrifice_2",
+      "pt": {
+        "x": 301.3125,
+        "y": 2010
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_sacrifice_3",
+      "pt": {
+        "x": 551.40625,
+        "y": 1982.359375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_sacrifice_4",
+      "pt": {
+        "x": 807.21875,
+        "y": 2040.5
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_cast_1",
+      "pt": {
+        "x": 53.125,
+        "y": 2554.78125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_cast_2",
+      "pt": {
+        "x": 302.265625,
+        "y": 2530
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_cast_3",
+      "pt": {
+        "x": 552.359375,
+        "y": 2492.828125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_cast_4",
+      "pt": {
+        "x": 805.3125,
+        "y": 2535.71875
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_rock_beetle_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000029424466596448203,
+  "fps": 16.929163899653005,
+  "ms": [
+    43,
+    30.699999999254942,
+    39.59999999962747,
+    32,
+    34.20000000111759,
+    32.79999999888241,
+    34.09999999962747,
+    31.300000000745058,
+    30.5,
+    32.90000000037253,
+    36.90000000037253,
+    32.79999999888241,
+    34.5
+  ]
+}

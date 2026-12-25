@@ -1,0 +1,29 @@
+objects of map_mountain_mine (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_m2_flooded       closed   vat/obj-chest_m2_flooded-closed.png    78x62    wood__chung__ruong_bac x1
+chest   chest_m2_flooded       open     vat/obj-chest_m2_flooded-open.png      78x64    wood__chung__ruong_bac_mo x1
+chest   chest_m2_niche         closed   vat/obj-chest_m2_niche-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_m2_niche         open     vat/obj-chest_m2_niche-open.png        80x66    wood__chung__ruong_go_mo x1
+chest   chest_m2_hidden        closed   vat/obj-chest_m2_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_m2_hidden        open     vat/obj-chest_m2_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_m2_hall          closed   vat/obj-chest_m2_hall-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_m2_hall          open     vat/obj-chest_m2_hall-open.png         80x66    wood__chung__ruong_go_mo x1
+node    ore_m2_a               default  vat/obj-ore_m2_a-default.png           53x42    stone__chung__diem_quang x1
+node    ore_m2_b               default  vat/obj-ore_m2_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_m2_lightning      closed   vat/obj-gate_m2_lightning-closed.png  122x117   magic__chung__cong_sam_doan_ngang x2
+gate    gate_m2_lightning      open     vat/obj-gate_m2_lightning-open.png     98x35    magic__chung__cong_sam_mo_ngang x2
+gate    gate_m2_water          closed   vat/obj-gate_m2_water-closed.png      122x117   magic__chung__cong_nuoc_doan_ngang x2
+gate    gate_m2_water          open     vat/obj-gate_m2_water-open.png         98x35    magic__chung__cong_nuoc_mo_ngang x2
+spring  spring_m2              default  vat/obj-spring_m2-default.png          96x86    magic__chung__suoi_hoi_nui x1
+lore    lore_m2_seal           default  vat/obj-lore_m2_seal-default.png       64x62    stone__chung__bia_nui x1
+portal  map_mountain_mine      off      vat/obj-map_mountain_mine-off.png     144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_mountain_mine      on       vat/obj-map_mountain_mine-on.png      144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_m2_west           locked   vat/obj-exit_m2_west-locked.png       116x110   wood__chung__loi_nui_ham_khoa_doc x1
+exit    exit_m2_west           open     vat/obj-exit_m2_west-open.png         116x106   wood__chung__loi_nui_ham_mo_doc x1
+exit    exit_m2_east           locked   vat/obj-exit_m2_east-locked.png       116x110   wood__chung__loi_nui_ham_khoa_doc x1
+exit    exit_m2_east           open     vat/obj-exit_m2_east-open.png         116x106   wood__chung__loi_nui_ham_mo_doc x1
+exit    exit_m2_south          locked   vat/obj-exit_m2_south-locked.png      144x98    wood__chung__loi_nui_ham_khoa_ngang x1
+exit    exit_m2_south          open     vat/obj-exit_m2_south-open.png        144x97    wood__chung__loi_nui_ham_mo_ngang x1
+prop    prop_adv_lm_m2@24,20   default  vat/v059.png                          168x222   scene piece moc (retouched game art)
+25 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_mountain_mine\contact-sheet.png

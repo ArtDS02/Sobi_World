@@ -1,0 +1,1440 @@
+{
+ "run": "browser",
+ "gpu": "high",
+ "rows": [
+  {
+   "tag": "map_forest_edge",
+   "heap": {
+    "usedSize": 45007552,
+    "totalSize": 85442560,
+    "embedderHeapUsedSize": 24075048,
+    "backingStorageSize": 68740835
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 3404,
+    "jsEventListeners": 4795
+   },
+   "byTag": {},
+   "byStack": []
+  },
+  {
+   "tag": "map_forest_edge-end",
+   "heap": {
+    "usedSize": 60057056,
+    "totalSize": 99336192,
+    "embedderHeapUsedSize": 30760904,
+    "backingStorageSize": 68770900
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 6340,
+    "jsEventListeners": 5058
+   },
+   "byTag": {
+    "div": 563,
+    "b": 142,
+    "img": 294,
+    "i": 700,
+    "span": 253,
+    "button": 263,
+    "p": 41,
+    "small": 27,
+    "createElementNS": 87,
+    "cloneNode": 48,
+    "kbd": 19
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_deep",
+   "heap": {
+    "usedSize": 46946112,
+    "totalSize": 113491968,
+    "embedderHeapUsedSize": 21177024,
+    "backingStorageSize": 73757103
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 2505,
+    "jsEventListeners": 4525
+   },
+   "byTag": {
+    "div": 579,
+    "b": 145,
+    "img": 301,
+    "i": 715,
+    "span": 259,
+    "button": 270,
+    "p": 42,
+    "small": 28,
+    "createElementNS": 90,
+    "cloneNode": 54,
+    "kbd": 19,
+    "getImageData": 764,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_deep-end",
+   "heap": {
+    "usedSize": 70305996,
+    "totalSize": 114278400,
+    "embedderHeapUsedSize": 29452328,
+    "backingStorageSize": 73812571
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 5879,
+    "jsEventListeners": 4822
+   },
+   "byTag": {
+    "div": 1230,
+    "b": 307,
+    "img": 635,
+    "i": 1520,
+    "span": 546,
+    "button": 567,
+    "p": 89,
+    "small": 58,
+    "createElementNS": 183,
+    "cloneNode": 128,
+    "kbd": 40,
+    "getImageData": 764,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     3
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) bellView (guideLayer.ts:67:42) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) whereCluster (exploreHudRight.ts:83:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) reviewMinimap.ts:22:12 Array.forEach (<anonymous>) Grid.paint (reviewMinimap.ts:19:10) reviewMinimap.ts:42:10 NodeList.forEach (<anonymous>) ReviewMinimap.sync (reviewMinimap.ts:37:44) render (adventureUi.ts:140:31) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) levelRing (exploreHud.ts:31:9) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:53) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:150) dom.ts:65:8 Array.forEach (<anonymous>) patchParts (dom.ts:62:7) patch (dom.ts:29:12) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:105:11) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_heart",
+   "heap": {
+    "usedSize": 53298616,
+    "totalSize": 114540544,
+    "embedderHeapUsedSize": 30818160,
+    "backingStorageSize": 74561138
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 6029,
+    "jsEventListeners": 4846
+   },
+   "byTag": {
+    "div": 1259,
+    "b": 314,
+    "img": 649,
+    "i": 1549,
+    "span": 558,
+    "button": 579,
+    "p": 91,
+    "small": 59,
+    "createElementNS": 186,
+    "cloneNode": 138,
+    "kbd": 41,
+    "getImageData": 888,
+    "canvas": 5
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     3
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) bellView (guideLayer.ts:67:42) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) whereCluster (exploreHudRight.ts:83:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) reviewMinimap.ts:22:12 Array.forEach (<anonymous>) Grid.paint (reviewMinimap.ts:19:10) reviewMinimap.ts:42:10 NodeList.forEach (<anonymous>) ReviewMinimap.sync (reviewMinimap.ts:37:44) render (adventureUi.ts:140:31) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) levelRing (exploreHud.ts:31:9) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:53) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:150) dom.ts:65:8 Array.forEach (<anonymous>) patchParts (dom.ts:62:7) patch (dom.ts:29:12) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:105:11) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) new ObjectLayer (objectLayer.ts:34:85) map2dRenderer.ts:151:19",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_heart-end",
+   "heap": {
+    "usedSize": 62314584,
+    "totalSize": 116113408,
+    "embedderHeapUsedSize": 38075472,
+    "backingStorageSize": 74599474
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 9535,
+    "jsEventListeners": 5154
+   },
+   "byTag": {
+    "div": 1947,
+    "b": 492,
+    "img": 1006,
+    "i": 2325,
+    "span": 865,
+    "button": 887,
+    "p": 141,
+    "small": 87,
+    "createElementNS": 273,
+    "cloneNode": 228,
+    "kbd": 69,
+    "getImageData": 888,
+    "canvas": 5
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     7
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     5
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) levelRing (exploreHud.ts:31:9) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:150) dom.ts:65:8 Array.forEach (<anonymous>) patchParts (dom.ts:62:7) patch (dom.ts:29:12) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) bellView (guideLayer.ts:67:42) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) whereCluster (exploreHudRight.ts:83:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) reviewMinimap.ts:22:12 Array.forEach (<anonymous>) Grid.paint (reviewMinimap.ts:19:10) reviewMinimap.ts:42:10 NodeList.forEach (<anonymous>) ReviewMinimap.sync (reviewMinimap.ts:37:44) render (adventureUi.ts:140:31) devFx.ts:68:45",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:53) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:105:11) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) new ObjectLayer (objectLayer.ts:34:85) map2dRenderer.ts:151:19",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) bellView (guideLayer.ts:67:10) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) renderExplore (exploreView.ts:115:62) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:172:25) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:97:32) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) round (exploreHudRight.ts:34:68) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:115:221) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_mountain_foot",
+   "heap": {
+    "usedSize": 51207088,
+    "totalSize": 116113408,
+    "embedderHeapUsedSize": 42202032,
+    "backingStorageSize": 75407479
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 9710,
+    "jsEventListeners": 5190
+   },
+   "byTag": {
+    "div": 1976,
+    "b": 499,
+    "img": 1020,
+    "i": 2354,
+    "span": 877,
+    "button": 899,
+    "p": 143,
+    "small": 88,
+    "createElementNS": 276,
+    "cloneNode": 238,
+    "kbd": 70,
+    "getImageData": 1120,
+    "canvas": 29
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     7
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     5
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) levelRing (exploreHud.ts:31:9) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:150) dom.ts:65:8 Array.forEach (<anonymous>) patchParts (dom.ts:62:7) patch (dom.ts:29:12) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) bellView (guideLayer.ts:67:42) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) whereCluster (exploreHudRight.ts:83:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) reviewMinimap.ts:22:12 Array.forEach (<anonymous>) Grid.paint (reviewMinimap.ts:19:10) reviewMinimap.ts:42:10 NodeList.forEach (<anonymous>) ReviewMinimap.sync (reviewMinimap.ts:37:44) render (adventureUi.ts:140:31) devFx.ts:68:45",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:53) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:105:11) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) new ObjectLayer (objectLayer.ts:34:85) map2dRenderer.ts:151:19",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) bellView (guideLayer.ts:67:10) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) renderExplore (exploreView.ts:115:62) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:172:25) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:97:32) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) round (exploreHudRight.ts:34:68) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:115:221) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:105:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:105:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17) Map2dRenderer.frame (map2dRenderer.ts:191:17) RendererSwitch.frame (rendererSwitch.ts:74:15)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_mountain_foot-end",
+   "heap": {
+    "usedSize": 75398672,
+    "totalSize": 118210560,
+    "embedderHeapUsedSize": 51608392,
+    "backingStorageSize": 75461343
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 13576,
+    "jsEventListeners": 5524
+   },
+   "byTag": {
+    "div": 2719,
+    "b": 692,
+    "img": 1407,
+    "i": 3299,
+    "span": 1210,
+    "button": 1233,
+    "p": 197,
+    "small": 111,
+    "createElementNS": 372,
+    "cloneNode": 320,
+    "kbd": 101,
+    "getImageData": 1120,
+    "canvas": 29
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     10
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     7
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:64:22) AlphaMasks.warm (alphaMasks.ts:45:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     6
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:115:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "b el (dom.ts:2:24) levelRing (exploreHud.ts:45:5) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) memberDot (exploreHud.ts:23:170) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     3
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:150) dom.ts:65:8 Array.forEach (<anonymous>) patchParts (dom.ts:62:7) patch (dom.ts:29:12) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2)",
+     3
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:108:38) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "small el (dom.ts:2:24) renderExplore (exploreView.ts:115:336) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) npcButton (guideLayer.ts:145:6) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) bellView (guideLayer.ts:77:37) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:110:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) whereCluster (exploreHudRight.ts:83:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) reviewMinimap.ts:22:12 Array.forEach (<anonymous>) Grid.paint (reviewMinimap.ts:19:10) reviewMinimap.ts:42:10 NodeList.forEach (<anonymous>) ReviewMinimap.sync (reviewMinimap.ts:37:44) render (adventureUi.ts:140:31) devFx.ts:68:45",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) levelRing (exploreHud.ts:31:9) partyCluster (exploreHud.ts:48:47) renderExplore (exploreView.ts:82:9) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) minimap (exploreView.ts:35:20) renderExplore (exploreView.ts:89:10) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:105:11) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:105:6) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     2
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:172:25) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34) Object.move (adventureUi.ts:174:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:139:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:75:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) npcButton (guideLayer.ts:145:52) Object.sync (guideLayer.ts:121:24) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) buildMap (mapView.ts:147:15) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "canvas Object.create (phaser.js MeasureText (phaser.js TextStyle.setStyle (phaser.js new TextStyle (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:100:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) bellView (guideLayer.ts:67:42) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:78:34)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:53) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js chestSparkle (foeMarks.ts:20:56) new ObjectLayer (objectLayer.ts:34:85) map2dRenderer.ts:151:19",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) bellView (guideLayer.ts:67:10) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) renderExplore (exploreView.ts:115:62) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:97:32) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) round (exploreHudRight.ts:34:68) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:115:221) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:79:5) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:105:25) buildMap (mapView.ts:170:17) ClassicRenderer.enter (classicRenderer.ts:27:15) RendererSwitch.swapTo (rendererSwitch.ts:60:8) RendererSwitch.enter (rendererSwitch.ts:64:8)",
+     1
+    ],
+    [
+     "getImageData new CanvasTexture (phaser.js TextureManager.addCanvas (phaser.js new Text (phaser.js GameObjectFactory.text (phaser.js foeLabel (foeMarks.ts:105:25) ObjectLayer.build (objectLayer.ts:95:11) ObjectLayer.frame (objectLayer.ts:117:17) Map2dRenderer.frame (map2dRenderer.ts:191:17) RendererSwitch.frame (rendererSwitch.ts:74:15)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) iconOf (viewKit.ts:48:9) renderExplore (exploreView.ts:115:148) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionButton (viewKit.ts:29:43) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) renderExplore (exploreView.ts:108:6) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) whereCluster (exploreHudRight.ts:72:9) renderExplore (exploreView.ts:84:3) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionButton (viewKit.ts:29:9) renderExplore (exploreView.ts:108:69) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (adventureHud.ts:15:9) render (adventureUi.ts:130:14) Object.focus (adventureUi.ts:190:16) AdventureScene.updateFocus (AdventureScene.ts:260:21) AdventureScene.update (AdventureScene.ts:227:8) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:115:181) adventureUi.ts:139:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:139:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:139:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ]
+   ]
+  }
+ ],
+ "loop": 0.835,
+ "power": "Online",
+ "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

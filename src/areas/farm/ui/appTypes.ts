@@ -5,7 +5,6 @@ import type { GameEvent } from '../logic/events';
 import type { PanelId } from '../../../ui/components/popup';
 import type { FileDialogs } from '../../../core/save/port';
 import type { ControlInput } from '../../../ui/world/controlInput';
-import type { CharacterChoice } from '../../../ui/components/characterPicker';
 import type { DisplayChoice } from '../../../ui/components/displaySettings';
 import type { KeySettings } from '../../../ui/world/keySettings';
 import type { Suggestion } from '../../../core/area-registry/registry';
@@ -23,6 +22,29 @@ export interface WorldUi {
   suggest(now: number, dayOffsetMs: number): Suggestion[];
   /** The next Area still closed and the world level it needs; null when every Area is open. */
   nextLocked(): { name: string; level: number } | null;
+}
+
+/** The world level as the plaza's HUD shows it. */
+export interface PlazaLevel {
+  level: number;
+  xp: number;
+  /** XP of the next level; null at the top level. */
+  next: number | null;
+  /** 0..100 */
+  percent: number;
+}
+
+/** One Area in the plaza's dock (the same doors as the plaza scene, decision 024). */
+export interface PlazaDoor {
+  areaId: string;
+  /** Short key (`garden`): the card's colour. */
+  key: string;
+  /** Manifest id of the card's icon. */
+  icon: string;
+  name: string;
+  status: 'open' | 'locked' | 'soon';
+  /** Why a closed door is closed (one line); empty when open. */
+  why: string;
 }
 
 export interface AppOptions {
@@ -48,8 +70,6 @@ export interface AppOptions {
   leave?: () => void;
   /** Changing the keys, shown in the settings screen. */
   keySettings?: KeySettings;
-  /** Which character to walk as, shown in the settings screen. */
-  characterChoice?: CharacterChoice;
   /** Text size, colors, screen shake and language, shown in the settings screen (GĐ13). */
   displayChoice?: DisplayChoice;
   /** Gems of the wallet (the farm's own state has none); null when unknown. */
@@ -58,12 +78,16 @@ export interface AppOptions {
   areaLines?: (events: GameEvent[]) => SummaryLine[];
   /** Goes to another place (the away screen's button to the Garden). */
   goPlace?: (placeId: string) => void;
+  /** The plaza HUD's dock: its Areas in order, and the feedback when a closed one is asked for. */
+  plaza?: { doors: () => readonly PlazaDoor[]; denied: () => void };
   /** A layer over the world that the app owns (the Garden's and the Aquarium's HUDs); the shell only places it. */
   overlay?: HTMLElement;
   /** The sky layer the app owns (GĐ12): weather over the world and its chips; the shell only places it under the HUD. */
   sky?: HTMLElement;
   /** A dialog of the overlay is open: the world stands still like under a panel. */
   overlayModal?: () => boolean;
+  /** The guide NPC's shape over an Area's crowded screen (the Adventure's exploration HUD): round and small, or hidden; false = the full button. */
+  guideCompact?: () => 'compact' | 'hidden' | false;
   /** Mounts the Phaser farm into the stage (main.ts injects src/game; absent in DOM tests). */
   farm?: (host: HTMLElement, onPick: (pick: FarmPick) => void) => FarmCanvas;
 }
@@ -100,3 +124,6 @@ export interface FarmCanvas {
   setVisible(visible: boolean): void;
   destroy(): void;
 }
+
+/** The Areas a summary line or a guide step can lead into, by the target's name. */
+export const AREA_PLACE = { garden: 'sobi_garden', aquarium: 'sobi_aquarium', cloud: 'sobi_cloud', adventure: 'sobi_adventure' } as const;

@@ -13,6 +13,9 @@ import { queueLoadList } from '../scenes/PreloadScene';
 import { FALLBACK_PROP_KEY, seasonLoadList, seasonalTextureKey, textureKey } from '../view/textureKeys';
 import { farmSeason } from '../state/seasonClock';
 import { SeasonFxLayer } from './SeasonFxLayer';
+import type { EffectsMode } from '../../../../systems/animation/rankAtmosphere';
+import type { WeatherId } from '../../../../systems/weather/weather';
+import { seasonSnowDamp } from '../../../../ui/live/skyLook';
 
 interface Tracked {
   id: string;
@@ -20,6 +23,7 @@ interface Tracked {
   /** Text tag shown only while the art drawn has no painted sign (seasonal art of a signed object). */
   tag: Phaser.GameObjects.Text | null;
   unsignedSeasonal: boolean;
+  refreshShadow?: () => void;
 }
 
 export class SeasonDirector {
@@ -36,6 +40,10 @@ export class SeasonDirector {
     private readonly preview: () => SeasonId | null,
     /** The shown day / night phase (DayNightDirector: the one clock, admin preview included). */
     private readonly phase: () => DayPhase,
+    /** The player's effects level (settings.effects): how many season particles show. */
+    private readonly effects: () => EffectsMode = () => 'full',
+    /** The weather of the day (the sky overlay draws it): winter snow thins while it snows too (fx-polish U2b). */
+    private readonly weather: () => WeatherId | null = () => null,
   ) {
     // FX anchors = the tracked placements (spring trees, the well, the barn …), by display bounds.
     const anchors = () =>
@@ -59,8 +67,13 @@ export class SeasonDirector {
    * Draws placement `id` with the current season's art. `tag` (optional) is the name tag of a
    * signed object whose seasonal art lacks the painted sign: it shows only while that art is drawn.
    */
-  track(id: string, img: Phaser.GameObjects.Image, tag: Phaser.GameObjects.Text | null = null) {
-    const t = { id, img, tag, unsignedSeasonal: tag !== null };
+  track(
+    id: string,
+    img: Phaser.GameObjects.Image,
+    tag: Phaser.GameObjects.Text | null = null,
+    refreshShadow?: () => void,
+  ) {
+    const t = { id, img, tag, unsignedSeasonal: tag !== null, refreshShadow };
     this.tracked.push(t);
     if (this.season) this.apply(t, this.season);
   }
@@ -84,12 +97,17 @@ export class SeasonDirector {
     this.scene.load.start();
   }
 
+  forceGust() {
+    this.fx.forceGust();
+  }
+
   setReduceMotion(off: boolean) {
     this.fx.setHidden(off);
   }
 
   tick(time: number) {
     // The day / night phase can change between season polls (clock, admin preview): a cheap key check.
+    this.fx.setLevel(this.effects(), seasonSnowDamp(this.season, this.weather()));
     if (this.season) this.fx.set(this.season, this.phase());
     this.fx.update(time);
   }
@@ -105,6 +123,7 @@ export class SeasonDirector {
     const key = this.scene.textures.exists(seasonal) ? seasonal : textureKey(t.id);
     const next = this.scene.textures.exists(key) ? key : FALLBACK_PROP_KEY;
     if (t.img.texture.key !== next) t.img.setTexture(next);
+    t.refreshShadow?.();
     t.tag?.setVisible(t.unsignedSeasonal && next !== textureKey(t.id));
   }
 }

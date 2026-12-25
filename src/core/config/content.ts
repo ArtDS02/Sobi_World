@@ -16,9 +16,15 @@ import dayNightRaw from '../../../content/shared/daynight.json';
 import healthRaw from '../../../content/shared/health.json';
 import inventoryRaw from '../../../content/shared/inventory.json';
 import itemsRaw from '../../../content/shared/items.json';
+import plotSkinsRaw from '../../../content/shared/plotSkins.json';
+import cloudLayoutRaw from '../../../content/cloud/layout.json';
+import gardenLayoutRaw from '../../../content/garden/layout.json';
+import aquariumLayoutRaw from '../../../content/aquarium/layout.json';
 import progressionRaw from '../../../content/shared/progression.json';
 import recipesRaw from '../../../content/shared/recipes.json';
 import qualityRaw from '../../../content/shared/quality.json';
+import defaultsRaw from '../../../content/shared/defaults.json';
+import minigameRaw from '../../../content/shared/minigame.json';
 import shopRaw from '../../../content/shared/shop.json';
 import valuationRaw from '../../../content/shared/valuation.json';
 import techRaw from '../../../content/shared/tech.json';
@@ -41,9 +47,13 @@ import { dayNightFileSchema } from '../../../content/schemas/shared/dayNight';
 import { healthFileSchema } from '../../../content/schemas/shared/health';
 import { inventoryFileSchema } from '../../../content/schemas/shared/inventory';
 import { itemsFileSchema } from '../../../content/schemas/shared/items';
+import { plotSkinsFileSchema } from '../../../content/schemas/shared/plotSkins';
+import { aquariumLayoutFileSchema, cloudLayoutFileSchema, gardenLayoutFileSchema } from '../../../content/schemas/shared/areaLayout';
 import { progressionFileSchema } from '../../../content/schemas/shared/progression';
 import { recipesFileSchema } from '../../../content/schemas/shared/recipes';
 import { qualityFileSchema } from '../../../content/schemas/shared/quality';
+import { defaultsFileSchema } from '../../../content/schemas/shared/defaults';
+import { minigameFileSchema } from '../../../content/schemas/shared/minigame';
 import { shopFileSchema } from '../../../content/schemas/shared/shop';
 import { valuationFileSchema } from '../../../content/schemas/shared/valuation';
 import { techFileSchema } from '../../../content/schemas/shared/tech';
@@ -57,8 +67,14 @@ export const CONTENT = {
   items: loadContent('shared/items.json', itemsFileSchema, itemsRaw),
   inventory: loadContent('shared/inventory.json', inventoryFileSchema, inventoryRaw),
   progression: loadContent('shared/progression.json', progressionFileSchema, progressionRaw),
+  plotSkins: loadContent('shared/plotSkins.json', plotSkinsFileSchema, plotSkinsRaw),
+  cloudLayout: loadContent('cloud/layout.json', cloudLayoutFileSchema, cloudLayoutRaw),
+  gardenLayout: loadContent('garden/layout.json', gardenLayoutFileSchema, gardenLayoutRaw),
+  aquariumLayout: loadContent('aquarium/layout.json', aquariumLayoutFileSchema, aquariumLayoutRaw),
   recipes: loadContent('shared/recipes.json', recipesFileSchema, recipesRaw),
   quality: loadContent('shared/quality.json', qualityFileSchema, qualityRaw),
+  defaults: loadContent('shared/defaults.json', defaultsFileSchema, defaultsRaw),
+  minigame: loadContent('shared/minigame.json', minigameFileSchema, minigameRaw),
   shop: loadContent('shared/shop.json', shopFileSchema, shopRaw),
   bond: loadContent('shared/bond.json', bondFileSchema, bondRaw),
   codex: loadContent('shared/codex.json', codexFileSchema, codexRaw),

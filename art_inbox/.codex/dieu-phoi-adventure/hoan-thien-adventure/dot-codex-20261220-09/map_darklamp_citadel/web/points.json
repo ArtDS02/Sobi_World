@@ -1,0 +1,138 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 960,
+  "y": 540,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 420
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1360,
+  "y": 260
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1360,
+  "y": 375
+ },
+ {
+  "name": "cover_l3_a",
+  "x": 700,
+  "y": 820
+ },
+ {
+  "name": "exit_l3_w · đóng",
+  "x": 20,
+  "y": 400,
+  "opened": false
+ },
+ {
+  "name": "exit_l3_w · mở",
+  "x": 20,
+  "y": 400,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 180,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 180,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "chest_l3_boss · đóng",
+  "x": 1740,
+  "y": 540,
+  "opened": false
+ },
+ {
+  "name": "chest_l3_boss · mở",
+  "x": 1740,
+  "y": 540,
+  "opened": true
+ },
+ {
+  "name": "chest_l3_hidden · đóng",
+  "x": 1740,
+  "y": 340,
+  "opened": false
+ },
+ {
+  "name": "chest_l3_hidden · mở",
+  "x": 1740,
+  "y": 340,
+  "opened": true
+ },
+ {
+  "name": "chest_l3_a · đóng",
+  "x": 500,
+  "y": 420,
+  "opened": false
+ },
+ {
+  "name": "chest_l3_a · mở",
+  "x": 500,
+  "y": 420,
+  "opened": true
+ },
+ {
+  "name": "Tháp cổng thành lớn",
+  "x": 1360,
+  "y": 320
+ },
+ {
+  "name": "Cầu chính",
+  "x": 980,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1460,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1740,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1220,
+  "y": 380
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 220,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 740,
+  "y": 140
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 780,
+  "y": 940
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1380,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1700,
+  "y": 260
+ }
+]

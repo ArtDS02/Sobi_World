@@ -1,0 +1,54 @@
+objects of map_turtle_slide (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_t5_a             closed   vat/obj-chest_t5_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_t5_a             open     vat/obj-chest_t5_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_t5_b             closed   vat/obj-chest_t5_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_t5_b             open     vat/obj-chest_t5_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_t5_c             closed   vat/obj-chest_t5_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_t5_c             open     vat/obj-chest_t5_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_t5_hidden        closed   vat/obj-chest_t5_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_t5_hidden        open     vat/obj-chest_t5_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_t5_gold          closed   vat/obj-chest_t5_gold-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_t5_gold          open     vat/obj-chest_t5_gold-open.png         80x62    wood__chung__ruong_vang_mo x1
+node    herb_t5_a              default  vat/obj-herb_t5_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_t5_b               default  vat/obj-ore_t5_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_t5              default  vat/obj-spring_t5-default.png          94x88    magic__dao_mai_rua__suoi_hoi_dao_mai_rua x1
+lore    lore_t5_cliff          default  vat/obj-lore_t5_cliff-default.png      76x91    stone__dao_mai_rua__bia_dao_mai_rua x1
+lore    lore_t5_post           default  vat/obj-lore_t5_post-default.png       76x91    stone__dao_mai_rua__bia_dao_mai_rua x1
+portal  map_turtle_slide       off      vat/obj-map_turtle_slide-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_turtle_slide       on       vat/obj-map_turtle_slide-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_t5_n              locked   vat/obj-exit_t5_n-locked.png          216x132   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_ngang x1
+exit    exit_t5_n              open     vat/obj-exit_t5_n-open.png            216x131   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_ngang x1
+19 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_turtle_slide\contact-sheet.png
+g_t5_a           closed=True  open=True  ok
+g_t5_b           closed=True  open=True  ok
+g_t5_c           closed=True  open=True  ok
+g_t5_d           closed=True  open=True  ok
+g_t5_e           closed=True  open=True  ok
+g_t5_f           closed=True  open=True  ok
+g_t5_g           closed=True  open=True  ok
+g_t5_h           closed=True  open=True  ok
+g_t5_i           closed=True  open=True  ok
+g_t5_j           closed=True  open=True  ok
+g_t5_k           closed=True  open=True  ok
+g_t5_l           closed=True  open=True  ok
+g_t5_elite       closed=True  open=True  ok
+g_t5_boss        closed=True  open=True  ok
+g_t5_rain        closed=True  open=True  ok
+g_t5_mut         closed=True  open=True  ok
+exit_t5_n        closed=True  open=True  ok
+chest_t5_a       closed=True  open=True  ok
+chest_t5_b       closed=True  open=True  ok
+chest_t5_c       closed=True  open=True  ok
+chest_t5_hidden  closed=True  open=True  ok
+chest_t5_gold    closed=True  open=True  ok
+spring_t5        closed=True  open=True  ok
+herb_t5_a        closed=True  open=True  ok
+ore_t5_b         closed=True  open=True  ok
+lore_t5_cliff    closed=True  open=True  ok
+lore_t5_post     closed=True  open=True  ok
+cover_t5_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_turtle_ridge closed=True  open=True  ok
+walk check: 30 places, 0 failing

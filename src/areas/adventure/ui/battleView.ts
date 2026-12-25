@@ -1,113 +1,134 @@
-// The battle screen (spec V2 §8.5): the two rows of units, the action bar (attack, skills, items, aim), Auto and x2, the log.
-import { t } from '../../../i18n/format';
+// The battle screen (spec §15.4–15.5, §17; adventure-big-update-1): the zone's painting behind, our team on the left facing right and the
+// enemies on the right facing left, each with a small nameplate (element, name, level, health, statuses; the enemies' intent). The turn
+// bar sits at the very top: the one acting slides into the lit slot at its head. The command dock at the bottom keeps the screen quiet:
+// the team on the left, three tabs (main skills, class skills, items) whose list opens only when a tab is clicked, Defend / Flee, and
+// the round Attack button. Choosing an action puts a target marker (a ring with an X) on everything it can reach — one big marker over
+// a whole side for a skill that hits a side — and the action runs only when a marker is clicked. The last step plays over the field
+// (battleStage.ts draws the magic circles, effects and reactions on a canvas; the numbers and the banner are DOM, battleFxView.ts).
 import { vi } from '../../../i18n/vi';
-import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
-import { battleAct } from '../logic/actions/run';
 import { adventureOf } from '../logic/save/lens';
-import { actionButton } from './adventureDialogs';
-import { battleVm, type BattleActionVm, type BattleVm, type UnitVm } from './battleVm';
-import { bar, toggle, type ViewCtx } from './viewKit';
-import { ELEMENT_ICON } from './vmKit';
+import type { Run } from '../logic/state';
+import { ENTER_MS, FX_MS, bannerEl, stepEffects } from './battleFxView';
+import { type UnitVm, battleVm } from './battleVm';
+import { type ViewCtx, iconOf, roundButton } from './viewKit';
+import { ACTION_ART } from './vmKit';
+import { choose } from './battleCommand';
+import { commands, party } from './battleDock';
+import { sideMarker, turnBar, unitOnField } from './battleField';
+import { HUD_LAYOUT, hudMoving, hudPhase, hudTracker } from './battleHud';
 
-function act(action: BattleActionVm, ctx: ViewCtx, target?: string) {
-  ctx.state.aim = null;
-  ctx.state.menu = null;
-  const base =
-    action.kind === 'attack'
-      ? ({ kind: 'attack', target: target ?? '' } as const)
-      : action.kind === 'skill'
-        ? ({ kind: 'skill', skillId: action.id, ...(target ? { target } : {}) } as const)
-        : ({ kind: 'item', itemId: action.id, ...(target ? { target } : {}) } as const);
-  ctx.dispatch((ww, c) => battleAct(ww, { action: base }, c));
-}
+const trackHud = hudTracker();
 
-function choose(action: BattleActionVm, vm: BattleVm, ctx: ViewCtx) {
-  if (action.reason) return;
-  if (action.aim === null) return act(action, ctx);
-  const side = action.aim;
-  const options = vm.units.filter((u) => u.side === side && !u.down);
-  if (options.length === 1) return act(action, ctx, options[0]!.id);
-  ctx.state.aim = { action, side };
-  ctx.rerender();
-}
 
-function unitCard(u: UnitVm, ctx: ViewCtx): HTMLElement {
-  const aim = ctx.state.aim;
-  const aimable = !!aim && aim.side === u.side && !u.down;
-  return el(
-    'button',
-    {
-      class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${u.down ? ' is-down' : ''}${aimable ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}`,
-      attrs: { type: 'button', ...(aimable ? {} : { disabled: '' }), 'aria-label': u.name },
-      on: { click: () => aimable && aim && act(aim.action, ctx, u.id) },
-    },
-    art(u.art, 'adventure-ui__unit-art', u.name) ?? el('span', { class: 'adventure-ui__unit-art', text: u.side === 'ally' ? '🐷' : '👾' }),
-    el('b', { text: `${ELEMENT_ICON[u.element]} ${u.name}` }),
-    bar(u.hpPercent, 'hp'),
-    el('small', { text: u.down ? vi.adventure.down : u.hpText }),
-    u.side === 'ally' ? el('small', { class: 'adventure-ui__pips', text: '⚡'.repeat(Math.min(u.energy, 10)) }) : null,
-    u.statuses.length > 0 ? el('small', { class: 'adventure-ui__statuses', text: u.statuses.map((s) => `${s.icon}${s.turns}`).join(' ') }) : null,
-  );
-}
-
-export function renderBattle(ctx: ViewCtx): HTMLElement {
+/** The battle on screen; `replay` = a battle just won, played to its last blow under the battle board (no commands). */
+export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
   const { state } = ctx;
-  const vm = battleVm(ctx.world, adventureOf(ctx.world).run!)!;
-  const mine = vm.actor !== null && vm.units.find((u) => u.id === vm.actor)?.side === 'ally';
-  const list = state.menu === 'skills' ? vm.actions.filter((a) => a.kind === 'skill') : state.menu === 'items' ? vm.actions.filter((a) => a.kind === 'item') : [];
-  const attack = vm.actions.find((a) => a.kind === 'attack');
-  const hasItems = vm.actions.some((a) => a.kind === 'item');
-  const flip = (menu: 'skills' | 'items') => () => {
-    state.menu = state.menu === menu ? null : menu;
-    ctx.rerender();
+  const run = replay ?? adventureOf(ctx.world).run!;
+  const vm = battleVm(ctx.world, run)!;
+  const step = stepEffects(run, run.battle, state.fast);
+  const live = step.elapsed < step.motion.total + FX_MS;
+  const floatersOf = (id: string) => (live ? step.fx.floaters.filter((f) => f.unit === id) : []);
+  const thinkOf = (id: string) => {
+    const b = live ? step.motion.beats.find((x) => x.actor === id && x.thinkMs > 0) : undefined;
+    return b ? { delay: Math.round(b.thinkAt - step.shown), ms: b.thinkMs } : null;
   };
+  const fxBanner = live ? step.fx.banner : null;
+  const actor = vm.units.find((u) => u.id === vm.actor);
+  const mine = actor?.side === 'ally';
+  const attack = vm.actions.find((a) => a.kind === 'attack');
+  const enemies = vm.units.filter((u) => u.side === 'enemy');
+  const allies = vm.units.filter((u) => u.side === 'ally');
+  // Knocked out in this step: the stage plays its fall when the blow lands, so it is drawn standing while the step plays (not by
+  // the clock: a markup that changed mid-step would rebuild the field and restart the numbers).
+  const fallsLater = (u: UnitVm) =>
+    live && u.down && step.motion.reactions.some((r) => r.unit === u.id && r.kind === 'ko');
+  const aim = state.aim?.action ?? null;
+  const sideAim = aim && (aim.aim === 'enemies' || aim.aim === 'allies' || aim.aim === 'all');
+  // The HUD phase (ANIM-010): classes only, so the CSS moves the dock and the plates with transform / opacity.
+  const reduce = !!ctx.world.settings.reduceMotion;
+  const now = performance.now();
+  const phase = hudPhase({ resolving: live, ended: !!replay, aiming: !!aim, turn: actor ? (mine ? 'ally' : 'enemy') : null });
+  const hud = trackHud(phase, now);
+  const layout = HUD_LAYOUT[hud.phase];
+  const hudClass = replay ? '' : ` is-hud-${hud.phase} is-dock-${layout.dock} is-plates-${layout.plates}${hudMoving(hud.changedAt, now, reduce) ? ' is-hud-moving' : ''}`;
   return el(
     'div',
-    { class: `adventure-ui__battle${state.fast ? ' is-fast' : ''}` },
-    el('div', { class: 'adventure-ui__round', text: t(vi.adventure.round, { round: vm.round }) }),
-    el('div', { class: 'adventure-ui__row adventure-ui__row--enemy' }, ...vm.units.filter((u) => u.side === 'enemy').map((u) => unitCard(u, ctx))),
-    el('div', { class: 'adventure-ui__row adventure-ui__row--ally' }, ...vm.units.filter((u) => u.side === 'ally').map((u) => unitCard(u, ctx))),
+    {
+      class: `adventure-ui__battle${state.fast ? ' is-fast' : ''}${aim ? ' is-aiming' : ''}${replay ? ' is-replay' : ''}${hudClass}`,
+    },
+    replay ? null : turnBar(vm),
+    replay
+      ? null
+      : el(
+          'div',
+          { class: 'adventure-ui__tools' },
+          roundButton(
+            ACTION_ART.auto,
+            vi.adventure.battle.auto,
+            state.auto,
+            () => ((state.auto = !state.auto), ctx.rerender()),
+          ),
+          roundButton(
+            ACTION_ART.speed,
+            vi.adventure.battle.speed,
+            state.fast,
+            () => ((state.fast = !state.fast), ctx.rerender()),
+          ),
+          roundButton(
+            ACTION_ART.skill,
+            vi.adventure.battle.log.title,
+            state.log,
+            () => ((state.log = !state.log), ctx.rerender()),
+          ),
+        ),
     el(
       'div',
-      { class: 'adventure-ui__actions' },
-      state.aim
-        ? el(
-            'div',
-            {},
-            el('b', { text: `${state.aim.action.label}: ${vi.adventure.pickTarget}` }),
-            toggle(vi.adventure.back, false, () => {
-              state.aim = null;
-              ctx.rerender();
-            }),
-          )
-        : mine
-          ? el(
-              'div',
-              { class: 'adventure-ui__action-bar' },
-              el('b', { text: t(vi.adventure.yourTurn, { name: vm.units.find((u) => u.id === vm.actor)?.name ?? '' }) }),
-              attack ? actionButton({ label: attack.label, reason: attack.reason }, () => choose(attack, vm, ctx)) : null,
-              toggle(vi.adventure.skillsMenu, state.menu === 'skills', flip('skills')),
-              hasItems ? toggle(vi.adventure.itemsMenu, state.menu === 'items', flip('items')) : null,
-            )
-          : el('b', { text: vi.adventure.waitingFoes }),
-      list.length > 0 && !state.aim
-        ? el('div', { class: 'adventure-ui__menu' }, ...list.map((a) => el('div', { class: 'adventure-ui__menu-row' }, actionButton({ label: a.label, reason: a.reason }, () => choose(a, vm, ctx)), el('small', { text: a.detail }))))
-        : null,
-      el(
-        'div',
-        { class: 'adventure-ui__modes' },
-        toggle(state.auto ? vi.adventure.autoOn : vi.adventure.auto, state.auto, () => {
-          state.auto = !state.auto;
-          ctx.rerender();
-        }),
-        toggle(state.fast ? vi.adventure.speedOn : vi.adventure.speed, state.fast, () => {
-          state.fast = !state.fast;
-          ctx.rerender();
-        }),
+      { class: 'adventure-ui__field' },
+      ...allies.map((u, i) =>
+        unitOnField(u, i, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u)),
       ),
+      ...enemies.map((u, i) =>
+        unitOnField(u, i, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u), thinkOf(u.id)),
+      ),
+      sideAim && (aim.aim === 'enemies' || aim.aim === 'all')
+        ? sideMarker('enemy', enemies, aim, ctx)
+        : null,
+      sideAim && (aim.aim === 'allies' || aim.aim === 'all')
+        ? sideMarker('ally', allies, aim, ctx)
+        : null,
     ),
-    el('ol', { class: 'adventure-ui__log', attrs: { 'aria-live': 'polite' } }, ...vm.log.map((line) => el('li', { text: line }))),
+    // Going into a battle (ANIM-105): two panels close over the field, the call sweeps across, the panels open on the fight.
+    step.elapsed < -250 && !reduce && !replay ? el('div', { class: 'adventure-ui__intro', attrs: { style: `--intro-skip:${-Math.round(step.elapsed + ENTER_MS)}ms`, 'aria-hidden': 'true' } }, el('b', { text: vi.adventure.battle.start })) : null,
+    fxBanner
+      ? bannerEl(fxBanner, vm.units.find((u) => u.id === fxBanner.unit)?.art ?? null, step.shown)
+      : null,
+    state.log && !replay
+      ? el(
+          'ol',
+          { class: 'adventure-ui__log', attrs: { 'aria-live': 'polite' } },
+          ...vm.log.slice(-40).map((line) => el('li', { text: line })),
+        )
+      : null,
+    replay
+      ? null
+      : el(
+          'div',
+          { class: 'adventure-ui__dock' },
+          party(vm),
+          commands(vm, ctx, actor),
+          attack && mine && !state.aim
+            ? el(
+                'button',
+                {
+                  class: `adventure-ui__attack${attack.reason ? ' is-off' : ''}`,
+                  attrs: { type: 'button', title: attack.detail },
+                  on: { click: () => choose(attack, vm, ctx) },
+                },
+                iconOf(attack.art, attack.label),
+                el('span', { text: attack.label }),
+              )
+            : el('span', { class: 'adventure-ui__attack-gap' }),
+        ),
   );
 }
-

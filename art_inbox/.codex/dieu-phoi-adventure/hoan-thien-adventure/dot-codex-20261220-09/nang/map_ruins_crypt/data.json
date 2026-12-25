@@ -1,0 +1,28 @@
+{
+ "before": "f50157961461e27a82eb568920dc41a3579ae789918b2938fee923858f3e70c1",
+ "source": "ccee323d0aa0a0f4f58705bb6d2d8f726357bec7316188d93388b54bf11e12ab",
+ "extra": 0,
+ "changes": {
+  "puzzle_n6_plate_a": [
+   0.02783,
+   0.05782
+  ],
+  "puzzle_n6_plate_b": [
+   0.02527,
+   0.0634
+  ]
+ },
+ "values": {
+  "chest_n6_ossuary": 0.07006,
+  "chest_n6_vault": 0.0901,
+  "chest_n6_hall": 0.05426,
+  "chest_n6_entry": 0.07013,
+  "gate_n6_light": 0.23582,
+  "puzzle_n6_plate_a": 0.05782,
+  "puzzle_n6_plate_b": 0.0634,
+  "map_ruins_crypt": 0.23516,
+  "exit_n6_west": 0.07124,
+  "exit_n6_north": 0.0973,
+  "exit_n6_east": 0.06215
+ }
+}

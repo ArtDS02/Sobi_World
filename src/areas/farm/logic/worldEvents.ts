@@ -37,6 +37,8 @@ export function farmWorldEvents(e: GameEvent): WorldEvent[] {
       return [...removed('FOOD_BASIC', e.fromInventory), ...coins(e.gold)];
     case 'MANURE_CLEANED':
       return added('item_manure', e.kept);
+    case 'SHOW_ENTERED':
+      return [...coins(e.coins), ...(e.tokens > 0 ? [{ type: 'currency.changed' as const, area, currency: 'eventTokens' as const, amount: e.tokens }] : [])];
     case 'ITEM_SOLD':
       return [...removed(e.itemId, e.quantity), ...coins(e.gold)];
     case 'PIG_HATCHED':
@@ -51,6 +53,8 @@ export function farmWorldEvents(e: GameEvent): WorldEvent[] {
       return [];
     case 'PIG_TREATED':
       return removed('MEDICINE_COMMON', 1);
+    case 'PIG_TREATED_ALL':
+      return removed('MEDICINE_COMMON', e.pigIds.length);
     case 'BREEDING_STARTED':
       return e.boostItem ? removed(e.boostItem, 1) : [];
     case 'PIG_POTION_USED':

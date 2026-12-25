@@ -1,0 +1,13 @@
+{
+ "before": "7db9fbcd46f4c77522fa63ebf73de6d8a35f696705b0fa58eb1169ebb78b7e4f",
+ "source": "842de6c969433a099ca925c2e9e15fc40041b27ef482620b7c3313afc9b791e7",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_s3_boss": 0.07274,
+  "chest_s3_a": 0.07565,
+  "chest_s3_hidden": 0.09545,
+  "map_storm_eyrie": 0.26981,
+  "exit_s3_e": 0.12154
+ }
+}

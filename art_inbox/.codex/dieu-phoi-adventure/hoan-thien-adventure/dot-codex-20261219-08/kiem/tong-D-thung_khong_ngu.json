@@ -1,0 +1,928 @@
+{
+ "D/thung_khong_ngu/moc-1": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   94,
+   150,
+   58
+  ],
+  "dong_bo": [
+   66,
+   105,
+   61
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   105,
+   61
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/moc-2": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   98,
+   148,
+   63
+  ],
+  "dong_bo": [
+   92,
+   139,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   139,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/moc-3": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   101,
+   159,
+   59
+  ],
+  "dong_bo": [
+   88,
+   137,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   88,
+   137,
+   60
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/moc-4": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   89,
+   154,
+   62
+  ],
+  "dong_bo": [
+   84,
+   145,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   84,
+   145,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/moc-5": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   92,
+   144,
+   56
+  ],
+  "dong_bo": [
+   66,
+   104,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   104,
+   58
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   114,
+   166,
+   61
+  ],
+  "dong_bo": [
+   87,
+   126,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   126,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/stone__bia_thung_khong_ngu": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   109,
+   152,
+   62
+  ],
+  "dong_bo": [
+   87,
+   121,
+   65
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   121,
+   65
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   97,
+   153,
+   63
+  ],
+  "dong_bo": [
+   96,
+   152,
+   62
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   96,
+   152,
+   62
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/loi_mo_ngang": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   97,
+   154,
+   57
+  ],
+  "dong_bo": [
+   66,
+   104,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   104,
+   60
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/loi_mo_doc": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   109,
+   176,
+   60
+  ],
+  "dong_bo": [
+   73,
+   117,
+   63
+  ],
+  "truoc": [
+   "median 0.87x ground, bark allows 0.80x"
+  ],
+  "chinh": {
+   "balance": [
+    0.96,
+    0.96,
+    0.96
+   ]
+  },
+  "sau": [
+   70,
+   113,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/phu": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   81,
+   129,
+   55
+  ],
+  "dong_bo": [
+   80,
+   127,
+   55
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   80,
+   127,
+   55
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/bark__cay_mong_a_than": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   103,
+   152,
+   59
+  ],
+  "dong_bo": [
+   69,
+   101,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   69,
+   101,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/sapling__cay_con_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   97,
+   166,
+   63
+  ],
+  "dong_bo": [
+   66,
+   113,
+   67
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   113,
+   67
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/foliage__bui_cham_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   86,
+   131,
+   36
+  ],
+  "dong_bo": [
+   79,
+   121,
+   37
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   121,
+   37
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/accent__nam_den_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   119,
+   172,
+   63
+  ],
+  "dong_bo": [
+   95,
+   138,
+   66
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   95,
+   138,
+   66
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/accent__to_bac_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   159,
+   199,
+   36
+  ],
+  "dong_bo": [
+   106,
+   132,
+   39
+  ],
+  "truoc": [
+   "median 1.26x ground, accent allows 1.15x"
+  ],
+  "chinh": {
+   "balance": [
+    0.94,
+    0.94,
+    0.94
+   ]
+  },
+  "sau": [
+   99,
+   124,
+   39
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/stone__da_reu_cham_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   96,
+   147,
+   59
+  ],
+  "dong_bo": [
+   87,
+   134,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   134,
+   60
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__den_mong_a": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   108,
+   158,
+   67
+  ],
+  "dong_bo": [
+   92,
+   134,
+   69
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   134,
+   69
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/foliage__cay_mong_a_tan": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   93,
+   146,
+   61
+  ],
+  "dong_bo": [
+   79,
+   124,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   124,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_a_mat": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   79,
+   120,
+   57
+  ],
+  "dong_bo": [
+   79,
+   120,
+   57
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   120,
+   57
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_a_lan_can_sau": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   61,
+   134,
+   61
+  ],
+  "dong_bo": [
+   67,
+   147,
+   61
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   67,
+   147,
+   61
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_a_lan_can_truoc": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   57,
+   107,
+   55
+  ],
+  "dong_bo": [
+   65,
+   123,
+   55
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   65,
+   123,
+   55
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/bark__cay_mong_b_than": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   100,
+   147,
+   60
+  ],
+  "dong_bo": [
+   67,
+   98,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   67,
+   98,
+   63
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/loi_khoa_ngang": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   91,
+   151,
+   57
+  ],
+  "dong_bo": [
+   66,
+   110,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   110,
+   60
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/loi_khoa_doc": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   94,
+   162,
+   68
+  ],
+  "dong_bo": [
+   65,
+   113,
+   68
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   65,
+   113,
+   68
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/sapling__cay_con_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   104,
+   170,
+   69
+  ],
+  "dong_bo": [
+   69,
+   113,
+   72
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   69,
+   113,
+   72
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/foliage__bui_cham_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   84,
+   134,
+   55
+  ],
+  "dong_bo": [
+   80,
+   127,
+   56
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   80,
+   127,
+   56
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/accent__nam_den_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   109,
+   174,
+   68
+  ],
+  "dong_bo": [
+   96,
+   153,
+   69
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   96,
+   153,
+   69
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/accent__to_bac_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   140,
+   188,
+   38
+  ],
+  "dong_bo": [
+   95,
+   127,
+   42
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   95,
+   127,
+   42
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/stone__da_reu_cham_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   94,
+   138,
+   57
+  ],
+  "dong_bo": [
+   87,
+   129,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   129,
+   58
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__den_mong_b": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   94,
+   161,
+   70
+  ],
+  "dong_bo": [
+   85,
+   145,
+   71
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   85,
+   145,
+   71
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/foliage__cay_mong_b_tan": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   98,
+   157,
+   48
+  ],
+  "dong_bo": [
+   79,
+   126,
+   51
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   126,
+   51
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_b_mat": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   90,
+   122,
+   68
+  ],
+  "dong_bo": [
+   90,
+   122,
+   68
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   90,
+   122,
+   68
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_b_lan_can_sau": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   69,
+   119,
+   54
+  ],
+  "dong_bo": [
+   69,
+   119,
+   54
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   69,
+   119,
+   54
+  ],
+  "loi": []
+ },
+ "D/thung_khong_ngu/wood__cau_mong_b_lan_can_truoc": {
+  "nen": "C/thung_khong_ngu",
+  "so_nen": [
+   84,
+   143,
+   68
+  ],
+  "goc": [
+   66,
+   123,
+   65
+  ],
+  "dong_bo": [
+   67,
+   125,
+   64
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   67,
+   125,
+   64
+  ],
+  "loi": []
+ }
+}

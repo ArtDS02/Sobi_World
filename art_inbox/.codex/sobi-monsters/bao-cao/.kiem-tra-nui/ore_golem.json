@@ -1,0 +1,222 @@
+{
+  "pure_calm_idle": {
+    "image": "ore_golem_pure_calm_idle.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "bounds": [
+      72,
+      89,
+      438,
+      492
+    ],
+    "gain": 0.33813,
+    "metric": 695,
+    "y": 492
+  },
+  "corr_master": {
+    "image": "ore_golem_corr_master.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "bounds": [
+      62,
+      97,
+      461,
+      492
+    ],
+    "gain": 0.33239,
+    "metric": 707,
+    "y": 492
+  },
+  "corr_idle": {
+    "image": "ore_golem_corr_sheet_a.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "bounds": [
+      58,
+      98,
+      458,
+      492
+    ],
+    "gain": 0.74841,
+    "metric": 314,
+    "y": 492
+  },
+  "corr_attack": {
+    "image": "ore_golem_corr_sheet_a.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      0,
+      1254,
+      627
+    ],
+    "bounds": [
+      56,
+      131,
+      480,
+      492
+    ],
+    "gain": 0.74132,
+    "metric": 317,
+    "y": 492
+  },
+  "corr_cast": {
+    "image": "ore_golem_corr_sheet_a.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      627,
+      627,
+      1254
+    ],
+    "bounds": [
+      58,
+      76,
+      451,
+      492
+    ],
+    "gain": 0.79392,
+    "metric": 296,
+    "y": 492
+  },
+  "corr_hurt": {
+    "image": "ore_golem_corr_sheet_a.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      627,
+      1254,
+      1254
+    ],
+    "bounds": [
+      55,
+      120,
+      455,
+      492
+    ],
+    "gain": 0.78333,
+    "metric": 300,
+    "y": 492
+  },
+  "corr_ko": {
+    "image": "ore_golem_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "bounds": [
+      20,
+      248,
+      490,
+      492
+    ],
+    "gain": 0.76797,
+    "metric": 306,
+    "y": 492
+  },
+  "corr_victory": {
+    "image": "ore_golem_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      0,
+      1254,
+      627
+    ],
+    "bounds": [
+      64,
+      103,
+      461,
+      492
+    ],
+    "gain": 0.75806,
+    "metric": 310,
+    "y": 492
+  },
+  "corr_prowl": {
+    "image": "ore_golem_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      627,
+      627,
+      1254
+    ],
+    "bounds": [
+      41,
+      132,
+      447,
+      492
+    ],
+    "gain": 0.74132,
+    "metric": 317,
+    "y": 492
+  },
+  "corr_sleep": {
+    "image": "ore_golem_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      627,
+      1254,
+      1254
+    ],
+    "bounds": [
+      62,
+      183,
+      447,
+      492
+    ],
+    "gain": 0.78859,
+    "metric": 298,
+    "y": 492
+  }
+}

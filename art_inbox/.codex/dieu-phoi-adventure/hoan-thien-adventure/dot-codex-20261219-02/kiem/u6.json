@@ -1,0 +1,691 @@
+{
+ "map_coast_beach": {
+  "nuoc": [
+   [
+    40,
+    40
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    82,
+    82
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    257,
+    257
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_coast_cove": {
+  "nuoc": [
+   [
+    41,
+    41
+   ],
+   [
+    75,
+    75
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    535,
+    535
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_coast_sunken": {
+  "nuoc": [
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    40,
+    40
+   ],
+   [
+    45,
+    45
+   ],
+   [
+    55,
+    55
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": false
+ },
+ "map_coast_sunken-b": {
+  "nuoc": [
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    40,
+    40
+   ],
+   [
+    45,
+    45
+   ],
+   [
+    55,
+    55
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_darklamp_fountain": {
+  "nuoc": [
+   [
+    11,
+    11
+   ],
+   [
+    111,
+    111
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       15,
+       2
+      ],
+      "axis": "x",
+      "width": 4,
+      "length": 6,
+      "main": false
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": false,
+  "terrain": 0,
+  "ok": false
+ },
+ "map_darklamp_library": {
+  "nuoc": [
+   [
+    306,
+    306
+   ],
+   [
+    66,
+    66
+   ],
+   [
+    135,
+    135
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    309,
+    309
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       39,
+       22
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     },
+     {
+      "at": [
+       50,
+       12
+      ],
+      "axis": "y",
+      "width": 5,
+      "length": 5,
+      "main": true
+     },
+     {
+      "at": [
+       50,
+       27
+      ],
+      "axis": "y",
+      "width": 5,
+      "length": 4,
+      "main": true
+     },
+     {
+      "at": [
+       56,
+       7
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     },
+     {
+      "at": [
+       56,
+       22
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_forest_heart": {
+  "nuoc": [],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_mountain_foot": {
+  "nuoc": [
+   [
+    9,
+    9
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       26,
+       23
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 1,
+      "main": true
+     },
+     {
+      "at": [
+       39,
+       6
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 1,
+      "main": true
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_mountain_tunnels": {
+  "nuoc": [
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_ruins_sanctum": {
+  "nuoc": [],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_sleepless_gate": {
+  "nuoc": [
+   [
+    29,
+    29
+   ],
+   [
+    52,
+    52
+   ],
+   [
+    124,
+    124
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       27,
+       15
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     },
+     {
+      "at": [
+       34,
+       4
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_sleepless_shade": {
+  "nuoc": [
+   [
+    1,
+    1
+   ],
+   [
+    73,
+    73
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    38,
+    38
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       36,
+       31
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 6,
+      "main": true
+     },
+     {
+      "at": [
+       38,
+       16
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 5,
+      "main": true
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_turtle_fossil": {
+  "nuoc": [
+   [
+    3,
+    3
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    12,
+    12
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_turtle_ridge": {
+  "nuoc": [
+   [
+    278,
+    278
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ },
+ "map_turtle_shore": {
+  "nuoc": [
+   [
+    24,
+    24
+   ],
+   [
+    276,
+    276
+   ],
+   [
+    116,
+    116
+   ],
+   [
+    82,
+    82
+   ],
+   [
+    31,
+    31
+   ]
+  ],
+  "cau": [
+   true,
+   {
+    "spans": [
+     {
+      "at": [
+       16,
+       15
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 5,
+      "main": true
+     },
+     {
+      "at": [
+       40,
+       8
+      ],
+      "axis": "x",
+      "width": 5,
+      "length": 5,
+      "main": true
+     }
+    ],
+    "bad_deck_or_banks": []
+   }
+  ],
+  "cam_bien": "giữ mép ngoài và mặt cầu",
+  "giu_tam_2x2": true,
+  "terrain": 0,
+  "ok": true
+ }
+}

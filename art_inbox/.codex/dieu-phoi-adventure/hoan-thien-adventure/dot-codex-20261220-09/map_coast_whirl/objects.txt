@@ -1,0 +1,55 @@
+objects of map_coast_whirl (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_c5_a             closed   vat/obj-chest_c5_a-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_c5_a             open     vat/obj-chest_c5_a-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_c5_b             closed   vat/obj-chest_c5_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_c5_b             open     vat/obj-chest_c5_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_c5_c             closed   vat/obj-chest_c5_c-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_c5_c             open     vat/obj-chest_c5_c-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_c5_hidden        closed   vat/obj-chest_c5_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_c5_hidden        open     vat/obj-chest_c5_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_c5_vault         closed   vat/obj-chest_c5_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_c5_vault         open     vat/obj-chest_c5_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_c5_a              default  vat/obj-herb_c5_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_c5_b               default  vat/obj-ore_c5_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_c5              default  vat/obj-spring_c5-default.png          94x89    magic__hang_xoay_nuoc__suoi_hoi_hang_xoay_nuoc x1
+lore    lore_c5_spiral         default  vat/obj-lore_c5_spiral-default.png     77x92    stone__hang_xoay_nuoc__bia_hang_xoay_nuoc x1
+lore    lore_c5_east           default  vat/obj-lore_c5_east-default.png       77x92    stone__hang_xoay_nuoc__bia_hang_xoay_nuoc x1
+portal  map_coast_whirl        off      vat/obj-map_coast_whirl-off.png       144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_coast_whirl        on       vat/obj-map_coast_whirl-on.png        144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_c5_w              locked   vat/obj-exit_c5_w-locked.png          116x80    stone__hang_xoay_nuoc__loi_hang_xoay_nuoc_khoa_doc x1
+exit    exit_c5_w              open     vat/obj-exit_c5_w-open.png            116x79    stone__hang_xoay_nuoc__loi_hang_xoay_nuoc_mo_doc x1
+19 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_coast_whirl\contact-sheet.png
+g_c5_a           closed=True  open=True  ok
+g_c5_b           closed=True  open=True  ok
+g_c5_c           closed=True  open=True  ok
+g_c5_d           closed=True  open=True  ok
+g_c5_e           closed=True  open=True  ok
+g_c5_f           closed=True  open=True  ok
+g_c5_g           closed=True  open=True  ok
+g_c5_h           closed=True  open=True  ok
+g_c5_i           closed=True  open=True  ok
+g_c5_j           closed=True  open=True  ok
+g_c5_k           closed=True  open=True  ok
+g_c5_l           closed=True  open=True  ok
+g_c5_elite       closed=True  open=True  ok
+g_c5_boss        closed=True  open=True  ok
+g_c5_night       closed=True  open=True  ok
+g_c5_mut         closed=True  open=True  ok
+exit_c5_w        closed=True  open=True  ok
+chest_c5_a       closed=True  open=True  ok
+chest_c5_b       closed=True  open=True  ok
+chest_c5_c       closed=True  open=True  ok
+chest_c5_hidden  closed=True  open=True  ok
+chest_c5_vault   closed=True  open=True  ok
+spring_c5        closed=True  open=True  ok
+herb_c5_a        closed=True  open=True  ok
+ore_c5_b         closed=True  open=True  ok
+lore_c5_spiral   closed=True  open=True  ok
+lore_c5_east     closed=True  open=True  ok
+cover_c5_a       closed=True  open=True  ok
+cover_c5_b       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_coast_cove closed=True  open=True  ok
+walk check: 31 places, 0 failing

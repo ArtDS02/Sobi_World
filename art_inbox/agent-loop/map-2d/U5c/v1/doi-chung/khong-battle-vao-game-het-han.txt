@@ -1,0 +1,15 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+locator.waitFor: Timeout 20000ms exceeded.
+Call log:
+[2m  - waiting for locator('.app.is-adventure') to be visible[22m
+
+    at openGame (E:\AI_Project\Sobi_World\Sobi_World\art_inbox\agent-loop\map-2d\U5c\v1\doi-chung\script\gameForestSteps.ts:113:43)
+    at async main (E:\AI_Project\Sobi_World\Sobi_World\art_inbox\agent-loop\map-2d\U5c\v1\doi-chung\script\gameForest.ts:60:21) {
+  log: [ "  - waiting for locator('.app.is-adventure') to be visible" ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.20.0

@@ -1,0 +1,56 @@
+objects of map_coast_reef (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_c2_island        closed   vat/obj-chest_c2_island-closed.png     78x58    wood__chung__ruong_vang x1
+chest   chest_c2_island        open     vat/obj-chest_c2_island-open.png       80x62    wood__chung__ruong_vang_mo x1
+chest   chest_c2_cave          closed   vat/obj-chest_c2_cave-closed.png       72x61    magic__chung__ruong_an x1
+chest   chest_c2_cave          open     vat/obj-chest_c2_cave-open.png         80x68    magic__chung__ruong_an_mo x1
+chest   chest_c2_bar           closed   vat/obj-chest_c2_bar-closed.png        80x65    wood__chung__ruong_go x1
+chest   chest_c2_bar           open     vat/obj-chest_c2_bar-open.png          80x66    wood__chung__ruong_go_mo x1
+chest   chest_c2_guarded       closed   vat/obj-chest_c2_guarded-closed.png    78x62    wood__chung__ruong_bac x1
+chest   chest_c2_guarded       open     vat/obj-chest_c2_guarded-open.png      78x64    wood__chung__ruong_bac_mo x1
+gate    gate_c2_coral          closed   vat/obj-gate_c2_coral-closed.png       61x136   stone__chung__cong_dat_doan_doc x2
+gate    gate_c2_coral          open     vat/obj-gate_c2_coral-open.png         34x74    stone__chung__cong_dat_mo_doc x2
+puzzle  puzzle_c2_clam         off      vat/obj-puzzle_c2_clam-off.png         60x54    stone__chung__trai_dong x1
+puzzle  puzzle_c2_clam         on       vat/obj-puzzle_c2_clam-on.png          62x54    magic__chung__trai_mo x1
+spring  spring_c2              default  vat/obj-spring_c2-default.png          88x72    magic__chung__suoi_hoi_bien x1
+lore    lore_c2                default  vat/obj-lore_c2-default.png            70x66    stone__chung__bia_bien x1
+portal  map_coast_reef         off      vat/obj-map_coast_reef-off.png        144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_coast_reef         on       vat/obj-map_coast_reef-on.png         144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n8_west           locked   vat/obj-exit_n8_west-locked.png       108x198   wood__chung__loi_bien_duong_khoa_doc x1
+exit    exit_n8_west           open     vat/obj-exit_n8_west-open.png         108x196   wood__chung__loi_bien_duong_mo_doc x1
+exit    exit_n8_south          locked   vat/obj-exit_n8_south-locked.png      136x82    wood__chung__loi_bien_duong_khoa_ngang x1
+exit    exit_n8_south          open     vat/obj-exit_n8_south-open.png        135x82    wood__chung__loi_bien_duong_mo_ngang x1
+prop    prop_adv_lm_c2@39,20   default  vat/v053.png                          168x168   scene piece moc (retouched game art)
+21 pictures, 0 missing
+contact sheet 1680x2100 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_coast_reef\contact-sheet.png
+g_c2_boss        closed=False open=True  ok
+g_c2_elite       closed=True  open=True  ok
+g_c2_special     closed=True  open=True  ok
+g_c2_a           closed=True  open=True  ok
+g_c2_b           closed=True  open=True  ok
+g_c2_c           closed=True  open=True  ok
+g_c2_d           closed=True  open=True  ok
+g_c2_e           closed=True  open=True  ok
+g_c2_f           closed=True  open=True  ok
+g_c2_g           closed=True  open=True  ok
+g_c2_h           closed=True  open=True  ok
+g_c2_i           closed=True  open=True  ok
+g_c2_j           closed=True  open=True  ok
+g_c2_k           closed=True  open=True  ok
+g_c2_l           closed=True  open=True  ok
+g_c2_mimic       closed=True  open=True  ok
+gate_c2_coral    closed=False open=True  ok
+exit_n8_west     closed=True  open=True  ok
+exit_n8_south    closed=True  open=True  ok
+chest_c2_island  closed=False open=True  ok
+chest_c2_cave    closed=True  open=True  ok
+chest_c2_bar     closed=True  open=True  ok
+chest_c2_guarded closed=True  open=True  ok
+spring_c2        closed=True  open=True  ok
+puzzle_c2_clam   closed=True  open=True  ok
+lore_c2          closed=True  open=True  ok
+cover_c2_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_coast_beach closed=True  open=True  ok
+spawn_from_coast_cove closed=True  open=True  ok
+walk check: 30 places, 0 failing

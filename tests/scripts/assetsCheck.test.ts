@@ -1,4 +1,4 @@
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { PNG } from 'pngjs';
@@ -16,17 +16,21 @@ const blankPng = (w: number, h: number) => PNG.sync.write(new PNG({ width: w, he
 
 beforeEach(() => {
   root = mkdtempSync(join(tmpdir(), 'unin-assets-'));
-  cpSync('public/assets', root, { recursive: true });
+  // Only the manifest is copied (public/assets is hundreds of MB); each test writes the few files it touches.
+  cpSync('public/assets/manifest', join(root, 'manifest'), { recursive: true });
+  for (const dir of ['ui', 'fx', 'audio', join('pigs', 'base')]) mkdirSync(join(root, dir), { recursive: true });
 });
 afterEach(() => rmSync(root, { recursive: true, force: true }));
 
 describe('assets:check (art standard §7.4)', () => {
   // Reads every PNG on disk: slower than a unit test once the whole suite runs in parallel.
-  it('the shipped assets pass', { timeout: 20_000 }, () => {
+  // Reads every shipped PNG (decision 044 added ~380 battle pictures).
+  it('the shipped assets pass', { timeout: 180_000 }, () => {
     expect(checkAssets('public/assets')).toEqual([]);
   });
 
-  it('placeholders regenerate exactly the files the manifest lists', () => {
+  // Draws every placeholder picture of the manifest: minutes on a busy machine.
+  it('placeholders regenerate exactly the files the manifest lists', { timeout: 300_000 }, () => {
     // Back to wave 0: every row placeholder, so the generator owns every pig file again.
     const m = readManifest();
     for (const v of Object.values(m))
@@ -34,10 +38,17 @@ describe('assets:check (art standard §7.4)', () => {
     const parsed = parseManifest(m);
     if (!parsed.ok) throw new Error(parsed.message);
     writeManifest(m);
-    rmSync(join(root, 'pigs'), { recursive: true });
+    rmSync(join(root, 'pigs'), { recursive: true, force: true });
+    // The generator does not draw the season variants of props and buildings: copy just those files.
+    const seasonal = (src: string) => !src.endsWith('.png') || /_(spring|summer|autumn|winter).png$/.test(src);
+    for (const dir of ['props', 'buildings']) cpSync(join('public/assets', dir), join(root, dir), { recursive: true, filter: seasonal });
+    // Like the combat frames above, opaque WebP battle arenas have no generated PNG placeholder.
+    for (const { asset } of parsed.manifest.environment) {
+      if (asset.endsWith('.webp')) cpSync(join('public/assets', asset), join(root, asset));
+    }
     makePlaceholders(parsed.manifest, root);
     expect(checkAssets(root)).toEqual([]);
-  }, 60_000); // draws every placeholder PNG: ~8 s on a busy machine, past the 5 s default
+  });
 
   it('schema failure is reported with its path', () => {
     const m = readManifest();
@@ -48,7 +59,7 @@ describe('assets:check (art standard §7.4)', () => {
 
   it('missing required ids: breed default, audio key, trough state, layout id', () => {
     const m = readManifest();
-    m.pigs = m.pigs.filter((p: Json) => p.id !== 'pig_superhero');
+    m.pigs = m.pigs.filter((p: Json) => p.id !== 'pig_hero');
     m.audio = m.audio.filter((a: Json) => a.id !== 'notify');
     delete m.props[0].states.half;
     writeManifest(m);
@@ -57,7 +68,7 @@ describe('assets:check (art standard §7.4)', () => {
     const layoutPath = join(root, 'layout.json');
     writeFileSync(layoutPath, JSON.stringify(layout));
     const errors = checkAssets(root, layoutPath).join('\n');
-    expect(errors).toContain('pig_superhero: missing pigs row');
+    expect(errors).toContain('pig_hero: missing pigs row');
     expect(errors).toContain('notify: missing audio row');
     expect(errors).toContain('prop_feed_trough: missing state "half"');
     expect(errors).toContain('layout: placement "env_rainbow" has no manifest row');
@@ -67,7 +78,7 @@ describe('assets:check (art standard §7.4)', () => {
     const m = readManifest();
     m.ui.push({ ...m.ui[0] });
     writeManifest(m);
-    rmSync(join(root, 'fx', 'fx_coin.png'));
+    rmSync(join(root, 'fx', 'fx_coin.png'), { force: true });
     writeFileSync(join(root, 'ui', 'ui_icon_unused.png'), blankPng(128, 128));
     const errors = checkAssets(root).join('\n');
     expect(errors).toContain('ui_icon_hunger: duplicate id');

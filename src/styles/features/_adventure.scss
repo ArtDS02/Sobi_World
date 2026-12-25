@@ -1,8 +1,39 @@
-// Sobi Adventure's DOM layer (GĐ10): the HUD, the hub (zones, fighters, team), the map of a run, the battle and the summary.
-// The layer ignores clicks, its pieces take them (same idea as the Garden's layer). Placeholder-friendly: nothing here depends
-// on final art (decision 017), the pictures are <img> on soft cards.
+// Sobi Adventure's DOM layer (GĐ10, GĐ14 layout of the owner's mock-ups in art_inbox/.batch/adventure-03-layout/): the camp board under
+// a wooden sign, the battle over the zone's painting (our team left, the enemies right), the compact exploration HUD over the map, the
+// summary, the profile and the tree. The layer ignores clicks, its pieces take them (same idea as the Garden's layer). Wood, plaques,
+// leaves and icons are manifest art; panels, chips, bars and round buttons are CSS.
+@use 'sass:color';
 @use '../core/tokens' as *;
 @use '../core/mixins' as *;
+
+// The colour of each element (cards, chips, rings).
+$adv-elements: (
+  metal: #8f9aa6,
+  nature: #5fb544,
+  water: #3f9ee0,
+  fire: #ef7036,
+  earth: #b0834a,
+  lightning: #e9b81f,
+  dark: #8457c4,
+  light: #e9c45f,
+  void: #2f6c66,
+);
+// The bottom margin of a scaled unit's name plate, for a unit box of `$box`. The first value puts the plate on top of the
+// drawing (--unit-air); the second is the lowest margin that still leaves a plate 3.2rem tall under the field's top edge
+// (--spot-y = the feet, % of the field). The smaller (more negative) one wins.
+@function plate-drop($box) {
+  @return unquote('min(calc(var(--unit-air, 0) * -#{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - 3.2rem))');
+}
+
+$adv-cream: #fdf4de;
+$adv-cream-2: #f7e8c6;
+$adv-wood: #8a5a2b;
+$adv-wood-dark: #5b3a1c;
+$adv-ink: #4a2e17;
+$adv-reticle-size: 6rem; // the target ring (ANIM-002: was 5.2rem)
+$adv-navy: rgba(36, 40, 70, 0.78);
+$adv-green: #6fc24c;
+$adv-pink: #ef5a78;
 
 .adventure-host {
   position: absolute;
@@ -17,68 +48,148 @@
   .c-dialog { pointer-events: auto; }
 }
 
+// ---- scrollbars and drag-scroll (adventure-big-update-1): a honey thumb in a cream groove, every list dragged back and forth
+
+.adventure-host {
+  ::-webkit-scrollbar { width: 14px; height: 14px; }
+  ::-webkit-scrollbar-button { display: none; }
+  ::-webkit-scrollbar-corner { background: transparent; }
+
+  ::-webkit-scrollbar-track {
+    margin: 0 10px;
+    background: linear-gradient(#f2dfb6, #f8ecd0);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
+    box-shadow: inset 0 1px 3px rgba(91, 58, 28, 0.45);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    min-width: 3rem;
+    min-height: 3rem;
+    background: linear-gradient(#ffd27a, #f29a2e 55%, #d97a12);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 0 rgba(150, 70, 0, 0.35);
+  }
+
+  ::-webkit-scrollbar-thumb:hover { background: linear-gradient(#ffe09a, #f7aa45 55%, #e2861c); background-clip: padding-box; }
+  ::-webkit-scrollbar-thumb:active { background: linear-gradient(#f7b552, #e0801c); background-clip: padding-box; }
+
+  [data-keep-scroll], [data-drag-scroll] {
+    cursor: grab;
+    touch-action: pan-x pan-y;
+    overscroll-behavior: contain;
+    &.is-dragging { cursor: grabbing; user-select: none; scroll-behavior: auto; * { pointer-events: none; } }
+  }
+}
+
+// ---- shared pieces: icons, statuses, round buttons, bars
+
+.adv-icon {
+  display: inline-block;
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+  vertical-align: middle;
+
+  &.is-missing {
+    display: inline-grid;
+    place-items: center;
+    font-size: 0.7em;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    background: $adv-cream-2;
+    border: 2px solid $adv-wood;
+    border-radius: 50%;
+  }
+
+  &--elem { width: 1.35rem; height: 1.35rem; }
+  &--class { width: 1.6rem; height: 1.6rem; }
+  &--skill { width: 2.8rem; height: 2.8rem; border-radius: 0.6rem; }
+}
+
+.adv-status {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+
+  .adv-icon { width: 1.45rem; height: 1.45rem; }
+  small {
+    position: absolute;
+    right: -4px;
+    bottom: -4px;
+    min-width: 0.95rem;
+    padding: 0 2px;
+    font-size: 0.62rem;
+    font-weight: $fw-bold;
+    line-height: 0.95rem;
+    color: #fff;
+    text-align: center;
+    background: $adv-wood-dark;
+    border-radius: 999px;
+  }
+
+  &__arrow {
+    position: absolute;
+    top: -3px;
+    right: -5px;
+
+    &::before {
+      display: block;
+      content: '';
+      border: 5px solid transparent;
+    }
+    &.is-up::before { border-top-width: 0; border-bottom: 8px solid #2c9a46; }
+    &.is-down::before { border-bottom-width: 0; border-top: 8px solid #d8343f; }
+  }
+}
+
+.adv-round {
+  display: inline-grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 0;
+  font: inherit;
+  color: #fff;
+  cursor: pointer;
+  pointer-events: auto;
+  background: none;
+  border: 0;
+
+  > .adv-icon {
+    width: 3.4rem;
+    height: 3.4rem;
+    padding: 0.45rem;
+    background: $adv-cream;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 3px 0 rgba(91, 58, 28, 0.35), 0 4px 10px rgba(0, 0, 0, 0.18);
+  }
+
+  small {
+    font-size: $fs-xs;
+    font-weight: $fw-bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+  }
+
+  &:hover > .adv-icon { transform: translateY(-1px); }
+  &.is-on > .adv-icon { background: #ffe39a; border-color: $c-honey; box-shadow: 0 0 0 3px rgba(247, 183, 51, 0.5); }
+  &:focus-visible { outline: none; > .adv-icon { outline: $focus-ring solid $c-primary; } }
+}
+
 .adventure-ui {
   &__hud, &__inner { display: contents; }
 
-  &__pills {
-    position: absolute;
-    top: $sp-3;
-    left: $sp-3;
-    display: flex;
-    flex-wrap: wrap;
-    gap: $sp-2;
-  }
+  // The pills and square buttons are the shared Area HUD (_areahud.scss, decision 031).
 
-  &__pill {
-    display: inline-flex;
-    align-items: center;
-    gap: $sp-2;
-    min-height: 2.6rem;
-    padding: 0 $sp-4;
-    color: #fff6e2;
-    background: linear-gradient(180deg, #5f9a60, #3f7442);
-    border: 3px solid #2c5230;
-    border-radius: 0.9rem;
-    box-shadow: 0 3px 0 rgba(30, 60, 32, 0.45);
-    pointer-events: auto;
-
-    b { font-size: $fs-lg; text-shadow: 0 1px 0 rgba(30, 60, 32, 0.6); }
-    small { font-size: $fs-xs; opacity: 0.9; }
-  }
-
-  &__bar { width: 6rem; height: $bar-height; }
-
-  &__nav {
-    position: absolute;
-    top: $sp-3;
-    right: $sp-3;
-    display: flex;
-    gap: $sp-2;
-  }
-
-  &__btn {
-    min-height: $sp-touch-min;
-    padding: 0 $sp-4;
-    font: inherit;
-    font-weight: $fw-bold;
-    color: #fff6e2;
-    cursor: pointer;
-    background: linear-gradient(180deg, #5f9a60, #3f7442);
-    border: 3px solid #2c5230;
-    border-radius: 0.9rem;
-    box-shadow: 0 3px 0 rgba(30, 60, 32, 0.45);
-    pointer-events: auto;
-    transition: transform $dur-fast ease-out, filter $dur-fast ease-out;
-
-    &:hover { transform: scale(1.06); filter: brightness(1.1); }
-    &:active { transform: scale(0.95); }
-    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
-  }
-
-  // The content card under the HUD.
+  // The content under the HUD.
   &__main {
     position: absolute;
-    top: 4.2rem;
+    top: 4.9rem; // under the square buttons
+    @include mq(lg) { top: 5.5rem; }
     right: $sp-3;
     bottom: $sp-3;
     left: $sp-3;
@@ -94,8 +205,11 @@
     h3, h4 { margin: $sp-2 0; }
   }
 
+  &__note { color: $c-text-muted; font-size: $fs-xs; }
+
   &__chip {
     display: inline-block;
+    justify-self: center;
     padding: 0 $sp-2;
     font-size: $fs-xs;
     color: $c-on-primary;
@@ -103,140 +217,1246 @@
     border-radius: 999px;
   }
 
-  // ---- hub
-  &__zones { display: flex; flex-wrap: wrap; gap: $sp-3; }
+  &__meter { display: block; width: 100%; min-width: 3rem; height: 0.55rem; background: rgba(91, 58, 28, 0.18); }
+  &__meter--energy .c-bar__fill { background: linear-gradient(#7fd0ff, #3f9ee0); }
+  &__meter--exp .c-bar__fill { background: linear-gradient(#ffe17a, #f2b33d); }
+  &__meter--hp .c-bar__fill { background: linear-gradient(#9be36a, #4fae35); }
+  &__meter--explore .c-bar__fill { background: linear-gradient(#a8e57d, $adv-green); }
+  &__meter--mp .c-bar__fill { background: linear-gradient(#8fc6ff, #4f8fe0); }
+  &__meter--rage .c-bar__fill { background: linear-gradient(#ff9d8a, #e5604d); }
+  &__meter--rage.is-full .c-bar__fill { background: #f2b33d; animation: adventure-rage 0.8s ease-in-out infinite alternate; }
+
+  .c-button.is-on { color: #fff; background: $c-leaf; }
+}
+
+// ======================================================================================================================
+// The camp
+
+.adventure-host.is-camp .adventure-ui__main {
+  // The board is the panel: the camp's painting shows around it, the sign rises into the HUD's row.
+  top: 4.4rem;
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  @include mq(lg) { top: 4.9rem; }
+}
+
+.adventure-ui {
+  &__hub {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding-top: 4.7rem;
+  }
+
+  // The wooden sign with the beast peeking from behind the board.
+  &__sign {
+    position: absolute;
+    top: -4.3rem;
+    left: 50%;
+    z-index: 3;
+    width: 14rem;
+    height: 9.9rem;
+    pointer-events: none;
+    transform: translateX(-50%);
+  }
+
+  &__peek {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 14.5rem;
+    transform: translateX(-50%);
+  }
+
+  &__sign-board {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 12.5rem;
+    transform: translateX(-50%) rotate(-1.5deg);
+
+    h1 {
+      position: absolute;
+      inset: 16% 10% 22%;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      font-size: 2rem;
+      line-height: 0.92;
+      color: #fff3c4;
+      text-align: center;
+      letter-spacing: 0.01em;
+      -webkit-text-stroke: 1.5px $adv-wood-dark;
+      text-shadow: 0 3px 0 $adv-wood-dark, 0 4px 6px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  &__sign-art { display: block; width: 100%; }
+
+  // The cream board with its wooden frame and the leaves on its corners.
+  &__board {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-height: 0;
+    padding: $sp-2 $sp-4;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: linear-gradient($adv-cream, #fbefd2);
+    border: 5px solid $adv-wood;
+    border-radius: 1.4rem;
+    box-shadow: inset 0 0 0 3px #f3dcae, 0 0 0 3px $adv-wood-dark, 0 10px 24px rgba(40, 24, 8, 0.35);
+
+    > * { flex: none; }
+  }
+
+  &__leaves {
+    position: absolute;
+    z-index: 2;
+    width: 3.2rem;
+    pointer-events: none;
+
+    &.is-left { top: 5.2rem; left: -1.9rem; margin-top: -1.6rem; transform: rotate(-90deg); }
+    &.is-right { top: 5.2rem; right: -1.9rem; margin-top: -1.6rem; transform: scaleX(-1) rotate(-90deg); }
+  }
+
+  &__board-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $sp-2 $sp-3;
+    align-items: center;
+  }
+
+  // A wooden plaque with words on it.
+  &__plaque {
+    position: relative;
+    flex: none;
+    width: 13.5rem;
+
+    h2 {
+      position: absolute;
+      inset: 0 18% 0 14%;
+      display: flex;
+      align-items: center;
+      margin: 0;
+      font-size: 1.2rem;
+      color: #fff6dc;
+      white-space: nowrap;
+      text-shadow: 0 2px 0 $adv-wood-dark;
+    }
+
+    &.is-small { width: 12rem; h2 { font-size: 1rem; } }
+  }
+
+  &__plaque-art { display: block; width: 100%; }
+
+  &__quest {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    gap: $sp-2;
+    align-items: center;
+    justify-content: flex-end;
+
+    .c-button { min-height: 2.2rem; padding: 0 $sp-3; font-size: $fs-sm; }
+    > .adventure-ui__note { max-width: 22rem; }
+  }
+
+  &__leader { display: inline-flex; gap: $sp-1; align-items: center; }
+
+  &__legend { display: block; align-self: center; width: min(100%, 38rem); height: auto; border-radius: $radius-md; }
+
+  // Zone cards: a slice of the zone's painting, its words, discovery and the elements met there.
+  &__zones {
+    display: grid;
+    grid-auto-columns: minmax(19rem, 1fr);
+    grid-auto-flow: column;
+    gap: $sp-3;
+    padding: 2px 2px $sp-1;
+    overflow-x: auto;
+  }
 
   &__zone {
     display: grid;
-    gap: $sp-1;
-    min-width: 14rem;
-    padding: $sp-3;
+    grid-template-columns: 8.5rem 1fr;
+    grid-template-rows: 1fr auto;
+    gap: $sp-1 $sp-2;
+    padding: $sp-2;
     font: inherit;
-    color: $c-text;
+    color: $adv-ink;
     text-align: left;
     cursor: pointer;
-    background: $c-surface;
-    border: 3px solid $c-border;
-    border-radius: $radius-md;
+    background: #fffaf0;
+    border: 3px solid #e5cf9f;
+    border-radius: 1rem;
+    box-shadow: 0 3px 0 #e2c992;
+    transition: transform 0.15s ease-out;
 
-    &.is-selected { background: #e9f7d8; border-color: $c-leaf; box-shadow: 0 0 0 2px $c-leaf; }
-    &.is-off { opacity: 0.6; }
+    &:hover { transform: translateY(-2px); }
+    &.is-selected { border-color: $adv-green; box-shadow: 0 0 0 3px rgba(111, 194, 76, 0.45), 0 3px 0 #4f9a33; }
+    &.is-off { filter: grayscale(0.55); opacity: 0.85; }
+    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
   }
 
-  &__nodes { letter-spacing: 0.2em; }
-  &__quest { display: flex; flex-wrap: wrap; gap: $sp-3; align-items: center; margin-top: $sp-2; }
+  &__zone-art { grid-row: 1 / 3; width: 8.5rem; height: 100%; min-height: 5.2rem; object-fit: cover; border: 2px solid #fff; border-radius: 0.7rem; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); }
+  &__zone-text { display: grid; gap: 2px; align-content: start; b { font-size: 1.05rem; } }
+  &__zone-desc { display: -webkit-box; overflow: hidden; font-size: $fs-xs; line-height: 1.25; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  &__zone-meta { color: $c-text-muted; font-size: $fs-xs; }
+  &__zone-lock { justify-self: start; padding: 1px $sp-2; font-size: $fs-xs; font-weight: $fw-bold; color: #fff; background: #9d8a76; border-radius: 999px; }
+  &__zone-foot { display: flex; gap: $sp-2; align-items: center; }
+  &__zone-bar { position: relative; flex: 1; .adventure-ui__meter { height: 1rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.65rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5); } }
+  &__zone-foes { display: inline-flex; gap: 2px; }
 
-  &__fighters { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: $sp-3; }
+  // The companions' plaque, the element chips and the search, one row.
+  &__team-head { display: flex; gap: $sp-2; align-items: center; min-width: 0; }
+
+  &__filters {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: $sp-1;
+    align-items: center;
+    padding: 2px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  &__filter {
+    display: inline-flex;
+    flex: none;
+    gap: 4px;
+    align-items: center;
+    min-height: 2.2rem;
+    padding: 0 $sp-3;
+    font: inherit;
+    font-size: $fs-sm;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    cursor: pointer;
+    background: #fffaf0;
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+    box-shadow: 0 2px 0 #e2c992;
+
+    &.is-on { color: #fff; background: $adv-green; border-color: #4f9a33; box-shadow: 0 2px 0 #3e7d27; }
+  }
+
+  &__search {
+    flex: 0 0 12rem;
+
+    input {
+      width: 100%;
+      min-height: 2.2rem;
+      padding: 0 $sp-3;
+      font: inherit;
+      font-size: $fs-sm;
+      color: $adv-ink;
+      background: #fffaf0;
+      border: 2px solid #e5cf9f;
+      border-radius: 999px;
+    }
+  }
+
+  // Companion cards: portrait, element badges, class badge, bars.
+  &__fighters {
+    display: grid;
+    grid-auto-columns: 9.6rem;
+    grid-auto-flow: column;
+    gap: $sp-2;
+    padding: 4px 2px $sp-2;
+    overflow-x: auto;
+  }
 
   &__fighter {
+    position: relative;
     display: grid;
-    gap: $sp-1;
-    padding: $sp-2;
-    background: $c-surface;
-    border: 3px solid $c-border;
-    border-radius: $radius-md;
+    align-content: start;
+    gap: 3px;
+    padding: $sp-1 $sp-1 $sp-2;
+    background: #fffaf0;
+    border: 3px solid #e5cf9f;
+    border-radius: 1rem;
+    box-shadow: 0 3px 0 #e2c992;
 
-    &.is-selected { background: #e9f7d8; border-color: $c-leaf; box-shadow: 0 0 0 2px $c-leaf; }
-    &.is-off { opacity: 0.75; }
+    @each $name, $c in $adv-elements {
+      &.is-#{$name}.is-selected { border-color: $c; box-shadow: 0 0 0 3px rgba($c, 0.35), 0 3px 0 color.adjust($c, $lightness: -12%); }
+    }
+
+    &.is-off { opacity: 0.72; }
   }
 
   &__fighter-pick {
+    position: relative;
     display: grid;
     justify-items: center;
-    gap: 2px;
-    padding: $sp-1;
+    gap: 1px;
+    padding: 2px;
     font: inherit;
-    color: inherit;
+    color: $adv-ink;
     cursor: pointer;
     background: transparent;
     border: 0;
 
+    b { max-width: 100%; overflow: hidden; font-size: $fs-sm; text-overflow: ellipsis; white-space: nowrap; }
+    small { font-size: 0.68rem; color: $c-text-muted; }
     &:disabled { cursor: not-allowed; }
     &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
   }
 
-  &__fighter-art, &__member-art, &__unit-art, &__loot-icon { width: 4.2rem; height: 4.2rem; object-fit: contain; }
+  &__fighter-art { width: 4.8rem; height: 4.8rem; object-fit: contain; }
+  &__fighter-pick &__fighter-honor { max-width: 100%; overflow: hidden; font-style: italic; color: #a06a10; text-overflow: ellipsis; white-space: nowrap; }
 
-  &__meters { display: grid; grid-template-columns: 1fr; gap: 2px; }
-  &__meter { display: block; width: 100%; min-width: 6rem; height: 0.6rem; }
-  &__meter--energy .c-bar__fill { background: $c-honey; }
-  &__meter--exp .c-bar__fill { background: $c-level; }
-  &__meter--hp .c-bar__fill { background: $c-leaf; }
-  &__hearts { color: $c-pig-line; }
-  &__stats { color: $c-text-muted; }
-  &__skills { margin: 0; padding-left: $sp-4; font-size: $fs-xs; li.is-locked { color: $c-text-muted; } }
+  // The bonds of the chosen team (decision 039).
+  &__bonds { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: $fs-xs; small { font-weight: $fw-bold; color: $adv-wood; } }
+  &__bond { padding: 1px $sp-2; font-weight: $fw-bold; color: #5a2a8a; cursor: help; background: #f1e4ff; border: 2px solid #b48ae6; border-radius: 999px; }
+  &__fighter-els { position: absolute; top: 2px; left: 2px; display: grid; gap: 2px; }
+  &__fighter-class { position: absolute; top: 0; right: 0; padding: 3px; background: $adv-cream-2; border-radius: 0.5rem; }
 
-  &__start { display: flex; flex-wrap: wrap; gap: $sp-3; align-items: center; margin-top: $sp-3; }
+  &__fighter-check {
+    position: absolute;
+    top: -0.55rem;
+    right: 1.7rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    background: $adv-green;
+    border: 2px solid #fff;
+    border-radius: 0.4rem;
+    box-shadow: 0 2px 0 #3e7d27;
 
-  // ---- map
-  &__path { display: flex; flex-wrap: wrap; gap: $sp-3; padding: 0; margin: $sp-3 0; list-style: none; }
-
-  &__node {
-    display: grid;
-    justify-items: center;
-    min-width: 5rem;
-    padding: $sp-2;
-    background: $c-surface;
-    border: 3px solid $c-border;
-    border-radius: $radius-md;
-
-    span { font-size: 1.8rem; }
-    &.is-done { opacity: 0.45; }
-    &.is-now { border-color: $c-leaf; box-shadow: 0 0 0 3px $c-leaf; }
+    &::after {
+      position: absolute;
+      top: 2px;
+      left: 6px;
+      width: 6px;
+      height: 11px;
+      content: '';
+      border: solid #fff;
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg);
+    }
   }
 
-  &__event { padding: $sp-2 $sp-3; margin: $sp-2 0; background: #fff3d6; border: 2px solid $c-honey; border-radius: $radius-md; p { margin: 0; } }
-  &__team { display: flex; flex-wrap: wrap; gap: $sp-3; }
-  &__member { display: grid; justify-items: center; gap: 2px; min-width: 8rem; &.is-down { opacity: 0.5; filter: grayscale(1); } }
-  &__map-actions { display: flex; flex-wrap: wrap; gap: $sp-3; align-items: center; margin-top: $sp-3; }
+  &__meters { display: grid; gap: 3px; padding: 0 $sp-1; }
 
-  // ---- battle
-  &__round { font-weight: $fw-bold; }
-  &__row { display: flex; flex-wrap: wrap; gap: $sp-3; justify-content: center; margin: $sp-2 0; }
+  // The level medal on a companion's portrait, and its level bar with the numbers on it (adventure-big-update-1 §15).
+  &__fighter-lv {
+    position: absolute;
+    top: 2.9rem;
+    right: 0.35rem;
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    line-height: 0.85;
+    color: #fff;
+    background: radial-gradient(circle at 35% 30%, #ffd27a, #e5801c 70%);
+    border: 2px solid #fff4dc;
+    border-radius: 50%;
+    box-shadow: 0 2px 0 #b85e08, 0 0 0 1px rgba(91, 58, 28, 0.35);
+    text-shadow: 0 1px 0 #b85e08;
+    small { font-size: 0.5rem; font-weight: $fw-bold; }
+    b { font-size: 0.85rem; }
+  }
+
+  &__meter-row.is-level {
+    position: relative;
+    .adventure-ui__meter { height: 0.9rem; border-radius: 999px; box-shadow: inset 0 1px 2px rgba(91, 58, 28, 0.35); }
+    .c-bar__fill { border-radius: 999px; }
+  }
+
+  &__meter-text { position: absolute; inset: 0 0 0 1rem; display: grid; place-items: center; font-size: 0.55rem; font-weight: $fw-bold; color: #5b3a1c; text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7); pointer-events: none; }
+
+  &__meter-row {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+
+    &::before { flex: none; width: 0.8rem; font-size: 0.7rem; line-height: 1; text-align: center; }
+    &.is-exp::before { content: '★'; color: #e0a018; }
+    &.is-energy::before { content: 'ϟ'; font-weight: $fw-bold; color: #3f9ee0; }
+  }
+
+  &__fighter &__chip { max-width: 100%; overflow: hidden; font-size: 0.62rem; text-overflow: ellipsis; white-space: nowrap; }
+
+  &__sheet-btn {
+    justify-self: center;
+    padding: 1px $sp-2;
+    font: inherit;
+    font-size: $fs-xs;
+    font-weight: $fw-bold;
+    color: $adv-wood;
+    cursor: pointer;
+    background: $adv-cream-2;
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+  }
+
+  &__prep { display: flex; flex-wrap: wrap; gap: $sp-1 $sp-2; align-items: center; .c-button { font-size: $fs-xs; } }
+  &__prep-list { display: flex; flex-wrap: wrap; gap: $sp-1; }
+
+  // The bottom bar: the chosen team, the formations, where to start, and the two ways to set off.
+  &__start {
+    position: sticky;
+    bottom: -$sp-2;
+    z-index: 1;
+    display: flex;
+    gap: $sp-2 $sp-3;
+    align-items: center;
+    padding: $sp-2 $sp-3;
+    margin: auto (-$sp-2) 0;
+    background: #f6e5bf;
+    border: 2px solid #e5cf9f;
+    border-radius: 1rem;
+  }
+
+  &__team-now { display: flex; flex: none; gap: $sp-1; align-items: center; b { margin-right: $sp-1; color: $adv-ink; white-space: nowrap; } }
+
+  &__slot {
+    width: 2.8rem;
+    height: 2.8rem;
+    overflow: hidden;
+    background: #fffaf0;
+    border: 2px dashed #d4b984;
+    border-radius: 0.6rem;
+
+    @each $name, $c in $adv-elements {
+      &.is-#{$name} { border: 2px solid $c; }
+    }
+  }
+
+  &__slot-art { width: 100%; height: 100%; object-fit: contain; }
+
+  &__formations { display: flex; flex: none; gap: 4px; align-items: center; }
+  &__formation { display: inline-flex; overflow: hidden; border: 2px solid #e5cf9f; border-radius: 999px; }
+  &__formation-use, &__formation-save {
+    padding: 2px $sp-2;
+    font: inherit;
+    font-size: $fs-xs;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    cursor: pointer;
+    background: #fffaf0;
+    border: 0;
+    &.is-empty { color: $c-text-muted; cursor: default; }
+  }
+  &__formation-save { color: #fff; background: $adv-wood; }
+
+  &__start-at { display: inline-flex; flex: 0 1 auto; gap: $sp-1; align-items: center; min-width: 0; font-size: $fs-xs; select { max-width: 11rem; font: inherit; border-radius: $radius-sm; } }
+
+  &__warnings {
+    flex: 1 1 8rem;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    font-size: $fs-xs;
+    color: #b0402c;
+    list-style: none;
+    li::before { content: '! '; font-weight: $fw-bold; }
+    li.is-reason { color: $adv-wood; &::before { content: '› '; } }
+  }
+
+  &__go {
+    display: flex;
+    gap: $sp-2;
+    flex: none;
+    align-items: flex-start;
+    margin-left: auto;
+
+    .c-action { display: grid; gap: 2px; justify-items: center; }
+    // The reason is the button's tooltip and the team bar's own words; no extra line under the big buttons.
+    .c-action__reason { display: none; }
+  }
+
+  &__go-start {
+    min-width: 9.5rem;
+    min-height: 3rem;
+    font-size: 1.2rem;
+    color: #fff;
+    background: linear-gradient(#ff8199, $adv-pink);
+    border: 3px solid #fff;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 #c43a58, 0 6px 14px rgba(196, 58, 88, 0.35);
+    &:disabled { filter: grayscale(0.6); }
+  }
+
+  &__go-sweep {
+    min-height: 3rem;
+    padding: 0 $sp-4;
+    font-weight: $fw-bold;
+    color: $adv-wood;
+    background: #fffaf0;
+    border: 3px solid #e5cf9f;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 #e2c992;
+  }
+
+  // The zone line under the board.
+  &__info {
+    display: inline-flex;
+    gap: $sp-2;
+    align-items: center;
+    align-self: center;
+    padding: 2px $sp-3;
+    margin-top: -0.6rem;
+    z-index: 1;
+    font-size: $fs-sm;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    background: #fffaf0;
+    border: 2px solid #e5cf9f;
+    border-radius: 0.6rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  &__info-foes { display: inline-flex; gap: 2px; }
+}
+
+@include mq-short {
+  .adventure-ui__hub { padding-top: 4rem; }
+  .adventure-ui__sign { top: -3.9rem; transform: translateX(-50%) scale(0.8); transform-origin: top center; }
+  .adventure-ui__zone-art { min-height: 5rem; }
+  .adventure-ui__fighter-art { width: 4.4rem; height: 4.4rem; }
+}
+
+// ======================================================================================================================
+// The battle (adventure-big-update-1): turn bar on top, our team left facing right, the enemies right facing left, one command dock
+
+.adventure-host.is-battle .adventure-ui__main,
+.adventure-host.is-exploring .adventure-ui__main {
+  // The scene underneath is the picture: the pieces float over it and leave the middle free.
+  overflow: visible;
+  pointer-events: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.adventure-ui {
+  &__battle {
+    position: absolute;
+    inset: 0;
+    color: $adv-ink;
+
+    > * { pointer-events: auto; }
+  }
+
+  // ---- turn bar: the round pills, then the lit slot where the one acting slides in, then who comes after
+  &__turnbar {
+    position: absolute;
+    top: -4.5rem; // in the free middle of the area HUD's row, above everything on the field
+    left: 50%;
+    z-index: 40;
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    width: 36rem; // fixed: the bar never moves or resizes, only what is inside it slides
+    max-width: calc(100% - 34rem);
+    pointer-events: none;
+    transform: translateX(-50%);
+
+    > * { pointer-events: auto; }
+  }
+
+  &__pills { display: grid; flex: none; gap: 3px; justify-items: end; min-width: 6.5rem; }
+  &__round-pill { padding: 1px $sp-3; font-size: $fs-xs; font-weight: $fw-bold; color: #fff; white-space: nowrap; background: $adv-navy; border: 2px solid rgba(255, 255, 255, 0.6); border-radius: 999px; }
+
+  &__turns {
+    position: relative;
+    display: flex;
+    gap: 6px;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    padding: 5px 12px 5px 6px;
+    overflow: hidden;
+    background: linear-gradient(rgba(255, 250, 238, 0.94), rgba(247, 232, 198, 0.94));
+    border: 3px solid $adv-wood;
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+  }
+
+  // The lit slot under the head of the line (the one acting stands in it).
+  &__turn-slot {
+    position: absolute;
+    top: 50%;
+    left: 1px;
+    width: 4.1rem;
+    height: 4.1rem;
+    background: radial-gradient(circle, rgba(255, 236, 160, 0.95) 40%, rgba(255, 200, 80, 0.55) 62%, transparent 72%);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    animation: adventure-slot 1.4s ease-in-out infinite alternate;
+  }
+
+  &__turn {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    overflow: hidden;
+    background: $adv-cream;
+    border: 3px solid #f2c14e;
+    border-radius: 50%;
+    box-shadow: 0 2px 0 rgba(91, 58, 28, 0.35);
+
+    &.is-enemy { background: #f3e9fb; border-color: #9a6ad6; }
+    &.is-next { opacity: 0.6; transform: scale(0.82); }
+    &.is-shift { animation: adventure-turn-slide 200ms ease-out backwards; }
+    &.is-new { animation: adventure-turn-new 260ms cubic-bezier(0.2, 0.9, 0.3, 1.3) backwards; }
+    &.is-now {
+      width: 3.4rem;
+      height: 3.4rem;
+      margin-right: 6px;
+      border-color: #fff;
+      box-shadow: 0 0 0 3px #f5a623, 0 0 16px 4px rgba(255, 210, 90, 0.95);
+    }
+    &.is-now.is-enemy { box-shadow: 0 0 0 3px #b06ae0, 0 0 16px 4px rgba(200, 140, 255, 0.95); }
+  }
+
+  // Three dots over an enemy that is about to act (decision 062): shown from --think-delay for --think-ms.
+  &__think {
+    position: absolute;
+    top: -0.6rem;
+    left: 50%;
+    z-index: 6;
+    display: flex;
+    gap: 4px;
+    padding: 4px 9px;
+    pointer-events: none;
+    background: #fff;
+    border: 2px solid #9a6ad6;
+    border-radius: 999px;
+    opacity: 0;
+    transform: translateX(-50%);
+    animation: adventure-think-show var(--think-ms, 2400ms) linear var(--think-delay, 0ms) both;
+
+    i { width: 0.45rem; height: 0.45rem; background: #9a6ad6; border-radius: 50%; animation: adventure-think-dot 0.9s ease-in-out infinite; }
+    i:nth-child(2) { animation-delay: 0.15s; }
+    i:nth-child(3) { animation-delay: 0.3s; }
+  }
+
+  &__turn-art { width: 100%; height: 100%; object-fit: contain; }
+  &__turn-sep { flex: none; width: 0.6rem; height: 0.6rem; margin: 0 2px; border: solid $adv-wood; border-width: 3px 3px 0 0; transform: rotate(45deg); }
+
+  // ---- tools (Auto, x2, log), on the right under the area HUD's buttons
+  &__tools { position: absolute; top: 1rem; right: 0; z-index: 30; display: grid; gap: 2px; justify-items: end; .adv-round { transform: scale(0.85); transform-origin: right center; } }
+
+  // ---- the field: feet on the ground (under the effects canvas, battleStage.ts)
+  // A size container: a name plate reads the field's height (cqh) to stay inside it (plate-drop).
+  &__field { position: absolute; top: 0.5rem; right: 5rem; bottom: 8.4rem; left: 1rem; z-index: 10; pointer-events: none; container-type: size; }
+
+  // The effects canvas of the battle stage: over the field, under the banner, the dock and the turn bar; never takes a click.
+  &__fxcanvas { position: absolute; inset: 0; z-index: 12; display: none; width: 100%; height: 100%; pointer-events: none; &.is-on { display: block; } &.is-ground { z-index: 9; } }
 
   &__unit {
+    position: absolute;
     display: grid;
     justify-items: center;
-    gap: 2px;
-    min-width: 8.5rem;
-    padding: $sp-2;
-    font: inherit;
-    color: $c-text;
-    background: $c-surface;
-    border: 3px solid $c-border;
-    border-radius: $radius-md;
-    transition: transform 0.2s ease-out;
+    color: $adv-ink;
+    pointer-events: auto;
+    transform: translate(-50%, -100%);
 
-    &:disabled { cursor: default; opacity: 1; }
-    &--enemy { background: #fdeeee; }
-    &.is-active { border-color: $c-honey; box-shadow: 0 0 0 3px $c-honey; transform: translateY(-4px); }
-    &.is-down { opacity: 0.4; filter: grayscale(1); }
-    &.is-boss { min-width: 11rem; border-color: $c-danger; }
-    &.is-aimable { cursor: pointer; border-color: $c-primary; box-shadow: 0 0 0 3px $c-primary; animation: adventure-aim 0.9s ease-in-out infinite alternate; }
+    &::after {
+      position: absolute;
+      bottom: -0.55rem;
+      left: 50%;
+      z-index: -1;
+      width: 70%;
+      height: 1.3rem;
+      content: '';
+      background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.3), transparent 70%);
+      transform: translateX(-50%);
+    }
+
+    &.is-active::after { width: 88%; height: 1.9rem; background: radial-gradient(ellipse at center, rgba(255, 245, 190, 0.85) 25%, rgba(255, 200, 70, 0.85) 46%, transparent 68%); }
+    &--enemy.is-active::after { background: radial-gradient(ellipse at center, rgba(240, 220, 255, 0.85) 25%, rgba(176, 106, 224, 0.85) 46%, transparent 68%); }
+    &.is-down { filter: grayscale(1); opacity: 0.4; }
+    &.is-down .adventure-ui__plate { opacity: 0.6; }
+    &.is-corrupted .adventure-ui__unit-art { filter: drop-shadow(0 0 7px rgba(150, 40, 140, 0.7)); }
+    &.is-aimable .adventure-ui__unit-art { filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 3px #f5a623); }
   }
 
-  &__unit-art { width: 5rem; height: 5rem; }
-  &__pips { color: $c-honey; }
-  &__actions { display: grid; gap: $sp-2; padding: $sp-2; margin-top: $sp-2; background: $c-surface-alt; border-radius: $radius-md; }
-  &__action-bar, &__modes { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; }
-  &__menu { display: grid; gap: $sp-1; }
-  &__menu-row { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; small { color: $c-text-muted; } }
-  &__log { max-height: 10rem; padding-left: $sp-4; margin: $sp-2 0 0; overflow-y: auto; font-size: $fs-sm; }
-  &__battle.is-fast &__unit { transition-duration: 0.08s; }
-  .c-button.is-on { background: $c-leaf; color: #fff; }
+  &__body { position: relative; display: block; transform-origin: 50% 100%; will-change: transform, filter; }
+  &__idle { display: block; transform-origin: 50% 100%; }
+  &__face { position: relative; display: block; }
+  // The crying face of a hit, when the creature has one (`<art>_hurt`): it takes the picture's place while the blow lands.
+  &__unit-hurt { position: absolute; inset: 0; opacity: 0; }
+  &__body.is-hurt &__unit-hurt { opacity: 1; }
+  &__body.is-hurt &__face:has(&__unit-hurt) > &__unit-art:not(&__unit-hurt) { opacity: 0; }
+  // Every creature is drawn looking right (motionProfiles.ART_FACING): a unit is mirrored only when its picture looks the wrong way.
+  // A scaled box leaves more air over the picture: the name plate comes down by the extra (up, when a later phase is taller
+  // than its box), and further when it would leave the top of the field, where the turn bar is.
+  &__unit[style*='--unit-scale'] &__plate { margin-bottom: plate-drop(10rem); }
+  &__unit.is-mirrored &__face { transform: scaleX(-1); }
+  // The Phaser battle stage draws the fighters (decision 042): the DOM keeps their boxes (the layout, the markers) but not their pictures.
+  .adventure-host.has-stage &__face { visibility: hidden; }
 
-  // ---- summary
+  &__unit-art { display: block; width: calc(10rem * var(--unit-scale, 1)); height: calc(10rem * var(--unit-scale, 1)); object-fit: contain; object-position: bottom; }
+
+  // ---- nameplate over the head
+  &__plate {
+    position: relative;
+    // Never stretched: pulled down further than its own height, the grid row is empty and a stretched plate grew to fill the pull.
+    align-self: end;
+    display: grid;
+    gap: 2px;
+    min-width: 8.5rem;
+    max-width: 11rem;
+    padding: 3px 7px 4px;
+    margin-bottom: 4px;
+    background: rgba(255, 251, 240, 0.9);
+    border: 2px solid rgba(138, 90, 43, 0.55);
+    border-radius: 0.7rem;
+    box-shadow: 0 2px 6px rgba(40, 24, 8, 0.22);
+  }
+  // An enemy's name row also carries its rank, elements and corruption pips: it may grow wider before the name is cut.
+  &__unit--enemy &__plate { max-width: 17rem; border-color: rgba(154, 106, 214, 0.6); }
+  &__unit.is-boss &__plate { min-width: 12rem; max-width: 14rem; }
+  &__unit.is-active &__plate { border-color: #f5a623; box-shadow: 0 0 0 2px rgba(255, 210, 90, 0.6), 0 2px 6px rgba(40, 24, 8, 0.22); }
+
+  &__plate-name {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    min-width: 0;
+    font-size: 0.74rem;
+    line-height: 1.1;
+    b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .adv-icon--elem { width: 1.15rem; height: 1.15rem; }
+    .adv-icon--foe { flex: none; width: 1.3rem; height: 1.3rem; }
+    .is-guard { width: 1.1rem; height: 1.1rem; }
+  }
+  &__plate-lv { flex: none; padding: 0 4px; font-size: 0.62rem; font-weight: $fw-bold; color: #fff; background: #d48a1a; border-radius: 999px; }
+  // Corruption 1–5 (decision 045): violet pips, darker as the level rises.
+  &__corruption { flex: none; font-size: 0.58rem; letter-spacing: -1px; color: #a24fc8; &.is-c4, &.is-c5 { color: #6b1f8f; text-shadow: 0 0 4px rgba(150, 40, 200, 0.6); } }
+  &__plate-hp { position: relative; .adventure-ui__meter { height: 0.78rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.58rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65); } }
+  &__plate-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; .adventure-ui__meter { height: 0.3rem; } }
+  &__unit--enemy &__plate-hp .c-bar__fill { background: linear-gradient(#ff8a8a, #e04848); }
+
+  &__intent {
+    position: absolute;
+    top: 50%;
+    left: -1.3rem;
+    display: inline-flex;
+    padding: 2px;
+    background: #fff;
+    border: 2px solid #9a6ad6;
+    border-radius: 0.6rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    transform: translateY(-50%);
+    animation: adventure-intent 1s ease-in-out infinite alternate;
+    .adv-icon { width: 1.5rem; height: 1.5rem; }
+  }
+  &__unit.is-active &__intent { animation: adventure-intent-act 0.5s ease-in-out infinite alternate; }
+
+  &__statuses { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; .adv-icon { width: 1.35rem; height: 1.35rem; } }
+
+  &__eff {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    padding: 1px $sp-2;
+    font-size: $fs-xs;
+    font-weight: $fw-bold;
+    white-space: nowrap;
+    border-radius: $radius-md;
+    transform: translateX(-50%);
+    &.is-strong { color: #fff; background: $c-success; }
+    &.is-neutral { background: #fff; }
+    &.is-weak, &.is-resist { color: #fff; background: #b08850; }
+    &.is-immune { color: #fff; background: $c-danger; }
+  }
+
+  // ---- the log (from the tools)
+  &__log {
+    position: absolute;
+    top: 4rem;
+    right: 4.5rem;
+    z-index: 35;
+    width: min(24rem, 60vw);
+    max-height: 45%;
+    padding: $sp-2 $sp-2 $sp-2 $sp-6;
+    margin: 0;
+    overflow-y: auto;
+    font-size: $fs-sm;
+    background: rgba(255, 250, 240, 0.97);
+    border: 2px solid #e5cf9f;
+    border-radius: 1rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
+
+  // ---- the command dock
+  &__dock {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: 23rem minmax(0, 1fr) 8.5rem;
+    gap: $sp-3;
+    align-items: end;
+    pointer-events: none;
+
+    > * { pointer-events: auto; }
+  }
+
+  &__party {
+    display: grid;
+    gap: 5px;
+    padding: $sp-3;
+    background: linear-gradient($adv-cream, #fbefd2);
+    border: 3px solid $adv-wood;
+    border-radius: 1rem;
+    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+  }
+
+  &__teamrow {
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    padding: 3px 6px;
+    border-radius: 0.8rem;
+
+    &.is-active { background: #fff1c4; box-shadow: 0 0 0 2px $c-honey; }
+    &.is-down { filter: grayscale(1); opacity: 0.55; }
+  }
+
+  &__teamrow-art { flex: none; width: 3.4rem; height: 3.4rem; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
+  &__teamrow-text {
+    display: grid;
+    flex: 1;
+    gap: 2px;
+    min-width: 0;
+    b { display: flex; gap: 4px; align-items: center; font-size: 1.02rem; span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } small { flex: none; padding: 0 6px; font-size: 0.78rem; color: #fff; background: #d48a1a; border-radius: 999px; } }
+  }
+  &__teamrow-hp { position: relative; .adventure-ui__meter { height: 1.2rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.82rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); } }
+  &__teamrow-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; .adventure-ui__meter { height: 0.5rem; } }
+
+  &__cmd {
+    position: relative;
+    display: grid;
+    gap: 6px;
+    align-self: end;
+    min-height: 5.2rem;
+    padding: $sp-2 $sp-3;
+    margin-bottom: $sp-1;
+    background: linear-gradient($adv-cream, #fbefd2);
+    border: 3px solid $adv-wood;
+    border-radius: 1.1rem;
+    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+
+    &.is-waiting, &.is-aiming { display: flex; gap: $sp-3; align-items: center; justify-content: center; }
+    &.is-aiming { background: linear-gradient(#fff4d2, #ffe2a0); border-color: #d48a1a; animation: adventure-aimbar 0.9s ease-in-out infinite alternate; }
+  }
+
+  &__cmd-head { display: flex; gap: $sp-2; align-items: baseline; b { font-size: $fs-sm; } }
+  &__cmd-mp { font-size: 0.7rem; font-weight: $fw-bold; color: #3f7fd0; }
+  &__cmd-hint { font-size: $fs-sm; }
+  &__waiting { font-size: $fs-sm; color: $c-text-muted; }
+
+  &__tabs { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; }
+  &__tabs-gap { flex: 1; }
+
+  &__tab {
+    position: relative;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 4px $sp-4 4px 6px;
+    font: inherit;
+    font-size: $fs-sm;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    cursor: pointer;
+    background: linear-gradient(#fffdf6, #f6e6c4);
+    border: 2px solid #d9b77a;
+    border-radius: 0.9rem;
+    box-shadow: 0 3px 0 #c59a58;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+
+    .adv-icon { width: 1.6rem; height: 1.6rem; }
+    &:hover { transform: translateY(-1px); }
+    &.is-on { color: #fff; background: linear-gradient(#ffb44a, #e5801c); border-color: #b85e08; box-shadow: 0 1px 0 #9a4c05, inset 0 2px 4px rgba(0, 0, 0, 0.18); transform: translateY(2px); }
+    &.is-ult::after { position: absolute; top: -5px; right: -5px; width: 0.8rem; height: 0.8rem; content: ''; background: #ff5a3c; border: 2px solid #fff; border-radius: 50%; animation: adventure-rage 0.6s ease-in-out infinite alternate; }
+  }
+
+  &__tab-count { min-width: 1.2rem; padding: 0 4px; font-size: 0.62rem; text-align: center; color: #fff; background: rgba(74, 46, 23, 0.55); border-radius: 999px; }
+  &__tab.is-on &__tab-count { background: rgba(255, 255, 255, 0.3); }
+
+  &__small {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+    padding: 3px $sp-3 3px 5px;
+    font: inherit;
+    font-size: $fs-xs;
+    font-weight: $fw-bold;
+    color: $adv-ink;
+    cursor: pointer;
+    background: #fff;
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+    .adv-icon { width: 1.35rem; height: 1.35rem; }
+    &:disabled { cursor: not-allowed; opacity: 0.55; }
+    &.is-on { background: #ffe39a; border-color: $c-honey; }
+  }
+
+  // The open tab's list, floating above the dock.
+  &__panel {
+    position: absolute;
+    right: -3px;
+    bottom: calc(100% + 8px);
+    left: -3px;
+    display: grid;
+    gap: $sp-2;
+    padding: $sp-2 $sp-3 $sp-3;
+    background: linear-gradient(rgba(253, 244, 222, 0.98), rgba(251, 239, 210, 0.98));
+    border: 3px solid $adv-wood;
+    border-radius: 1.1rem;
+    box-shadow: inset 0 0 0 2px #f3dcae, 0 8px 20px rgba(40, 24, 8, 0.35);
+    animation: adventure-panel 0.18s ease-out both;
+  }
+
+  &__panel-head { display: flex; align-items: center; justify-content: space-between; b { font-size: $fs-sm; } }
+
+  &__panel-close {
+    position: relative;
+    width: 1.7rem;
+    height: 1.7rem;
+    cursor: pointer;
+    background: #fff;
+    border: 2px solid #d9b77a;
+    border-radius: 50%;
+
+    &::before, &::after { position: absolute; top: 50%; left: 50%; width: 0.85rem; height: 3px; content: ''; background: $adv-wood; border-radius: 2px; }
+    &::before { transform: translate(-50%, -50%) rotate(45deg); }
+    &::after { transform: translate(-50%, -50%) rotate(-45deg); }
+  }
+
+  &__cards { display: grid; grid-auto-columns: 13rem; grid-auto-flow: column; gap: $sp-2; padding-bottom: 6px; overflow-x: auto; }
+
+  &__card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto 1fr;
+    gap: 0 $sp-2;
+    align-items: start;
+    min-height: 5.2rem;
+    padding: $sp-2;
+    font: inherit;
+    color: $adv-ink;
+    text-align: left;
+    cursor: pointer;
+    user-select: none;
+    background: #fff;
+    border: 2px solid #f0dccd;
+    border-radius: 0.9rem;
+    box-shadow: 0 3px 0 #e6cdb8;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+
+    > .adv-icon { grid-row: 1 / 4; width: 2.4rem; height: 2.4rem; }
+    b { font-size: $fs-sm; line-height: 1.15; }
+    &:hover:not(:disabled) { border-color: $c-honey; transform: translateY(-2px); }
+    &.is-ultimate { background: linear-gradient(#fff6d6, #ffe7a8); border-color: #e9b84a; }
+    &.is-off { cursor: not-allowed; filter: grayscale(0.7); opacity: 0.7; }
+  }
+
+  &__card-mp { font-size: 0.68rem; font-weight: $fw-bold; color: #3f7fd0; &.is-rage { color: #d0501c; } }
+  &__card-desc { display: -webkit-box; overflow: hidden; font-size: 0.68rem; line-height: 1.25; color: $c-text-muted; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+  // The round Attack button.
+  &__attack {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    justify-self: end;
+    width: 8rem;
+    height: 8rem;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: $fw-bold;
+    line-height: 1.1;
+    color: #fff;
+    cursor: pointer;
+    background: radial-gradient(circle at 35% 30%, #ffc76a, #f58a1f 60%, #e26a0e);
+    border: 5px solid #fff2d8;
+    border-radius: 50%;
+    box-shadow: 0 6px 0 #b85408, 0 10px 24px rgba(184, 84, 8, 0.45);
+    text-shadow: 0 2px 0 #b85408;
+
+    .adv-icon { width: 3rem; height: 3rem; filter: drop-shadow(0 2px 0 #b85408); }
+    &:hover { transform: translateY(-2px); }
+    &:active { transform: translateY(2px); box-shadow: 0 3px 0 #b85408; }
+    &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 3px; }
+  }
+  &__attack-gap { width: 8rem; }
+}
+
+// While aiming, name plates never take a click meant for a marker (ANIM-002).
+.adventure-ui__battle.is-aiming .adventure-ui__plate { pointer-events: none; }
+
+// ---- the target marker: a ring with an X; one big marker over a whole side
+.adv-reticle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: $adv-reticle-size;
+  height: $adv-reticle-size;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: scale 0.12s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+
+  // A forgiving click area: the ring plus a margin, 7rem or more across (ANIM-002), still a circle.
+  &::after { position: absolute; inset: -0.9rem; content: ''; border-radius: 50%; }
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.28) 0 45%, transparent 62%);
+  border: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -55%);
+  animation: adventure-reticle-in 0.22s ease-out backwards;
+
+  &__ring {
+    position: absolute;
+    inset: 0;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #e2451f, 0 0 14px 3px rgba(255, 120, 60, 0.85), inset 0 0 0 3px #e2451f;
+    animation: adventure-reticle-pulse 0.9s ease-in-out infinite alternate;
+
+    &::before {
+      position: absolute;
+      inset: -11px;
+      content: '';
+      border: 3px dashed rgba(255, 255, 255, 0.95);
+      border-radius: 50%;
+      animation: adventure-reticle-spin 5s linear infinite;
+    }
+  }
+
+  &__x {
+    position: relative;
+    width: 46%;
+    height: 46%;
+
+    &::before, &::after {
+      position: absolute;
+      top: 50%;
+      left: -10%;
+      width: 120%;
+      height: 7px;
+      content: '';
+      background: #fff;
+      border-radius: 4px;
+      box-shadow: 0 0 0 2px #e2451f, 0 0 8px rgba(255, 120, 60, 0.9);
+    }
+    &::before { transform: translateY(-50%) rotate(45deg); }
+    &::after { transform: translateY(-50%) rotate(-45deg); }
+  }
+
+  &:hover &__ring, &:focus-visible &__ring { box-shadow: 0 0 0 3px #ffb020, 0 0 22px 6px rgba(255, 200, 60, 0.95), inset 0 0 0 3px #ffb020; }
+  &:hover, &:focus-visible { scale: 1.12; }
+  &:focus-visible { outline: none; }
+
+  // A whole side: an ellipse over the formation, the X in its middle. Above every unit (their z-index is their y, 61-93, +100 while
+  // aimable) so a click anywhere in it, over a body or a name plate too, fires the skill (ANIM-002).
+  &--side {
+    z-index: 300;
+    width: auto;
+    height: auto;
+    &::after { inset: 0; }
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    &:hover { scale: 1.03; }
+
+    .adv-reticle__ring { border-width: 5px; &::before { inset: -14px; animation-duration: 12s; } }
+    .adv-reticle__x { width: 5.5rem; height: 5.5rem; }
+  }
+
+  &__label { position: absolute; bottom: 6%; padding: 2px $sp-3; font-size: $fs-sm; font-weight: $fw-bold; color: #fff; white-space: nowrap; background: rgba(36, 40, 70, 0.8); border-radius: 999px; }
+}
+
+// Markers on our own side are green (a heal, a buff).
+.adventure-ui__unit--ally .adv-reticle__ring,
+.adv-reticle--side.is-ally .adv-reticle__ring { box-shadow: 0 0 0 3px #2e9d6a, 0 0 14px 3px rgba(80, 220, 150, 0.85), inset 0 0 0 3px #2e9d6a; }
+.adventure-ui__unit--ally .adv-reticle__x::before,
+.adventure-ui__unit--ally .adv-reticle__x::after,
+.adv-reticle--side.is-ally .adv-reticle__x::before,
+.adv-reticle--side.is-ally .adv-reticle__x::after { box-shadow: 0 0 0 2px #2e9d6a, 0 0 8px rgba(80, 220, 150, 0.9); }
+
+@include mq-short {
+  .adventure-ui__unit-art { width: calc(6.5rem * var(--unit-scale, 1)); height: calc(6.5rem * var(--unit-scale, 1)); }
+  .adventure-ui__unit[style*='--unit-scale'] .adventure-ui__plate { margin-bottom: plate-drop(6.5rem); }
+  .adventure-ui__field { bottom: 7.4rem; }
+  .adventure-ui__dock { grid-template-columns: 19rem minmax(0, 1fr) 6.5rem; }
+  .adventure-ui__attack { width: 6.5rem; height: 6.5rem; .adv-icon { width: 2.2rem; height: 2.2rem; } }
+  .adventure-ui__attack-gap { width: 6.5rem; }
+  .adventure-ui__plate { min-width: 7rem; }
+}
+
+@keyframes adventure-slot {
+  from { opacity: 0.65; }
+  to { opacity: 1; }
+}
+
+@keyframes adventure-panel {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes adventure-aimbar {
+  from { box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3); }
+  to { box-shadow: inset 0 0 0 2px #fff, 0 0 16px 3px rgba(255, 170, 60, 0.65); }
+}
+
+// ---- the HUD phases (ANIM-010, ui/battleHud.ts): while a skill plays the dock slides away, the name plates keep only their health and the
+// turn bar shrinks; only transform / opacity move, so the layout never jumps and the dock still takes clicks while it slides.
+.adventure-ui__battle {
+  &.is-dock-hidden .adventure-ui__dock { opacity: 0; transform: translateY(110%); pointer-events: none; > * { pointer-events: none; } }
+  &.is-dock-compact .adventure-ui__dock { transform: translateY(14%); }
+  &.is-plates-hp-only .adventure-ui__plate-name, &.is-plates-hp-only .adventure-ui__plate-sub { opacity: 0; }
+  &.is-hud-moving.is-dock-hidden .adventure-ui__dock { animation: adventure-dock-out 0.22s ease-in both; }
+  &.is-hud-moving:not(.is-dock-hidden) .adventure-ui__dock { animation: adventure-dock-in 0.22s ease-out both; }
+  &.is-hud-moving.is-plates-hp-only .adventure-ui__plate-name, &.is-hud-moving.is-plates-hp-only .adventure-ui__plate-sub { animation: adventure-plate-out 0.18s ease-in both; }
+}
+@keyframes adventure-dock-out { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(110%); } }
+@keyframes adventure-dock-in { from { opacity: 0; transform: translateY(110%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes adventure-plate-out { from { opacity: 1; } to { opacity: 0; } }
+
+@keyframes adventure-reticle-in {
+  from { opacity: 0; scale: 1.6; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes adventure-reticle-spin {
+  to { rotate: 360deg; }
+}
+
+@keyframes adventure-reticle-pulse {
+  from { scale: 0.94; }
+  to { scale: 1.04; }
+}
+
+// ======================================================================================================================
+// The exploration HUD and the summary
+
+// The summary of a trip: a card in the middle over the zone's painting.
+.adventure-host.is-done .adventure-ui__main {
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  width: min(34rem, 92vw);
+  max-height: calc(100% - 7rem);
+  padding: $sp-4 $sp-6;
+  background: linear-gradient($adv-cream, #fbefd2);
+  border: 5px solid $adv-wood;
+  border-radius: 1.4rem;
+  box-shadow: inset 0 0 0 3px #f3dcae, 0 0 0 3px $adv-wood-dark, 0 10px 24px rgba(40, 24, 8, 0.35);
+  transform: translate(-50%, -42%);
+}
+
+.adventure-explore {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  &__top { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: flex-start; justify-content: space-between; }
+  &__where, &__map, &__event, &__hint > * { pointer-events: auto; }
+
+  &__member {
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    width: 12.5rem;
+    padding: 4px $sp-2 4px 4px;
+    background: rgba(255, 250, 240, 0.95);
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+    &.is-down { filter: grayscale(1); opacity: 0.55; }
+  }
+
+  &__face { flex: none; width: 2.8rem; height: 2.8rem; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
+  &__bars { display: grid; flex: 1; gap: 2px; min-width: 0; b { overflow: hidden; font-size: $fs-xs; text-overflow: ellipsis; white-space: nowrap; } }
+  &__hp { position: relative; .adventure-ui__meter { height: 0.9rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.6rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); } }
+  &__sub { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; .adventure-ui__meter { height: 0.35rem; } }
+
+  &__where {
+    display: grid;
+    gap: 3px;
+    justify-items: end;
+    min-width: 13rem;
+    padding: $sp-2 $sp-3;
+    color: $adv-ink;
+    background: rgba(255, 250, 240, 0.95);
+    border: 3px solid $adv-wood;
+    border-radius: 1rem;
+    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  &__name { font-size: 1.05rem; }
+  &__found { display: grid; gap: 1px; justify-items: end; width: 100%; .adventure-ui__meter { height: 0.7rem; } small { font-size: 0.68rem; color: $c-text-muted; } }
+  &__bless { display: inline-flex; gap: 4px; align-items: center; color: $c-success; font-size: $fs-xs; }
+  &__buttons { display: flex; gap: $sp-3; margin-top: 2px; .adv-round { color: $adv-ink; small { text-shadow: none; } > .adv-icon { width: 2.8rem; height: 2.8rem; padding: 0.35rem; border-color: #e5cf9f; } } }
+
+  &__map { position: absolute; top: 9.5rem; right: 0; width: min(28rem, 90vw); padding: $sp-2; background: rgba(255, 250, 240, 0.97); border: 3px solid $adv-wood; border-radius: 1rem; }
+  &__event { position: absolute; bottom: 4rem; left: 50%; width: min(34rem, 92vw); padding: $sp-2 $sp-3; transform: translateX(-50%); background: #fff3d6; border: 3px solid $c-honey; border-radius: 1rem; p { margin: 0; } }
+  &__hint { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+  &__prompt, &__hint > small {
+    display: inline-flex;
+    gap: $sp-2;
+    align-items: center;
+    padding: 4px $sp-3;
+    color: $adv-ink;
+    background: rgba(255, 250, 240, 0.97);
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    kbd { padding: 0 $sp-1; font: inherit; font-weight: $fw-bold; background: $adv-cream-2; border: 1px solid #d4b984; border-radius: 4px; }
+    &.is-off { opacity: 0.8; small { color: $c-danger; } }
+  }
+}
+
+.adventure-ui {
   &__done {
     display: grid;
     gap: $sp-2;
-    justify-items: start;
+    justify-items: center;
+    text-align: center;
+
+    h3 { margin: 0; font-size: 1.5rem; color: $adv-ink; }
+    p { margin: 0; }
+    ul { padding: 0; margin: 0; list-style: none; }
+    > .c-action .c-button { min-width: 11rem; min-height: 2.8rem; font-size: 1.1rem; color: #fff; background: linear-gradient(#ff8199, $adv-pink); border: 3px solid #fff; border-radius: 999px; box-shadow: 0 4px 0 #c43a58; }
 
     &.is-win h3 { color: $c-success; }
-    &.is-lose h3 { color: $c-danger; }
+    &.is-lose h3 { color: $c-danger; animation: adventure-lose-title 1.2s ease-out both; }
+    &.is-lose { position: relative; animation: adventure-lose-fall 1.1s ease-out both; }
+    &.is-lose::before { position: fixed; inset: 0; z-index: -1; pointer-events: none; content: ''; background: radial-gradient(circle, rgba(120, 90, 100, 0.35), rgba(70, 20, 30, 0.7)); animation: adventure-lose-wash 1.4s ease-out both; }
+    &.is-rift h3 { color: #6a2fa0; }
   }
 
+  &__advice { display: grid; gap: 2px; width: 100%; padding: $sp-2 $sp-3; text-align: left; background: #fff7e2; border: 2px dashed $c-honey; border-radius: $radius-md; ul { display: grid; gap: 2px; padding-left: $sp-4; list-style: disc; } li { font-size: $fs-sm; } }
+
   &__loot ul { display: flex; flex-wrap: wrap; gap: $sp-3; padding: 0; margin: $sp-1 0; list-style: none; li { display: flex; gap: $sp-1; align-items: center; } }
+  &__loot-icon { width: 3rem; height: 3rem; object-fit: contain; }
 }
+
+// ======================================================================================================================
+// Dialogs: the profile, the tree, the portal, the technology popup
 
 .adventure-dialog {
   display: grid;
@@ -248,24 +1468,829 @@
   &__pieces { display: grid; gap: $sp-1; padding: 0; margin: 0; list-style: none; li { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; } }
 }
 
+.adventure-mini {
+  display: grid;
+  width: 100%;
+  margin-top: $sp-1;
+  background: #cfe8b4;
+  border: 1px solid $c-border;
+  i { display: block; }
+  &__me { background: #e0303a !important; border-radius: 50%; transform: scale(2); }
+}
+
+.adventure-rift {
+  &__floor { font-size: 1.2rem; font-weight: $fw-bold; color: $adv-ink; }
+  &__rule { display: grid; gap: 2px; small { color: $c-text-muted; } }
+  &__team { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; }
+  &__nightmare { padding: 2px $sp-3; font-weight: $fw-bold; color: #fff; background: linear-gradient(90deg, #8a1f3c, #4a1a6a); border-radius: 999px; }
+  &__go { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; }
+}
+
+.adventure-explore__event.is-tip { bottom: auto; top: 6.5rem; display: grid; gap: $sp-1; background: #eef8ff; border-color: #6aaee0; }
+
+.adventure-sheet {
+  display: grid;
+  gap: $sp-2;
+  &__honors { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: $sp-1; padding: 0; margin: 0; list-style: none; li { display: grid; padding: $sp-1 $sp-2; background: $c-surface-alt; border-radius: $radius-md; small { font-size: $fs-xs; color: $c-text-muted; } } li.is-locked { opacity: 0.5; } li.is-earned { background: #fff1d0; } li.is-shown { box-shadow: 0 0 0 2px #f2c14e; } }
+  &__feats { display: grid; gap: 2px; padding-left: $sp-4; margin: 0; font-size: $fs-sm; }
+  &__tabs { display: flex; flex-wrap: wrap; gap: $sp-1; }
+  &__arts { display: flex; align-items: flex-end; gap: $sp-3; }
+  &__art { width: 6rem; height: 6rem; object-fit: contain; }
+  &__guardian { width: 5rem; height: 5rem; object-fit: contain; opacity: 0.9; }
+  &__stats dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px $sp-3; margin: 0; dd { margin: 0; font-weight: $fw-bold; } }
+  &__skills { display: grid; gap: $sp-1; padding: 0; margin: 0; list-style: none; }
+  &__skill { padding: $sp-1 $sp-2; background: $c-surface-alt; border-radius: $radius-md; p { margin: 2px 0 0; font-size: $fs-xs; } &.is-locked { opacity: 0.6; } &.is-ultimate { background: #fff1d0; } }
+  &__skill-name { display: flex; gap: $sp-2; align-items: center; .adv-icon--skill { width: 2.2rem; height: 2.2rem; } }
+  &__class { display: flex; gap: $sp-2; align-items: center; }
+  &__temple { display: grid; gap: $sp-2; justify-items: start; }
+}
+
+.adventure-tree {
+  display: grid;
+  gap: $sp-2;
+  &__sp { margin: 0; font-weight: $fw-bold; }
+  &__tier h4 { margin: $sp-1 0; }
+  &__row { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: $sp-2; }
+  &__node {
+    display: grid;
+    gap: 2px;
+    padding: $sp-2;
+    background: $c-surface;
+    border: 2px solid $c-border;
+    border-radius: $radius-md;
+    &.is-open { border-color: $c-leaf; }
+    &.is-ready { border-color: $c-honey; }
+    &.is-locked { opacity: 0.7; }
+    &.is-carried { box-shadow: 0 0 0 2px $c-primary; }
+  }
+  &__desc { color: $c-text-muted; font-size: $fs-xs; }
+  &__buttons { display: flex; flex-wrap: wrap; gap: $sp-1; }
+
+}
+
+.adventure-portal { justify-items: stretch; }
+
+.adventure-ui {
+  // The last step over the field (decision 039): numbers rising from the units, one banner, a short shake.
+  &__floats { position: absolute; top: 22%; left: 50%; z-index: 5; display: grid; gap: 2px; justify-items: center; pointer-events: none; transform: translateX(-50%); }
+  &__float {
+    font-size: 1.7rem;
+    font-weight: $fw-bold;
+    line-height: 1;
+    color: #fff;
+    white-space: nowrap;
+    text-shadow: 0 2px 0 rgba(0, 0, 0, 0.55), 0 0 6px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    animation: adventure-float 1.3s ease-out var(--fx-delay, 0ms) both;
+
+    &.is-crit { font-size: 2.3rem; color: #ffd84a; -webkit-text-stroke: 2px #b02a10; paint-order: stroke fill; }
+    &.is-strong { color: #ffb24a; }
+    &.is-weak { font-size: 1.1rem; color: #d8d8e8; }
+    &.is-heal { color: #8cf07a; }
+    &.is-miss { font-size: 1.1rem; color: #e8eef8; font-style: italic; animation-name: adventure-float-miss; }
+    &.is-status { font-size: 0.95rem; color: #ff9ad0; }
+    &.is-buff { font-size: 0.95rem; color: #9ad8ff; }
+  }
+
+  &__fxbanner {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    z-index: 14;
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    padding: $sp-2 $sp-6 $sp-2 $sp-2;
+    color: #fff;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(36, 40, 70, 0.92), rgba(70, 50, 120, 0.92));
+    border: 3px solid #ffe39a;
+    border-radius: 999px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    animation: adventure-banner 1.6s ease-out var(--fx-delay, 0ms) both;
+
+    &.is-reaction { background: linear-gradient(90deg, rgba(20, 110, 160, 0.92), rgba(120, 60, 180, 0.92)); border-color: #9ae6ff; }
+    &.is-phase { background: linear-gradient(90deg, rgba(150, 30, 40, 0.92), rgba(90, 20, 60, 0.92)); border-color: #ff9a9a; }
+    &.is-ultimate { padding-left: $sp-1; background: linear-gradient(90deg, rgba(255, 150, 40, 0.95), rgba(230, 60, 110, 0.95)); border-color: #fff; }
+  }
+  &__fxbanner-portrait { width: 5rem; height: 5rem; object-fit: contain; background: rgba(255, 255, 255, 0.85); border: 3px solid #fff; border-radius: 50%; }
+  &__fxbanner-icon { width: 2.6rem; height: 2.6rem; }
+  &__fxbanner-text { display: grid; gap: 2px; b { font-size: 1.5rem; letter-spacing: 0.02em; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); } small { font-size: $fs-sm; opacity: 0.92; } }
+
+  &__round-pill.is-rift { background: rgba(110, 50, 160, 0.88); }
+  &__round-pill.is-affix { display: inline-flex; gap: 4px; align-items: center; background: rgba(160, 110, 20, 0.88); .adv-icon { width: 1.2rem; height: 1.2rem; } }
+  &__round-pill.is-escape { background: rgba(190, 60, 40, 0.9); animation: adventure-rage 0.6s ease-in-out infinite alternate; }
+}
+
 @keyframes adventure-aim {
-  from { transform: translateY(0); }
-  to { transform: translateY(-3px); }
+  from { margin-top: 0; }
+  to { margin-top: -4px; }
 }
 
-@include mq-short {
-  .adventure-ui__main { top: 3.6rem; }
-  .adventure-ui__unit-art { width: 3.4rem; height: 3.4rem; }
+@keyframes adventure-rage {
+  from { filter: brightness(1); }
+  to { filter: brightness(1.35); }
 }
 
-// The technology popup (GĐ11) and the rations a party carries.
-.tech {
+// A number lands with weight (ANIM-104): it pops out to 1.25 in about 220 ms, settles, then drifts up along a gentle curve (--fx-drift).
+@keyframes adventure-float {
+  0% { opacity: 0; transform: translate(0, 10px) scale(0.6); }
+  17% { opacity: 1; transform: translate(calc(var(--fx-drift, 0px) * 0.3), -4px) scale(1.25); }
+  28% { transform: translate(calc(var(--fx-drift, 0px) * 0.5), -8px) scale(1); }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--fx-drift, 0px), -48px) scale(1); }
+}
+
+// A miss slides in from the side it dodged to (ANIM-102).
+@keyframes adventure-float-miss {
+  0% { opacity: 0; transform: translateX(-26px) scale(0.9); }
+  20% { opacity: 1; transform: translateX(4px) scale(1.05); }
+  32% { transform: translateX(0) scale(1); }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(10px, -30px); }
+}
+
+// The intent of a monster beats softly; the one about to act swells and its border pulses red (ANIM-082).
+@keyframes adventure-intent {
+  from { transform: translateY(-50%) scale(1); }
+  to { transform: translateY(-50%) scale(1.08); }
+}
+@keyframes adventure-intent-act {
+  from { transform: translateY(-50%) scale(1.25); border-color: #ff4a4a; box-shadow: 0 0 0 0 rgba(255, 74, 74, 0.7); }
+  to { transform: translateY(-50%) scale(1.25); border-color: #ff9a4a; box-shadow: 0 0 10px 4px rgba(255, 74, 74, 0.55); }
+}
+
+// The turn bar slides (ANIM-081): a slot that moved up the line starts where it was (--turn-shift) and glides home; a new slot pops in.
+@keyframes adventure-think-show { 0% { opacity: 0; } 6%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes adventure-think-dot { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(-3px); opacity: 1; } }
+@keyframes adventure-turn-slide {
+  from { transform: translateX(var(--turn-shift, 0)); }
+  to { transform: none; }
+}
+@keyframes adventure-turn-new {
+  0% { opacity: 0; transform: scale(0.6); }
+  70% { opacity: 1; transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+
+@keyframes adventure-banner {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.6); }
+  12% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); }
+  22% { transform: translate(-50%, -50%) scale(1); }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -60%) scale(1); }
+}
+
+@keyframes adventure-shake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-6px, 3px); }
+  40% { transform: translate(6px, -3px); }
+  60% { transform: translate(-3px, 2px); }
+  80% { transform: translate(3px, -1px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adventure-ui__unit, .adventure-ui__unit-art, .adventure-ui__meter--rage .c-bar__fill { animation: none !important; }
+  .adventure-ui__field, .adventure-ui__round-pill { animation: none !important; }
+  .adventure-ui__float, .adventure-ui__fxbanner { animation-name: adventure-fade !important; }
+  .adventure-ui__intent, .adventure-ui__turn { animation: none !important; }
+  .adventure-ui__intro, .adventure-ui__done.is-lose, .adventure-ui__done.is-lose h3, .adventure-ui__done.is-lose::before { animation: none !important; }
+}
+
+@keyframes adventure-fade {
+  0% { opacity: 0; }
+  10%, 80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+// ======================================================================================================================
+// Going into a battle (ANIM-105): two panels close in 0–25 %, the call sweeps over 25–80 %, the panels open 80–100 %.
+.adventure-ui__intro {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  animation: adventure-intro-fade 1000ms linear calc(var(--intro-skip, 0ms) * -1) both;
+  &::before, &::after { position: absolute; top: 0; bottom: 0; width: 50%; content: ''; background: linear-gradient(#2a1c3a, #14102a); }
+  &::before { left: 0; animation: adventure-intro-left 1000ms ease-in-out calc(var(--intro-skip, 0ms) * -1) both; }
+  &::after { right: 0; animation: adventure-intro-right 1000ms ease-in-out calc(var(--intro-skip, 0ms) * -1) both; }
+  > b { position: relative; z-index: 1; font-size: 3rem; color: #fff; letter-spacing: 0.08em; text-shadow: 0 4px 0 #6a2fa0, 0 0 18px rgba(255, 220, 120, 0.8); animation: adventure-intro-text 1000ms ease-out calc(var(--intro-skip, 0ms) * -1) both; }
+}
+
+@keyframes adventure-intro-left { 0% { transform: translateX(-100%); } 25%, 78% { transform: none; } 100% { transform: translateX(-100%); } }
+@keyframes adventure-intro-right { 0% { transform: translateX(100%); } 25%, 78% { transform: none; } 100% { transform: translateX(100%); } }
+@keyframes adventure-intro-text { 0%, 22% { opacity: 0; transform: translateX(-60vw); } 40% { opacity: 1; transform: none; } 62% { transform: scale(1.1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translateX(40vw); } }
+@keyframes adventure-intro-fade { 0%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+// The fallen party (ANIM-105): the screen washes red-grey and the card sinks in slowly, then the title settles.
+@keyframes adventure-lose-wash { from { opacity: 0; } to { opacity: 1; } }
+@keyframes adventure-lose-fall { 0% { opacity: 0; filter: grayscale(1); transform: translateY(-30px); } 60% { opacity: 1; } 100% { opacity: 1; filter: grayscale(0.35); transform: none; } }
+@keyframes adventure-lose-title { 0%, 40% { letter-spacing: 0.3em; opacity: 0; } 100% { letter-spacing: normal; opacity: 1; } }
+
+// The battle board (adventure-big-update-1 §10): the last blow plays, then the board rises with the loot, a guardian's gift and
+// every fighter's experience bar filling up (LEVEL UP when it rose)
+
+.adventure-host.is-report .adventure-ui__main {
+  overflow: visible;
+  pointer-events: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.adventure-board-host {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+
+  // A quick win has no battle behind: the map is dimmed instead.
+  &:not(.has-replay) { background: rgba(30, 20, 10, 0.35); }
+}
+
+.adventure-board {
+  position: relative;
+  z-index: 45;
   display: grid;
   gap: $sp-3;
+  width: min(38rem, 94vw);
+  max-height: calc(100% - 1rem);
+  padding: $sp-6 $sp-4 $sp-4;
+  overflow-y: auto;
+  color: $adv-ink;
+  pointer-events: auto;
+  background: linear-gradient($adv-cream, #fbefd2);
+  border: 5px solid $adv-wood;
+  border-radius: 1.4rem;
+  box-shadow: inset 0 0 0 3px #f3dcae, 0 0 0 3px $adv-wood-dark, 0 14px 34px rgba(40, 24, 8, 0.45);
+  animation: adventure-board-in 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.15) var(--board-delay, 0ms) both;
 
-  &__list { display: grid; gap: $sp-3; padding: 0; margin: 0; list-style: none; }
-  &__card { display: grid; gap: $sp-1; padding: $sp-3; border: 2px solid $c-border; border-radius: $radius-card; }
-  &__cost { display: flex; flex-wrap: wrap; gap: $sp-3; padding: 0; margin: $sp-1 0; list-style: none; .is-short { color: $c-danger; } }
+  &.is-boss, &.is-elite { border-color: #b8860b; box-shadow: inset 0 0 0 3px #ffe39a, 0 0 0 3px #6b4a08, 0 0 40px 6px rgba(255, 210, 90, 0.55), 0 14px 34px rgba(40, 24, 8, 0.45); }
+
+  &__ribbon {
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    justify-content: center;
+    padding: $sp-2 $sp-6;
+    margin: (-$sp-6) auto 0;
+    color: #fff;
+    background: linear-gradient(#ffb44a, #e5801c);
+    border: 3px solid #fff4dc;
+    border-radius: 0 0 1.2rem 1.2rem;
+    box-shadow: 0 4px 0 #b85e08;
+    text-shadow: 0 2px 0 #b85e08;
+
+    h3 { margin: 0; font-size: 1.6rem; letter-spacing: 0.02em; }
+  }
+
+  &__quick { padding: 1px $sp-2; font-size: $fs-xs; font-weight: $fw-bold; color: $adv-ink; text-shadow: none; background: #fff1c4; border-radius: 999px; }
+
+  &__rewards { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; }
+
+  &__reward {
+    padding: 3px $sp-4;
+    font-size: $fs-md;
+    font-weight: $fw-bold;
+    background: #fff;
+    border: 2px solid #e5cf9f;
+    border-radius: 999px;
+
+    &.is-exp { color: #c07a00; border-color: #f2c14e; }
+    &.is-coins { color: #a06a10; }
+    &.is-gems { color: #3f7fd0; border-color: #9ac8f2; }
+  }
+
+  &__gift {
+    display: grid;
+    gap: $sp-1;
+    padding: $sp-2 $sp-3;
+    background: linear-gradient(#fff6d6, #ffe7a8);
+    border: 2px solid #e9b84a;
+    border-radius: 1rem;
+    > small { font-weight: $fw-bold; color: #8a5a10; }
+  }
+
+  &__loot, &__team { display: grid; gap: $sp-1; > b { font-size: $fs-sm; } }
+
+  &__items { display: flex; gap: $sp-2; padding-bottom: 6px; overflow-x: auto; }
+
+  &__item {
+    position: relative;
+    display: grid;
+    flex: none;
+    justify-items: center;
+    width: 4.6rem;
+    padding: $sp-1;
+    background: #fff;
+    border: 2px solid #f0dccd;
+    border-radius: 0.8rem;
+    animation: adventure-pop 0.35s ease-out calc(var(--board-delay, 0ms) + 0.35s) both;
+
+    > b { position: absolute; top: 2px; right: 4px; font-size: 0.7rem; color: $adv-wood-dark; }
+    > small { max-width: 100%; overflow: hidden; font-size: 0.62rem; text-overflow: ellipsis; white-space: nowrap; }
+  }
+
+  &__item-art, &__item .adv-icon { width: 2.6rem; height: 2.6rem; object-fit: contain; }
+
+  &__fighter {
+    position: relative;
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    padding: $sp-1 $sp-2;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 0.9rem;
+  }
+
+  &__fighter-art { flex: none; width: 3rem; height: 3rem; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
+  &__fighter-text { display: grid; flex: 1; gap: 3px; min-width: 0; }
+  &__fighter-head { display: flex; gap: $sp-2; align-items: baseline; b { font-size: $fs-sm; } small { font-size: $fs-xs; color: $c-text-muted; } em { margin-left: auto; font-size: $fs-xs; font-style: normal; font-weight: $fw-bold; color: #c07a00; } }
+
+  &__bar {
+    position: relative;
+    display: block;
+    height: 0.95rem;
+    overflow: hidden;
+    background: rgba(91, 58, 28, 0.18);
+    border-radius: 999px;
+    box-shadow: inset 0 1px 2px rgba(91, 58, 28, 0.4);
+  }
+
+  &__fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: block;
+    background: linear-gradient(#ffe17a, #f2b33d);
+    border-radius: 999px;
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55);
+  }
+
+  &__fighter.is-up &__fill { background: linear-gradient(#fff2a0, #ffb020); }
+
+  &__levelup {
+    position: absolute;
+    top: -0.6rem;
+    right: 0.4rem;
+    padding: 1px $sp-3;
+    font-size: $fs-sm;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+    background: linear-gradient(#ff7a4a, #e0401c);
+    border: 2px solid #fff;
+    border-radius: 999px;
+    box-shadow: 0 0 14px 4px rgba(255, 170, 60, 0.85);
+    text-shadow: 0 2px 0 #a02a08;
+  }
+
+  &__next { justify-self: center; min-width: 10rem; }
 }
 
-.adventure-ui__prep-list { display: flex; flex-wrap: wrap; gap: $sp-2; }
+@keyframes adventure-board-in {
+  from { opacity: 0; transform: translateY(40px) scale(0.85); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes adventure-pop {
+  0% { opacity: 0; transform: translateY(-26px) scale(0.5); }
+  55% { opacity: 1; transform: translateY(0) scale(1.12); }
+  75% { transform: translateY(-4px) scale(0.97); }
+  100% { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adventure-board, .adventure-board__item { animation-duration: 0.01ms !important; }
+}
+
+// The map's edges darken softly (adventure-big-update-1 §11): the eye stays on the middle, where the party walks.
+.adventure-host.is-exploring::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  background: radial-gradient(ellipse 75% 70% at 50% 55%, transparent 55%, rgba(18, 28, 10, 0.38) 100%);
+}
+
+// ======================================================================================================================
+// The skill tree as a graph, the experience books and the Shop & Forge (adventure-big-update-1 §16–§17)
+
+.adventure-tree {
+  &__head { display: flex; gap: $sp-2; align-items: baseline; justify-content: space-between; }
+  &__sp { padding: 2px $sp-3; color: #fff; background: linear-gradient(#7fc6ff, #3f8fe0); border-radius: 999px; box-shadow: 0 2px 0 #2c6cb0; }
+
+  &__graph {
+    position: relative;
+    margin: $sp-1 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(255, 236, 170, 0.45), transparent 70%), linear-gradient(#fffaf0, #f7ead0);
+    border: 2px solid #e5cf9f;
+    border-radius: 1rem;
+  }
+
+  &__lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+
+  &__line {
+    fill: none;
+    stroke: #cdb995;
+    stroke-width: 3;
+    stroke-dasharray: 6 5;
+    &.is-met { stroke: #f2b33d; stroke-dasharray: none; }
+    &.is-open { stroke: #e08a10; stroke-width: 4; }
+  }
+
+  &__dot {
+    position: absolute;
+    display: grid;
+    justify-items: center;
+    width: 4.6rem;
+    padding: 0;
+    font: inherit;
+    color: $adv-ink;
+    cursor: pointer;
+    background: none;
+    border: 0;
+    transform: translate(-50%, -50%);
+
+    > .adv-icon {
+      width: 3.4rem;
+      height: 3.4rem;
+      padding: 4px;
+      background: #fff;
+      border: 3px solid #cdb995;
+      border-radius: 50%;
+      box-shadow: 0 3px 0 rgba(91, 58, 28, 0.25);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+
+    &:hover > .adv-icon { transform: scale(1.08); }
+    &.is-locked > .adv-icon { filter: grayscale(1); opacity: 0.55; }
+    &.is-ready > .adv-icon { border-color: #f2b33d; box-shadow: 0 0 0 3px rgba(255, 210, 90, 0.55), 0 3px 0 rgba(91, 58, 28, 0.25); animation: adventure-tree-ready 1.2s ease-in-out infinite alternate; }
+    &.is-open > .adv-icon { border-color: #6fc24c; background: #f2ffe8; }
+    &.is-maxed > .adv-icon { border-color: #e08a10; background: linear-gradient(#fff6d6, #ffe7a8); }
+    &.is-carried::after { position: absolute; top: -2px; right: 0.55rem; width: 1rem; height: 1rem; content: ''; background: #3f8fe0; border: 2px solid #fff; border-radius: 50%; }
+    &.is-picked > .adv-icon { box-shadow: 0 0 0 4px #fff, 0 0 0 7px #e5801c, 0 4px 10px rgba(0, 0, 0, 0.25); }
+  }
+
+  &__pips { display: flex; gap: 2px; margin-top: 3px; i { width: 0.45rem; height: 0.45rem; background: #e5d6b6; border-radius: 50%; &.is-on { background: #f2b33d; box-shadow: 0 0 3px #ffb020; } } }
+  &__dot-name { max-width: 100%; overflow: hidden; font-size: 0.6rem; font-weight: $fw-bold; line-height: 1.1; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+}
+
+@keyframes adventure-tree-ready {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
+}
+
+.adventure-grow {
+  display: grid;
+  gap: $sp-1;
+  padding: $sp-2;
+  margin: $sp-1 0;
+  background: #fffaf0;
+  border: 2px solid #e5cf9f;
+  border-radius: 1rem;
+
+  h4 { margin: 0; }
+  &__level { display: flex; gap: $sp-2; align-items: center; .adventure-ui__meter-row { flex: 1; } }
+  &__tomes { display: grid; gap: $sp-1; padding: 0; margin: 0; list-style: none; li { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; span { flex: 1; font-size: $fs-sm; } } }
+}
+
+.adventure-ui__fighter-lv.is-inline { position: static; flex: none; }
+
+.adventure-dialog--wide { max-width: min(62rem, 96vw) !important; }
+
+.adventure-workshop { display: grid; gap: $sp-2; }
+
+
+// ======================================================================================================================
+// explore-hud-minimal (B1): the exploration screen's party cluster, three corners and an empty middle. Dark glass, no cream cards; every
+// rule here lives under `.adventure-ui.is-exploring` so the camp, the fight and the other Areas keep their HUD (decision 031).
+
+.adventure-ui__fx { display: none; }
+
+.adventure-ui.is-exploring {
+  --xhud-glass: rgba(28, 22, 36, 0.58);
+  --xhud-glass-strong: rgba(28, 22, 36, 0.78);
+  --xhud-rim: rgba(255, 236, 200, 0.22);
+  --xhud-ink: #fff3dc;
+  --xhud-gold: #f2c14e;
+  --xhud-hp-high: #5fd35f;
+  --xhud-hp-mid: #f29a2e;
+  --xhud-hp-low: #e5484d;
+
+  // The map is the picture: the layer fills the frame and each piece sits in its own corner.
+  .adventure-ui__main { inset: 0; padding: 0; }
+  .adventure-ui__fx { position: absolute; inset: 0; z-index: 1; display: block; pointer-events: none; }
+  .adventure-explore__map {
+    top: 202px;
+    right: 12px;
+    color: var(--xhud-ink);
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  }
+  .adventure-explore__event { bottom: 4.75rem; }
+  .adventure-explore__event.is-tip { bottom: auto; top: 11.4rem; }
+  // B3: the words that come and go sit on dark glass like the rest (no cream cards): the key strip, a traveller's / lore card, the tip.
+  .adventure-explore__event, .adventure-explore__event.is-tip {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    b { color: var(--xhud-gold); }
+  }
+  .adventure-explore__hint > small.adventure-explore__keys { color: var(--xhud-ink); background: var(--xhud-glass); border: 1px solid var(--xhud-rim); }
+  // The Space / E prompt (bottom middle) on the same glass; its key cap a lighter glass.
+  .adventure-explore__prompt {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    kbd { color: var(--xhud-ink); background: rgba(255, 243, 220, 0.14); border: 1px solid var(--xhud-rim); }
+    &.is-off small { color: #ff8a8e; }
+  }
+  // The tip's "Got it": glass with the gold rim (an action waiting), not a solid pink block.
+  .adventure-explore__event.is-tip .c-button {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass);
+    border: 2px solid var(--xhud-gold);
+    box-shadow: none;
+    &:hover, &:focus-visible { background: rgba(242, 193, 78, 0.18); }
+  }
+  .adventure-explore__hint { bottom: $sp-3; }
+
+  .adventure-explore__top {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    flex-wrap: nowrap;
+    gap: 6px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    color: var(--xhud-ink);
+    pointer-events: auto;
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  }
+
+  // The level: a gold arc round the number is the share of experience to the next level.
+  .adventure-explore__level {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    background: conic-gradient(var(--xhud-gold) calc(var(--p) * 1%), rgba(255, 243, 220, 0.18) 0);
+    border-radius: 50%;
+    &::before { position: absolute; inset: 4px; content: ''; background: var(--xhud-glass-strong); border-radius: 50%; }
+    b { position: relative; font-size: 1.25rem; color: var(--xhud-ink); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+  }
+
+  // A pig: its portrait in a ring that is its health, mana and rage as two slim bars under it.
+  .adventure-explore__dot {
+    --hp: var(--xhud-hp-high);
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    width: 48px;
+    &.is-hp-mid { --hp: var(--xhud-hp-mid); }
+    &.is-hp-low { --hp: var(--xhud-hp-low); }
+    &.is-leader { width: 56px; }
+    &.is-down { filter: grayscale(1); opacity: 0.6; }
+  }
+
+  .adventure-explore__ring {
+    position: relative;
+    box-sizing: border-box;
+    display: block;
+    width: 48px;
+    height: 48px;
+    background: var(--xhud-glass-strong);
+    border: 3px solid var(--hp);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  }
+  .adventure-explore__dot.is-leader .adventure-explore__ring { width: 56px; height: 56px; }
+  .adventure-explore__portrait { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
+  .adventure-explore__lead { position: absolute; top: -7px; left: 50%; font-size: 9px; font-style: normal; line-height: 1; color: var(--xhud-ink); text-shadow: 0 1px 2px #000; transform: translateX(-50%); }
+
+  .adventure-explore__vbar {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: rgba(255, 243, 220, 0.18);
+    border-radius: 2px;
+    i { display: block; height: 100%; border-radius: inherit; }
+    &.is-mp i { background: #6fb8ff; }
+    &.is-rage i { background: #ff8a6b; }
+  }
+
+  // The chip of coins that just came in: under the cluster, lit 3 s (exploreHudFx.ts).
+  .adventure-ui__coin-chip {
+    position: absolute;
+    top: 98px;
+    left: 12px;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 3px 12px 3px 8px;
+    color: var(--xhud-ink);
+    visibility: hidden;
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 999px;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.2s, transform 0.2s, visibility 0s 0.2s;
+    .c-icon { width: 18px; height: 18px; }
+    &.is-on { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+  }
+
+  // B4: the bubble over the thing in reach (exploreBubble.ts): dark glass like the rest, the key cap and the words; it follows the thing
+  // by transform and goes at once when nothing is in reach.
+  .adventure-ui__bubble {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    max-width: 460px;
+    padding: 4px 12px 4px 6px;
+    font-size: 14px;
+    color: var(--xhud-ink);
+    white-space: nowrap;
+    visibility: hidden;
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    opacity: 0;
+    // It fades in, but goes in the very frame nothing is in reach (B4#3: gone within 100 ms even at a low frame rate).
+    transition: none;
+    kbd { padding: 0 6px; font: inherit; font-size: 12px; font-weight: 700; background: rgba(255, 243, 220, 0.14); border: 1px solid var(--xhud-rim); border-radius: 5px; }
+    small { font-size: 12px; color: #ff8a8e; &:empty { display: none; } }
+    &.is-off b { opacity: 0.7; }
+    &.is-on { visibility: visible; opacity: 1; transition: opacity 0.22s ease-out; }
+  }
+
+  // B2: the compass at the top right — the area, the small map that is always there, a column of three round buttons, the Menu's list.
+  .adventure-explore__where {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 40px auto;
+    gap: 6px 8px;
+    align-items: start;
+    justify-items: stretch;
+    min-width: 0;
+    padding: 6px 12px 6px 8px;
+    color: var(--xhud-ink);
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  }
+  .adventure-explore__info { display: flex; grid-column: 1 / -1; gap: 6px; align-items: center; min-width: 0; }
+  .adventure-explore__name { flex: 1; min-width: 0; overflow: hidden; font-size: 13px; color: var(--xhud-ink); text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); white-space: nowrap; }
+  .adventure-explore__pct { flex: none; padding-right: 4px; font-size: 13px; font-weight: 700; color: var(--xhud-ink); }
+  .adventure-explore__bless { display: inline-flex; flex: none; .adv-icon { width: 18px; height: 18px; } }
+  .adventure-explore__buttons { display: flex; flex-direction: column; grid-column: 1; gap: 6px; margin: 0; }
+
+  .adventure-explore__btn {
+    position: relative;
+    box-sizing: border-box;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    color: var(--xhud-ink);
+    cursor: pointer;
+    background: var(--xhud-glass-strong);
+    border: 2px solid var(--xhud-rim);
+    border-radius: 50%;
+    &:hover { border-color: rgba(255, 243, 220, 0.6); }
+    &:focus-visible { outline: 2px solid var(--xhud-ink); outline-offset: 2px; }
+    &.is-on { border-color: var(--xhud-gold); }
+    &.is-open { background: rgba(255, 243, 220, 0.22); }
+  }
+  .adventure-explore__btn-icon { width: 24px; height: 24px; object-fit: contain; font-weight: 700; }
+  .adventure-explore__badge { position: absolute; bottom: -5px; left: 50%; padding: 0 4px; font-size: 10px; font-style: normal; font-weight: 700; line-height: 13px; color: #2a1c10; pointer-events: none; background: var(--xhud-gold); border-radius: 6px; transform: translateX(-50%); }
+
+  // The small map: a button that opens the big one.
+  .adventure-explore__mini {
+    grid-column: 2;
+    box-sizing: border-box;
+    width: min(200px, calc(140px * var(--ar, 1.4)));
+    padding: 0;
+    overflow: hidden;
+    cursor: pointer;
+    background: rgba(28, 22, 36, 0.4);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 8px;
+    &:focus-visible { outline: 2px solid var(--xhud-ink); outline-offset: 2px; }
+    .adventure-mini { display: grid; width: 100%; margin: 0; background: rgba(28, 22, 36, 0.5); border: 0; }
+    // The party's dot: at least 7 px with a bright rim (a cell of a big map is smaller than that); the fog is a lighter violet than the glass.
+    .adventure-mini__me { z-index: 1; min-width: 7px; min-height: 7px; background: #e0303a !important; border: 1px solid #fff6d8; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5); transform: scale(2.2); }
+  }
+
+  .adventure-explore__menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 3;
+    box-sizing: border-box;
+    display: grid;
+    gap: 2px;
+    min-width: 190px;
+    padding: 4px;
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+  .adventure-explore__menu-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 6px 10px;
+    font: inherit;
+    font-size: 13px;
+    color: var(--xhud-ink);
+    text-align: left;
+    cursor: pointer;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    &:hover, &:focus-visible { background: rgba(255, 243, 220, 0.16); outline: 0; }
+    span { flex: 1; }
+    kbd { padding: 0 5px; font: inherit; font-size: 11px; background: rgba(255, 243, 220, 0.14); border: 1px solid var(--xhud-rim); border-radius: 4px; }
+  }
+  .adventure-explore__menu-icon { width: 22px; height: 22px; object-fit: contain; }
+}
+
+// explore-hud-minimal (B2): the guide's bell would sit under the compass at the top right; on the exploration screen it moves to the
+// compass's left edge, smaller, out of the middle of the frame. (Only the Adventure's exploration screen; other Areas keep their bell.)
+.app.is-adventure:has(.adventure-ui.is-exploring) {
+  .guide__bell-host { top: 12px; right: 288px; } // a 10 px gap to the compass (266 px wide, 12 px from the edge)
+  .notices__bell { width: 38px; height: 38px; }
+  .notices__icon { width: 1.1rem; height: 1.1rem; }
+}
+
+// explore-hud-minimal (B5): the HUD gives way. The size (80 / 100 / 120 %, a device setting, `html[data-hud-scale]`) scales each cluster about its
+// own corner; on a narrow frame (< 1100 px) the compass shrinks a step more so it leaves the middle alone (its map is then at most 160 px).
+:root { --xhud-scale: 1; --xhud-right-scale: 1; }
+:root[data-hud-scale='80'] { --xhud-scale: 0.8; --xhud-right-scale: 0.8; }
+// At 120 % the right cluster grows to 115 % only: its left edge stays right of the middle 60 % of a 1600 px frame (1600 - 12 - 266 × 1.15 > 1280).
+:root[data-hud-scale='120'] { --xhud-scale: 1.2; --xhud-right-scale: 1.15; }
+
+.adventure-ui.is-exploring {
+  --xhud-right: var(--xhud-right-scale);
+  @media (max-width: 1099px) { --xhud-right: calc(var(--xhud-right-scale) * 0.8); }
+
+  .adventure-explore__top { scale: var(--xhud-scale); transform-origin: top left; }
+  .adventure-explore__where { scale: var(--xhud-right); transform-origin: top right; }
+  .adventure-ui__coin-chip { top: calc(12px + 86px * var(--xhud-scale)); scale: var(--xhud-scale); transform-origin: top left; }
+  .adventure-explore__map { top: calc(12px + 190px * var(--xhud-right)); }
+
+  // Fading while the party walks on (0.45 after 600 ms of walking); rising again is quick (a stop, a hand on the cluster, a hit all lift it within 200 ms).
+  .adventure-explore__top, .adventure-explore__where { opacity: 1; transition: opacity 0.07s linear; }
+  &.is-walking .adventure-explore__top, &.is-walking .adventure-explore__where { opacity: 0.45; transition: opacity 0.25s linear; }
+  &.is-walking .adventure-explore__top:hover, &.is-walking .adventure-explore__where:hover, &.is-walking .adventure-explore__where:focus-within { opacity: 1; transition-duration: 0.07s; }
+  // A cluster the leader's frame comes near steps aside: nearly gone and out of the pointer's way.
+  .adventure-explore__top.is-dodged, .adventure-explore__where.is-dodged, &.is-walking .adventure-explore__top.is-dodged, &.is-walking .adventure-explore__where.is-dodged { pointer-events: none; opacity: 0.2; }
+
+  // The player hid the HUD (the key of the control `dock`): every cluster and the chip go; the words that come to the thing in reach stay.
+  &.is-hud-hidden { .adventure-explore__top, .adventure-explore__where, .adventure-ui__coin-chip { visibility: hidden; pointer-events: none; } }
+
+  // Reduce motion: nothing of the HUD tweens.
+  &.is-reduce {
+    .adventure-explore__top, .adventure-explore__where, .adventure-ui__coin-chip, .adventure-explore__event, .adventure-ui__bubble, .adventure-explore__menu { transition: none !important; }
+  }
+}
+
+.app.is-adventure:has(.adventure-ui.is-exploring) {
+  .guide__bell-host { right: calc(12px + 266px * var(--xhud-right-scale) + 10px); }
+  @media (max-width: 1099px) { .guide__bell-host { right: calc(12px + 266px * var(--xhud-right-scale) * 0.8 + 10px); } }
+}
+// The hidden HUD takes the guide's NPC and its bell with it (only on the exploration screen; other Areas keep both).
+.app.is-adventure:has(.adventure-ui.is-exploring.is-hud-hidden) { .guide__npc-host, .guide__bell-host { display: none; } }

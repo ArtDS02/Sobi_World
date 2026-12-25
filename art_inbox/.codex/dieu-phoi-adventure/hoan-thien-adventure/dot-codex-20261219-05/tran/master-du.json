@@ -1,0 +1,8020 @@
+{
+ "mushroom_lurker": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mushroom_lurker\\cat\\mushroom_lurker_corr_idle_master.png",
+  "sha": "e8dab1574d8c3da30ac699a8f4cf4f35eeaefc8cd6327b898ef2f7800442c7e3",
+  "bbox": [
+   20,
+   154,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mushroom_lurker_corr_cast_1.png": [
+    342,
+    402,
+    0
+   ],
+   "mushroom_lurker_corr_cast_2.png": [
+    336,
+    324,
+    0
+   ],
+   "mushroom_lurker_corr_cast_3.png": [
+    326,
+    328,
+    0
+   ],
+   "mushroom_lurker_corr_cast_4.png": [
+    328,
+    358,
+    0
+   ],
+   "mushroom_lurker_corr_attack_1.png": [
+    270,
+    458,
+    0
+   ],
+   "mushroom_lurker_corr_attack_2.png": [
+    390,
+    410,
+    0
+   ],
+   "mushroom_lurker_corr_attack_3.png": [
+    426,
+    422,
+    0
+   ],
+   "mushroom_lurker_corr_attack_4.png": [
+    370,
+    440,
+    0
+   ],
+   "mushroom_lurker_corr_sacrifice_1.png": [
+    348,
+    406,
+    0
+   ],
+   "mushroom_lurker_corr_sacrifice_2.png": [
+    324,
+    418,
+    0
+   ],
+   "mushroom_lurker_corr_sacrifice_3.png": [
+    328,
+    332,
+    0
+   ],
+   "mushroom_lurker_corr_sacrifice_4.png": [
+    312,
+    428,
+    0
+   ],
+   "mushroom_lurker_corr_ultimate_1.png": [
+    322,
+    424,
+    0
+   ],
+   "mushroom_lurker_corr_ultimate_2.png": [
+    340,
+    328,
+    0
+   ],
+   "mushroom_lurker_corr_ultimate_3.png": [
+    342,
+    334,
+    0
+   ],
+   "mushroom_lurker_corr_ultimate_4.png": [
+    336,
+    374,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "cinder_vulture": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cinder_vulture\\cat\\cinder_vulture_corr_idle_master.png",
+  "sha": "864fde75b2cbd59c031a00e725e0c8f0ecf85a8a4fc4a0189bf13973ce5cefbc",
+  "bbox": [
+   20,
+   164,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "cinder_vulture_corr_attack_1.png": [
+    434,
+    386,
+    0
+   ],
+   "cinder_vulture_corr_attack_2.png": [
+    456,
+    346,
+    0
+   ],
+   "cinder_vulture_corr_attack_3.png": [
+    470,
+    362,
+    0
+   ],
+   "cinder_vulture_corr_attack_4.png": [
+    460,
+    358,
+    0
+   ],
+   "cinder_vulture_corr_cast_1.png": [
+    460,
+    398,
+    0
+   ],
+   "cinder_vulture_corr_cast_2.png": [
+    438,
+    320,
+    0
+   ],
+   "cinder_vulture_corr_cast_3.png": [
+    486,
+    311,
+    0
+   ],
+   "cinder_vulture_corr_cast_4.png": [
+    460,
+    334,
+    0
+   ],
+   "cinder_vulture_corr_ultimate_1.png": [
+    440,
+    410,
+    0
+   ],
+   "cinder_vulture_corr_ultimate_2.png": [
+    418,
+    326,
+    0
+   ],
+   "cinder_vulture_corr_ultimate_3.png": [
+    444,
+    300,
+    0
+   ],
+   "cinder_vulture_corr_ultimate_4.png": [
+    434,
+    342,
+    0
+   ],
+   "cinder_vulture_corr_sacrifice_1.png": [
+    344,
+    386,
+    0
+   ],
+   "cinder_vulture_corr_sacrifice_2.png": [
+    364,
+    368,
+    0
+   ],
+   "cinder_vulture_corr_sacrifice_3.png": [
+    354,
+    372,
+    0
+   ],
+   "cinder_vulture_corr_sacrifice_4.png": [
+    328,
+    432,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "bell_angler": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\bell_angler\\cat\\bell_angler_corr_idle_master.png",
+  "sha": "1db732ec35df929f51daeac7a14714072f5dfe7a426c1823438244e446ca1681",
+  "bbox": [
+   20,
+   187,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "bell_angler_corr_cast_1.png": [
+    385,
+    389,
+    0
+   ],
+   "bell_angler_corr_cast_2.png": [
+    391,
+    324,
+    0
+   ],
+   "bell_angler_corr_cast_3.png": [
+    404,
+    300,
+    0
+   ],
+   "bell_angler_corr_cast_4.png": [
+    388,
+    332,
+    0
+   ],
+   "bell_angler_corr_attack_1.png": [
+    369,
+    383,
+    0
+   ],
+   "bell_angler_corr_attack_2.png": [
+    409,
+    308,
+    0
+   ],
+   "bell_angler_corr_attack_3.png": [
+    408,
+    305,
+    0
+   ],
+   "bell_angler_corr_attack_4.png": [
+    389,
+    325,
+    0
+   ],
+   "bell_angler_corr_ultimate_1.png": [
+    367,
+    364,
+    0
+   ],
+   "bell_angler_corr_ultimate_2.png": [
+    379,
+    287,
+    0
+   ],
+   "bell_angler_corr_ultimate_3.png": [
+    403,
+    295,
+    0
+   ],
+   "bell_angler_corr_ultimate_4.png": [
+    393,
+    348,
+    0
+   ],
+   "bell_angler_corr_sacrifice_1.png": [
+    429,
+    359,
+    0
+   ],
+   "bell_angler_corr_sacrifice_2.png": [
+    428,
+    397,
+    0
+   ],
+   "bell_angler_corr_sacrifice_3.png": [
+    438,
+    273,
+    0
+   ],
+   "bell_angler_corr_sacrifice_4.png": [
+    433,
+    397,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chain_censer": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\chain_censer\\cat\\chain_censer_corr_idle_master.png",
+  "sha": "a9277614b0d2106993a39dfc6b4689abe391d082a628bf9dd3a9baf62cdd5c65",
+  "bbox": [
+   20,
+   162,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "chain_censer_corr_attack_1.png": [
+    393,
+    457,
+    0
+   ],
+   "chain_censer_corr_attack_2.png": [
+    449,
+    424,
+    0
+   ],
+   "chain_censer_corr_attack_3.png": [
+    460,
+    416,
+    0
+   ],
+   "chain_censer_corr_attack_4.png": [
+    447,
+    440,
+    0
+   ],
+   "chain_censer_corr_cast_1.png": [
+    447,
+    451,
+    0
+   ],
+   "chain_censer_corr_cast_2.png": [
+    444,
+    423,
+    0
+   ],
+   "chain_censer_corr_cast_3.png": [
+    468,
+    321,
+    0
+   ],
+   "chain_censer_corr_cast_4.png": [
+    408,
+    421,
+    0
+   ],
+   "chain_censer_corr_ultimate_1.png": [
+    456,
+    461,
+    0
+   ],
+   "chain_censer_corr_ultimate_2.png": [
+    452,
+    436,
+    0
+   ],
+   "chain_censer_corr_ultimate_3.png": [
+    460,
+    451,
+    0
+   ],
+   "chain_censer_corr_ultimate_4.png": [
+    452,
+    448,
+    0
+   ],
+   "chain_censer_corr_sacrifice_1.png": [
+    185,
+    369,
+    0
+   ],
+   "chain_censer_corr_sacrifice_2.png": [
+    208,
+    353,
+    0
+   ],
+   "chain_censer_corr_sacrifice_3.png": [
+    193,
+    355,
+    0
+   ],
+   "chain_censer_corr_sacrifice_4.png": [
+    187,
+    372,
+    0
+   ]
+  },
+  "du_cong": false,
+  "san": false
+ },
+ "mossling": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mossling\\cat\\mossling_corr_idle_master.png",
+  "sha": "ab6e042c50d43e64d6481e56e3076342a8568feb3aa1b6c404019573c712daa1",
+  "bbox": [
+   79,
+   21,
+   432,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mossling_corr_attack_1.png": [
+    340,
+    428,
+    0
+   ],
+   "mossling_corr_attack_2.png": [
+    392,
+    376,
+    0
+   ],
+   "mossling_corr_attack_3.png": [
+    414,
+    366,
+    0
+   ],
+   "mossling_corr_attack_4.png": [
+    386,
+    366,
+    0
+   ],
+   "mossling_corr_cast_1.png": [
+    360,
+    418,
+    0
+   ],
+   "mossling_corr_cast_2.png": [
+    328,
+    384,
+    0
+   ],
+   "mossling_corr_cast_3.png": [
+    358,
+    350,
+    0
+   ],
+   "mossling_corr_cast_4.png": [
+    344,
+    372,
+    0
+   ],
+   "mossling_corr_ultimate_1.png": [
+    332,
+    430,
+    0
+   ],
+   "mossling_corr_ultimate_2.png": [
+    340,
+    374,
+    0
+   ],
+   "mossling_corr_ultimate_3.png": [
+    370,
+    330,
+    0
+   ],
+   "mossling_corr_ultimate_4.png": [
+    342,
+    372,
+    0
+   ],
+   "mossling_corr_sacrifice_1.png": [
+    322,
+    406,
+    0
+   ],
+   "mossling_corr_sacrifice_2.png": [
+    334,
+    390,
+    0
+   ],
+   "mossling_corr_sacrifice_3.png": [
+    348,
+    358,
+    0
+   ],
+   "mossling_corr_sacrifice_4.png": [
+    322,
+    412,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "thorn_sprout": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\thorn_sprout\\cat\\thorn_sprout_corr_idle_master.png",
+  "sha": "da7edf58d6553ae44b1314b3f85a4ea83ca8cc5bb690f04e65e3e65aedbf6ad8",
+  "bbox": [
+   20,
+   42,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "thorn_sprout_corr_attack_1.png": [
+    418,
+    382,
+    0
+   ],
+   "thorn_sprout_corr_attack_2.png": [
+    464,
+    332,
+    0
+   ],
+   "thorn_sprout_corr_attack_3.png": [
+    476,
+    352,
+    0
+   ],
+   "thorn_sprout_corr_attack_4.png": [
+    454,
+    342,
+    0
+   ],
+   "thorn_sprout_corr_cast_1.png": [
+    444,
+    420,
+    0
+   ],
+   "thorn_sprout_corr_cast_2.png": [
+    454,
+    386,
+    0
+   ],
+   "thorn_sprout_corr_cast_3.png": [
+    421,
+    303,
+    0
+   ],
+   "thorn_sprout_corr_cast_4.png": [
+    454,
+    390,
+    0
+   ],
+   "thorn_sprout_corr_ultimate_1.png": [
+    448,
+    402,
+    0
+   ],
+   "thorn_sprout_corr_ultimate_2.png": [
+    424,
+    364,
+    0
+   ],
+   "thorn_sprout_corr_ultimate_3.png": [
+    403,
+    301,
+    0
+   ],
+   "thorn_sprout_corr_ultimate_4.png": [
+    442,
+    370,
+    0
+   ],
+   "thorn_sprout_corr_sacrifice_1.png": [
+    190,
+    370,
+    0
+   ],
+   "thorn_sprout_corr_sacrifice_2.png": [
+    196,
+    356,
+    0
+   ],
+   "thorn_sprout_corr_sacrifice_3.png": [
+    170,
+    340,
+    0
+   ],
+   "thorn_sprout_corr_sacrifice_4.png": [
+    186,
+    384,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "gale_sparrow": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\gale_sparrow\\cat\\gale_sparrow_corr_idle_master.png",
+  "sha": "deaa08b1b9f61eea210c5c2f9fabd6ea6955342e235c54ae329385c64e1208c8",
+  "bbox": [
+   20,
+   155,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "gale_sparrow_corr_cast_1.png": [
+    406,
+    278,
+    0
+   ],
+   "gale_sparrow_corr_cast_2.png": [
+    360,
+    244,
+    0
+   ],
+   "gale_sparrow_corr_cast_3.png": [
+    380,
+    236,
+    0
+   ],
+   "gale_sparrow_corr_cast_4.png": [
+    370,
+    250,
+    0
+   ],
+   "gale_sparrow_corr_sacrifice_1.png": [
+    378,
+    274,
+    0
+   ],
+   "gale_sparrow_corr_sacrifice_2.png": [
+    380,
+    234,
+    0
+   ],
+   "gale_sparrow_corr_sacrifice_3.png": [
+    372,
+    192,
+    0
+   ],
+   "gale_sparrow_corr_sacrifice_4.png": [
+    382,
+    256,
+    0
+   ],
+   "gale_sparrow_corr_attack_1.png": [
+    394,
+    276,
+    0
+   ],
+   "gale_sparrow_corr_attack_2.png": [
+    402,
+    230,
+    0
+   ],
+   "gale_sparrow_corr_attack_3.png": [
+    446,
+    240,
+    0
+   ],
+   "gale_sparrow_corr_attack_4.png": [
+    410,
+    252,
+    0
+   ],
+   "gale_sparrow_corr_ultimate_1.png": [
+    380,
+    314,
+    0
+   ],
+   "gale_sparrow_corr_ultimate_2.png": [
+    354,
+    212,
+    0
+   ],
+   "gale_sparrow_corr_ultimate_3.png": [
+    383,
+    181,
+    0
+   ],
+   "gale_sparrow_corr_ultimate_4.png": [
+    370,
+    240,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "ember_fox": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\ember_fox\\cat\\ember_fox_corr_idle_master.png",
+  "sha": "fa1ccee96d65580e584a5311b6521591c29cfd1fb26284720504b66ea691326c",
+  "bbox": [
+   20,
+   144,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "ember_fox_corr_ultimate_1.png": [
+    384,
+    458,
+    0
+   ],
+   "ember_fox_corr_ultimate_2.png": [
+    400,
+    388,
+    0
+   ],
+   "ember_fox_corr_ultimate_3.png": [
+    386,
+    332,
+    0
+   ],
+   "ember_fox_corr_ultimate_4.png": [
+    404,
+    384,
+    0
+   ],
+   "ember_fox_corr_attack_1.png": [
+    380,
+    426,
+    0
+   ],
+   "ember_fox_corr_attack_2.png": [
+    432,
+    414,
+    0
+   ],
+   "ember_fox_corr_attack_3.png": [
+    460,
+    412,
+    0
+   ],
+   "ember_fox_corr_attack_4.png": [
+    424,
+    414,
+    0
+   ],
+   "ember_fox_corr_cast_1.png": [
+    410,
+    430,
+    0
+   ],
+   "ember_fox_corr_cast_2.png": [
+    406,
+    398,
+    0
+   ],
+   "ember_fox_corr_cast_3.png": [
+    418,
+    384,
+    0
+   ],
+   "ember_fox_corr_cast_4.png": [
+    404,
+    398,
+    0
+   ],
+   "ember_fox_corr_sacrifice_1.png": [
+    376,
+    458,
+    0
+   ],
+   "ember_fox_corr_sacrifice_2.png": [
+    392,
+    410,
+    0
+   ],
+   "ember_fox_corr_sacrifice_3.png": [
+    400,
+    320,
+    0
+   ],
+   "ember_fox_corr_sacrifice_4.png": [
+    372,
+    436,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "dew_frog": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\dew_frog\\cat\\dew_frog_corr_idle_master.png",
+  "sha": "ab6b7bbb665bbbb768f76a7f441e0b4788cafdb4621d35f6348dcf9b66912ef0",
+  "bbox": [
+   20,
+   139,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "dew_frog_corr_attack_1.png": [
+    394,
+    357,
+    0
+   ],
+   "dew_frog_corr_attack_2.png": [
+    436,
+    314,
+    0
+   ],
+   "dew_frog_corr_attack_3.png": [
+    432,
+    344,
+    0
+   ],
+   "dew_frog_corr_attack_4.png": [
+    428,
+    330,
+    0
+   ],
+   "dew_frog_corr_cast_1.png": [
+    437,
+    382,
+    0
+   ],
+   "dew_frog_corr_cast_2.png": [
+    404,
+    301,
+    0
+   ],
+   "dew_frog_corr_cast_3.png": [
+    392,
+    323,
+    0
+   ],
+   "dew_frog_corr_cast_4.png": [
+    414,
+    299,
+    0
+   ],
+   "dew_frog_corr_ultimate_1.png": [
+    398,
+    402,
+    0
+   ],
+   "dew_frog_corr_ultimate_2.png": [
+    400,
+    280,
+    0
+   ],
+   "dew_frog_corr_ultimate_3.png": [
+    372,
+    257,
+    0
+   ],
+   "dew_frog_corr_ultimate_4.png": [
+    406,
+    314,
+    0
+   ],
+   "dew_frog_corr_sacrifice_1.png": [
+    416,
+    384,
+    0
+   ],
+   "dew_frog_corr_sacrifice_2.png": [
+    407,
+    316,
+    0
+   ],
+   "dew_frog_corr_sacrifice_3.png": [
+    402,
+    270,
+    0
+   ],
+   "dew_frog_corr_sacrifice_4.png": [
+    408,
+    372,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "forest_wolf": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\forest_wolf\\cat\\forest_wolf_corr_idle_master.png",
+  "sha": "bd9fbe4426c512c10b651af6e4db287b91fa4e65e0c282edca09d4c3cd4f1778",
+  "bbox": [
+   20,
+   118,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "forest_wolf_corr_attack_1.png": [
+    403,
+    472,
+    0
+   ],
+   "forest_wolf_corr_attack_2.png": [
+    428,
+    431,
+    0
+   ],
+   "forest_wolf_corr_attack_3.png": [
+    471,
+    472,
+    0
+   ],
+   "forest_wolf_corr_attack_4.png": [
+    415,
+    471,
+    0
+   ],
+   "forest_wolf_corr_ultimate_1.png": [
+    393,
+    473,
+    0
+   ],
+   "forest_wolf_corr_ultimate_2.png": [
+    401,
+    377,
+    0
+   ],
+   "forest_wolf_corr_ultimate_3.png": [
+    399,
+    280,
+    0
+   ],
+   "forest_wolf_corr_ultimate_4.png": [
+    413,
+    371,
+    0
+   ],
+   "forest_wolf_corr_cast_1.png": [
+    423,
+    438,
+    0
+   ],
+   "forest_wolf_corr_cast_2.png": [
+    420,
+    393,
+    0
+   ],
+   "forest_wolf_corr_cast_3.png": [
+    442,
+    352,
+    0
+   ],
+   "forest_wolf_corr_cast_4.png": [
+    417,
+    376,
+    0
+   ],
+   "forest_wolf_corr_sacrifice_1.png": [
+    400,
+    381,
+    0
+   ],
+   "forest_wolf_corr_sacrifice_2.png": [
+    396,
+    359,
+    0
+   ],
+   "forest_wolf_corr_sacrifice_3.png": [
+    387,
+    257,
+    0
+   ],
+   "forest_wolf_corr_sacrifice_4.png": [
+    407,
+    375,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "bramble_boar": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\bramble_boar\\cat\\bramble_boar_corr_idle_master.png",
+  "sha": "9199827ede020ba1333dde521ecde1d37bd3c5252d8912b3560c95f4bd9cc544",
+  "bbox": [
+   20,
+   147,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "bramble_boar_corr_attack_1.png": [
+    420,
+    384,
+    0
+   ],
+   "bramble_boar_corr_attack_2.png": [
+    470,
+    364,
+    0
+   ],
+   "bramble_boar_corr_attack_3.png": [
+    488,
+    376,
+    0
+   ],
+   "bramble_boar_corr_attack_4.png": [
+    454,
+    364,
+    0
+   ],
+   "bramble_boar_corr_cast_1.png": [
+    396,
+    434,
+    0
+   ],
+   "bramble_boar_corr_cast_2.png": [
+    382,
+    390,
+    0
+   ],
+   "bramble_boar_corr_cast_3.png": [
+    380,
+    356,
+    0
+   ],
+   "bramble_boar_corr_cast_4.png": [
+    384,
+    398,
+    0
+   ],
+   "bramble_boar_corr_sacrifice_1.png": [
+    364,
+    454,
+    0
+   ],
+   "bramble_boar_corr_sacrifice_2.png": [
+    374,
+    406,
+    0
+   ],
+   "bramble_boar_corr_sacrifice_3.png": [
+    388,
+    326,
+    0
+   ],
+   "bramble_boar_corr_sacrifice_4.png": [
+    364,
+    440,
+    0
+   ],
+   "bramble_boar_corr_ultimate_1.png": [
+    384,
+    464,
+    0
+   ],
+   "bramble_boar_corr_ultimate_2.png": [
+    372,
+    402,
+    0
+   ],
+   "bramble_boar_corr_ultimate_3.png": [
+    386,
+    330,
+    0
+   ],
+   "bramble_boar_corr_ultimate_4.png": [
+    380,
+    400,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "wolf_alpha": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\wolf_alpha\\cat\\wolf_alpha_corr_idle_master.png",
+  "sha": "d4db39106611dff7d6387b8dbc1ca423d23f2825dcb71525ab315853a391efb6",
+  "bbox": [
+   20,
+   177,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "wolf_alpha_corr_attack_1.png": [
+    337,
+    458,
+    0
+   ],
+   "wolf_alpha_corr_attack_2.png": [
+    384,
+    448,
+    0
+   ],
+   "wolf_alpha_corr_attack_3.png": [
+    463,
+    450,
+    0
+   ],
+   "wolf_alpha_corr_attack_4.png": [
+    354,
+    454,
+    0
+   ],
+   "wolf_alpha_corr_sacrifice_1.png": [
+    306,
+    394,
+    0
+   ],
+   "wolf_alpha_corr_sacrifice_2.png": [
+    316,
+    380,
+    0
+   ],
+   "wolf_alpha_corr_sacrifice_3.png": [
+    350,
+    320,
+    0
+   ],
+   "wolf_alpha_corr_sacrifice_4.png": [
+    330,
+    386,
+    0
+   ],
+   "wolf_alpha_corr_cast_1.png": [
+    436,
+    392,
+    0
+   ],
+   "wolf_alpha_corr_cast_2.png": [
+    409,
+    320,
+    0
+   ],
+   "wolf_alpha_corr_cast_3.png": [
+    444,
+    300,
+    0
+   ],
+   "wolf_alpha_corr_cast_4.png": [
+    416,
+    316,
+    0
+   ],
+   "wolf_alpha_corr_ultimate_1.png": [
+    420,
+    427,
+    0
+   ],
+   "wolf_alpha_corr_ultimate_2.png": [
+    412,
+    338,
+    0
+   ],
+   "wolf_alpha_corr_ultimate_3.png": [
+    390,
+    252,
+    0
+   ],
+   "wolf_alpha_corr_ultimate_4.png": [
+    412,
+    304,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "old_treant": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\old_treant\\cat\\old_treant_corr_p1_master.png",
+  "sha": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94",
+  "bbox": [
+   41,
+   340,
+   983,
+   983
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "old_treant_corr_p1_attack_1.png": [
+    835,
+    576,
+    0
+   ],
+   "old_treant_corr_p1_attack_2.png": [
+    901,
+    856,
+    0
+   ],
+   "old_treant_corr_p1_attack_3.png": [
+    912,
+    899,
+    0
+   ],
+   "old_treant_corr_p1_attack_4.png": [
+    875,
+    899,
+    0
+   ],
+   "old_treant_corr_p1_cast_1.png": [
+    925,
+    848,
+    0
+   ],
+   "old_treant_corr_p1_cast_2.png": [
+    893,
+    661,
+    0
+   ],
+   "old_treant_corr_p1_cast_3.png": [
+    894,
+    658,
+    0
+   ],
+   "old_treant_corr_p1_cast_4.png": [
+    896,
+    661,
+    0
+   ],
+   "old_treant_corr_p1_ultimate_1.png": [
+    781,
+    800,
+    0
+   ],
+   "old_treant_corr_p1_ultimate_2.png": [
+    739,
+    661,
+    0
+   ],
+   "old_treant_corr_p1_ultimate_3.png": [
+    866,
+    451,
+    0
+   ],
+   "old_treant_corr_p1_ultimate_4.png": [
+    880,
+    653,
+    0
+   ],
+   "old_treant_corr_p2_cast_1.png": [
+    816,
+    856,
+    0
+   ],
+   "old_treant_corr_p2_cast_2.png": [
+    675,
+    779,
+    0
+   ],
+   "old_treant_corr_p2_cast_3.png": [
+    867,
+    765,
+    0
+   ],
+   "old_treant_corr_p2_cast_4.png": [
+    752,
+    795,
+    0
+   ],
+   "old_treant_corr_p2_attack_1.png": [
+    768,
+    597,
+    0
+   ],
+   "old_treant_corr_p2_attack_2.png": [
+    952,
+    563,
+    0
+   ],
+   "old_treant_corr_p2_attack_3.png": [
+    950,
+    835,
+    0
+   ],
+   "old_treant_corr_p2_attack_4.png": [
+    921,
+    657,
+    0
+   ],
+   "old_treant_corr_p2_ultimate_1.png": [
+    805,
+    739,
+    0
+   ],
+   "old_treant_corr_p2_ultimate_2.png": [
+    867,
+    587,
+    0
+   ],
+   "old_treant_corr_p2_ultimate_3.png": [
+    879,
+    461,
+    0
+   ],
+   "old_treant_corr_p2_ultimate_4.png": [
+    891,
+    616,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "chimera_thornfang": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_thornfang\\cat\\chimera_thornfang_corr_idle_master.png",
+  "sha": "30b5260f04cbb5273369f417e3902bce20b644ef631bd4aeeb234653336bc678",
+  "bbox": [
+   41,
+   363,
+   983,
+   983
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_thornfang_corr_attack_1.png": [
+    624,
+    909,
+    0
+   ],
+   "chimera_thornfang_corr_attack_2.png": [
+    768,
+    826,
+    0
+   ],
+   "chimera_thornfang_corr_attack_3.png": [
+    976,
+    853,
+    0
+   ],
+   "chimera_thornfang_corr_attack_4.png": [
+    746,
+    915,
+    0
+   ],
+   "chimera_thornfang_corr_cast_1.png": [
+    858,
+    918,
+    0
+   ],
+   "chimera_thornfang_corr_cast_2.png": [
+    707,
+    874,
+    0
+   ],
+   "chimera_thornfang_corr_cast_3.png": [
+    926,
+    778,
+    0
+   ],
+   "chimera_thornfang_corr_cast_4.png": [
+    710,
+    915,
+    0
+   ],
+   "chimera_thornfang_corr_ultimate_1.png": [
+    854,
+    912,
+    0
+   ],
+   "chimera_thornfang_corr_ultimate_2.png": [
+    687,
+    845,
+    0
+   ],
+   "chimera_thornfang_corr_ultimate_3.png": [
+    954,
+    611,
+    0
+   ],
+   "chimera_thornfang_corr_ultimate_4.png": [
+    723,
+    902,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "mimic_forest": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_forest\\cat\\mimic_forest_corr_idle_master.png",
+  "sha": "bb988fc66d37bf23a769e6f357dd6e48d683cd37554c9e7aa986d3373d6398c2",
+  "bbox": [
+   20,
+   114,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mimic_forest_corr_attack_1.png": [
+    388,
+    391,
+    0
+   ],
+   "mimic_forest_corr_attack_2.png": [
+    457,
+    327,
+    0
+   ],
+   "mimic_forest_corr_attack_3.png": [
+    487,
+    308,
+    0
+   ],
+   "mimic_forest_corr_attack_4.png": [
+    416,
+    331,
+    0
+   ],
+   "mimic_forest_corr_cast_1.png": [
+    456,
+    381,
+    0
+   ],
+   "mimic_forest_corr_cast_2.png": [
+    444,
+    347,
+    0
+   ],
+   "mimic_forest_corr_cast_3.png": [
+    424,
+    289,
+    0
+   ],
+   "mimic_forest_corr_cast_4.png": [
+    441,
+    335,
+    0
+   ],
+   "mimic_forest_corr_ultimate_1.png": [
+    429,
+    428,
+    0
+   ],
+   "mimic_forest_corr_ultimate_2.png": [
+    427,
+    348,
+    0
+   ],
+   "mimic_forest_corr_ultimate_3.png": [
+    446,
+    290,
+    0
+   ],
+   "mimic_forest_corr_ultimate_4.png": [
+    429,
+    340,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "rock_beetle": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\rock_beetle\\cat\\rock_beetle_corr_idle_master.png",
+  "sha": "33bbbed9efea8265cfef759450734509f898ec2014dd36b6475bb10beb7d66d4",
+  "bbox": [
+   55,
+   200,
+   486,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "rock_beetle_corr_attack_1.png": [
+    402,
+    378,
+    0
+   ],
+   "rock_beetle_corr_attack_2.png": [
+    466,
+    312,
+    0
+   ],
+   "rock_beetle_corr_attack_3.png": [
+    466,
+    304,
+    0
+   ],
+   "rock_beetle_corr_attack_4.png": [
+    436,
+    320,
+    0
+   ],
+   "rock_beetle_corr_ultimate_1.png": [
+    456,
+    458,
+    0
+   ],
+   "rock_beetle_corr_ultimate_2.png": [
+    434,
+    362,
+    0
+   ],
+   "rock_beetle_corr_ultimate_3.png": [
+    432,
+    240,
+    0
+   ],
+   "rock_beetle_corr_ultimate_4.png": [
+    440,
+    374,
+    0
+   ],
+   "rock_beetle_corr_sacrifice_1.png": [
+    432,
+    424,
+    0
+   ],
+   "rock_beetle_corr_sacrifice_2.png": [
+    440,
+    364,
+    0
+   ],
+   "rock_beetle_corr_sacrifice_3.png": [
+    444,
+    306,
+    0
+   ],
+   "rock_beetle_corr_sacrifice_4.png": [
+    436,
+    428,
+    0
+   ],
+   "rock_beetle_corr_cast_1.png": [
+    432,
+    416,
+    0
+   ],
+   "rock_beetle_corr_cast_2.png": [
+    438,
+    364,
+    0
+   ],
+   "rock_beetle_corr_cast_3.png": [
+    442,
+    286,
+    0
+   ],
+   "rock_beetle_corr_cast_4.png": [
+    440,
+    376,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "cliff_hawk": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cliff_hawk\\cat\\cliff_hawk_corr_idle_master.png",
+  "sha": "a4e3311d9b86a2be80bd95373082bc13d96d0805c6abcaaaa96993196507f1d9",
+  "bbox": [
+   20,
+   98,
+   486,
+   386
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "cliff_hawk_corr_cast_1.png": [
+    406,
+    244,
+    0
+   ],
+   "cliff_hawk_corr_cast_2.png": [
+    356,
+    238,
+    0
+   ],
+   "cliff_hawk_corr_cast_3.png": [
+    369,
+    229,
+    0
+   ],
+   "cliff_hawk_corr_cast_4.png": [
+    360,
+    228,
+    0
+   ],
+   "cliff_hawk_corr_attack_1.png": [
+    342,
+    356,
+    0
+   ],
+   "cliff_hawk_corr_attack_2.png": [
+    380,
+    314,
+    0
+   ],
+   "cliff_hawk_corr_attack_3.png": [
+    418,
+    276,
+    0
+   ],
+   "cliff_hawk_corr_attack_4.png": [
+    398,
+    336,
+    0
+   ],
+   "cliff_hawk_corr_ultimate_1.png": [
+    354,
+    272,
+    0
+   ],
+   "cliff_hawk_corr_ultimate_2.png": [
+    346,
+    238,
+    0
+   ],
+   "cliff_hawk_corr_ultimate_3.png": [
+    372,
+    220,
+    0
+   ],
+   "cliff_hawk_corr_ultimate_4.png": [
+    338,
+    228,
+    0
+   ],
+   "cliff_hawk_corr_sacrifice_1.png": [
+    354,
+    246,
+    0
+   ],
+   "cliff_hawk_corr_sacrifice_2.png": [
+    378,
+    174,
+    0
+   ],
+   "cliff_hawk_corr_sacrifice_3.png": [
+    338,
+    178,
+    0
+   ],
+   "cliff_hawk_corr_sacrifice_4.png": [
+    346,
+    248,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "lava_newt": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\lava_newt\\cat\\lava_newt_corr_idle_master.png",
+  "sha": "5a31eed66ff4f138ce7c15aefc2bf8dcfd34cfbf4f711849c567172e897584a7",
+  "bbox": [
+   20,
+   303,
+   479,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "lava_newt_corr_attack_1.png": [
+    406,
+    440,
+    0
+   ],
+   "lava_newt_corr_attack_2.png": [
+    428,
+    388,
+    0
+   ],
+   "lava_newt_corr_attack_3.png": [
+    456,
+    384,
+    0
+   ],
+   "lava_newt_corr_attack_4.png": [
+    434,
+    420,
+    0
+   ],
+   "lava_newt_corr_cast_1.png": [
+    432,
+    446,
+    0
+   ],
+   "lava_newt_corr_cast_2.png": [
+    426,
+    400,
+    0
+   ],
+   "lava_newt_corr_cast_3.png": [
+    408,
+    386,
+    0
+   ],
+   "lava_newt_corr_cast_4.png": [
+    430,
+    416,
+    0
+   ],
+   "lava_newt_corr_ultimate_1.png": [
+    448,
+    444,
+    0
+   ],
+   "lava_newt_corr_ultimate_2.png": [
+    438,
+    368,
+    0
+   ],
+   "lava_newt_corr_ultimate_3.png": [
+    443,
+    287,
+    0
+   ],
+   "lava_newt_corr_ultimate_4.png": [
+    448,
+    394,
+    0
+   ],
+   "lava_newt_corr_sacrifice_1.png": [
+    450,
+    440,
+    0
+   ],
+   "lava_newt_corr_sacrifice_2.png": [
+    446,
+    394,
+    0
+   ],
+   "lava_newt_corr_sacrifice_3.png": [
+    462,
+    372,
+    0
+   ],
+   "lava_newt_corr_sacrifice_4.png": [
+    452,
+    458,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "snow_goat": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\snow_goat\\cat\\snow_goat_corr_idle_master.png",
+  "sha": "816e475983185ea5831d625533206ba2f1abf463dd11b2886171986b512d54f8",
+  "bbox": [
+   25,
+   189,
+   487,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "snow_goat_corr_cast_1.png": [
+    400,
+    427,
+    0
+   ],
+   "snow_goat_corr_cast_2.png": [
+    396,
+    349,
+    0
+   ],
+   "snow_goat_corr_cast_3.png": [
+    412,
+    320,
+    0
+   ],
+   "snow_goat_corr_cast_4.png": [
+    388,
+    370,
+    0
+   ],
+   "snow_goat_corr_ultimate_1.png": [
+    367,
+    447,
+    0
+   ],
+   "snow_goat_corr_ultimate_2.png": [
+    376,
+    344,
+    0
+   ],
+   "snow_goat_corr_ultimate_3.png": [
+    400,
+    260,
+    0
+   ],
+   "snow_goat_corr_ultimate_4.png": [
+    385,
+    331,
+    0
+   ],
+   "snow_goat_corr_attack_1.png": [
+    436,
+    354,
+    0
+   ],
+   "snow_goat_corr_attack_2.png": [
+    444,
+    290,
+    0
+   ],
+   "snow_goat_corr_attack_3.png": [
+    456,
+    220,
+    0
+   ],
+   "snow_goat_corr_attack_4.png": [
+    440,
+    312,
+    0
+   ],
+   "snow_goat_corr_sacrifice_1.png": [
+    362,
+    380,
+    0
+   ],
+   "snow_goat_corr_sacrifice_2.png": [
+    374,
+    360,
+    0
+   ],
+   "snow_goat_corr_sacrifice_3.png": [
+    398,
+    256,
+    0
+   ],
+   "snow_goat_corr_sacrifice_4.png": [
+    348,
+    380,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "ore_golem": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\ore_golem\\cat\\ore_golem_corr_idle_master.png",
+  "sha": "dd7d30acb0c140b0a80878fc4ef28fd82afde2ff7de020e392ba2e9d5a5460ac",
+  "bbox": [
+   62,
+   97,
+   461,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "ore_golem_corr_attack_1.png": [
+    170,
+    280,
+    0
+   ],
+   "ore_golem_corr_attack_2.png": [
+    162,
+    330,
+    0
+   ],
+   "ore_golem_corr_attack_3.png": [
+    442,
+    356,
+    0
+   ],
+   "ore_golem_corr_attack_4.png": [
+    170,
+    324,
+    0
+   ],
+   "ore_golem_corr_cast_1.png": [
+    208,
+    430,
+    0
+   ],
+   "ore_golem_corr_cast_2.png": [
+    180,
+    396,
+    0
+   ],
+   "ore_golem_corr_cast_3.png": [
+    328,
+    278,
+    0
+   ],
+   "ore_golem_corr_cast_4.png": [
+    182,
+    362,
+    0
+   ],
+   "ore_golem_corr_ultimate_1.png": [
+    222,
+    420,
+    0
+   ],
+   "ore_golem_corr_ultimate_2.png": [
+    202,
+    346,
+    0
+   ],
+   "ore_golem_corr_ultimate_3.png": [
+    144,
+    131,
+    0
+   ],
+   "ore_golem_corr_ultimate_4.png": [
+    194,
+    352,
+    0
+   ],
+   "ore_golem_corr_sacrifice_1.png": [
+    194,
+    382,
+    0
+   ],
+   "ore_golem_corr_sacrifice_2.png": [
+    204,
+    374,
+    0
+   ],
+   "ore_golem_corr_sacrifice_3.png": [
+    156,
+    302,
+    0
+   ],
+   "ore_golem_corr_sacrifice_4.png": [
+    200,
+    364,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "thunder_ram": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\thunder_ram\\cat\\thunder_ram_corr_idle_master.png",
+  "sha": "173da8aaa1e69e2d4d9a8b1c8daab7ead244217a2c5903755c8053299473057e",
+  "bbox": [
+   48,
+   93,
+   464,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "thunder_ram_corr_cast_1.png": [
+    446,
+    412,
+    0
+   ],
+   "thunder_ram_corr_cast_2.png": [
+    430,
+    322,
+    0
+   ],
+   "thunder_ram_corr_cast_3.png": [
+    454,
+    242,
+    0
+   ],
+   "thunder_ram_corr_cast_4.png": [
+    432,
+    312,
+    0
+   ],
+   "thunder_ram_corr_attack_1.png": [
+    432,
+    290,
+    0
+   ],
+   "thunder_ram_corr_attack_2.png": [
+    460,
+    282,
+    0
+   ],
+   "thunder_ram_corr_attack_3.png": [
+    478,
+    326,
+    0
+   ],
+   "thunder_ram_corr_attack_4.png": [
+    452,
+    300,
+    0
+   ],
+   "thunder_ram_corr_ultimate_1.png": [
+    388,
+    450,
+    0
+   ],
+   "thunder_ram_corr_ultimate_2.png": [
+    398,
+    326,
+    0
+   ],
+   "thunder_ram_corr_ultimate_3.png": [
+    396,
+    236,
+    0
+   ],
+   "thunder_ram_corr_ultimate_4.png": [
+    404,
+    290,
+    0
+   ],
+   "thunder_ram_corr_sacrifice_1.png": [
+    274,
+    461,
+    0
+   ],
+   "thunder_ram_corr_sacrifice_2.png": [
+    301,
+    450,
+    0
+   ],
+   "thunder_ram_corr_sacrifice_3.png": [
+    446,
+    387,
+    0
+   ],
+   "thunder_ram_corr_sacrifice_4.png": [
+    296,
+    456,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "magma_drake": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\magma_drake\\cat\\magma_drake_corr_p1_master.png",
+  "sha": "44b7ddb797a20a9a62ec387f12895e4d7ba4516d923031cc2114e27d6908b8a0",
+  "bbox": [
+   41,
+   403,
+   857,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "magma_drake_corr_p1_cast_1.png": [
+    896,
+    808,
+    0
+   ],
+   "magma_drake_corr_p1_cast_2.png": [
+    852,
+    552,
+    0
+   ],
+   "magma_drake_corr_p1_cast_3.png": [
+    856,
+    520,
+    0
+   ],
+   "magma_drake_corr_p1_cast_4.png": [
+    860,
+    568,
+    0
+   ],
+   "magma_drake_corr_p1_attack_1.png": [
+    884,
+    720,
+    0
+   ],
+   "magma_drake_corr_p1_attack_2.png": [
+    928,
+    628,
+    0
+   ],
+   "magma_drake_corr_p1_attack_3.png": [
+    920,
+    744,
+    0
+   ],
+   "magma_drake_corr_p1_attack_4.png": [
+    912,
+    688,
+    0
+   ],
+   "magma_drake_corr_p1_ultimate_1.png": [
+    892,
+    868,
+    0
+   ],
+   "magma_drake_corr_p1_ultimate_2.png": [
+    800,
+    448,
+    0
+   ],
+   "magma_drake_corr_p1_ultimate_3.png": [
+    688,
+    300,
+    0
+   ],
+   "magma_drake_corr_p1_ultimate_4.png": [
+    880,
+    636,
+    0
+   ],
+   "magma_drake_corr_p2_attack_1.png": [
+    828,
+    692,
+    0
+   ],
+   "magma_drake_corr_p2_attack_2.png": [
+    867,
+    506,
+    0
+   ],
+   "magma_drake_corr_p2_attack_3.png": [
+    928,
+    640,
+    0
+   ],
+   "magma_drake_corr_p2_attack_4.png": [
+    868,
+    760,
+    0
+   ],
+   "magma_drake_corr_p2_cast_1.png": [
+    900,
+    808,
+    0
+   ],
+   "magma_drake_corr_p2_cast_2.png": [
+    820,
+    476,
+    0
+   ],
+   "magma_drake_corr_p2_cast_3.png": [
+    884,
+    512,
+    0
+   ],
+   "magma_drake_corr_p2_cast_4.png": [
+    860,
+    540,
+    0
+   ],
+   "magma_drake_corr_p2_ultimate_1.png": [
+    864,
+    840,
+    0
+   ],
+   "magma_drake_corr_p2_ultimate_2.png": [
+    796,
+    448,
+    0
+   ],
+   "magma_drake_corr_p2_ultimate_3.png": [
+    704,
+    284,
+    0
+   ],
+   "magma_drake_corr_p2_ultimate_4.png": [
+    892,
+    660,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "pebble_mole": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\pebble_mole\\cat\\pebble_mole_corr_master.png",
+  "sha": "7af145cfc72c8b7ce553e2c07be6b68185baac61d32f60ccc382c80db2cdf9d9",
+  "bbox": [
+   0,
+   0,
+   1536,
+   1024
+  ],
+  "co": [
+   1536,
+   1024
+  ],
+  "diem": {
+   "pebble_mole_corr_attack_1.png": [
+    406,
+    480,
+    0
+   ],
+   "pebble_mole_corr_attack_2.png": [
+    432,
+    480,
+    0
+   ],
+   "pebble_mole_corr_attack_3.png": [
+    477,
+    454,
+    0
+   ],
+   "pebble_mole_corr_attack_4.png": [
+    451,
+    474,
+    0
+   ],
+   "pebble_mole_corr_cast_1.png": [
+    323,
+    378,
+    0
+   ],
+   "pebble_mole_corr_cast_2.png": [
+    336,
+    330,
+    0
+   ],
+   "pebble_mole_corr_cast_3.png": [
+    464,
+    438,
+    0
+   ],
+   "pebble_mole_corr_cast_4.png": [
+    387,
+    445,
+    0
+   ],
+   "pebble_mole_corr_ultimate_1.png": [
+    378,
+    410,
+    0
+   ],
+   "pebble_mole_corr_ultimate_2.png": [
+    413,
+    100,
+    0
+   ],
+   "pebble_mole_corr_ultimate_3.png": [
+    461,
+    326,
+    0
+   ],
+   "pebble_mole_corr_ultimate_4.png": [
+    451,
+    474,
+    0
+   ],
+   "pebble_mole_corr_sacrifice_1.png": [
+    442,
+    474,
+    0
+   ],
+   "pebble_mole_corr_sacrifice_2.png": [
+    355,
+    416,
+    0
+   ],
+   "pebble_mole_corr_sacrifice_3.png": [
+    461,
+    374,
+    0
+   ],
+   "pebble_mole_corr_sacrifice_4.png": [
+    407,
+    479,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "shale_lizard": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\shale_lizard\\cat\\shale_lizard_corr_master.png",
+  "sha": "8931ce6ed11ee7a4489ef891d9b22d19de3db25f9cb704fed76e65167f751212",
+  "bbox": [
+   0,
+   0,
+   1351,
+   908
+  ],
+  "co": [
+   1351,
+   908
+  ],
+  "diem": {
+   "shale_lizard_corr_attack_1.png": [
+    454,
+    422,
+    0
+   ],
+   "shale_lizard_corr_attack_2.png": [
+    470,
+    307,
+    0
+   ],
+   "shale_lizard_corr_attack_3.png": [
+    477,
+    371,
+    0
+   ],
+   "shale_lizard_corr_attack_4.png": [
+    461,
+    419,
+    0
+   ],
+   "shale_lizard_corr_cast_1.png": [
+    470,
+    314,
+    0
+   ],
+   "shale_lizard_corr_cast_2.png": [
+    470,
+    310,
+    0
+   ],
+   "shale_lizard_corr_cast_3.png": [
+    461,
+    310,
+    0
+   ],
+   "shale_lizard_corr_cast_4.png": [
+    470,
+    310,
+    0
+   ],
+   "shale_lizard_corr_ultimate_1.png": [
+    426,
+    198,
+    0
+   ],
+   "shale_lizard_corr_ultimate_2.png": [
+    406,
+    106,
+    0
+   ],
+   "shale_lizard_corr_ultimate_3.png": [
+    395,
+    232,
+    0
+   ],
+   "shale_lizard_corr_ultimate_4.png": [
+    464,
+    346,
+    0
+   ],
+   "shale_lizard_corr_sacrifice_1.png": [
+    467,
+    326,
+    0
+   ],
+   "shale_lizard_corr_sacrifice_2.png": [
+    446,
+    399,
+    0
+   ],
+   "shale_lizard_corr_sacrifice_3.png": [
+    432,
+    301,
+    0
+   ],
+   "shale_lizard_corr_sacrifice_4.png": [
+    448,
+    432,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "fossil_snail": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\fossil_snail\\cat\\fossil_snail_corr_master.png",
+  "sha": "a1cba29d18deef27e570ef6ae2256a9e0dbaa7ad1fee23bd70c05981b9ce30ce",
+  "bbox": [
+   0,
+   0,
+   1294,
+   879
+  ],
+  "co": [
+   1294,
+   879
+  ],
+  "diem": {
+   "fossil_snail_corr_attack_1.png": [
+    366,
+    454,
+    0
+   ],
+   "fossil_snail_corr_attack_2.png": [
+    391,
+    388,
+    0
+   ],
+   "fossil_snail_corr_attack_3.png": [
+    456,
+    394,
+    0
+   ],
+   "fossil_snail_corr_attack_4.png": [
+    366,
+    431,
+    0
+   ],
+   "fossil_snail_corr_cast_1.png": [
+    382,
+    481,
+    0
+   ],
+   "fossil_snail_corr_cast_2.png": [
+    393,
+    402,
+    0
+   ],
+   "fossil_snail_corr_cast_3.png": [
+    390,
+    403,
+    0
+   ],
+   "fossil_snail_corr_cast_4.png": [
+    383,
+    413,
+    0
+   ],
+   "fossil_snail_corr_ultimate_1.png": [
+    392,
+    340,
+    0
+   ],
+   "fossil_snail_corr_ultimate_2.png": [
+    390,
+    239,
+    0
+   ],
+   "fossil_snail_corr_ultimate_3.png": [
+    418,
+    222,
+    0
+   ],
+   "fossil_snail_corr_ultimate_4.png": [
+    374,
+    439,
+    0
+   ],
+   "fossil_snail_corr_sacrifice_1.png": [
+    448,
+    430,
+    0
+   ],
+   "fossil_snail_corr_sacrifice_2.png": [
+    411,
+    307,
+    0
+   ],
+   "fossil_snail_corr_sacrifice_3.png": [
+    481,
+    285,
+    0
+   ],
+   "fossil_snail_corr_sacrifice_4.png": [
+    415,
+    454,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "root_crawler": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\root_crawler\\cat\\root_crawler_corr_master.png",
+  "sha": "d202f4212a0532490d6171c99479ebd5618425f7d49e6722c27286d750b7c3c7",
+  "bbox": [
+   0,
+   0,
+   1465,
+   950
+  ],
+  "co": [
+   1465,
+   950
+  ],
+  "diem": {
+   "root_crawler_corr_attack_1.png": [
+    354,
+    405,
+    0
+   ],
+   "root_crawler_corr_attack_2.png": [
+    409,
+    349,
+    0
+   ],
+   "root_crawler_corr_attack_3.png": [
+    484,
+    363,
+    0
+   ],
+   "root_crawler_corr_attack_4.png": [
+    410,
+    341,
+    0
+   ],
+   "root_crawler_corr_cast_1.png": [
+    252,
+    369,
+    0
+   ],
+   "root_crawler_corr_cast_2.png": [
+    251,
+    310,
+    0
+   ],
+   "root_crawler_corr_cast_3.png": [
+    290,
+    320,
+    0
+   ],
+   "root_crawler_corr_cast_4.png": [
+    270,
+    337,
+    0
+   ],
+   "root_crawler_corr_ultimate_1.png": [
+    261,
+    384,
+    0
+   ],
+   "root_crawler_corr_ultimate_2.png": [
+    263,
+    349,
+    0
+   ],
+   "root_crawler_corr_ultimate_3.png": [
+    275,
+    321,
+    0
+   ],
+   "root_crawler_corr_ultimate_4.png": [
+    258,
+    375,
+    0
+   ],
+   "root_crawler_corr_sacrifice_1.png": [
+    266,
+    339,
+    0
+   ],
+   "root_crawler_corr_sacrifice_2.png": [
+    248,
+    305,
+    0
+   ],
+   "root_crawler_corr_sacrifice_3.png": [
+    277,
+    312,
+    0
+   ],
+   "root_crawler_corr_sacrifice_4.png": [
+    256,
+    362,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "cairn_spirit": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cairn_spirit\\cat\\cairn_spirit_corr_master.png",
+  "sha": "231b2f53703d072e7ba18c572479093c8b123e1615003f237367f841ae738cd8",
+  "bbox": [
+   0,
+   0,
+   1111,
+   1126
+  ],
+  "co": [
+   1111,
+   1126
+  ],
+  "diem": {
+   "cairn_spirit_corr_attack_1.png": [
+    307,
+    248,
+    0
+   ],
+   "cairn_spirit_corr_attack_2.png": [
+    395,
+    250,
+    0
+   ],
+   "cairn_spirit_corr_attack_3.png": [
+    416,
+    251,
+    0
+   ],
+   "cairn_spirit_corr_attack_4.png": [
+    376,
+    279,
+    0
+   ],
+   "cairn_spirit_corr_cast_1.png": [
+    332,
+    164,
+    0
+   ],
+   "cairn_spirit_corr_cast_2.png": [
+    333,
+    103,
+    0
+   ],
+   "cairn_spirit_corr_cast_3.png": [
+    428,
+    207,
+    0
+   ],
+   "cairn_spirit_corr_cast_4.png": [
+    331,
+    122,
+    0
+   ],
+   "cairn_spirit_corr_ultimate_1.png": [
+    337,
+    258,
+    0
+   ],
+   "cairn_spirit_corr_ultimate_2.png": [
+    322,
+    169,
+    0
+   ],
+   "cairn_spirit_corr_ultimate_3.png": [
+    335,
+    115,
+    0
+   ],
+   "cairn_spirit_corr_ultimate_4.png": [
+    335,
+    246,
+    0
+   ],
+   "cairn_spirit_corr_sacrifice_1.png": [
+    333,
+    174,
+    0
+   ],
+   "cairn_spirit_corr_sacrifice_2.png": [
+    320,
+    170,
+    0
+   ],
+   "cairn_spirit_corr_sacrifice_3.png": [
+    336,
+    125,
+    0
+   ],
+   "cairn_spirit_corr_sacrifice_4.png": [
+    351,
+    195,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "cliff_rhino": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cliff_rhino\\cat\\cliff_rhino_corr_master.png",
+  "sha": "f3800138a02da33a03644263401f4788e983c5788aa999a773baa566bc985c00",
+  "bbox": [
+   0,
+   0,
+   1439,
+   892
+  ],
+  "co": [
+   1439,
+   892
+  ],
+  "diem": {
+   "cliff_rhino_corr_attack_1.png": [
+    444,
+    384,
+    0
+   ],
+   "cliff_rhino_corr_attack_2.png": [
+    460,
+    268,
+    0
+   ],
+   "cliff_rhino_corr_attack_3.png": [
+    479,
+    350,
+    0
+   ],
+   "cliff_rhino_corr_attack_4.png": [
+    450,
+    342,
+    0
+   ],
+   "cliff_rhino_corr_cast_1.png": [
+    361,
+    414,
+    0
+   ],
+   "cliff_rhino_corr_cast_2.png": [
+    375,
+    338,
+    0
+   ],
+   "cliff_rhino_corr_cast_3.png": [
+    398,
+    304,
+    0
+   ],
+   "cliff_rhino_corr_cast_4.png": [
+    371,
+    403,
+    0
+   ],
+   "cliff_rhino_corr_ultimate_1.png": [
+    462,
+    402,
+    0
+   ],
+   "cliff_rhino_corr_ultimate_2.png": [
+    412,
+    142,
+    0
+   ],
+   "cliff_rhino_corr_ultimate_3.png": [
+    460,
+    485,
+    0
+   ],
+   "cliff_rhino_corr_ultimate_4.png": [
+    461,
+    369,
+    0
+   ],
+   "cliff_rhino_corr_sacrifice_1.png": [
+    459,
+    389,
+    0
+   ],
+   "cliff_rhino_corr_sacrifice_2.png": [
+    457,
+    346,
+    0
+   ],
+   "cliff_rhino_corr_sacrifice_3.png": [
+    457,
+    198,
+    0
+   ],
+   "cliff_rhino_corr_sacrifice_4.png": [
+    465,
+    407,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "spark_squirrel": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\spark_squirrel\\cat\\spark_squirrel_corr_master.png",
+  "sha": "1dc8e2ab2ae3be4e87f62b7d148d30fb2f8640401a6f5b87270116d1d27ef9d1",
+  "bbox": [
+   21,
+   42,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "spark_squirrel_corr_attack_1.png": [
+    377,
+    454,
+    0
+   ],
+   "spark_squirrel_corr_attack_2.png": [
+    405,
+    377,
+    0
+   ],
+   "spark_squirrel_corr_attack_3.png": [
+    445,
+    401,
+    0
+   ],
+   "spark_squirrel_corr_attack_4.png": [
+    389,
+    425,
+    0
+   ],
+   "spark_squirrel_corr_cast_1.png": [
+    391,
+    308,
+    0
+   ],
+   "spark_squirrel_corr_cast_2.png": [
+    396,
+    366,
+    0
+   ],
+   "spark_squirrel_corr_cast_3.png": [
+    426,
+    331,
+    0
+   ],
+   "spark_squirrel_corr_cast_4.png": [
+    401,
+    382,
+    0
+   ],
+   "spark_squirrel_corr_ultimate_1.png": [
+    392,
+    364,
+    0
+   ],
+   "spark_squirrel_corr_ultimate_2.png": [
+    373,
+    134,
+    0
+   ],
+   "spark_squirrel_corr_ultimate_3.png": [
+    486,
+    243,
+    0
+   ],
+   "spark_squirrel_corr_ultimate_4.png": [
+    395,
+    320,
+    0
+   ],
+   "spark_squirrel_corr_sacrifice_1.png": [
+    322,
+    467,
+    0
+   ],
+   "spark_squirrel_corr_sacrifice_2.png": [
+    289,
+    325,
+    0
+   ],
+   "spark_squirrel_corr_sacrifice_3.png": [
+    422,
+    350,
+    0
+   ],
+   "spark_squirrel_corr_sacrifice_4.png": [
+    369,
+    478,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "cloud_puffer": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\cloud_puffer\\cat\\cloud_puffer_corr_master.png",
+  "sha": "66b59189e4fd7e854591c3e39c7bdc056ac89a571f97fddac4521a16f76ad340",
+  "bbox": [
+   50,
+   22,
+   462,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "cloud_puffer_corr_attack_1.png": [
+    346,
+    283,
+    0
+   ],
+   "cloud_puffer_corr_attack_2.png": [
+    402,
+    287,
+    0
+   ],
+   "cloud_puffer_corr_attack_3.png": [
+    449,
+    268,
+    0
+   ],
+   "cloud_puffer_corr_attack_4.png": [
+    373,
+    300,
+    0
+   ],
+   "cloud_puffer_corr_cast_1.png": [
+    366,
+    257,
+    0
+   ],
+   "cloud_puffer_corr_cast_2.png": [
+    380,
+    265,
+    0
+   ],
+   "cloud_puffer_corr_cast_3.png": [
+    400,
+    272,
+    0
+   ],
+   "cloud_puffer_corr_cast_4.png": [
+    372,
+    284,
+    0
+   ],
+   "cloud_puffer_corr_ultimate_1.png": [
+    348,
+    317,
+    0
+   ],
+   "cloud_puffer_corr_ultimate_2.png": [
+    372,
+    247,
+    0
+   ],
+   "cloud_puffer_corr_ultimate_3.png": [
+    386,
+    253,
+    0
+   ],
+   "cloud_puffer_corr_ultimate_4.png": [
+    357,
+    315,
+    0
+   ],
+   "cloud_puffer_corr_sacrifice_1.png": [
+    354,
+    309,
+    0
+   ],
+   "cloud_puffer_corr_sacrifice_2.png": [
+    360,
+    269,
+    0
+   ],
+   "cloud_puffer_corr_sacrifice_3.png": [
+    394,
+    285,
+    0
+   ],
+   "cloud_puffer_corr_sacrifice_4.png": [
+    365,
+    290,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "kite_ray": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\kite_ray\\cat\\kite_ray_corr_master.png",
+  "sha": "9ab9b00a7073e6098e837e21eb3a657474e2096253e320ee505d3b68e2b4ed4e",
+  "bbox": [
+   21,
+   230,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "kite_ray_corr_attack_1.png": [
+    368,
+    285,
+    0
+   ],
+   "kite_ray_corr_attack_2.png": [
+    459,
+    261,
+    0
+   ],
+   "kite_ray_corr_attack_3.png": [
+    482,
+    245,
+    0
+   ],
+   "kite_ray_corr_attack_4.png": [
+    436,
+    208,
+    0
+   ],
+   "kite_ray_corr_cast_1.png": [
+    399,
+    254,
+    0
+   ],
+   "kite_ray_corr_cast_2.png": [
+    415,
+    194,
+    0
+   ],
+   "kite_ray_corr_cast_3.png": [
+    449,
+    273,
+    0
+   ],
+   "kite_ray_corr_cast_4.png": [
+    421,
+    258,
+    0
+   ],
+   "kite_ray_corr_ultimate_1.png": [
+    391,
+    287,
+    0
+   ],
+   "kite_ray_corr_ultimate_2.png": [
+    425,
+    167,
+    0
+   ],
+   "kite_ray_corr_ultimate_3.png": [
+    456,
+    309,
+    0
+   ],
+   "kite_ray_corr_ultimate_4.png": [
+    410,
+    260,
+    0
+   ],
+   "kite_ray_corr_sacrifice_1.png": [
+    383,
+    266,
+    0
+   ],
+   "kite_ray_corr_sacrifice_2.png": [
+    432,
+    219,
+    0
+   ],
+   "kite_ray_corr_sacrifice_3.png": [
+    446,
+    231,
+    0
+   ],
+   "kite_ray_corr_sacrifice_4.png": [
+    380,
+    276,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "rod_crane": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\rod_crane\\cat\\rod_crane_corr_master.png",
+  "sha": "3ff8d6327b888284e8ed6ba18264cb5e9a9bd697ee0a8b59d735db717f2f9afb",
+  "bbox": [
+   71,
+   22,
+   440,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "rod_crane_corr_attack_1.png": [
+    416,
+    301,
+    0
+   ],
+   "rod_crane_corr_attack_2.png": [
+    475,
+    272,
+    0
+   ],
+   "rod_crane_corr_attack_3.png": [
+    485,
+    339,
+    0
+   ],
+   "rod_crane_corr_attack_4.png": [
+    436,
+    259,
+    0
+   ],
+   "rod_crane_corr_cast_1.png": [
+    450,
+    325,
+    0
+   ],
+   "rod_crane_corr_cast_2.png": [
+    444,
+    134,
+    0
+   ],
+   "rod_crane_corr_cast_3.png": [
+    486,
+    247,
+    0
+   ],
+   "rod_crane_corr_cast_4.png": [
+    437,
+    256,
+    0
+   ],
+   "rod_crane_corr_ultimate_1.png": [
+    481,
+    482,
+    0
+   ],
+   "rod_crane_corr_ultimate_2.png": [
+    411,
+    149,
+    0
+   ],
+   "rod_crane_corr_ultimate_3.png": [
+    483,
+    229,
+    0
+   ],
+   "rod_crane_corr_ultimate_4.png": [
+    478,
+    407,
+    0
+   ],
+   "rod_crane_corr_sacrifice_1.png": [
+    426,
+    343,
+    0
+   ],
+   "rod_crane_corr_sacrifice_2.png": [
+    416,
+    179,
+    0
+   ],
+   "rod_crane_corr_sacrifice_3.png": [
+    477,
+    244,
+    0
+   ],
+   "rod_crane_corr_sacrifice_4.png": [
+    420,
+    356,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "floating_mantis": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\floating_mantis\\cat\\floating_mantis_corr_master.png",
+  "sha": "e639cd590286bddade87b16dee7acbc8976f5033240a47e966dcad32cbce7116",
+  "bbox": [
+   54,
+   22,
+   457,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "floating_mantis_corr_attack_1.png": [
+    300,
+    365,
+    0
+   ],
+   "floating_mantis_corr_attack_2.png": [
+    420,
+    187,
+    0
+   ],
+   "floating_mantis_corr_attack_3.png": [
+    464,
+    280,
+    0
+   ],
+   "floating_mantis_corr_attack_4.png": [
+    347,
+    295,
+    0
+   ],
+   "floating_mantis_corr_cast_1.png": [
+    392,
+    315,
+    0
+   ],
+   "floating_mantis_corr_cast_2.png": [
+    382,
+    245,
+    0
+   ],
+   "floating_mantis_corr_cast_3.png": [
+    472,
+    260,
+    0
+   ],
+   "floating_mantis_corr_cast_4.png": [
+    364,
+    339,
+    0
+   ],
+   "floating_mantis_corr_ultimate_1.png": [
+    415,
+    195,
+    0
+   ],
+   "floating_mantis_corr_ultimate_2.png": [
+    401,
+    197,
+    0
+   ],
+   "floating_mantis_corr_ultimate_3.png": [
+    481,
+    423,
+    0
+   ],
+   "floating_mantis_corr_ultimate_4.png": [
+    322,
+    421,
+    0
+   ],
+   "floating_mantis_corr_sacrifice_1.png": [
+    325,
+    350,
+    0
+   ],
+   "floating_mantis_corr_sacrifice_2.png": [
+    316,
+    296,
+    0
+   ],
+   "floating_mantis_corr_sacrifice_3.png": [
+    452,
+    271,
+    0
+   ],
+   "floating_mantis_corr_sacrifice_4.png": [
+    330,
+    391,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "storm_yak": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\storm_yak\\cat\\storm_yak_corr_master.png",
+  "sha": "ab38a2a5507fe15a965c4862cee76168268d1d99b6837b18e5ee1d702cfc6b6b",
+  "bbox": [
+   21,
+   166,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "storm_yak_corr_attack_1.png": [
+    436,
+    346,
+    0
+   ],
+   "storm_yak_corr_attack_2.png": [
+    473,
+    307,
+    0
+   ],
+   "storm_yak_corr_attack_3.png": [
+    492,
+    362,
+    0
+   ],
+   "storm_yak_corr_attack_4.png": [
+    467,
+    226,
+    0
+   ],
+   "storm_yak_corr_cast_1.png": [
+    481,
+    346,
+    0
+   ],
+   "storm_yak_corr_cast_2.png": [
+    440,
+    208,
+    0
+   ],
+   "storm_yak_corr_cast_3.png": [
+    488,
+    281,
+    0
+   ],
+   "storm_yak_corr_cast_4.png": [
+    482,
+    310,
+    0
+   ],
+   "storm_yak_corr_ultimate_1.png": [
+    464,
+    403,
+    0
+   ],
+   "storm_yak_corr_ultimate_2.png": [
+    395,
+    97,
+    0
+   ],
+   "storm_yak_corr_ultimate_3.png": [
+    487,
+    358,
+    0
+   ],
+   "storm_yak_corr_ultimate_4.png": [
+    460,
+    370,
+    0
+   ],
+   "storm_yak_corr_sacrifice_1.png": [
+    473,
+    307,
+    0
+   ],
+   "storm_yak_corr_sacrifice_2.png": [
+    427,
+    187,
+    0
+   ],
+   "storm_yak_corr_sacrifice_3.png": [
+    478,
+    302,
+    0
+   ],
+   "storm_yak_corr_sacrifice_4.png": [
+    476,
+    398,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "insomnia_bat": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\insomnia_bat\\cat\\insomnia_bat_corr_master.png",
+  "sha": "275bd89c2fe77c432b68749cfdd48a16bb9b9a1e50efe010f92ad7fa9b5a23f3",
+  "bbox": [
+   42,
+   232,
+   470,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "insomnia_bat_corr_attack_1.png": [
+    313,
+    275,
+    0
+   ],
+   "insomnia_bat_corr_attack_2.png": [
+    359,
+    256,
+    0
+   ],
+   "insomnia_bat_corr_attack_3.png": [
+    477,
+    247,
+    0
+   ],
+   "insomnia_bat_corr_attack_4.png": [
+    362,
+    242,
+    0
+   ],
+   "insomnia_bat_corr_cast_1.png": [
+    339,
+    273,
+    0
+   ],
+   "insomnia_bat_corr_cast_2.png": [
+    340,
+    231,
+    0
+   ],
+   "insomnia_bat_corr_cast_3.png": [
+    350,
+    240,
+    0
+   ],
+   "insomnia_bat_corr_cast_4.png": [
+    342,
+    260,
+    0
+   ],
+   "insomnia_bat_corr_ultimate_1.png": [
+    351,
+    302,
+    0
+   ],
+   "insomnia_bat_corr_ultimate_2.png": [
+    332,
+    212,
+    0
+   ],
+   "insomnia_bat_corr_ultimate_3.png": [
+    388,
+    232,
+    0
+   ],
+   "insomnia_bat_corr_ultimate_4.png": [
+    347,
+    275,
+    0
+   ],
+   "insomnia_bat_corr_sacrifice_1.png": [
+    325,
+    275,
+    0
+   ],
+   "insomnia_bat_corr_sacrifice_2.png": [
+    326,
+    229,
+    0
+   ],
+   "insomnia_bat_corr_sacrifice_3.png": [
+    350,
+    240,
+    0
+   ],
+   "insomnia_bat_corr_sacrifice_4.png": [
+    327,
+    290,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "lantern_snail": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\lantern_snail\\cat\\lantern_snail_corr_master.png",
+  "sha": "7a0acfede966a5fc5d0fc78b8ecdef9feb58a6a9570f5b0c3b69adbdd9e8fe40",
+  "bbox": [
+   49,
+   215,
+   463,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "lantern_snail_corr_attack_1.png": [
+    290,
+    455,
+    0
+   ],
+   "lantern_snail_corr_attack_2.png": [
+    344,
+    422,
+    0
+   ],
+   "lantern_snail_corr_attack_3.png": [
+    469,
+    376,
+    0
+   ],
+   "lantern_snail_corr_attack_4.png": [
+    358,
+    381,
+    0
+   ],
+   "lantern_snail_corr_cast_1.png": [
+    336,
+    468,
+    0
+   ],
+   "lantern_snail_corr_cast_2.png": [
+    328,
+    376,
+    0
+   ],
+   "lantern_snail_corr_cast_3.png": [
+    369,
+    306,
+    0
+   ],
+   "lantern_snail_corr_cast_4.png": [
+    326,
+    410,
+    0
+   ],
+   "lantern_snail_corr_ultimate_1.png": [
+    347,
+    473,
+    0
+   ],
+   "lantern_snail_corr_ultimate_2.png": [
+    354,
+    334,
+    0
+   ],
+   "lantern_snail_corr_ultimate_3.png": [
+    365,
+    290,
+    0
+   ],
+   "lantern_snail_corr_ultimate_4.png": [
+    328,
+    431,
+    0
+   ],
+   "lantern_snail_corr_sacrifice_1.png": [
+    314,
+    441,
+    0
+   ],
+   "lantern_snail_corr_sacrifice_2.png": [
+    346,
+    341,
+    0
+   ],
+   "lantern_snail_corr_sacrifice_3.png": [
+    332,
+    395,
+    0
+   ],
+   "lantern_snail_corr_sacrifice_4.png": [
+    309,
+    441,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "web_weaver": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\web_weaver\\cat\\web_weaver_corr_master.png",
+  "sha": "12babc1a3f1435480d55b69fe0c429723b1a97019bce9971cf2af90488fc4b4c",
+  "bbox": [
+   21,
+   126,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "web_weaver_corr_attack_1.png": [
+    360,
+    418,
+    0
+   ],
+   "web_weaver_corr_attack_2.png": [
+    385,
+    360,
+    0
+   ],
+   "web_weaver_corr_attack_3.png": [
+    434,
+    324,
+    0
+   ],
+   "web_weaver_corr_attack_4.png": [
+    389,
+    375,
+    0
+   ],
+   "web_weaver_corr_cast_1.png": [
+    403,
+    327,
+    0
+   ],
+   "web_weaver_corr_cast_2.png": [
+    382,
+    327,
+    0
+   ],
+   "web_weaver_corr_cast_3.png": [
+    407,
+    262,
+    0
+   ],
+   "web_weaver_corr_cast_4.png": [
+    393,
+    373,
+    0
+   ],
+   "web_weaver_corr_ultimate_1.png": [
+    372,
+    418,
+    0
+   ],
+   "web_weaver_corr_ultimate_2.png": [
+    363,
+    337,
+    0
+   ],
+   "web_weaver_corr_ultimate_3.png": [
+    352,
+    308,
+    0
+   ],
+   "web_weaver_corr_ultimate_4.png": [
+    331,
+    435,
+    0
+   ],
+   "web_weaver_corr_sacrifice_1.png": [
+    363,
+    406,
+    0
+   ],
+   "web_weaver_corr_sacrifice_2.png": [
+    405,
+    253,
+    0
+   ],
+   "web_weaver_corr_sacrifice_3.png": [
+    393,
+    341,
+    0
+   ],
+   "web_weaver_corr_sacrifice_4.png": [
+    382,
+    418,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "yawn_toad": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\yawn_toad\\cat\\yawn_toad_corr_master.png",
+  "sha": "4a63dae55c08d1d92507db07164e99520bbb2fe4973b51dc2d7d591f43f29667",
+  "bbox": [
+   21,
+   118,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "yawn_toad_corr_attack_1.png": [
+    407,
+    340,
+    0
+   ],
+   "yawn_toad_corr_attack_2.png": [
+    405,
+    250,
+    0
+   ],
+   "yawn_toad_corr_attack_3.png": [
+    444,
+    249,
+    0
+   ],
+   "yawn_toad_corr_attack_4.png": [
+    432,
+    340,
+    0
+   ],
+   "yawn_toad_corr_cast_1.png": [
+    412,
+    371,
+    0
+   ],
+   "yawn_toad_corr_cast_2.png": [
+    410,
+    294,
+    0
+   ],
+   "yawn_toad_corr_cast_3.png": [
+    424,
+    255,
+    0
+   ],
+   "yawn_toad_corr_cast_4.png": [
+    425,
+    320,
+    0
+   ],
+   "yawn_toad_corr_ultimate_1.png": [
+    409,
+    367,
+    0
+   ],
+   "yawn_toad_corr_ultimate_2.png": [
+    377,
+    211,
+    0
+   ],
+   "yawn_toad_corr_ultimate_3.png": [
+    394,
+    140,
+    0
+   ],
+   "yawn_toad_corr_ultimate_4.png": [
+    403,
+    360,
+    0
+   ],
+   "yawn_toad_corr_sacrifice_1.png": [
+    420,
+    434,
+    0
+   ],
+   "yawn_toad_corr_sacrifice_2.png": [
+    415,
+    223,
+    0
+   ],
+   "yawn_toad_corr_sacrifice_3.png": [
+    432,
+    243,
+    0
+   ],
+   "yawn_toad_corr_sacrifice_4.png": [
+    421,
+    400,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "thistle_hedgehog": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\thistle_hedgehog\\cat\\thistle_hedgehog_corr_master.png",
+  "sha": "040b3f9b83af06b885272d175be6db74c45cec72d6f4923ff9a91005bcd5390d",
+  "bbox": [
+   21,
+   165,
+   491,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "thistle_hedgehog_corr_attack_1.png": [
+    383,
+    439,
+    0
+   ],
+   "thistle_hedgehog_corr_attack_2.png": [
+    428,
+    336,
+    0
+   ],
+   "thistle_hedgehog_corr_attack_3.png": [
+    452,
+    357,
+    0
+   ],
+   "thistle_hedgehog_corr_attack_4.png": [
+    438,
+    410,
+    0
+   ],
+   "thistle_hedgehog_corr_cast_1.png": [
+    381,
+    237,
+    0
+   ],
+   "thistle_hedgehog_corr_cast_2.png": [
+    422,
+    315,
+    0
+   ],
+   "thistle_hedgehog_corr_cast_3.png": [
+    386,
+    230,
+    0
+   ],
+   "thistle_hedgehog_corr_cast_4.png": [
+    420,
+    293,
+    0
+   ],
+   "thistle_hedgehog_corr_ultimate_1.png": [
+    362,
+    364,
+    0
+   ],
+   "thistle_hedgehog_corr_ultimate_2.png": [
+    341,
+    220,
+    0
+   ],
+   "thistle_hedgehog_corr_ultimate_3.png": [
+    395,
+    223,
+    0
+   ],
+   "thistle_hedgehog_corr_ultimate_4.png": [
+    391,
+    353,
+    0
+   ],
+   "thistle_hedgehog_corr_sacrifice_1.png": [
+    373,
+    443,
+    0
+   ],
+   "thistle_hedgehog_corr_sacrifice_2.png": [
+    415,
+    283,
+    0
+   ],
+   "thistle_hedgehog_corr_sacrifice_3.png": [
+    437,
+    338,
+    0
+   ],
+   "thistle_hedgehog_corr_sacrifice_4.png": [
+    390,
+    436,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "nightmare_stag": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\nightmare_stag\\cat\\nightmare_stag_corr_master.png",
+  "sha": "907d6f9b6e959b0b2d3fbdf0081bf3a26c57eb058f7ac49eeb5d26aaff12303f",
+  "bbox": [
+   66,
+   218,
+   459,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "nightmare_stag_corr_attack_1.png": [
+    442,
+    340,
+    0
+   ],
+   "nightmare_stag_corr_attack_2.png": [
+    446,
+    255,
+    0
+   ],
+   "nightmare_stag_corr_attack_3.png": [
+    485,
+    388,
+    0
+   ],
+   "nightmare_stag_corr_attack_4.png": [
+    454,
+    382,
+    0
+   ],
+   "nightmare_stag_corr_cast_1.png": [
+    398,
+    189,
+    0
+   ],
+   "nightmare_stag_corr_cast_2.png": [
+    425,
+    185,
+    0
+   ],
+   "nightmare_stag_corr_cast_3.png": [
+    448,
+    306,
+    0
+   ],
+   "nightmare_stag_corr_cast_4.png": [
+    441,
+    298,
+    0
+   ],
+   "nightmare_stag_corr_ultimate_1.png": [
+    452,
+    430,
+    0
+   ],
+   "nightmare_stag_corr_ultimate_2.png": [
+    346,
+    147,
+    0
+   ],
+   "nightmare_stag_corr_ultimate_3.png": [
+    480,
+    230,
+    0
+   ],
+   "nightmare_stag_corr_ultimate_4.png": [
+    458,
+    342,
+    0
+   ],
+   "nightmare_stag_corr_sacrifice_1.png": [
+    330,
+    416,
+    0
+   ],
+   "nightmare_stag_corr_sacrifice_2.png": [
+    353,
+    243,
+    0
+   ],
+   "nightmare_stag_corr_sacrifice_3.png": [
+    374,
+    315,
+    0
+   ],
+   "nightmare_stag_corr_sacrifice_4.png": [
+    340,
+    399,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "wick_mouse": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\wick_mouse\\cat\\wick_mouse_corr_master.png",
+  "sha": "cddc8bd553291bef58ef5fbd7932ea2dbe42831ed781b6eb8a8364c0e2c7ae7b",
+  "bbox": [
+   61,
+   208,
+   450,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "wick_mouse_corr_attack_1.png": [
+    343,
+    461,
+    0
+   ],
+   "wick_mouse_corr_attack_2.png": [
+    408,
+    369,
+    0
+   ],
+   "wick_mouse_corr_attack_3.png": [
+    436,
+    401,
+    0
+   ],
+   "wick_mouse_corr_attack_4.png": [
+    397,
+    440,
+    0
+   ],
+   "wick_mouse_corr_cast_1.png": [
+    377,
+    306,
+    0
+   ],
+   "wick_mouse_corr_cast_2.png": [
+    361,
+    432,
+    0
+   ],
+   "wick_mouse_corr_cast_3.png": [
+    422,
+    337,
+    0
+   ],
+   "wick_mouse_corr_cast_4.png": [
+    379,
+    387,
+    0
+   ],
+   "wick_mouse_corr_ultimate_1.png": [
+    349,
+    469,
+    0
+   ],
+   "wick_mouse_corr_ultimate_2.png": [
+    302,
+    262,
+    0
+   ],
+   "wick_mouse_corr_ultimate_3.png": [
+    421,
+    323,
+    0
+   ],
+   "wick_mouse_corr_ultimate_4.png": [
+    349,
+    447,
+    0
+   ],
+   "wick_mouse_corr_sacrifice_1.png": [
+    349,
+    448,
+    0
+   ],
+   "wick_mouse_corr_sacrifice_2.png": [
+    378,
+    299,
+    0
+   ],
+   "wick_mouse_corr_sacrifice_3.png": [
+    388,
+    363,
+    0
+   ],
+   "wick_mouse_corr_sacrifice_4.png": [
+    362,
+    460,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "glass_moth": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\glass_moth\\cat\\glass_moth_corr_master.png",
+  "sha": "c3c5e464eb0a794738ca73aec6b00a39aa8ba5253d5a873bb591bcc4e121f292",
+  "bbox": [
+   62,
+   98,
+   442,
+   376
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "glass_moth_corr_attack_1.png": [
+    328,
+    371,
+    0
+   ],
+   "glass_moth_corr_attack_2.png": [
+    436,
+    221,
+    0
+   ],
+   "glass_moth_corr_attack_3.png": [
+    463,
+    282,
+    0
+   ],
+   "glass_moth_corr_attack_4.png": [
+    433,
+    298,
+    0
+   ],
+   "glass_moth_corr_cast_1.png": [
+    433,
+    256,
+    0
+   ],
+   "glass_moth_corr_cast_2.png": [
+    434,
+    219,
+    0
+   ],
+   "glass_moth_corr_cast_3.png": [
+    399,
+    365,
+    0
+   ],
+   "glass_moth_corr_cast_4.png": [
+    407,
+    348,
+    0
+   ],
+   "glass_moth_corr_ultimate_1.png": [
+    330,
+    374,
+    0
+   ],
+   "glass_moth_corr_ultimate_2.png": [
+    426,
+    170,
+    0
+   ],
+   "glass_moth_corr_ultimate_3.png": [
+    402,
+    394,
+    0
+   ],
+   "glass_moth_corr_ultimate_4.png": [
+    424,
+    231,
+    0
+   ],
+   "glass_moth_corr_sacrifice_1.png": [
+    361,
+    372,
+    0
+   ],
+   "glass_moth_corr_sacrifice_2.png": [
+    433,
+    261,
+    0
+   ],
+   "glass_moth_corr_sacrifice_3.png": [
+    442,
+    287,
+    0
+   ],
+   "glass_moth_corr_sacrifice_4.png": [
+    357,
+    355,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "lamp_post_stork": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_post_stork\\cat\\lamp_post_stork_corr_master.png",
+  "sha": "e47d61484ec54beefd1e3e559b60998c8530adc4b4a310163df3377060f8f022",
+  "bbox": [
+   75,
+   83,
+   436,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "lamp_post_stork_corr_attack_1.png": [
+    338,
+    261,
+    0
+   ],
+   "lamp_post_stork_corr_attack_2.png": [
+    480,
+    228,
+    0
+   ],
+   "lamp_post_stork_corr_attack_3.png": [
+    474,
+    271,
+    0
+   ],
+   "lamp_post_stork_corr_attack_4.png": [
+    423,
+    259,
+    0
+   ],
+   "lamp_post_stork_corr_cast_1.png": [
+    325,
+    122,
+    0
+   ],
+   "lamp_post_stork_corr_cast_2.png": [
+    309,
+    91,
+    0
+   ],
+   "lamp_post_stork_corr_cast_3.png": [
+    380,
+    193,
+    0
+   ],
+   "lamp_post_stork_corr_cast_4.png": [
+    331,
+    150,
+    0
+   ],
+   "lamp_post_stork_corr_ultimate_1.png": [
+    328,
+    160,
+    0
+   ],
+   "lamp_post_stork_corr_ultimate_2.png": [
+    346,
+    104,
+    0
+   ],
+   "lamp_post_stork_corr_ultimate_3.png": [
+    426,
+    355,
+    0
+   ],
+   "lamp_post_stork_corr_ultimate_4.png": [
+    383,
+    300,
+    0
+   ],
+   "lamp_post_stork_corr_sacrifice_1.png": [
+    407,
+    338,
+    0
+   ],
+   "lamp_post_stork_corr_sacrifice_2.png": [
+    348,
+    117,
+    0
+   ],
+   "lamp_post_stork_corr_sacrifice_3.png": [
+    363,
+    126,
+    0
+   ],
+   "lamp_post_stork_corr_sacrifice_4.png": [
+    404,
+    284,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "soot_cat": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\soot_cat\\cat\\soot_cat_corr_master.png",
+  "sha": "9dbdea2bf546b1f4a26866a8d9dbd3d95dc3474c77ad340d49133aeb6df57c6a",
+  "bbox": [
+   54,
+   222,
+   457,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "soot_cat_corr_attack_1.png": [
+    375,
+    440,
+    0
+   ],
+   "soot_cat_corr_attack_2.png": [
+    397,
+    331,
+    0
+   ],
+   "soot_cat_corr_attack_3.png": [
+    413,
+    374,
+    0
+   ],
+   "soot_cat_corr_attack_4.png": [
+    398,
+    438,
+    0
+   ],
+   "soot_cat_corr_cast_1.png": [
+    422,
+    342,
+    0
+   ],
+   "soot_cat_corr_cast_2.png": [
+    424,
+    319,
+    0
+   ],
+   "soot_cat_corr_cast_3.png": [
+    417,
+    296,
+    0
+   ],
+   "soot_cat_corr_cast_4.png": [
+    410,
+    409,
+    0
+   ],
+   "soot_cat_corr_ultimate_1.png": [
+    412,
+    477,
+    0
+   ],
+   "soot_cat_corr_ultimate_2.png": [
+    346,
+    207,
+    0
+   ],
+   "soot_cat_corr_ultimate_3.png": [
+    413,
+    296,
+    0
+   ],
+   "soot_cat_corr_ultimate_4.png": [
+    419,
+    431,
+    0
+   ],
+   "soot_cat_corr_sacrifice_1.png": [
+    387,
+    476,
+    0
+   ],
+   "soot_cat_corr_sacrifice_2.png": [
+    404,
+    302,
+    0
+   ],
+   "soot_cat_corr_sacrifice_3.png": [
+    427,
+    356,
+    0
+   ],
+   "soot_cat_corr_sacrifice_4.png": [
+    392,
+    414,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "bell_tortoise": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\bell_tortoise\\cat\\bell_tortoise_corr_master.png",
+  "sha": "a824ee0efc553eb55f8808a9acc9a8f78c3fe30afa6b7b57cee8e6d945f8f080",
+  "bbox": [
+   48,
+   164,
+   464,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "bell_tortoise_corr_attack_1.png": [
+    364,
+    457,
+    0
+   ],
+   "bell_tortoise_corr_attack_2.png": [
+    429,
+    408,
+    0
+   ],
+   "bell_tortoise_corr_attack_3.png": [
+    474,
+    392,
+    0
+   ],
+   "bell_tortoise_corr_attack_4.png": [
+    399,
+    470,
+    0
+   ],
+   "bell_tortoise_corr_cast_1.png": [
+    421,
+    386,
+    0
+   ],
+   "bell_tortoise_corr_cast_2.png": [
+    420,
+    352,
+    0
+   ],
+   "bell_tortoise_corr_cast_3.png": [
+    466,
+    366,
+    0
+   ],
+   "bell_tortoise_corr_cast_4.png": [
+    408,
+    444,
+    0
+   ],
+   "bell_tortoise_corr_ultimate_1.png": [
+    407,
+    472,
+    0
+   ],
+   "bell_tortoise_corr_ultimate_2.png": [
+    402,
+    257,
+    0
+   ],
+   "bell_tortoise_corr_ultimate_3.png": [
+    467,
+    405,
+    0
+   ],
+   "bell_tortoise_corr_ultimate_4.png": [
+    415,
+    442,
+    0
+   ],
+   "bell_tortoise_corr_sacrifice_1.png": [
+    410,
+    480,
+    0
+   ],
+   "bell_tortoise_corr_sacrifice_2.png": [
+    418,
+    372,
+    0
+   ],
+   "bell_tortoise_corr_sacrifice_3.png": [
+    443,
+    389,
+    0
+   ],
+   "bell_tortoise_corr_sacrifice_4.png": [
+    412,
+    466,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "dark_lamp_knight": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\dark_lamp_knight\\cat\\dark_lamp_knight_corr_master.png",
+  "sha": "c918a499e0df8d42fe75d1a1c8224449ac9eac994d5eeb44eb12930dd85efc1d",
+  "bbox": [
+   113,
+   87,
+   398,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "dark_lamp_knight_corr_attack_1.png": [
+    188,
+    350,
+    0
+   ],
+   "dark_lamp_knight_corr_attack_2.png": [
+    144,
+    373,
+    0
+   ],
+   "dark_lamp_knight_corr_attack_3.png": [
+    394,
+    279,
+    0
+   ],
+   "dark_lamp_knight_corr_attack_4.png": [
+    136,
+    421,
+    0
+   ],
+   "dark_lamp_knight_corr_cast_1.png": [
+    263,
+    284,
+    0
+   ],
+   "dark_lamp_knight_corr_cast_2.png": [
+    254,
+    262,
+    0
+   ],
+   "dark_lamp_knight_corr_cast_3.png": [
+    252,
+    302,
+    0
+   ],
+   "dark_lamp_knight_corr_cast_4.png": [
+    245,
+    298,
+    0
+   ],
+   "dark_lamp_knight_corr_ultimate_1.png": [
+    213,
+    398,
+    0
+   ],
+   "dark_lamp_knight_corr_ultimate_2.png": [
+    173,
+    107,
+    0
+   ],
+   "dark_lamp_knight_corr_ultimate_3.png": [
+    296,
+    449,
+    0
+   ],
+   "dark_lamp_knight_corr_ultimate_4.png": [
+    279,
+    325,
+    0
+   ],
+   "dark_lamp_knight_corr_sacrifice_1.png": [
+    254,
+    293,
+    0
+   ],
+   "dark_lamp_knight_corr_sacrifice_2.png": [
+    263,
+    270,
+    0
+   ],
+   "dark_lamp_knight_corr_sacrifice_3.png": [
+    256,
+    309,
+    0
+   ],
+   "dark_lamp_knight_corr_sacrifice_4.png": [
+    256,
+    302,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_forgewing": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_forgewing\\cat\\chimera_forgewing_corr_master.png",
+  "sha": "6c81f70d48a10e0d7d212df7ee1d22f8935cc66834b38846cf6d1b7bd5712f14",
+  "bbox": [
+   225,
+   656,
+   791,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_forgewing_corr_attack_1.png": [
+    695,
+    889,
+    0
+   ],
+   "chimera_forgewing_corr_attack_2.png": [
+    806,
+    777,
+    0
+   ],
+   "chimera_forgewing_corr_attack_3.png": [
+    843,
+    864,
+    0
+   ],
+   "chimera_forgewing_corr_attack_4.png": [
+    746,
+    921,
+    0
+   ],
+   "chimera_forgewing_corr_cast_1.png": [
+    759,
+    896,
+    0
+   ],
+   "chimera_forgewing_corr_cast_2.png": [
+    736,
+    712,
+    0
+   ],
+   "chimera_forgewing_corr_cast_3.png": [
+    793,
+    761,
+    0
+   ],
+   "chimera_forgewing_corr_cast_4.png": [
+    733,
+    896,
+    0
+   ],
+   "chimera_forgewing_corr_ultimate_1.png": [
+    717,
+    890,
+    0
+   ],
+   "chimera_forgewing_corr_ultimate_2.png": [
+    684,
+    651,
+    0
+   ],
+   "chimera_forgewing_corr_ultimate_3.png": [
+    845,
+    812,
+    0
+   ],
+   "chimera_forgewing_corr_ultimate_4.png": [
+    739,
+    884,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_wreckmaw": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_wreckmaw\\cat\\chimera_wreckmaw_corr_master.png",
+  "sha": "071707be9669af3de87cf108dd7b6e85f6c9168b9a0d72f878783656226f3c1a",
+  "bbox": [
+   238,
+   609,
+   767,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_wreckmaw_corr_attack_1.png": [
+    762,
+    788,
+    0
+   ],
+   "chimera_wreckmaw_corr_attack_2.png": [
+    776,
+    626,
+    0
+   ],
+   "chimera_wreckmaw_corr_attack_3.png": [
+    855,
+    710,
+    0
+   ],
+   "chimera_wreckmaw_corr_attack_4.png": [
+    769,
+    784,
+    0
+   ],
+   "chimera_wreckmaw_corr_cast_1.png": [
+    800,
+    789,
+    0
+   ],
+   "chimera_wreckmaw_corr_cast_2.png": [
+    736,
+    618,
+    0
+   ],
+   "chimera_wreckmaw_corr_cast_3.png": [
+    769,
+    689,
+    0
+   ],
+   "chimera_wreckmaw_corr_cast_4.png": [
+    779,
+    805,
+    0
+   ],
+   "chimera_wreckmaw_corr_ultimate_1.png": [
+    829,
+    858,
+    0
+   ],
+   "chimera_wreckmaw_corr_ultimate_2.png": [
+    754,
+    602,
+    0
+   ],
+   "chimera_wreckmaw_corr_ultimate_3.png": [
+    836,
+    660,
+    0
+   ],
+   "chimera_wreckmaw_corr_ultimate_4.png": [
+    771,
+    774,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_idol_warden": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_idol_warden\\cat\\chimera_idol_warden_corr_master.png",
+  "sha": "02a613514c3401a8719f66522ac781e5fbe061f22109e9c86287cc3e857c9b97",
+  "bbox": [
+   272,
+   578,
+   799,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_idol_warden_corr_attack_1.png": [
+    425,
+    804,
+    0
+   ],
+   "chimera_idol_warden_corr_attack_2.png": [
+    410,
+    809,
+    0
+   ],
+   "chimera_idol_warden_corr_attack_3.png": [
+    662,
+    758,
+    0
+   ],
+   "chimera_idol_warden_corr_attack_4.png": [
+    391,
+    840,
+    0
+   ],
+   "chimera_idol_warden_corr_cast_1.png": [
+    549,
+    850,
+    0
+   ],
+   "chimera_idol_warden_corr_cast_2.png": [
+    554,
+    796,
+    0
+   ],
+   "chimera_idol_warden_corr_cast_3.png": [
+    566,
+    873,
+    0
+   ],
+   "chimera_idol_warden_corr_cast_4.png": [
+    532,
+    857,
+    0
+   ],
+   "chimera_idol_warden_corr_ultimate_1.png": [
+    526,
+    884,
+    0
+   ],
+   "chimera_idol_warden_corr_ultimate_2.png": [
+    554,
+    804,
+    0
+   ],
+   "chimera_idol_warden_corr_ultimate_3.png": [
+    635,
+    842,
+    0
+   ],
+   "chimera_idol_warden_corr_ultimate_4.png": [
+    589,
+    869,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_quakeback": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_quakeback\\cat\\chimera_quakeback_corr_master.png",
+  "sha": "b1d8176781edac3941e76429df031bc0d0c56c5200d71500c26c423fa511140a",
+  "bbox": [
+   248,
+   647,
+   763,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_quakeback_corr_attack_1.png": [
+    749,
+    771,
+    0
+   ],
+   "chimera_quakeback_corr_attack_2.png": [
+    830,
+    819,
+    0
+   ],
+   "chimera_quakeback_corr_attack_3.png": [
+    892,
+    843,
+    0
+   ],
+   "chimera_quakeback_corr_attack_4.png": [
+    747,
+    694,
+    0
+   ],
+   "chimera_quakeback_corr_cast_1.png": [
+    774,
+    761,
+    0
+   ],
+   "chimera_quakeback_corr_cast_2.png": [
+    739,
+    660,
+    0
+   ],
+   "chimera_quakeback_corr_cast_3.png": [
+    785,
+    767,
+    0
+   ],
+   "chimera_quakeback_corr_cast_4.png": [
+    755,
+    832,
+    0
+   ],
+   "chimera_quakeback_corr_ultimate_1.png": [
+    764,
+    870,
+    0
+   ],
+   "chimera_quakeback_corr_ultimate_2.png": [
+    749,
+    667,
+    0
+   ],
+   "chimera_quakeback_corr_ultimate_3.png": [
+    835,
+    829,
+    0
+   ],
+   "chimera_quakeback_corr_ultimate_4.png": [
+    761,
+    799,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_tempest": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_tempest\\cat\\chimera_tempest_corr_master.png",
+  "sha": "bfe4b172e10f79ce28540d02f8d70be45c50e8a9d81c2d19596405fb64c43858",
+  "bbox": [
+   255,
+   627,
+   739,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_tempest_corr_attack_1.png": [
+    638,
+    742,
+    0
+   ],
+   "chimera_tempest_corr_attack_2.png": [
+    794,
+    760,
+    0
+   ],
+   "chimera_tempest_corr_attack_3.png": [
+    879,
+    738,
+    0
+   ],
+   "chimera_tempest_corr_attack_4.png": [
+    696,
+    702,
+    0
+   ],
+   "chimera_tempest_corr_cast_1.png": [
+    723,
+    782,
+    0
+   ],
+   "chimera_tempest_corr_cast_2.png": [
+    686,
+    608,
+    0
+   ],
+   "chimera_tempest_corr_cast_3.png": [
+    744,
+    693,
+    0
+   ],
+   "chimera_tempest_corr_cast_4.png": [
+    659,
+    705,
+    0
+   ],
+   "chimera_tempest_corr_ultimate_1.png": [
+    635,
+    792,
+    0
+   ],
+   "chimera_tempest_corr_ultimate_2.png": [
+    565,
+    611,
+    0
+   ],
+   "chimera_tempest_corr_ultimate_3.png": [
+    662,
+    810,
+    0
+   ],
+   "chimera_tempest_corr_ultimate_4.png": [
+    588,
+    762,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_nightterror": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_nightterror\\cat\\chimera_nightterror_corr_master.png",
+  "sha": "56ca72a075df7a815565ccca620a5423ed7638ddce6ecb9b7a56a23e1a78fa40",
+  "bbox": [
+   278,
+   689,
+   770,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_nightterror_corr_attack_1.png": [
+    716,
+    717,
+    0
+   ],
+   "chimera_nightterror_corr_attack_2.png": [
+    786,
+    812,
+    0
+   ],
+   "chimera_nightterror_corr_attack_3.png": [
+    859,
+    797,
+    0
+   ],
+   "chimera_nightterror_corr_attack_4.png": [
+    761,
+    676,
+    0
+   ],
+   "chimera_nightterror_corr_cast_1.png": [
+    681,
+    846,
+    0
+   ],
+   "chimera_nightterror_corr_cast_2.png": [
+    677,
+    699,
+    0
+   ],
+   "chimera_nightterror_corr_cast_3.png": [
+    711,
+    754,
+    0
+   ],
+   "chimera_nightterror_corr_cast_4.png": [
+    675,
+    833,
+    0
+   ],
+   "chimera_nightterror_corr_ultimate_1.png": [
+    778,
+    853,
+    0
+   ],
+   "chimera_nightterror_corr_ultimate_2.png": [
+    733,
+    624,
+    0
+   ],
+   "chimera_nightterror_corr_ultimate_3.png": [
+    877,
+    777,
+    0
+   ],
+   "chimera_nightterror_corr_ultimate_4.png": [
+    780,
+    788,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_blackout": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_blackout\\cat\\chimera_blackout_corr_master.png",
+  "sha": "cfbfda41d06159372a03cf0875510ee3f0d0f0e247fd46d488382d646af73994",
+  "bbox": [
+   247,
+   652,
+   742,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_blackout_corr_attack_1.png": [
+    698,
+    949,
+    0
+   ],
+   "chimera_blackout_corr_attack_2.png": [
+    774,
+    942,
+    0
+   ],
+   "chimera_blackout_corr_attack_3.png": [
+    864,
+    896,
+    0
+   ],
+   "chimera_blackout_corr_attack_4.png": [
+    735,
+    946,
+    0
+   ],
+   "chimera_blackout_corr_cast_1.png": [
+    693,
+    908,
+    0
+   ],
+   "chimera_blackout_corr_cast_2.png": [
+    693,
+    731,
+    0
+   ],
+   "chimera_blackout_corr_cast_3.png": [
+    712,
+    837,
+    0
+   ],
+   "chimera_blackout_corr_cast_4.png": [
+    705,
+    877,
+    0
+   ],
+   "chimera_blackout_corr_ultimate_1.png": [
+    690,
+    946,
+    0
+   ],
+   "chimera_blackout_corr_ultimate_2.png": [
+    654,
+    744,
+    0
+   ],
+   "chimera_blackout_corr_ultimate_3.png": [
+    778,
+    874,
+    0
+   ],
+   "chimera_blackout_corr_ultimate_4.png": [
+    713,
+    915,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_hollow_pack": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_hollow_pack\\cat\\chimera_hollow_pack_corr_master.png",
+  "sha": "d400ef97df5bbe6d10bfc339e3ad2f69df125a7fc113663ae36b0bc85e8f498c",
+  "bbox": [
+   257,
+   666,
+   767,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_hollow_pack_corr_attack_1.png": [
+    701,
+    910,
+    0
+   ],
+   "chimera_hollow_pack_corr_attack_2.png": [
+    766,
+    810,
+    0
+   ],
+   "chimera_hollow_pack_corr_attack_3.png": [
+    902,
+    859,
+    0
+   ],
+   "chimera_hollow_pack_corr_attack_4.png": [
+    756,
+    816,
+    0
+   ],
+   "chimera_hollow_pack_corr_cast_1.png": [
+    733,
+    841,
+    0
+   ],
+   "chimera_hollow_pack_corr_cast_2.png": [
+    716,
+    729,
+    0
+   ],
+   "chimera_hollow_pack_corr_cast_3.png": [
+    734,
+    775,
+    0
+   ],
+   "chimera_hollow_pack_corr_cast_4.png": [
+    734,
+    885,
+    0
+   ],
+   "chimera_hollow_pack_corr_ultimate_1.png": [
+    741,
+    940,
+    0
+   ],
+   "chimera_hollow_pack_corr_ultimate_2.png": [
+    707,
+    631,
+    0
+   ],
+   "chimera_hollow_pack_corr_ultimate_3.png": [
+    852,
+    805,
+    0
+   ],
+   "chimera_hollow_pack_corr_ultimate_4.png": [
+    743,
+    888,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "chimera_first_wound": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_first_wound\\cat\\chimera_first_wound_corr_master.png",
+  "sha": "168b5bc4a16c826762060d4ee74a55cd69840626dfc94751b41d933fe499f19c",
+  "bbox": [
+   239,
+   629,
+   785,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "chimera_first_wound_corr_attack_1.png": [
+    665,
+    655,
+    0
+   ],
+   "chimera_first_wound_corr_attack_2.png": [
+    748,
+    757,
+    0
+   ],
+   "chimera_first_wound_corr_attack_3.png": [
+    860,
+    689,
+    0
+   ],
+   "chimera_first_wound_corr_attack_4.png": [
+    712,
+    771,
+    0
+   ],
+   "chimera_first_wound_corr_cast_1.png": [
+    725,
+    805,
+    0
+   ],
+   "chimera_first_wound_corr_cast_2.png": [
+    678,
+    664,
+    0
+   ],
+   "chimera_first_wound_corr_cast_3.png": [
+    713,
+    679,
+    0
+   ],
+   "chimera_first_wound_corr_cast_4.png": [
+    691,
+    806,
+    0
+   ],
+   "chimera_first_wound_corr_ultimate_1.png": [
+    556,
+    907,
+    0
+   ],
+   "chimera_first_wound_corr_ultimate_2.png": [
+    578,
+    766,
+    0
+   ],
+   "chimera_first_wound_corr_ultimate_3.png": [
+    669,
+    823,
+    0
+   ],
+   "chimera_first_wound_corr_ultimate_4.png": [
+    578,
+    821,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "void_mite": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_mite\\cat\\void_mite_corr_master.png",
+  "sha": "750dd7b5535e9a94beb92d152b1182bdeb3c5cd3a8fa3aff9cddee6af7c18779",
+  "bbox": [
+   67,
+   248,
+   444,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "void_mite_corr_attack_1.png": [
+    309,
+    450,
+    0
+   ],
+   "void_mite_corr_attack_2.png": [
+    345,
+    414,
+    0
+   ],
+   "void_mite_corr_attack_3.png": [
+    445,
+    411,
+    0
+   ],
+   "void_mite_corr_attack_4.png": [
+    316,
+    435,
+    0
+   ],
+   "void_mite_corr_cast_1.png": [
+    350,
+    416,
+    0
+   ],
+   "void_mite_corr_cast_2.png": [
+    351,
+    327,
+    0
+   ],
+   "void_mite_corr_cast_3.png": [
+    415,
+    380,
+    0
+   ],
+   "void_mite_corr_cast_4.png": [
+    346,
+    393,
+    0
+   ],
+   "void_mite_corr_ultimate_1.png": [
+    322,
+    442,
+    0
+   ],
+   "void_mite_corr_ultimate_2.png": [
+    330,
+    358,
+    0
+   ],
+   "void_mite_corr_ultimate_3.png": [
+    386,
+    421,
+    0
+   ],
+   "void_mite_corr_ultimate_4.png": [
+    330,
+    407,
+    0
+   ],
+   "void_mite_corr_sacrifice_1.png": [
+    320,
+    422,
+    0
+   ],
+   "void_mite_corr_sacrifice_2.png": [
+    314,
+    400,
+    0
+   ],
+   "void_mite_corr_sacrifice_3.png": [
+    340,
+    320,
+    0
+   ],
+   "void_mite_corr_sacrifice_4.png": [
+    320,
+    408,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "void_stalker": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_stalker\\cat\\void_stalker_corr_master.png",
+  "sha": "4d015d90713116bc4c7bfa7c3acce04a45dbb2ef3bd8a227cca10fd355189ce1",
+  "bbox": [
+   354,
+   525,
+   692,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "void_stalker_corr_attack_1.png": [
+    708,
+    948,
+    0
+   ],
+   "void_stalker_corr_attack_2.png": [
+    804,
+    835,
+    0
+   ],
+   "void_stalker_corr_attack_3.png": [
+    948,
+    813,
+    0
+   ],
+   "void_stalker_corr_attack_4.png": [
+    727,
+    946,
+    0
+   ],
+   "void_stalker_corr_cast_1.png": [
+    688,
+    755,
+    0
+   ],
+   "void_stalker_corr_cast_2.png": [
+    638,
+    591,
+    0
+   ],
+   "void_stalker_corr_cast_3.png": [
+    763,
+    641,
+    0
+   ],
+   "void_stalker_corr_cast_4.png": [
+    662,
+    677,
+    0
+   ],
+   "void_stalker_corr_ultimate_1.png": [
+    663,
+    943,
+    0
+   ],
+   "void_stalker_corr_ultimate_2.png": [
+    652,
+    493,
+    0
+   ],
+   "void_stalker_corr_ultimate_3.png": [
+    813,
+    943,
+    0
+   ],
+   "void_stalker_corr_ultimate_4.png": [
+    736,
+    944,
+    0
+   ],
+   "void_stalker_corr_sacrifice_1.png": [
+    621,
+    697,
+    0
+   ],
+   "void_stalker_corr_sacrifice_2.png": [
+    594,
+    713,
+    0
+   ],
+   "void_stalker_corr_sacrifice_3.png": [
+    600,
+    642,
+    0
+   ],
+   "void_stalker_corr_sacrifice_4.png": [
+    633,
+    710,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "mimic_mountain": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_mountain\\cat\\mimic_mountain_corr_master.png",
+  "sha": "ba7d190e909bdb46acf49ee7368ab05d88c70ddf47345e92ee28fb3b7039211d",
+  "bbox": [
+   41,
+   143,
+   448,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mimic_mountain_corr_attack_1.png": [
+    417,
+    407,
+    0
+   ],
+   "mimic_mountain_corr_attack_2.png": [
+    372,
+    334,
+    0
+   ],
+   "mimic_mountain_corr_attack_3.png": [
+    481,
+    356,
+    0
+   ],
+   "mimic_mountain_corr_attack_4.png": [
+    406,
+    382,
+    0
+   ],
+   "mimic_mountain_corr_cast_1.png": [
+    416,
+    382,
+    0
+   ],
+   "mimic_mountain_corr_cast_2.png": [
+    418,
+    318,
+    0
+   ],
+   "mimic_mountain_corr_cast_3.png": [
+    480,
+    274,
+    0
+   ],
+   "mimic_mountain_corr_cast_4.png": [
+    399,
+    358,
+    0
+   ],
+   "mimic_mountain_corr_ultimate_1.png": [
+    437,
+    331,
+    0
+   ],
+   "mimic_mountain_corr_ultimate_2.png": [
+    427,
+    331,
+    0
+   ],
+   "mimic_mountain_corr_ultimate_3.png": [
+    436,
+    199,
+    0
+   ],
+   "mimic_mountain_corr_ultimate_4.png": [
+    438,
+    360,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "reef_crab": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\reef_crab\\cat\\reef_crab_corr_master.png",
+  "sha": "8d50f1eeffc5b1bd2a2decd45ee6f32778b8017f40c827555ad9c36936511880",
+  "bbox": [
+   43,
+   234,
+   469,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "reef_crab_corr_attack_1.png": [
+    436,
+    395,
+    0
+   ],
+   "reef_crab_corr_attack_2.png": [
+    464,
+    351,
+    0
+   ],
+   "reef_crab_corr_attack_3.png": [
+    477,
+    261,
+    0
+   ],
+   "reef_crab_corr_attack_4.png": [
+    419,
+    385,
+    0
+   ],
+   "reef_crab_corr_cast_1.png": [
+    328,
+    421,
+    0
+   ],
+   "reef_crab_corr_cast_2.png": [
+    310,
+    315,
+    0
+   ],
+   "reef_crab_corr_cast_3.png": [
+    370,
+    382,
+    0
+   ],
+   "reef_crab_corr_cast_4.png": [
+    336,
+    427,
+    0
+   ],
+   "reef_crab_corr_ultimate_1.png": [
+    392,
+    346,
+    0
+   ],
+   "reef_crab_corr_ultimate_2.png": [
+    399,
+    292,
+    0
+   ],
+   "reef_crab_corr_ultimate_3.png": [
+    400,
+    312,
+    0
+   ],
+   "reef_crab_corr_ultimate_4.png": [
+    403,
+    385,
+    0
+   ],
+   "reef_crab_corr_sacrifice_1.png": [
+    275,
+    459,
+    0
+   ],
+   "reef_crab_corr_sacrifice_2.png": [
+    300,
+    377,
+    0
+   ],
+   "reef_crab_corr_sacrifice_3.png": [
+    310,
+    382,
+    0
+   ],
+   "reef_crab_corr_sacrifice_4.png": [
+    258,
+    455,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "salt_gull": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\salt_gull\\cat\\salt_gull_corr_master.png",
+  "sha": "d47fe9533817e0264325943758bc42170d0f525724d926b5d9b3532dd49251ef",
+  "bbox": [
+   40,
+   163,
+   472,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "salt_gull_corr_attack_1.png": [
+    387,
+    271,
+    0
+   ],
+   "salt_gull_corr_attack_2.png": [
+    399,
+    232,
+    0
+   ],
+   "salt_gull_corr_attack_3.png": [
+    472,
+    212,
+    0
+   ],
+   "salt_gull_corr_attack_4.png": [
+    383,
+    169,
+    0
+   ],
+   "salt_gull_corr_cast_1.png": [
+    380,
+    267,
+    0
+   ],
+   "salt_gull_corr_cast_2.png": [
+    369,
+    179,
+    0
+   ],
+   "salt_gull_corr_cast_3.png": [
+    421,
+    198,
+    0
+   ],
+   "salt_gull_corr_cast_4.png": [
+    395,
+    225,
+    0
+   ],
+   "salt_gull_corr_ultimate_1.png": [
+    413,
+    228,
+    0
+   ],
+   "salt_gull_corr_ultimate_2.png": [
+    359,
+    99,
+    0
+   ],
+   "salt_gull_corr_ultimate_3.png": [
+    451,
+    187,
+    0
+   ],
+   "salt_gull_corr_ultimate_4.png": [
+    409,
+    282,
+    0
+   ],
+   "salt_gull_corr_sacrifice_1.png": [
+    279,
+    232,
+    0
+   ],
+   "salt_gull_corr_sacrifice_2.png": [
+    286,
+    239,
+    0
+   ],
+   "salt_gull_corr_sacrifice_3.png": [
+    283,
+    230,
+    0
+   ],
+   "salt_gull_corr_sacrifice_4.png": [
+    282,
+    232,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "coral_eel": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\coral_eel\\cat\\coral_eel_corr_master.png",
+  "sha": "225ce095c2bffc79b2a0984f7243b50d6e773eef9e5169109b7b5485855a2cc1",
+  "bbox": [
+   123,
+   104,
+   389,
+   441
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "coral_eel_corr_attack_1.png": [
+    344,
+    282,
+    0
+   ],
+   "coral_eel_corr_attack_2.png": [
+    395,
+    186,
+    0
+   ],
+   "coral_eel_corr_attack_3.png": [
+    483,
+    211,
+    0
+   ],
+   "coral_eel_corr_attack_4.png": [
+    369,
+    256,
+    0
+   ],
+   "coral_eel_corr_cast_1.png": [
+    376,
+    299,
+    0
+   ],
+   "coral_eel_corr_cast_2.png": [
+    324,
+    182,
+    0
+   ],
+   "coral_eel_corr_cast_3.png": [
+    427,
+    172,
+    0
+   ],
+   "coral_eel_corr_cast_4.png": [
+    374,
+    226,
+    0
+   ],
+   "coral_eel_corr_ultimate_1.png": [
+    390,
+    252,
+    0
+   ],
+   "coral_eel_corr_ultimate_2.png": [
+    312,
+    136,
+    0
+   ],
+   "coral_eel_corr_ultimate_3.png": [
+    466,
+    120,
+    0
+   ],
+   "coral_eel_corr_ultimate_4.png": [
+    397,
+    301,
+    0
+   ],
+   "coral_eel_corr_sacrifice_1.png": [
+    384,
+    302,
+    0
+   ],
+   "coral_eel_corr_sacrifice_2.png": [
+    368,
+    222,
+    0
+   ],
+   "coral_eel_corr_sacrifice_3.png": [
+    401,
+    157,
+    0
+   ],
+   "coral_eel_corr_sacrifice_4.png": [
+    373,
+    294,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "stone_sentinel": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\stone_sentinel\\cat\\stone_sentinel_corr_master.png",
+  "sha": "422cd6b9038e350bdec0887f41531aef6a804c27802040ebb787990099bbe9ae",
+  "bbox": [
+   159,
+   309,
+   432,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "stone_sentinel_corr_attack_1.png": [
+    391,
+    342,
+    0
+   ],
+   "stone_sentinel_corr_attack_2.png": [
+    446,
+    319,
+    0
+   ],
+   "stone_sentinel_corr_attack_3.png": [
+    475,
+    389,
+    0
+   ],
+   "stone_sentinel_corr_attack_4.png": [
+    411,
+    320,
+    0
+   ],
+   "stone_sentinel_corr_cast_1.png": [
+    438,
+    428,
+    0
+   ],
+   "stone_sentinel_corr_cast_2.png": [
+    389,
+    326,
+    0
+   ],
+   "stone_sentinel_corr_cast_3.png": [
+    432,
+    277,
+    0
+   ],
+   "stone_sentinel_corr_cast_4.png": [
+    395,
+    342,
+    0
+   ],
+   "stone_sentinel_corr_ultimate_1.png": [
+    371,
+    276,
+    0
+   ],
+   "stone_sentinel_corr_ultimate_2.png": [
+    389,
+    223,
+    0
+   ],
+   "stone_sentinel_corr_ultimate_3.png": [
+    477,
+    415,
+    0
+   ],
+   "stone_sentinel_corr_ultimate_4.png": [
+    414,
+    481,
+    0
+   ],
+   "stone_sentinel_corr_sacrifice_1.png": [
+    192,
+    441,
+    0
+   ],
+   "stone_sentinel_corr_sacrifice_2.png": [
+    238,
+    409,
+    0
+   ],
+   "stone_sentinel_corr_sacrifice_3.png": [
+    203,
+    397,
+    0
+   ],
+   "stone_sentinel_corr_sacrifice_4.png": [
+    201,
+    436,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "mimic_coast": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_coast\\cat\\mimic_coast_corr_master.png",
+  "sha": "9b8fd0431fd601b40540b2041b3fb3f2e816741beda3c29feb2c09706054875e",
+  "bbox": [
+   70,
+   157,
+   434,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mimic_coast_corr_attack_1.png": [
+    397,
+    347,
+    0
+   ],
+   "mimic_coast_corr_attack_2.png": [
+    403,
+    204,
+    0
+   ],
+   "mimic_coast_corr_attack_3.png": [
+    406,
+    365,
+    0
+   ],
+   "mimic_coast_corr_attack_4.png": [
+    399,
+    264,
+    0
+   ],
+   "mimic_coast_corr_cast_1.png": [
+    387,
+    342,
+    0
+   ],
+   "mimic_coast_corr_cast_2.png": [
+    336,
+    317,
+    0
+   ],
+   "mimic_coast_corr_cast_3.png": [
+    366,
+    298,
+    0
+   ],
+   "mimic_coast_corr_cast_4.png": [
+    376,
+    329,
+    0
+   ],
+   "mimic_coast_corr_ultimate_1.png": [
+    299,
+    300,
+    0
+   ],
+   "mimic_coast_corr_ultimate_2.png": [
+    286,
+    267,
+    0
+   ],
+   "mimic_coast_corr_ultimate_3.png": [
+    342,
+    267,
+    0
+   ],
+   "mimic_coast_corr_ultimate_4.png": [
+    360,
+    348,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "rune_wisp": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\rune_wisp\\cat\\rune_wisp_corr_master.png",
+  "sha": "0552aee89529837392bcb82cbec00b3eeaebb8a00dd3b969b206f3b213027abc",
+  "bbox": [
+   36,
+   114,
+   303,
+   307
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "rune_wisp_corr_attack_1.png": [
+    279,
+    196,
+    0
+   ],
+   "rune_wisp_corr_attack_2.png": [
+    279,
+    200,
+    0
+   ],
+   "rune_wisp_corr_attack_3.png": [
+    274,
+    202,
+    0
+   ],
+   "rune_wisp_corr_attack_4.png": [
+    265,
+    197,
+    0
+   ],
+   "rune_wisp_corr_cast_1.png": [
+    293,
+    214,
+    0
+   ],
+   "rune_wisp_corr_cast_2.png": [
+    265,
+    183,
+    0
+   ],
+   "rune_wisp_corr_cast_3.png": [
+    279,
+    197,
+    0
+   ],
+   "rune_wisp_corr_cast_4.png": [
+    281,
+    197,
+    0
+   ],
+   "rune_wisp_corr_ultimate_1.png": [
+    284,
+    218,
+    0
+   ],
+   "rune_wisp_corr_ultimate_2.png": [
+    251,
+    190,
+    0
+   ],
+   "rune_wisp_corr_ultimate_3.png": [
+    280,
+    200,
+    0
+   ],
+   "rune_wisp_corr_ultimate_4.png": [
+    284,
+    198,
+    0
+   ],
+   "rune_wisp_corr_sacrifice_1.png": [
+    295,
+    214,
+    0
+   ],
+   "rune_wisp_corr_sacrifice_2.png": [
+    278,
+    195,
+    0
+   ],
+   "rune_wisp_corr_sacrifice_3.png": [
+    267,
+    191,
+    0
+   ],
+   "rune_wisp_corr_sacrifice_4.png": [
+    276,
+    200,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "drift_jelly": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\drift_jelly\\cat\\drift_jelly_corr_master.png",
+  "sha": "eea07c2fc4fea0efcc5b86416e3a99697951bfe4d37e38e04d63fa19d584e657",
+  "bbox": [
+   113,
+   165,
+   347,
+   378
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "drift_jelly_corr_attack_1.png": [
+    335,
+    285,
+    0
+   ],
+   "drift_jelly_corr_attack_2.png": [
+    380,
+    319,
+    0
+   ],
+   "drift_jelly_corr_attack_3.png": [
+    482,
+    267,
+    0
+   ],
+   "drift_jelly_corr_attack_4.png": [
+    347,
+    297,
+    0
+   ],
+   "drift_jelly_corr_cast_1.png": [
+    355,
+    314,
+    0
+   ],
+   "drift_jelly_corr_cast_2.png": [
+    351,
+    308,
+    0
+   ],
+   "drift_jelly_corr_cast_3.png": [
+    388,
+    275,
+    0
+   ],
+   "drift_jelly_corr_cast_4.png": [
+    331,
+    301,
+    0
+   ],
+   "drift_jelly_corr_ultimate_1.png": [
+    220,
+    157,
+    0
+   ],
+   "drift_jelly_corr_ultimate_2.png": [
+    229,
+    153,
+    0
+   ],
+   "drift_jelly_corr_ultimate_3.png": [
+    434,
+    250,
+    0
+   ],
+   "drift_jelly_corr_ultimate_4.png": [
+    250,
+    154,
+    0
+   ],
+   "drift_jelly_corr_sacrifice_1.png": [
+    252,
+    149,
+    0
+   ],
+   "drift_jelly_corr_sacrifice_2.png": [
+    249,
+    246,
+    0
+   ],
+   "drift_jelly_corr_sacrifice_3.png": [
+    350,
+    264,
+    0
+   ],
+   "drift_jelly_corr_sacrifice_4.png": [
+    259,
+    145,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "mimic_ruins": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_ruins\\cat\\mimic_ruins_corr_master.png",
+  "sha": "57a97756b908bc9416b50f25cdce23a1b1b47db4579e23ce6791b40a4cd1f6da",
+  "bbox": [
+   114,
+   234,
+   416,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mimic_ruins_corr_attack_1.png": [
+    367,
+    398,
+    0
+   ],
+   "mimic_ruins_corr_attack_2.png": [
+    397,
+    284,
+    0
+   ],
+   "mimic_ruins_corr_attack_3.png": [
+    412,
+    408,
+    0
+   ],
+   "mimic_ruins_corr_attack_4.png": [
+    351,
+    382,
+    0
+   ],
+   "mimic_ruins_corr_cast_1.png": [
+    351,
+    409,
+    0
+   ],
+   "mimic_ruins_corr_cast_2.png": [
+    285,
+    372,
+    0
+   ],
+   "mimic_ruins_corr_cast_3.png": [
+    348,
+    349,
+    0
+   ],
+   "mimic_ruins_corr_cast_4.png": [
+    328,
+    374,
+    0
+   ],
+   "mimic_ruins_corr_ultimate_1.png": [
+    255,
+    313,
+    0
+   ],
+   "mimic_ruins_corr_ultimate_2.png": [
+    257,
+    333,
+    0
+   ],
+   "mimic_ruins_corr_ultimate_3.png": [
+    339,
+    321,
+    0
+   ],
+   "mimic_ruins_corr_ultimate_4.png": [
+    337,
+    371,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "brine_wraith": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\brine_wraith\\cat\\brine_wraith_corr_master.png",
+  "sha": "c2bdbeef781e2d6ab7ab02e1fc71d25fe278ab7b0f97d929d37beee524d562fb",
+  "bbox": [
+   79,
+   148,
+   465,
+   422
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "brine_wraith_corr_attack_1.png": [
+    232,
+    324,
+    0
+   ],
+   "brine_wraith_corr_attack_2.png": [
+    389,
+    330,
+    0
+   ],
+   "brine_wraith_corr_attack_3.png": [
+    450,
+    284,
+    0
+   ],
+   "brine_wraith_corr_attack_4.png": [
+    408,
+    336,
+    0
+   ],
+   "brine_wraith_corr_cast_1.png": [
+    293,
+    333,
+    0
+   ],
+   "brine_wraith_corr_cast_2.png": [
+    316,
+    324,
+    0
+   ],
+   "brine_wraith_corr_cast_3.png": [
+    453,
+    276,
+    0
+   ],
+   "brine_wraith_corr_cast_4.png": [
+    421,
+    298,
+    0
+   ],
+   "brine_wraith_corr_ultimate_1.png": [
+    357,
+    371,
+    0
+   ],
+   "brine_wraith_corr_ultimate_2.png": [
+    313,
+    278,
+    0
+   ],
+   "brine_wraith_corr_ultimate_3.png": [
+    447,
+    261,
+    0
+   ],
+   "brine_wraith_corr_ultimate_4.png": [
+    370,
+    347,
+    0
+   ],
+   "brine_wraith_corr_sacrifice_1.png": [
+    269,
+    347,
+    0
+   ],
+   "brine_wraith_corr_sacrifice_2.png": [
+    288,
+    317,
+    0
+   ],
+   "brine_wraith_corr_sacrifice_3.png": [
+    392,
+    295,
+    0
+   ],
+   "brine_wraith_corr_sacrifice_4.png": [
+    270,
+    352,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "tide_wraith": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\tide_wraith\\cat\\tide_wraith_corr_master.png",
+  "sha": "079b536e64e4ab267c0ab3f311fec7dec2447ef6b9d1be835a6c9c81175e5d72",
+  "bbox": [
+   181,
+   94,
+   333,
+   463
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "tide_wraith_corr_attack_1.png": [
+    362,
+    252,
+    0
+   ],
+   "tide_wraith_corr_attack_2.png": [
+    386,
+    194,
+    0
+   ],
+   "tide_wraith_corr_attack_3.png": [
+    422,
+    193,
+    0
+   ],
+   "tide_wraith_corr_attack_4.png": [
+    343,
+    300,
+    0
+   ],
+   "tide_wraith_corr_cast_1.png": [
+    369,
+    195,
+    0
+   ],
+   "tide_wraith_corr_cast_2.png": [
+    372,
+    122,
+    0
+   ],
+   "tide_wraith_corr_cast_3.png": [
+    404,
+    108,
+    0
+   ],
+   "tide_wraith_corr_cast_4.png": [
+    334,
+    281,
+    0
+   ],
+   "tide_wraith_corr_ultimate_1.png": [
+    243,
+    64,
+    0
+   ],
+   "tide_wraith_corr_ultimate_2.png": [
+    322,
+    73,
+    0
+   ],
+   "tide_wraith_corr_ultimate_3.png": [
+    440,
+    177,
+    0
+   ],
+   "tide_wraith_corr_ultimate_4.png": [
+    340,
+    308,
+    0
+   ],
+   "tide_wraith_corr_sacrifice_1.png": [
+    336,
+    293,
+    0
+   ],
+   "tide_wraith_corr_sacrifice_2.png": [
+    287,
+    166,
+    0
+   ],
+   "tide_wraith_corr_sacrifice_3.png": [
+    360,
+    166,
+    0
+   ],
+   "tide_wraith_corr_sacrifice_4.png": [
+    330,
+    294,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "ember_idol": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ember_idol\\cat\\ember_idol_corr_master.png",
+  "sha": "fe5d625b7c27a1c8e64d8b7810da629472e0dfe8908eb7fef1371ae2609d22f2",
+  "bbox": [
+   156,
+   242,
+   373,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "ember_idol_corr_attack_1.png": [
+    307,
+    450,
+    0
+   ],
+   "ember_idol_corr_attack_2.png": [
+    322,
+    383,
+    0
+   ],
+   "ember_idol_corr_attack_3.png": [
+    320,
+    452,
+    0
+   ],
+   "ember_idol_corr_attack_4.png": [
+    336,
+    399,
+    0
+   ],
+   "ember_idol_corr_cast_1.png": [
+    316,
+    452,
+    0
+   ],
+   "ember_idol_corr_cast_2.png": [
+    321,
+    425,
+    0
+   ],
+   "ember_idol_corr_cast_3.png": [
+    321,
+    385,
+    0
+   ],
+   "ember_idol_corr_cast_4.png": [
+    328,
+    399,
+    0
+   ],
+   "ember_idol_corr_ultimate_1.png": [
+    202,
+    296,
+    0
+   ],
+   "ember_idol_corr_ultimate_2.png": [
+    257,
+    264,
+    0
+   ],
+   "ember_idol_corr_ultimate_3.png": [
+    389,
+    363,
+    0
+   ],
+   "ember_idol_corr_ultimate_4.png": [
+    332,
+    353,
+    0
+   ],
+   "ember_idol_corr_sacrifice_1.png": [
+    309,
+    448,
+    0
+   ],
+   "ember_idol_corr_sacrifice_2.png": [
+    321,
+    403,
+    0
+   ],
+   "ember_idol_corr_sacrifice_3.png": [
+    344,
+    362,
+    0
+   ],
+   "ember_idol_corr_sacrifice_4.png": [
+    329,
+    439,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "abyss_kraken": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\abyss_kraken\\cat\\abyss_kraken_corr_p1_master.png",
+  "sha": "a0cecd33b611a4f80bf8254797f58cfa2b4f8b3521bd25ca1c77801d470d4f49",
+  "bbox": [
+   91,
+   355,
+   933,
+   961
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "abyss_kraken_corr_p1_attack_1.png": [
+    756,
+    581,
+    0
+   ],
+   "abyss_kraken_corr_p1_attack_2.png": [
+    913,
+    516,
+    0
+   ],
+   "abyss_kraken_corr_p1_attack_3.png": [
+    959,
+    656,
+    0
+   ],
+   "abyss_kraken_corr_p1_attack_4.png": [
+    871,
+    615,
+    0
+   ],
+   "abyss_kraken_corr_p1_cast_1.png": [
+    640,
+    705,
+    0
+   ],
+   "abyss_kraken_corr_p1_cast_2.png": [
+    595,
+    623,
+    0
+   ],
+   "abyss_kraken_corr_p1_cast_3.png": [
+    674,
+    584,
+    0
+   ],
+   "abyss_kraken_corr_p1_cast_4.png": [
+    614,
+    578,
+    0
+   ],
+   "abyss_kraken_corr_p1_ultimate_1.png": [
+    663,
+    748,
+    0
+   ],
+   "abyss_kraken_corr_p1_ultimate_2.png": [
+    591,
+    534,
+    0
+   ],
+   "abyss_kraken_corr_p1_ultimate_3.png": [
+    780,
+    561,
+    0
+   ],
+   "abyss_kraken_corr_p1_ultimate_4.png": [
+    622,
+    724,
+    0
+   ],
+   "abyss_kraken_corr_p2_attack_1.png": [
+    459,
+    499,
+    0
+   ],
+   "abyss_kraken_corr_p2_attack_2.png": [
+    676,
+    384,
+    0
+   ],
+   "abyss_kraken_corr_p2_attack_3.png": [
+    827,
+    842,
+    0
+   ],
+   "abyss_kraken_corr_p2_attack_4.png": [
+    536,
+    436,
+    0
+   ],
+   "abyss_kraken_corr_p2_cast_1.png": [
+    606,
+    838,
+    0
+   ],
+   "abyss_kraken_corr_p2_cast_2.png": [
+    617,
+    618,
+    0
+   ],
+   "abyss_kraken_corr_p2_cast_3.png": [
+    640,
+    639,
+    0
+   ],
+   "abyss_kraken_corr_p2_cast_4.png": [
+    644,
+    656,
+    0
+   ],
+   "abyss_kraken_corr_p2_ultimate_1.png": [
+    634,
+    836,
+    0
+   ],
+   "abyss_kraken_corr_p2_ultimate_2.png": [
+    594,
+    578,
+    0
+   ],
+   "abyss_kraken_corr_p2_ultimate_3.png": [
+    618,
+    422,
+    0
+   ],
+   "abyss_kraken_corr_p2_ultimate_4.png": [
+    653,
+    816,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "shell_knight": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\shell_knight\\cat\\shell_knight_corr_master.png",
+  "sha": "25eb35c21117d975bcfc839b638a9d56416f046c19bd98aa5e13e5c11b6eea18",
+  "bbox": [
+   86,
+   206,
+   431,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "shell_knight_corr_attack_1.png": [
+    282,
+    352,
+    0
+   ],
+   "shell_knight_corr_attack_2.png": [
+    350,
+    471,
+    0
+   ],
+   "shell_knight_corr_attack_3.png": [
+    478,
+    458,
+    0
+   ],
+   "shell_knight_corr_attack_4.png": [
+    352,
+    478,
+    0
+   ],
+   "shell_knight_corr_cast_1.png": [
+    439,
+    400,
+    0
+   ],
+   "shell_knight_corr_cast_2.png": [
+    215,
+    308,
+    0
+   ],
+   "shell_knight_corr_cast_3.png": [
+    436,
+    240,
+    0
+   ],
+   "shell_knight_corr_cast_4.png": [
+    408,
+    406,
+    0
+   ],
+   "shell_knight_corr_ultimate_1.png": [
+    328,
+    272,
+    0
+   ],
+   "shell_knight_corr_ultimate_2.png": [
+    316,
+    199,
+    0
+   ],
+   "shell_knight_corr_ultimate_3.png": [
+    435,
+    485,
+    0
+   ],
+   "shell_knight_corr_ultimate_4.png": [
+    347,
+    468,
+    0
+   ],
+   "shell_knight_corr_sacrifice_1.png": [
+    414,
+    420,
+    0
+   ],
+   "shell_knight_corr_sacrifice_2.png": [
+    397,
+    394,
+    0
+   ],
+   "shell_knight_corr_sacrifice_3.png": [
+    440,
+    328,
+    0
+   ],
+   "shell_knight_corr_sacrifice_4.png": [
+    384,
+    424,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "shadow_priest": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\shadow_priest\\cat\\shadow_priest_corr_master.png",
+  "sha": "0bff1f0b28b83c115ef10c063cacf9f515c6160b7d0910ba0f36c74f66dfb748",
+  "bbox": [
+   85,
+   74,
+   471,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "shadow_priest_corr_attack_1.png": [
+    284,
+    382,
+    0
+   ],
+   "shadow_priest_corr_attack_2.png": [
+    396,
+    371,
+    0
+   ],
+   "shadow_priest_corr_attack_3.png": [
+    397,
+    310,
+    0
+   ],
+   "shadow_priest_corr_attack_4.png": [
+    373,
+    408,
+    0
+   ],
+   "shadow_priest_corr_cast_1.png": [
+    363,
+    381,
+    0
+   ],
+   "shadow_priest_corr_cast_2.png": [
+    218,
+    204,
+    0
+   ],
+   "shadow_priest_corr_cast_3.png": [
+    386,
+    259,
+    0
+   ],
+   "shadow_priest_corr_cast_4.png": [
+    369,
+    338,
+    0
+   ],
+   "shadow_priest_corr_ultimate_1.png": [
+    383,
+    448,
+    0
+   ],
+   "shadow_priest_corr_ultimate_2.png": [
+    402,
+    103,
+    0
+   ],
+   "shadow_priest_corr_ultimate_3.png": [
+    406,
+    394,
+    0
+   ],
+   "shadow_priest_corr_ultimate_4.png": [
+    316,
+    373,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_1.png": [
+    337,
+    380,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_2.png": [
+    354,
+    265,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_3.png": [
+    399,
+    255,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_4.png": [
+    323,
+    380,
+    0
+   ]
+  },
+  "du_cong": false,
+  "san": false
+ },
+ "ancient_guardian": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ancient_guardian\\cat\\ancient_guardian_corr_p1_master.png",
+  "sha": "c619716efe2335f55b20c4ed6b593c8e53114fc1159df675d353428efd4b799f",
+  "bbox": [
+   73,
+   473,
+   889,
+   961
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "ancient_guardian_corr_p1_attack_1.png": [
+    759,
+    628,
+    0
+   ],
+   "ancient_guardian_corr_p1_attack_2.png": [
+    922,
+    777,
+    0
+   ],
+   "ancient_guardian_corr_p1_attack_3.png": [
+    931,
+    894,
+    0
+   ],
+   "ancient_guardian_corr_p1_attack_4.png": [
+    785,
+    802,
+    0
+   ],
+   "ancient_guardian_corr_p1_cast_1.png": [
+    770,
+    751,
+    0
+   ],
+   "ancient_guardian_corr_p1_cast_2.png": [
+    740,
+    604,
+    0
+   ],
+   "ancient_guardian_corr_p1_cast_3.png": [
+    857,
+    553,
+    0
+   ],
+   "ancient_guardian_corr_p1_cast_4.png": [
+    689,
+    626,
+    0
+   ],
+   "ancient_guardian_corr_p1_ultimate_1.png": [
+    592,
+    422,
+    0
+   ],
+   "ancient_guardian_corr_p1_ultimate_2.png": [
+    797,
+    377,
+    0
+   ],
+   "ancient_guardian_corr_p1_ultimate_3.png": [
+    895,
+    932,
+    0
+   ],
+   "ancient_guardian_corr_p1_ultimate_4.png": [
+    795,
+    904,
+    0
+   ],
+   "ancient_guardian_corr_p2_attack_1.png": [
+    738,
+    376,
+    0
+   ],
+   "ancient_guardian_corr_p2_attack_2.png": [
+    880,
+    590,
+    0
+   ],
+   "ancient_guardian_corr_p2_attack_3.png": [
+    903,
+    657,
+    0
+   ],
+   "ancient_guardian_corr_p2_attack_4.png": [
+    827,
+    622,
+    0
+   ],
+   "ancient_guardian_corr_p2_cast_1.png": [
+    777,
+    331,
+    0
+   ],
+   "ancient_guardian_corr_p2_cast_2.png": [
+    783,
+    451,
+    0
+   ],
+   "ancient_guardian_corr_p2_cast_3.png": [
+    832,
+    499,
+    0
+   ],
+   "ancient_guardian_corr_p2_cast_4.png": [
+    794,
+    701,
+    0
+   ],
+   "ancient_guardian_corr_p2_ultimate_1.png": [
+    396,
+    583,
+    0
+   ],
+   "ancient_guardian_corr_p2_ultimate_2.png": [
+    453,
+    271,
+    0
+   ],
+   "ancient_guardian_corr_p2_ultimate_3.png": [
+    758,
+    929,
+    0
+   ],
+   "ancient_guardian_corr_p2_ultimate_4.png": [
+    709,
+    928,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ },
+ "umbra_vessel": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\umbra_vessel\\cat\\umbra_vessel_corr_p1_master.png",
+  "sha": "581ca221730f4b5ceb27d345fc0fa7c7b2d4eaa06c8479c8ace1055ec3170b64",
+  "bbox": [
+   217,
+   587,
+   796,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "umbra_vessel_corr_p1_attack_1.png": [
+    748,
+    795,
+    0
+   ],
+   "umbra_vessel_corr_p1_attack_2.png": [
+    883,
+    684,
+    0
+   ],
+   "umbra_vessel_corr_p1_attack_3.png": [
+    815,
+    803,
+    0
+   ],
+   "umbra_vessel_corr_p1_attack_4.png": [
+    775,
+    843,
+    0
+   ],
+   "umbra_vessel_corr_p1_cast_1.png": [
+    738,
+    776,
+    0
+   ],
+   "umbra_vessel_corr_p1_cast_2.png": [
+    714,
+    623,
+    0
+   ],
+   "umbra_vessel_corr_p1_cast_3.png": [
+    757,
+    754,
+    0
+   ],
+   "umbra_vessel_corr_p1_cast_4.png": [
+    733,
+    790,
+    0
+   ],
+   "umbra_vessel_corr_p1_ultimate_1.png": [
+    732,
+    917,
+    0
+   ],
+   "umbra_vessel_corr_p1_ultimate_2.png": [
+    704,
+    665,
+    0
+   ],
+   "umbra_vessel_corr_p1_ultimate_3.png": [
+    678,
+    863,
+    0
+   ],
+   "umbra_vessel_corr_p1_ultimate_4.png": [
+    708,
+    900,
+    0
+   ],
+   "umbra_vessel_corr_p2_attack_1.png": [
+    705,
+    820,
+    0
+   ],
+   "umbra_vessel_corr_p2_attack_2.png": [
+    838,
+    682,
+    0
+   ],
+   "umbra_vessel_corr_p2_attack_3.png": [
+    800,
+    778,
+    0
+   ],
+   "umbra_vessel_corr_p2_attack_4.png": [
+    761,
+    838,
+    0
+   ],
+   "umbra_vessel_corr_p2_cast_1.png": [
+    700,
+    787,
+    0
+   ],
+   "umbra_vessel_corr_p2_cast_2.png": [
+    744,
+    641,
+    0
+   ],
+   "umbra_vessel_corr_p2_cast_3.png": [
+    739,
+    755,
+    0
+   ],
+   "umbra_vessel_corr_p2_cast_4.png": [
+    716,
+    789,
+    0
+   ],
+   "umbra_vessel_corr_p2_ultimate_1.png": [
+    735,
+    898,
+    0
+   ],
+   "umbra_vessel_corr_p2_ultimate_2.png": [
+    707,
+    632,
+    0
+   ],
+   "umbra_vessel_corr_p2_ultimate_3.png": [
+    696,
+    851,
+    0
+   ],
+   "umbra_vessel_corr_p2_ultimate_4.png": [
+    701,
+    873,
+    0
+   ],
+   "umbra_vessel_corr_p3_attack_1.png": [
+    690,
+    828,
+    0
+   ],
+   "umbra_vessel_corr_p3_attack_2.png": [
+    870,
+    698,
+    0
+   ],
+   "umbra_vessel_corr_p3_attack_3.png": [
+    791,
+    800,
+    0
+   ],
+   "umbra_vessel_corr_p3_attack_4.png": [
+    774,
+    861,
+    0
+   ],
+   "umbra_vessel_corr_p3_cast_1.png": [
+    723,
+    780,
+    0
+   ],
+   "umbra_vessel_corr_p3_cast_2.png": [
+    724,
+    661,
+    0
+   ],
+   "umbra_vessel_corr_p3_cast_3.png": [
+    727,
+    744,
+    0
+   ],
+   "umbra_vessel_corr_p3_cast_4.png": [
+    728,
+    782,
+    0
+   ],
+   "umbra_vessel_corr_p3_ultimate_1.png": [
+    709,
+    884,
+    0
+   ],
+   "umbra_vessel_corr_p3_ultimate_2.png": [
+    718,
+    683,
+    0
+   ],
+   "umbra_vessel_corr_p3_ultimate_3.png": [
+    698,
+    865,
+    0
+   ],
+   "umbra_vessel_corr_p3_ultimate_4.png": [
+    701,
+    862,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "rooted_colossus": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\rooted_colossus\\cat\\rooted_colossus_corr_p1_master.png",
+  "sha": "50e9a95c971558a7eefd97e709ce4a9aff46676eebe8be564ab6ab06a5579598",
+  "bbox": [
+   265,
+   596,
+   757,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "rooted_colossus_corr_p1_attack_1.png": [
+    701,
+    853,
+    0
+   ],
+   "rooted_colossus_corr_p1_attack_2.png": [
+    597,
+    887,
+    0
+   ],
+   "rooted_colossus_corr_p1_attack_3.png": [
+    809,
+    936,
+    0
+   ],
+   "rooted_colossus_corr_p1_attack_4.png": [
+    745,
+    927,
+    0
+   ],
+   "rooted_colossus_corr_p1_cast_1.png": [
+    668,
+    732,
+    0
+   ],
+   "rooted_colossus_corr_p1_cast_2.png": [
+    678,
+    676,
+    0
+   ],
+   "rooted_colossus_corr_p1_cast_3.png": [
+    700,
+    738,
+    0
+   ],
+   "rooted_colossus_corr_p1_cast_4.png": [
+    669,
+    743,
+    0
+   ],
+   "rooted_colossus_corr_p1_ultimate_1.png": [
+    701,
+    824,
+    0
+   ],
+   "rooted_colossus_corr_p1_ultimate_2.png": [
+    721,
+    711,
+    0
+   ],
+   "rooted_colossus_corr_p1_ultimate_3.png": [
+    953,
+    768,
+    0
+   ],
+   "rooted_colossus_corr_p1_ultimate_4.png": [
+    758,
+    924,
+    0
+   ],
+   "rooted_colossus_corr_p2_attack_1.png": [
+    668,
+    910,
+    0
+   ],
+   "rooted_colossus_corr_p2_attack_2.png": [
+    844,
+    895,
+    0
+   ],
+   "rooted_colossus_corr_p2_attack_3.png": [
+    747,
+    938,
+    0
+   ],
+   "rooted_colossus_corr_p2_attack_4.png": [
+    765,
+    919,
+    0
+   ],
+   "rooted_colossus_corr_p2_cast_1.png": [
+    696,
+    779,
+    0
+   ],
+   "rooted_colossus_corr_p2_cast_2.png": [
+    678,
+    670,
+    0
+   ],
+   "rooted_colossus_corr_p2_cast_3.png": [
+    702,
+    771,
+    0
+   ],
+   "rooted_colossus_corr_p2_cast_4.png": [
+    680,
+    784,
+    0
+   ],
+   "rooted_colossus_corr_p2_ultimate_1.png": [
+    629,
+    899,
+    0
+   ],
+   "rooted_colossus_corr_p2_ultimate_2.png": [
+    759,
+    733,
+    0
+   ],
+   "rooted_colossus_corr_p2_ultimate_3.png": [
+    925,
+    744,
+    0
+   ],
+   "rooted_colossus_corr_p2_ultimate_4.png": [
+    760,
+    937,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "blind_stormbird": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\blind_stormbird\\cat\\blind_stormbird_corr_p1_master.png",
+  "sha": "74c6c836d5a07d45e85fbeafc8ffdd9a3ee5fe31ca066b4ba4982e7bea9d19fe",
+  "bbox": [
+   215,
+   452,
+   792,
+   843
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "blind_stormbird_corr_p1_attack_1.png": [
+    708,
+    667,
+    0
+   ],
+   "blind_stormbird_corr_p1_attack_2.png": [
+    792,
+    687,
+    0
+   ],
+   "blind_stormbird_corr_p1_attack_3.png": [
+    737,
+    652,
+    0
+   ],
+   "blind_stormbird_corr_p1_attack_4.png": [
+    683,
+    582,
+    0
+   ],
+   "blind_stormbird_corr_p1_cast_1.png": [
+    707,
+    706,
+    0
+   ],
+   "blind_stormbird_corr_p1_cast_2.png": [
+    715,
+    641,
+    0
+   ],
+   "blind_stormbird_corr_p1_cast_3.png": [
+    743,
+    640,
+    0
+   ],
+   "blind_stormbird_corr_p1_cast_4.png": [
+    692,
+    603,
+    0
+   ],
+   "blind_stormbird_corr_p1_ultimate_1.png": [
+    609,
+    708,
+    0
+   ],
+   "blind_stormbird_corr_p1_ultimate_2.png": [
+    672,
+    583,
+    0
+   ],
+   "blind_stormbird_corr_p1_ultimate_3.png": [
+    836,
+    644,
+    0
+   ],
+   "blind_stormbird_corr_p1_ultimate_4.png": [
+    668,
+    580,
+    0
+   ],
+   "blind_stormbird_corr_p2_attack_1.png": [
+    691,
+    647,
+    0
+   ],
+   "blind_stormbird_corr_p2_attack_2.png": [
+    733,
+    670,
+    0
+   ],
+   "blind_stormbird_corr_p2_attack_3.png": [
+    704,
+    666,
+    0
+   ],
+   "blind_stormbird_corr_p2_attack_4.png": [
+    679,
+    656,
+    1
+   ],
+   "blind_stormbird_corr_p2_cast_1.png": [
+    667,
+    694,
+    0
+   ],
+   "blind_stormbird_corr_p2_cast_2.png": [
+    705,
+    644,
+    0
+   ],
+   "blind_stormbird_corr_p2_cast_3.png": [
+    729,
+    641,
+    0
+   ],
+   "blind_stormbird_corr_p2_cast_4.png": [
+    674,
+    647,
+    0
+   ],
+   "blind_stormbird_corr_p2_ultimate_1.png": [
+    631,
+    725,
+    0
+   ],
+   "blind_stormbird_corr_p2_ultimate_2.png": [
+    704,
+    589,
+    0
+   ],
+   "blind_stormbird_corr_p2_ultimate_3.png": [
+    797,
+    661,
+    0
+   ],
+   "blind_stormbird_corr_p2_ultimate_4.png": [
+    670,
+    661,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "sleepless_moth": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\sleepless_moth\\cat\\sleepless_moth_corr_p1_master.png",
+  "sha": "5e2d8aac6ed35d39229540443ec33d39a862a5d843f0003f85a8c12dec8d9e09",
+  "bbox": [
+   245,
+   476,
+   748,
+   837
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "sleepless_moth_corr_p1_attack_1.png": [
+    688,
+    779,
+    0
+   ],
+   "sleepless_moth_corr_p1_attack_2.png": [
+    757,
+    759,
+    1
+   ],
+   "sleepless_moth_corr_p1_attack_3.png": [
+    793,
+    717,
+    0
+   ],
+   "sleepless_moth_corr_p1_attack_4.png": [
+    673,
+    786,
+    0
+   ],
+   "sleepless_moth_corr_p1_cast_1.png": [
+    692,
+    733,
+    0
+   ],
+   "sleepless_moth_corr_p1_cast_2.png": [
+    689,
+    667,
+    0
+   ],
+   "sleepless_moth_corr_p1_cast_3.png": [
+    692,
+    666,
+    0
+   ],
+   "sleepless_moth_corr_p1_cast_4.png": [
+    688,
+    721,
+    0
+   ],
+   "sleepless_moth_corr_p1_ultimate_1.png": [
+    672,
+    636,
+    0
+   ],
+   "sleepless_moth_corr_p1_ultimate_2.png": [
+    620,
+    535,
+    0
+   ],
+   "sleepless_moth_corr_p1_ultimate_3.png": [
+    711,
+    703,
+    0
+   ],
+   "sleepless_moth_corr_p1_ultimate_4.png": [
+    649,
+    689,
+    0
+   ],
+   "sleepless_moth_corr_p2_attack_1.png": [
+    653,
+    764,
+    0
+   ],
+   "sleepless_moth_corr_p2_attack_2.png": [
+    767,
+    719,
+    0
+   ],
+   "sleepless_moth_corr_p2_attack_3.png": [
+    779,
+    672,
+    0
+   ],
+   "sleepless_moth_corr_p2_attack_4.png": [
+    621,
+    817,
+    0
+   ],
+   "sleepless_moth_corr_p2_cast_1.png": [
+    675,
+    707,
+    0
+   ],
+   "sleepless_moth_corr_p2_cast_2.png": [
+    654,
+    588,
+    0
+   ],
+   "sleepless_moth_corr_p2_cast_3.png": [
+    693,
+    681,
+    0
+   ],
+   "sleepless_moth_corr_p2_cast_4.png": [
+    689,
+    707,
+    0
+   ],
+   "sleepless_moth_corr_p2_ultimate_1.png": [
+    629,
+    726,
+    0
+   ],
+   "sleepless_moth_corr_p2_ultimate_2.png": [
+    675,
+    603,
+    0
+   ],
+   "sleepless_moth_corr_p2_ultimate_3.png": [
+    690,
+    695,
+    5
+   ],
+   "sleepless_moth_corr_p2_ultimate_4.png": [
+    668,
+    728,
+    1
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "lamp_eater": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_eater\\cat\\lamp_eater_corr_p1_master.png",
+  "sha": "4421d2476f7614ed51d49bb23c1d23195e70c6f8183bfdf55341c10d751e5bcd",
+  "bbox": [
+   251,
+   571,
+   754,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "lamp_eater_corr_p1_attack_1.png": [
+    723,
+    794,
+    0
+   ],
+   "lamp_eater_corr_p1_attack_2.png": [
+    796,
+    695,
+    0
+   ],
+   "lamp_eater_corr_p1_attack_3.png": [
+    767,
+    793,
+    0
+   ],
+   "lamp_eater_corr_p1_attack_4.png": [
+    736,
+    769,
+    0
+   ],
+   "lamp_eater_corr_p1_cast_1.png": [
+    681,
+    808,
+    0
+   ],
+   "lamp_eater_corr_p1_cast_2.png": [
+    641,
+    682,
+    0
+   ],
+   "lamp_eater_corr_p1_cast_3.png": [
+    643,
+    721,
+    0
+   ],
+   "lamp_eater_corr_p1_cast_4.png": [
+    701,
+    794,
+    0
+   ],
+   "lamp_eater_corr_p1_ultimate_1.png": [
+    596,
+    667,
+    0
+   ],
+   "lamp_eater_corr_p1_ultimate_2.png": [
+    592,
+    624,
+    0
+   ],
+   "lamp_eater_corr_p1_ultimate_3.png": [
+    711,
+    727,
+    0
+   ],
+   "lamp_eater_corr_p1_ultimate_4.png": [
+    670,
+    817,
+    0
+   ],
+   "lamp_eater_corr_p2_attack_1.png": [
+    699,
+    850,
+    0
+   ],
+   "lamp_eater_corr_p2_attack_2.png": [
+    749,
+    709,
+    0
+   ],
+   "lamp_eater_corr_p2_attack_3.png": [
+    703,
+    804,
+    0
+   ],
+   "lamp_eater_corr_p2_attack_4.png": [
+    704,
+    797,
+    0
+   ],
+   "lamp_eater_corr_p2_cast_1.png": [
+    531,
+    857,
+    0
+   ],
+   "lamp_eater_corr_p2_cast_2.png": [
+    548,
+    801,
+    0
+   ],
+   "lamp_eater_corr_p2_cast_3.png": [
+    592,
+    824,
+    0
+   ],
+   "lamp_eater_corr_p2_cast_4.png": [
+    542,
+    845,
+    0
+   ],
+   "lamp_eater_corr_p2_ultimate_1.png": [
+    572,
+    839,
+    0
+   ],
+   "lamp_eater_corr_p2_ultimate_2.png": [
+    558,
+    825,
+    0
+   ],
+   "lamp_eater_corr_p2_ultimate_3.png": [
+    610,
+    881,
+    0
+   ],
+   "lamp_eater_corr_p2_ultimate_4.png": [
+    558,
+    878,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "guard_hollow_armor": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_hollow_armor\\cat\\guard_hollow_armor_corr_idle_master.png",
+  "sha": "a2467001eaf918b34b48b737130da4d30de044a545950740bc0544f95cb9499a",
+  "bbox": [
+   327,
+   463,
+   683,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "guard_hollow_armor_corr_attack_1.png": [
+    772,
+    797,
+    0
+   ],
+   "guard_hollow_armor_corr_attack_2.png": [
+    593,
+    766,
+    0
+   ],
+   "guard_hollow_armor_corr_attack_3.png": [
+    808,
+    680,
+    0
+   ],
+   "guard_hollow_armor_corr_attack_4.png": [
+    777,
+    785,
+    0
+   ],
+   "guard_hollow_armor_corr_cast_1.png": [
+    784,
+    716,
+    0
+   ],
+   "guard_hollow_armor_corr_cast_2.png": [
+    605,
+    711,
+    0
+   ],
+   "guard_hollow_armor_corr_cast_3.png": [
+    786,
+    620,
+    0
+   ],
+   "guard_hollow_armor_corr_cast_4.png": [
+    703,
+    734,
+    0
+   ],
+   "guard_hollow_armor_corr_ultimate_1.png": [
+    823,
+    771,
+    0
+   ],
+   "guard_hollow_armor_corr_ultimate_2.png": [
+    670,
+    562,
+    0
+   ],
+   "guard_hollow_armor_corr_ultimate_3.png": [
+    875,
+    663,
+    0
+   ],
+   "guard_hollow_armor_corr_ultimate_4.png": [
+    706,
+    892,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "guard_one_voice": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_one_voice\\cat\\guard_one_voice_corr_idle_master.png",
+  "sha": "e623a5ae6c1f0af02251420ea33a17c56da6e11fb1f33c2aaf32ce1a795fbae8",
+  "bbox": [
+   239,
+   462,
+   792,
+   832
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "guard_one_voice_corr_attack_1.png": [
+    667,
+    734,
+    0
+   ],
+   "guard_one_voice_corr_attack_2.png": [
+    546,
+    690,
+    0
+   ],
+   "guard_one_voice_corr_attack_3.png": [
+    740,
+    693,
+    0
+   ],
+   "guard_one_voice_corr_attack_4.png": [
+    580,
+    720,
+    0
+   ],
+   "guard_one_voice_corr_cast_1.png": [
+    586,
+    707,
+    0
+   ],
+   "guard_one_voice_corr_cast_2.png": [
+    555,
+    693,
+    0
+   ],
+   "guard_one_voice_corr_cast_3.png": [
+    545,
+    700,
+    0
+   ],
+   "guard_one_voice_corr_cast_4.png": [
+    602,
+    722,
+    8
+   ],
+   "guard_one_voice_corr_ultimate_1.png": [
+    636,
+    734,
+    0
+   ],
+   "guard_one_voice_corr_ultimate_2.png": [
+    550,
+    687,
+    0
+   ],
+   "guard_one_voice_corr_ultimate_3.png": [
+    578,
+    630,
+    0
+   ],
+   "guard_one_voice_corr_ultimate_4.png": [
+    692,
+    745,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "guard_crooked_mirror": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_crooked_mirror\\cat\\guard_crooked_mirror_corr_idle_master.png",
+  "sha": "7235e47274a86b20405d8879e7061e61988656df9a7ed01580bbb6c69bf4d955",
+  "bbox": [
+   312,
+   605,
+   817,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "guard_crooked_mirror_corr_attack_1.png": [
+    675,
+    755,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_2.png": [
+    831,
+    722,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_3.png": [
+    828,
+    760,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_4.png": [
+    759,
+    756,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_1.png": [
+    812,
+    634,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_2.png": [
+    735,
+    720,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_3.png": [
+    863,
+    701,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_4.png": [
+    741,
+    774,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_1.png": [
+    648,
+    642,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_2.png": [
+    663,
+    495,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_3.png": [
+    718,
+    822,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_4.png": [
+    792,
+    746,
+    0
+   ]
+  },
+  "du_cong": false,
+  "san": false
+ }
+}

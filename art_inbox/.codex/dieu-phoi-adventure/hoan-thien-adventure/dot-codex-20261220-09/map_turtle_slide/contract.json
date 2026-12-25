@@ -1,0 +1,33 @@
+{
+ "name": "Vực Sạt Lở",
+ "focus": "mép đá sạt",
+ "landmark": {
+  "nameVi": "Cột mốc nghiêng",
+  "x": 60,
+  "y": 32,
+  "w": 3,
+  "h": 5,
+  "map": "map_turtle_slide"
+ },
+ "water": "lạch phía nam chảy về nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 2,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

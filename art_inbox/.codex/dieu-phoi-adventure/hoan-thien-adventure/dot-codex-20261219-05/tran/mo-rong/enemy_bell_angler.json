@@ -1,0 +1,424 @@
+{
+  "art": "enemy_bell_angler",
+  "realKey": "adv_enemy_bell_angler_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_bell_angler_cast_1",
+      "pt": {
+        "x": 75.5234375,
+        "y": 201.9140625
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_cast_2",
+      "pt": {
+        "x": 324.6640625,
+        "y": 170.9375
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_cast_3",
+      "pt": {
+        "x": 570.46875,
+        "y": 159.5
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_cast_4",
+      "pt": {
+        "x": 830.09375,
+        "y": 174.75
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_attack_1",
+      "pt": {
+        "x": 83.1484375,
+        "y": 719.0546875
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_attack_2",
+      "pt": {
+        "x": 316.0859375,
+        "y": 683.3125
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_attack_3",
+      "pt": {
+        "x": 568.5625,
+        "y": 681.8828125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_attack_4",
+      "pt": {
+        "x": 829.6171875,
+        "y": 691.4140625
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ultimate_1",
+      "pt": {
+        "x": 84.1015625,
+        "y": 2010
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ultimate_2",
+      "pt": {
+        "x": 330.3828125,
+        "y": 1973.3046875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ultimate_3",
+      "pt": {
+        "x": 570.9453125,
+        "y": 1977.1171875
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_ultimate_4",
+      "pt": {
+        "x": 827.7109375,
+        "y": 2002.375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_sacrifice_1",
+      "pt": {
+        "x": 54.5546875,
+        "y": 2787.6171875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_sacrifice_2",
+      "pt": {
+        "x": 307.03125,
+        "y": 2805.7265625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_sacrifice_3",
+      "pt": {
+        "x": 554.265625,
+        "y": 2746.6328125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bell_angler_sacrifice_4",
+      "pt": {
+        "x": 808.6484375,
+        "y": 2805.7265625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000026038437605640874,
+  "fps": 21.645126342773438,
+  "ms": [
+    44.09999999962747,
+    42.600000001490116,
+    42.59999999962747,
+    38.09999999962747,
+    38.80000000074506,
+    43.19999999925494,
+    34.90000000037253,
+    34.19999999925494,
+    34.30000000074506,
+    39.69999999925494,
+    37,
+    34.59999999962747,
+    35.30000000074506
+  ]
+}

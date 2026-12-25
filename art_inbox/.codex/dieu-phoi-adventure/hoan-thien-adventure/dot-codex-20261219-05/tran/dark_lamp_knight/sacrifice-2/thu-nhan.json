@@ -1,0 +1,29 @@
+{
+ "truoc": "6554db3075dd6713cc40758a113f4d78bdb3a5b0d53721e09e0a43cd2ad67e6f",
+ "doi": [
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "nguon": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+   "truoc": "22d688bf5a0534e0bcee056c3d7fc2f38c369960b881dc227aa421c73765b845",
+   "sau": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "nguon": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+   "truoc": "d18b6491b8d51284c04b87e7aa5c28d7ea1ff7d02335d77c5c1714bb2c90af03",
+   "sau": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "nguon": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+   "truoc": "f32c5fa3c124d225476ee1f0f278f9d126dc4c196a98426e90557a18ee8b543a",
+   "sau": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "nguon": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+   "truoc": "0a538566126f5e1575319f3f5ccdbcc853b239612d09522ebdde46df68f3c697",
+   "sau": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  }
+ ]
+}

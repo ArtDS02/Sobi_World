@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 1380,
+  "y": 180
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1860,
+  "y": 934
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1860,
+  "y": 1049
+ },
+ {
+  "name": "cover_s2_a",
+  "x": 1880,
+  "y": 1220
+ },
+ {
+  "name": "cover_s2_b",
+  "x": 600,
+  "y": 200
+ },
+ {
+  "name": "gate_s2_chain · đóng",
+  "x": 2180,
+  "y": 700,
+  "opened": false
+ },
+ {
+  "name": "gate_s2_chain · mở",
+  "x": 2180,
+  "y": 700,
+  "opened": true
+ },
+ {
+  "name": "exit_s2_n · đóng",
+  "x": 1360,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_s2_n · mở",
+  "x": 1360,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "exit_s2_w · đóng",
+  "x": 20,
+  "y": 880,
+  "opened": false
+ },
+ {
+  "name": "exit_s2_w · mở",
+  "x": 20,
+  "y": 880,
+  "opened": true
+ },
+ {
+  "name": "exit_s2_s · đóng",
+  "x": 2000,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_s2_s · mở",
+  "x": 2000,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1500,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1500,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "chest_s2_a · đóng",
+  "x": 580,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "chest_s2_a · mở",
+  "x": 580,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "chest_s2_b · đóng",
+  "x": 2020,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "chest_s2_b · mở",
+  "x": 2020,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "chest_s2_c · đóng",
+  "x": 340,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "chest_s2_c · mở",
+  "x": 340,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "chest_s2_hidden · đóng",
+  "x": 2180,
+  "y": 1300,
+  "opened": false
+ },
+ {
+  "name": "chest_s2_hidden · mở",
+  "x": 2180,
+  "y": 1300,
+  "opened": true
+ },
+ {
+  "name": "chest_s2_pocket · đóng",
+  "x": 2420,
+  "y": 700,
+  "opened": false
+ },
+ {
+  "name": "chest_s2_pocket · mở",
+  "x": 2420,
+  "y": 700,
+  "opened": true
+ },
+ {
+  "name": "Tảng núi trôi neo xích",
+  "x": 1280,
+  "y": 800
+ },
+ {
+  "name": "Cầu chính",
+  "x": 900,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1260,
+  "y": 620
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1780,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1980,
+  "y": 1020
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1860,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1980,
+  "y": 700
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1420,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1180,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1020,
+  "y": 660
+ }
+]

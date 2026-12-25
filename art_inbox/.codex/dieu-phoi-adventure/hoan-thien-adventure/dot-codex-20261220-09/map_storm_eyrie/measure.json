@@ -1,0 +1,35 @@
+{
+ "distances": {
+  "g_s3_a": 0.0,
+  "g_s3_b": 0.0,
+  "g_s3_c": 0.0,
+  "g_s3_d": 0.0,
+  "g_s3_e": 0.0,
+  "g_s3_f": 0.0,
+  "g_s3_g": 0.0,
+  "g_s3_h": 0.0,
+  "g_s3_boss": 0.0
+ },
+ "diff": {
+  "chest_s3_boss": 0.07274,
+  "chest_s3_a": 0.07565,
+  "chest_s3_hidden": 0.09545,
+  "map_storm_eyrie": 0.26981,
+  "exit_s3_e": 0.12154
+ },
+ "points": 24,
+ "moves": [
+  {
+   "n": 603,
+   "moved": 82,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 603,
+   "moved": 82,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

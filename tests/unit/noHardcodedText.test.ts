@@ -18,6 +18,7 @@ const ADMIN_ONLY_FILES = new Set(
   [
     'src/areas/farm/logic/breedingOdds.ts',
     'src/areas/farm/scene/config/seasonFxTable.ts',
+    'src/areas/farm/scene/config/seasonFxTableWarm.ts',
     'src/areas/farm/scene/fx/seasonFxRules.ts',
     'src/core/engine/dayNight.ts',
   ].map((f) => f.replaceAll('/', '\\')),

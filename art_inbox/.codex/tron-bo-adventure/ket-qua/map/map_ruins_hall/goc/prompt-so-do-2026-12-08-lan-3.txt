@@ -1,0 +1,36 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 64 × 36 tiles. Exact proportions 64:36, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges. Reference 2: Actual Gate east six tile cut. Hall left side touches right of strip at exact same row. Preserve pavement material, softness and lighting at the connection y12–17. Gate has an additional adjacent y17–22 opening that is not in Hall diagram. Continue local dusty sandstone color at that boundary but Hall must remain closed there. The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,12,[104,92,84]],[12,17.09,[206,178,140]],[17.09,36,[104,92,84]]],"E":[[0,16.06,[104,92,84]],[16.06,21.09,[206,178,140]],[21.09,36,[104,92,84]]],"N":[[0,24.5,[104,92,84]],[24.5,29.91,[206,178,140]],[29.91,64,[104,92,84]]],"S":[[0,31.06,[104,92,84]],[31.06,35.81,[206,178,140]],[35.81,54.88,[104,92,84]],[54.88,59.91,[206,178,140]],[59.91,64,[104,92,84]]]}. 
+# Hành Lang Rune (`map_ruins_hall`)
+
+Khu **Tàn Tích Cổ** · 64 × 36 ô · tha hóa 70% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Hành Lang Rune: các sân và hành lang lộ thiên giữa khối đền đổ. Vật mốc: bức tường cổ.
+
+**Không khí khu:** đền đá cổ màu sa thạch hồng xám, nền lát đá vỡ, rêu khô, cát bụi; trang nghiêm và đang suy tàn.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
+- **mép đông, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Lối nối ở hàng 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–63:** giáp **Xưởng Tượng** (`map_ruins_workshop`). Lối nối ở cột 31–34: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–35:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_ruins_gate` (trail) | 0, 12 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_sanctum` (trail, khóa sau trùm) | 63, 16 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_crypt` (trail) | 56, 35 (2×1) | đường đất chạm mép |
+| lối ra → `map_mountain_tunnels` (tunnel) | 26, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_ruins_workshop` (stairs) | 31, 35 (4×1) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
+| cổng nguyên tố LIGHTNING | 40, 13 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố DARK | 11, 25 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (roof) | 20, 22 (12×13) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Bức tường cổ | 50, 8 (4×2) | nền phẳng, chừa chỗ |
+| cổng dịch chuyển | 3, 17 | nền phẳng |
+| suối hồi | 6, 20 | nền phẳng 1 ô quanh |
+| NPC | 27, 9 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 12, 8 | nền phẳng 1 ô quanh |
+
+
+Rendering: match the supplied weathered dusty rose sandstone and mauve-brown stone of Cổng Tàn Tích. Continuous low hand-brushed stone terrain with fine thin paving cracks, muted warm tan walkway and muted lavender taupe rocky blockages. Avoid large cracks that confuse the routes.. 64 by 36. Precisely follow the plan and five flush exit mouths W y12–17.09, E y16.06–21.09, N x24.5–29.91, S x31.06–35.81 and x54.88–59.91. Critical camera crop geometry: the common west-east corridor is never narrower than 4.6 tiles, especially x8–20; at x8 leave y15.38–20.14 open and at x16 leave y16.40–21.18 open. Keep the flat medium-tone visible for the full width. The southwest appendage has walkable ground x9.6–14.25 continuous between y21–27. At the north tunnel leave the lit flat distinct x22–30 at row 1 and the unobstructed sandstone route, no heavy shadow or bridge and no central bump. The dark patches stay low and isolated and margins are closed where coded gray. Retain small ledges just outside walkable shapes. Fit the original labeled protected floors.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. No statues, runes, actual standing walls, furniture, stairs, columns or cast shadows across the playable floor. If detailed edge texture intrudes on corridor, keep the detail inside rough region. All exits touch frame fully.

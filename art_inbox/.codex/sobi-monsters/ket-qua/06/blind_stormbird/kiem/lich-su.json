@@ -1,0 +1,1093 @@
+[
+ {
+  "ten": "blind_stormbird_pure_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1774,
+   887
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "sha256": "c3c06047509e60bfc896ed2f834f7baa47bac8a218b8a0d8cc7d7bf4e66b5d19"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D04_chim_bao_mu.png",
+    "sha256": "b0c9d3c86646255964cc37775ba553ea1e7da887b3c5604a7449bf9a62919cdb"
+   }
+  ],
+  "sha256": "6c11ed52ba4c62425c3122190ebe71bbe13bc469d953a7448f905d3aa635b99a",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: blind stormbird. Element accent: electric yellow.\nPURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).\nDesign: a great bird with soft white-blue storm-cloud plumage and clear brown eyes (match story board D04, purified side).\nIt is a dignified, huge adult guardian, majestic rather than cute.\n2x2 grid, four equal cells, same scale, wide gaps:\n1 CALM IDLE: relaxed, gentle\n2 JOYFUL: happy, freed\n3 RESTING: lying down or sleeping peacefully\n4 WAKING: just freed, dazed and relieved, a last black stone flake falling away\nFirst image is rendering quality and gentle lighting only. Use exactly the adult silhouette and anatomy of the LEFT character in the second reference for ALL four poses. Keep both great cloud-feather wings, two feet, white cloud curls sweeping back, bright yellow fork markings and gold hooked beak. Broad horizontal 2x2 sheet with 4 distinct fully separated and fully visible characters, centered within quadrants. Consistent body scale. Outer clear margins and full width and height grey divider gaps across both axes. No ground shadow, no scenery, no additional figures.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D04_chim_bao_mu.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_pure_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_pure_sheet-1.png",
+    "sha256": "6c11ed52ba4c62425c3122190ebe71bbe13bc469d953a7448f905d3aa635b99a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D04_chim_bao_mu.png",
+    "sha256": "b0c9d3c86646255964cc37775ba553ea1e7da887b3c5604a7449bf9a62919cdb"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: blind stormbird. Element accent: electric yellow.\nZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: keep the storm-cloud feather identity but make it a gigantic bird of prey: wingspan far wider than the whole party, a dense black cloud mass bound over the eyes with stone shards pinning it, long hooked beak open in a shriek, plumage ragged into blade feathers, huge talons forward, lightning leaking through torn wings.\nONE single large image of this creature in a threatening idle stance, long side at least 1536 px.\nReference 1 is the same original creature when healthy. Match the RIGHT-hand corrupted form in image 2 precisely, including proportions, silhouette and placement of the visible dark rocks, cracks and chest core. Image 3 sets the level of painterly detail and menace only. Keep the thick cloud pinned over both eyes, with only a thin slit of magenta light glimmering beneath, a single pair of wings, hooked golden beak, curled plumes and two prominent clawed feet. Airborne in battle stance. Exactly ONE full body with room around every tip on all sides. Plain #C8C8C8. Avoid ground shadow, flying debris, typography, or effects outside body.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_pure_sheet-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D04_chim_bao_mu.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_master",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_map-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "4a7ef7dac01b28977a81b94f5ddc0d5ee369dbbe13789201a9fa510bb2400382",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nSame creature as the attached MASTER: identical anatomy, colours, shards and cracks.\nONE single large image. Pose: WORLD MAP: dormant but ominous lair pose, readable at small size.\nReference one is the exact individual. Second for rendering quality only. One original full-body dormant but powerful pose, clean isolated silhouette on plain grey. No scenery, ground or shadow.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_map",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_map",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "1942ec21466952a67cebeb38dc81cf0fb4fb19132fa0acd19d1b39d980fc2733",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nSame creature as the attached MASTER: identical anatomy, colours, shards and cracks.\nONE single large image. Pose: WORLD MAP: dormant but ominous lair pose, readable at small size.\nReference one is the exact individual. Second for rendering quality only. One original full-body dormant but powerful pose, clean isolated silhouette on plain grey. No scenery, ground or shadow.\nDORMANT pose is mandatory: head bowed, beak closed tight in ominous silence, both wings folded against sides, both feet supporting the body, tail plumes fanning back.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "DORMANT pose is mandatory: head bowed, beak closed tight in ominous silence, both wings folded against sides, both feet supporting the body, tail plumes fanning back.",
+   "stem": "blind_stormbird_corr_p1_map",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   }
+  ],
+  "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: blind stormbird. Element accent: electric yellow.\nZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: keep the storm-cloud feather identity but make it a gigantic bird of prey: wingspan far wider than the whole party, a dense black cloud mass bound over the eyes with stone shards pinning it, long hooked beak open in a shriek, plumage ragged into blade feathers, huge talons forward, lightning leaking through torn wings.\nPHASE 2, clearly more monstrous than before: the cloud blindfold cracks open into one burning eye of lightning, a second pair of storm wings unfolds, the body becomes half thunderhead.\nONE single large image, threatening idle stance.\nImage 1 is your exact basis for anatomy and design. Image 2 ONLY shows the quality of brushwork and corruption. One isolated subject, long side at least 1536 pixels, clear all around including tips and margins. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_master",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_intro_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "58f7ad4c6c5ebaf0587c3be7e4620db39177785f348ce57e8382dc7ff0abdfae",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nENTRANCE. 1 almost wrapped in tight swept-back wings, head bowed, 2 extend neck and fan wings out horizontally, 3 immense vertical upstroke, head thrown skyward beak wide in a shriek, 4 settle in exact hovering battle stance.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_intro_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_idle_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "f521e4ea6fdfa644ff09ebcbeb726c89cbcce57695380557e61ad3af654026ad",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nIDLE LOOP. 1 threatening hover as in master, 2 deep inhale lift beak and wings high, chest expands, 3 blink shut, no light under the blindfold, beak fully closed, sweep wings DOWN and sideways, 4 eyes reopen, head slightly below neutral, wings rise to reset.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_idle_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_attack_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   }
+  ],
+  "sha256": "228819543eb84c712de9055dc99716792cb5206a727165d7e677e6ec00295a1a",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nMELEE CLAW ATTACK toward right. 1 draw legs tight, coil backwards wings raised, 2 dive forward beak first, tight backswept wings, 3 huge slashing hit with both talons stretched far forward past the beak, 4 brake with wings forward and talons curling under chest.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_attack_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   }
+  ],
+  "sha256": "f589fe2b77f18891536d216fd731a7ca25cf2e2a4ab973993df88510c12dd1b3",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nGUARD. 1 lower head wings starting to curl forward, 2 shield entire chest with near wing like a shield, 3 impact tilts bird back, wings fold tightly in and beak dips, 4 release, open out widely and glare.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_guard_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_cast_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   }
+  ],
+  "sha256": "da60e2cf46e548f1acf4e0025a5cc54ddd4c7b161bf8d9e6e58dab831b213b87",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nCAST. 1 make a V with bent wings, beak closed aimed low forward, raise one talon. 2 charge, raise beak partly open, faint yellow light held inside it only in this frame, 3 shoot forward through wide open beak right with wings spread flat, 4 snap beak shut, recoil wings down.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_cast_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_hurt_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "1fd7f7ba9bdf863ae8e762b48ccc6b605e2b17c2e88170c81259f4e1dd02759f",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nHURT. 1 sudden struck flinch, wings jolt upward, 2 recoil head snapped far up and back, legs thrust out to brace, 3 tip hard forward beak down, wings sweep low to catch weight, 4 rise in recovery, glare right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_hurt_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_hurt_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "7c8c04b3bf0afcb759e4ba9061d3da520d8b3c1f5b4dbad4f70a9ed66adbdfd6",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nHURT. 1 sudden struck flinch, wings jolt upward, 2 recoil head snapped far up and back, legs thrust out to brace, 3 tip hard forward beak down, wings sweep low to catch weight, 4 rise in recovery, glare right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nKeep BOTH wings separately visible even in the upper right recoil pose: near wing rising on left, far wing reaching toward the upper right clearly behind the bird's upturned beak, each showing the yellow fork markings.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Keep BOTH wings separately visible even in the upper right recoil pose: near wing rising on left, far wing reaching toward the upper right clearly behind the bird's upturned beak, each showing the yellow fork markings.",
+   "stem": "blind_stormbird_corr_p1_hurt_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_stun_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   }
+  ],
+  "sha256": "2850d8ddce44fbeb36d723bfc6f1a16baf85ddf3be7d8804a1fa36f5c874f1b8",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nSTUN. 1 teeter with slack jaw, one wing higher. 2 nod far forward beak down, wings droop, 3 sway back with chin tilted high and wings high, reversible with frame 2, 4 recover stable fighting hover.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_stun_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_dodge_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "sha256": "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79"
+   }
+  ],
+  "sha256": "6b2b886bf206945cd41e4b3d9e8fa80bb60ad479e14cfeabf19296ad9b2c4e16",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nDODGE. 1 crouch in air, wings low, 2 swiftly pull BACK left, head still right, talons tucked under and wings fanned forward, 3 reach feet down to brake as wings swing high, 4 battle hover.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_dodge_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_ultimate_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "b803d9c7b3290adfa1284ad71ba3db1507b9844c1cc26c7c9be5e2971e3e82ae",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nULTIMATE. 1 unlike idle or ordinary cast fold both wings up steep and narrow, tuck beak DOWN between raised claws. 2 towering upstroke chin high holding bright gold light inside beak ONLY here. 3 violently shoot the entire body horizontal to right, elongated straight neck and fully open beak far beyond feet with all wings streaming behind. 4 check momentum by curling wings down, legs stretch forward, beak shuts.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_ultimate_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_victory_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "sha256": "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd"
+   }
+  ],
+  "sha256": "28e692cacc58a94da6a08be7e79e35b42d786dcba498980f3daa8cb3cdbb2b26",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nTRIUMPH. 1 dip, feet tucked, wings swept back. 2 surge up with wings flapping down as neck rises. 3 majestic skyward shriek wings vertical and talons out. 4 settle back to battle hover.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_victory_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p1_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   }
+  ],
+  "sha256": "85dfeb93b34e9209f909fa70f96d1f591e931b1fa976ec4dc6dc0cc15dcb5989",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. Exactly two wings and original dense black cloud pinned over both eyes, only a narrow slit of magenta visible beneath. \nDEFEAT. 1 off balance mid-air wings staggered and legs dangling, 2 sink with feet buckling and head down, 3 chest touches ground wings spread, 4 lie flat with wings folded at sides beak resting on ground, eye and core light quenched.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p1_ko_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_transform_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png",
+    "sha256": "2c603f33a30340f2c991bbbc30506eb74096446987295902835fd6e404759ccf"
+   }
+  ],
+  "sha256": "35fd50db7787f97fc19e3ce21fdc99dbb6c2e76ed6ea1a49c287e670a1cc0c9b",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nTRANSFORM. 1 match LAST reference exactly, black blindfold beginning to split with magenta slit and just original two wings, 2 secondary wings sprout halfway, eye beginning to glow gold. 3 FULL REVEAL of FOUR wings raised in display, head screaming to sky, new eye open. 4 settle into battle stance of first reference.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_master-1.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_transform_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_idle_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "123b6d550d7e65f2a53aa8e38938507e6a565591af0fbe47d6d4a5d5d97aa996",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nIDLE LOOP. 1 threatening hover as in master, 2 deep inhale lift beak and wings high, chest expands, 3 blink shut, no light under the blindfold, beak fully closed, sweep wings DOWN and sideways, 4 eyes reopen, head slightly below neutral, wings rise to reset.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_idle_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_idle_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "7d5b4eda16451de2e6977fa0d18be011c4be582773994d72465a5f64cf1b99fd",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nIDLE LOOP. 1 threatening hover as in master, 2 deep inhale lift beak and wings high, chest expands, 3 blink shut, no light under the blindfold, beak fully closed, sweep wings DOWN and sideways, 4 eyes reopen, head slightly below neutral, wings rise to reset.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\n An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS overhead and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even in the lowest pose. Especially in frame 3 with eyes closed, keep upper pair above the head and only lower pair sweep down.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": " An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS overhead and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even in the lowest pose. Especially in frame 3 with eyes closed, keep upper pair above the head and only lower pair sweep down.",
+   "stem": "blind_stormbird_corr_p2_idle_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_attack_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   }
+  ],
+  "sha256": "dedaae88e66af3e59ca9983fb7bb535abe9b83f80ed9bb4c2d4fdbd47f6be0b2",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nMELEE CLAW ATTACK toward right. 1 draw legs tight, coil backwards wings raised, 2 dive forward beak first, tight backswept wings, 3 huge slashing hit with both talons stretched far forward past the beak, 4 brake with wings forward and talons curling under chest. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_attack_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_attack_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   }
+  ],
+  "sha256": "33b9e3b6e59c7c6378110183d7b97f5138e4190610ade1890feb48bc05700549",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nMELEE CLAW ATTACK toward right. 1 draw legs tight, coil backwards wings raised, 2 dive forward beak first, tight backswept wings, 3 huge slashing hit with both talons stretched far forward past the beak, 4 brake with wings forward and talons curling under chest. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nIn frames 2 and 3 specifically, keep the chest turned slightly toward us as in frame 1, so that the far smaller lower wing is clearly visible on the right, fanning straight out above the extended feet and below the beak. No pure profile.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "In frames 2 and 3 specifically, keep the chest turned slightly toward us as in frame 1, so that the far smaller lower wing is clearly visible on the right, fanning straight out above the extended feet and below the beak. No pure profile.",
+   "stem": "blind_stormbird_corr_p2_attack_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   }
+  ],
+  "sha256": "6bc8c148316fd58f398ce1a63b00f95116732c1937460458c0c292b023732b39",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nGUARD. 1 lower head wings starting to curl forward, 2 shield entire chest with near LOWER wing like a shield, 3 impact tilts bird back, wings fold tightly in and beak dips, 4 release, open out widely and glare. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_guard_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_cast_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   }
+  ],
+  "sha256": "f641f6b7f2f055096483258b72ac5c34feb6e82c56795a6d1657d66e432fa1c3",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nCAST. 1 make a V with bent wings, beak closed aimed low forward, raise one talon. 2 charge, raise beak partly open, faint yellow light held inside it only in this frame, 3 shoot forward through wide open beak right with wings spread flat, 4 snap beak shut, recoil wings down. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_cast_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_hurt_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "bdbf05332d4be173942b651cd0e222e58432fed1e0b4032dcbda5ca934bf1137",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nHURT. 1 sudden struck flinch, wings jolt upward, 2 recoil head snapped far up and back, legs thrust out to brace, 3 tip hard forward beak down, wings sweep low to catch weight, 4 rise in recovery, glare right. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_hurt_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_stun_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   }
+  ],
+  "sha256": "739d4dec15777dc4a2a07d969a25a9d8c658a4d81884455fa8ce30945d509bc8",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nSTUN. 1 teeter with slack jaw, one wing higher. 2 nod far forward beak down, wings droop, 3 sway back with chin tilted high and wings high, reversible with frame 2, 4 recover stable fighting hover. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_stun_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_stun_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   }
+  ],
+  "sha256": "1b86fe5f479add14d7c9dd4ac8de10ac8437592c05ca06971608e4fc68f5c839",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nSTUN. 1 teeter with slack jaw, one wing higher. 2 nod far forward beak down, wings droop, 3 sway back with chin tilted high and wings high, reversible with frame 2, 4 recover stable fighting hover. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nEnforce exactly ONE visible bird eye, on the FACE just above the beak. All neck, shoulder, flank and wing-root surfaces carry only violet wispy feathers. Absolutely no eye-like shapes or golden orbs anywhere else on this bird.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Enforce exactly ONE visible bird eye, on the FACE just above the beak. All neck, shoulder, flank and wing-root surfaces carry only violet wispy feathers. Absolutely no eye-like shapes or golden orbs anywhere else on this bird.",
+   "stem": "blind_stormbird_corr_p2_stun_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_ultimate_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "fb4df1e8e1d9d3c12beb3fcf2a6d225e877d2ec876b89f4bd64c432d8294fd71",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nULTIMATE. 1 unlike idle or ordinary cast fold upper wings up steep and narrow, tuck beak DOWN between raised claws. 2 towering upstroke chin high holding bright gold light inside beak ONLY here. 3 violently shoot the entire body horizontal to right, elongated straight neck and fully open beak far beyond feet with upper wings streaming behind and lower wings spread. 4 check momentum by curling lower wings down, legs stretch forward, beak shuts. Only one eye just above the beak. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_ultimate_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_ultimate_sheet-lan-2",
+  "luot": 2,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "b8dc0132d78d5869482fd468887cc0b5ff673840601a7c53dbd2ed830893e616",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nULTIMATE. 1 unlike idle or ordinary cast fold upper wings up steep and narrow, tuck beak DOWN between raised claws. 2 towering upstroke chin high holding bright gold light inside beak ONLY here. 3 violently shoot the entire body horizontal to right, elongated straight neck and fully open beak far beyond feet with upper wings streaming behind and lower wings spread. 4 check momentum by curling lower wings down, legs stretch forward, beak shuts. Only one eye just above the beak. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nIn frame 3, spread the far upper wing vertically above and behind the outstretched neck with its own full golden fork marking clearly visible and separate from the other three wings.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "In frame 3, spread the far upper wing vertically above and behind the outstretched neck with its own full golden fork marking clearly visible and separate from the other three wings.",
+   "stem": "blind_stormbird_corr_p2_ultimate_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_ultimate_sheet",
+  "luot": 3,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "5982ed84bf68207fbea62fe3ec87bb066ba1ed6514e9fc7549eb6015a2ce3601",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nULTIMATE. 1 unlike idle or ordinary cast fold upper wings up steep and narrow, tuck beak DOWN between raised claws. 2 towering upstroke chin high holding bright gold light inside beak ONLY here. 3 violently shoot the entire body horizontal to right, elongated straight neck and fully open beak far beyond feet with upper wings streaming behind and lower wings spread. 4 check momentum by curling lower wings down, legs stretch forward, beak shuts. Only one eye just above the beak. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nIn frame 3, spread the far upper wing vertically above and behind the outstretched neck with its own full golden fork marking clearly visible and separate from the other three wings.\nIn frame 1, the beak must be completely CLOSED shut with no glow at all. Inside-of-mouth charge light is allowed exclusively in frame 2.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "In frame 1, the beak must be completely CLOSED shut with no glow at all. Inside-of-mouth charge light is allowed exclusively in frame 2.",
+   "stem": "blind_stormbird_corr_p2_ultimate_sheet",
+   "n": 3
+  }
+ },
+ {
+  "ten": "blind_stormbird_corr_p2_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "sha256": "0ffb3bcd0362e9d1e167d96deb8e4c2a936c8191e36c61d8c3625c6954da3b9a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   }
+  ],
+  "sha256": "1e06549f44875fb51f956a3cacb71b33d70f578c99f500db41120ece96a907a1",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Maintain the height of the body center, anchored at chest, in every airborne pose except defeat. Hooked gold beak, swept back white-blue plumes, exactly two clawed feet, yellow fork markings confined to flight feathers. Wings move together with chest; tail follows. One newly opened brilliant electric yellow eye inside the original pinned storm cloud. Clearly readable total of FOUR wings, upper main pair much larger than lower secondary pair. The trailing half is made of dense rolling thundercloud plumage, with lightning seams confined within the feathers. Keep exactly two feet. Airborne.\nDEFEAT. 1 off balance mid-air wings staggered and legs dangling, 2 sink with feet buckling and head down, 3 chest touches ground wings spread, 4 lie flat with wings folded at sides beak resting on ground, eye and core light quenched. Upper pair wraps back and small lower pair folds forwards when on ground. Only one eye above the beak. An essential anatomy rule for ALL poses: spread the LARGE UPPER WINGS above the body and the SMALL LOWER WINGS out to each side of the feet with visible grey separation. Show four distinct gold-marked wing tips even at the lowest midair pose. Keep chest rotated slightly toward camera in all airborne poses so far lower wing remains visible above the feet and below the beak on right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/blind_stormbird/goc/blind_stormbird_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "blind_stormbird_corr_p2_ko_sheet",
+   "n": 1
+  }
+ }
+]

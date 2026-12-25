@@ -1,0 +1,19 @@
+{
+  "id": "stone__da_troi_a",
+  "attempt": 1,
+  "group": "D/dinh_giong/vat-7",
+  "prompt": "Image 1 is our mountain terrain COLOR reference only. References 2 and 3 show the soft painterly detail, volumetric shading, unified camera angle ONLY. Paint ONE NEW original 2D game map prop, isolated with true transparency on all sides. One small suspended boulder fragment of granite. Single broad oblique broken flat top plane with chipped edges. Narrow irregular tapered point underneath, like the broken corner of a cliff from a floating island. Only one solid rock, shown at rest. No trail.\nStrictly neutral silver-grey palette like high mountain granite under overcast skies. Almost a greyscale painting, HSV saturation target 4%, tiny hint of blue grey only, no strong color. Keep most of the body medium grey around RGB 114,116,120 and upper planes near 155,157,160. A few subtly warmer glints from upper left, deep charcoal grey occlusion and a trace of cool violet-grey at lower right. Broad hand-painted strokes, thin dark local edges, clear simple silhouette, irregular organic shapes, gently rounded edges. View from above at a three-quarter angle, clearly see the front and top surfaces. Original design only. No scenery, no ground, no soil, no platform, no pedestal, no shadow beneath or beside the prop, no sky, no fog, no glow, no loose objects, no lightning, no characters, no text, no icons or logos. No glossy 3D or heavy outlines. Entire object inside canvas surrounded by transparent padding, including all enclosed gaps.",
+  "change": "không",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "1f96cdaf36df2ecf9069c47fef2f254a292c9a7e87c8880c02c5e21719609488",
+    "f2662860e9b39af1cc2f232c0cf2b48f7eb17d3f44dd0257a20abcb93d541b13"
+  ],
+  "transparent_background": true,
+  "tool": "image_gen.imagegen"
+}

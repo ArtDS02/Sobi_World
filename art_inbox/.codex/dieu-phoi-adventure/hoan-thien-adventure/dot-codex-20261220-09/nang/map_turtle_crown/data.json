@@ -1,0 +1,14 @@
+{
+ "before": "e5fd8b187c081808e7fa1f665e4290f0774a7be70b7839e46d0bf47bc84c73fc",
+ "source": "f8a3bc5f2a440ee51032d5c4a0bac3dd8a6ba733d202353074b0af749d503f19",
+ "extra": 2,
+ "changes": {},
+ "values": {
+  "chest_t3_boss": 0.07084,
+  "chest_t3_hidden": 0.09145,
+  "chest_t3_a": 0.07483,
+  "map_turtle_crown": 0.33715,
+  "exit_t3_w": 0.18704,
+  "exit_t3_e": 0.26859
+ }
+}

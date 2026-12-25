@@ -1,0 +1,407 @@
+{
+ "mushroom_lurker": {
+  "sha": "eb14ea83ddf620763c2b983fae94ea97481bd749d1f0e9ead83bed7765c6f797",
+  "khung": 44,
+  "diem": 16
+ },
+ "cinder_vulture": {
+  "sha": "26ebac1cf436f8d2beab124791b99de3b2fb77416d39dd928987e1e06f597ada",
+  "khung": 44,
+  "diem": 16
+ },
+ "bell_angler": {
+  "sha": "c9cb986259785f26b76bbd981faa12d3903c0ff22813c86c498bb63b7c10371f",
+  "khung": 44,
+  "diem": 16
+ },
+ "chain_censer": {
+  "sha": "81faa078bfdb2e8264d36bffc3973e741505d52c2b7980243126786710c5f00a",
+  "khung": 44,
+  "diem": 16
+ },
+ "mossling": {
+  "sha": "e4049e60deaabd6d59dbc49be40410413f823825808497937e33b9f30fa6e22c",
+  "khung": 44,
+  "diem": 16
+ },
+ "thorn_sprout": {
+  "sha": "dc07e08b9714f73c9ec9cff730f5d8e75765a73b51b399b0a922c6adafbf4ba9",
+  "khung": 44,
+  "diem": 16
+ },
+ "gale_sparrow": {
+  "sha": "e188a18e810123beb92b9bdb1f107cd3ad378de747b9844cd06ecad96fbcac41",
+  "khung": 44,
+  "diem": 16
+ },
+ "ember_fox": {
+  "sha": "68d945a3b7588d7ee3fc908c75427ee47eac02ce03cb0909d9ae6f2de3bba0a1",
+  "khung": 44,
+  "diem": 16
+ },
+ "dew_frog": {
+  "sha": "d00fa415cc9ea28f21ddeb6c74b0ac3241d5e3e3e47dd7037dea404c39ca4d18",
+  "khung": 44,
+  "diem": 16
+ },
+ "forest_wolf": {
+  "sha": "df94acd216a9dc480b46ab569cc176af90f87d06c75f703e2a90180ff582ad69",
+  "khung": 44,
+  "diem": 16
+ },
+ "bramble_boar": {
+  "sha": "51ba34fac1f594cd07f52c6a83cf0bf33a11290a85eb144a7ccf4ae522aba99a",
+  "khung": 44,
+  "diem": 16
+ },
+ "wolf_alpha": {
+  "sha": "7a094af8667db5a27d3b84a9979b31a8a7f2dec1513f1acb60eabb3b5a92898b",
+  "khung": 44,
+  "diem": 16
+ },
+ "old_treant": {
+  "sha": "c32b3e4326db3125ea0a7dea25243a36500920f5c8fbfb500d9cb8f1b71dc0d3",
+  "khung": 80,
+  "diem": 24
+ },
+ "chimera_thornfang": {
+  "sha": "8b12581bef9711d26754bfac460cfd4357ffb9911967296b9a5d7a945b357bd9",
+  "khung": 40,
+  "diem": 12
+ },
+ "mimic_forest": {
+  "sha": "7edc7e7e0720057d6b648519f285196285ba8b97159a3d03e9073e30e25f119b",
+  "khung": 40,
+  "diem": 12
+ },
+ "rock_beetle": {
+  "sha": "865d26976f4fa0d0e1435e1b9e1c49345195316efad533ed6c5a09eef395a32d",
+  "khung": 44,
+  "diem": 16
+ },
+ "cliff_hawk": {
+  "sha": "eb03129c5bf3ea264f445196f5438d47d4dd60e1eeeab07f250f9ce9020f0edc",
+  "khung": 44,
+  "diem": 16
+ },
+ "lava_newt": {
+  "sha": "ff4cfc8f58f25d84f8b46dc60e785783178898c3b30b7ac105e70d1210f925f1",
+  "khung": 44,
+  "diem": 16
+ },
+ "snow_goat": {
+  "sha": "ae85f14398966a951d6b35c0ffe1d901ec087f2871bed014befba6ce9fdf6ff2",
+  "khung": 44,
+  "diem": 16
+ },
+ "ore_golem": {
+  "sha": "b0f5d1ffccb33d7dd5c28c67f80d6ccda3209ba79dbf934df6d05694da69c693",
+  "khung": 44,
+  "diem": 16
+ },
+ "thunder_ram": {
+  "sha": "b5c7f4322431ef084b39aea466b5e5c52c2fb9cec400af95784fcb5da9835f7b",
+  "khung": 44,
+  "diem": 16
+ },
+ "magma_drake": {
+  "sha": "d2d6e59cd59bc0ef15d85ba78d724d022388b0c652295da08a0baaec4b089767",
+  "khung": 80,
+  "diem": 24
+ },
+ "pebble_mole": {
+  "sha": "dfd02a59339ec3ac37cb465494ce8c9d0ef45b1f96b27e8f24034a01fab2672a",
+  "khung": 44,
+  "diem": 16
+ },
+ "shale_lizard": {
+  "sha": "0464783ec5b86b2bbdc724607b99e61bca315e26fbccfef5b53c3a229b0d7e2c",
+  "khung": 44,
+  "diem": 16
+ },
+ "fossil_snail": {
+  "sha": "e6682aebd40019c6840bd25ffb8862bf68a3918fd68d5ebe34b24741733889e4",
+  "khung": 44,
+  "diem": 16
+ },
+ "root_crawler": {
+  "sha": "c33bb73704ca2cfcc242572d0293c55050a4e253b6b322c572ef7355f7788b73",
+  "khung": 44,
+  "diem": 16
+ },
+ "cairn_spirit": {
+  "sha": "df3b40017e2fbd4f399eccc773769516117673110b547d0860ccd983aa26ae20",
+  "khung": 44,
+  "diem": 16
+ },
+ "cliff_rhino": {
+  "sha": "6ce946bbb89204b528d476aa506263a3f5d91dcb96b05dd8acc2c1b04c367d13",
+  "khung": 44,
+  "diem": 16
+ },
+ "spark_squirrel": {
+  "sha": "9b2c023f051286248c0913fe4211f36cf2b7fa3efa527ec4315741d477677a35",
+  "khung": 44,
+  "diem": 16
+ },
+ "cloud_puffer": {
+  "sha": "906e8bed722f73b02fafcfbac27afb3ba838cd545fcb949740838cd7220ed051",
+  "khung": 44,
+  "diem": 16
+ },
+ "kite_ray": {
+  "sha": "7f0ea2cb76fada25a2e96aa3ed31153e6cb43f0c4d60e4246f3d0ea3b83b616d",
+  "khung": 44,
+  "diem": 16
+ },
+ "rod_crane": {
+  "sha": "c45f0c7311545a06ca435ba35deb3e75f5a5f68e7cad32fbb08f468eaeaf0cf8",
+  "khung": 44,
+  "diem": 16
+ },
+ "floating_mantis": {
+  "sha": "c2a5ebc6eabbb12d7f6613e311629fec9860c6b661766a14d4df08b5f526ff1b",
+  "khung": 44,
+  "diem": 16
+ },
+ "storm_yak": {
+  "sha": "55b018d3b471a9aa32afe7e70d781c050997d6f0c8095d612c9cf927fd1f85e4",
+  "khung": 44,
+  "diem": 16
+ },
+ "insomnia_bat": {
+  "sha": "546184738aa1cdd765e6e39df6fa4e17e891291f60e5025c27a0747c2a3d8a34",
+  "khung": 44,
+  "diem": 16
+ },
+ "lantern_snail": {
+  "sha": "ae9c34c5924d979e422f7d597c700a5bf6ec4131695e8a2f2185b4719aded496",
+  "khung": 44,
+  "diem": 16
+ },
+ "web_weaver": {
+  "sha": "4a238dbed4bc45bae201ed0ce0b1ea2163cc3e52020ffff15faf04f7cc41f026",
+  "khung": 44,
+  "diem": 16
+ },
+ "yawn_toad": {
+  "sha": "ca55c70c35d06fdc9b7c3f031f01d2d143606e716228e67eef944ca25a61b9d8",
+  "khung": 44,
+  "diem": 16
+ },
+ "thistle_hedgehog": {
+  "sha": "e33321a031d6f23e998125749ed0b750b2374ec1ca10b6712784004b4f77bfe8",
+  "khung": 44,
+  "diem": 16
+ },
+ "nightmare_stag": {
+  "sha": "83e349424bb46b6d1c063dba8e5a33262f07d7191175eeaaf65240d1f6608b74",
+  "khung": 44,
+  "diem": 16
+ },
+ "wick_mouse": {
+  "sha": "34b2f7dfe13c8e0982dfeb8537d13fae640cf2c7576622d7e032729451eee395",
+  "khung": 44,
+  "diem": 16
+ },
+ "glass_moth": {
+  "sha": "effed0be5e46b49fa3de1aedc243aa57cd4dc9e9a0f365bc763baff258d06be1",
+  "khung": 44,
+  "diem": 16
+ },
+ "lamp_post_stork": {
+  "sha": "2f7461ac94eb158329d9300b5ed0c8780f473b0789bfd158bb9ead6ce017e11c",
+  "khung": 44,
+  "diem": 16
+ },
+ "soot_cat": {
+  "sha": "26155afaf18e0df1dd0c7ca5953d9bdbcb87412e375218595dc1fb687fd39b8d",
+  "khung": 44,
+  "diem": 16
+ },
+ "bell_tortoise": {
+  "sha": "1242340c1ab87c915d79dd90eff253ffe1944f93142d529914f752a77f983345",
+  "khung": 44,
+  "diem": 16
+ },
+ "dark_lamp_knight": {
+  "sha": "6554db3075dd6713cc40758a113f4d78bdb3a5b0d53721e09e0a43cd2ad67e6f",
+  "khung": 44,
+  "diem": 16
+ },
+ "chimera_forgewing": {
+  "sha": "5fdc26f5c114c5d6e50935153d3f83e5c6ca0b89aeced881686a36a84af9651b",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_wreckmaw": {
+  "sha": "2ce5417083c2362d2c252bae0654221f809828de016411c0d0db5ea2574470ce",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_idol_warden": {
+  "sha": "7de883a4c2905bfcb11434e390c5daf41909378995a745f5da870b0fe6d93801",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_quakeback": {
+  "sha": "2b6263710612d747304cf5e4740b23e8c40409ab2decfffde12eef7de6a7b6a3",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_tempest": {
+  "sha": "45c530a04ded8105487dd3bc6ef7e989fd4be87ed77e8668bc2179c6767a9839",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_nightterror": {
+  "sha": "796e68cac13bf067c31949d57a2fb857a97643fc6a1d6c0b89973ee661548ef9",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_blackout": {
+  "sha": "0de8a0fc99c1162513bcd3bf0cf7bdcf78725f4171fcc688b0dc7e9aaf38cdde",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_hollow_pack": {
+  "sha": "ec9e676428cebaf2a5d20ce5134112c74c6c2f93009b315ae23501bbba77aa88",
+  "khung": 40,
+  "diem": 12
+ },
+ "chimera_first_wound": {
+  "sha": "2c4227c54950b9e90650056a6c007d7b97443bacd5dee46c0f54b6b4e7a19bc5",
+  "khung": 40,
+  "diem": 12
+ },
+ "void_mite": {
+  "sha": "6d1f8ccea03063ad8952785ffca3af79bf89cf6c1b86de3abafb6c867647fcc7",
+  "khung": 44,
+  "diem": 16
+ },
+ "void_stalker": {
+  "sha": "a575881dd50bd942fba510f0a02baca59d367d32d68f528fed3b64509a162e35",
+  "khung": 44,
+  "diem": 16
+ },
+ "mimic_mountain": {
+  "sha": "59746abf25d124dd0ec6e02b517eac2714f02de48305980c5e68653ae28713c3",
+  "khung": 40,
+  "diem": 12
+ },
+ "reef_crab": {
+  "sha": "a5fdd8420df33d16e42df11c3b0245c32391c0ee9f1c10a2be95626e1d42b209",
+  "khung": 44,
+  "diem": 16
+ },
+ "salt_gull": {
+  "sha": "69215d80c8fdc809252268ecaad362b24fbb21e7dd585b904dd8834829071d92",
+  "khung": 44,
+  "diem": 16
+ },
+ "coral_eel": {
+  "sha": "23543dbf52bc7f3a2711d385c9e5accee3979b1d0c637de5d984823e28d42602",
+  "khung": 44,
+  "diem": 16
+ },
+ "stone_sentinel": {
+  "sha": "22e6fe5d23dab650f3e46abf838b24c012bad58684b32d84e16ac9824d07bb6c",
+  "khung": 44,
+  "diem": 16
+ },
+ "mimic_coast": {
+  "sha": "7f28ba9752cbd2ab7f084b9f27b7939e765dccb84ddaf9f63ce1c3c2feb6af44",
+  "khung": 40,
+  "diem": 12
+ },
+ "rune_wisp": {
+  "sha": "3d1d2421692bf87589c510ba24534bbb7b87c739a8c77f6659c443c94cd0d7f7",
+  "khung": 44,
+  "diem": 16
+ },
+ "drift_jelly": {
+  "sha": "5965195d0b1f41f9a5aab512b0dc6526ac20c4d206e8725a65a91f47ab1cef74",
+  "khung": 44,
+  "diem": 16
+ },
+ "mimic_ruins": {
+  "sha": "7d43a46c0d06992f65a1405a6fc0cb7d4a5054c675e6b88a74ee7d23546ab71d",
+  "khung": 40,
+  "diem": 12
+ },
+ "brine_wraith": {
+  "sha": "52e37d1456bec44e5aeea8f0f85c5ffd7bb850af3f51f67d9611cb7c8d766961",
+  "khung": 44,
+  "diem": 16
+ },
+ "tide_wraith": {
+  "sha": "51affa9327c352bce10691ba6464eeb75447347cc654ee832a92f3991dca5421",
+  "khung": 44,
+  "diem": 16
+ },
+ "ember_idol": {
+  "sha": "9f6843fd3462e52e20f8688146d1b0caf50418be9e33d73b75052ee3284204b7",
+  "khung": 44,
+  "diem": 16
+ },
+ "abyss_kraken": {
+  "sha": "d8a2a4c86d7411ee6415ae5257158b54703480c7ff9fac5da759487ed2f70c45",
+  "khung": 80,
+  "diem": 24
+ },
+ "shell_knight": {
+  "sha": "0b3aa7dc90f11075c449d71fed7df48a33840489a9a71a1e26cc1ac95bb2636b",
+  "khung": 44,
+  "diem": 16
+ },
+ "shadow_priest": {
+  "sha": "1068f07a08b71bcc86b7303209e2c09f9375d2faea4120c7bfcaf1424b7f31a8",
+  "khung": 44,
+  "diem": 16
+ },
+ "ancient_guardian": {
+  "sha": "9eac9c66381acd9bc4ec55538f87a29a58d27b6e4e89e4cd43a955217926d417",
+  "khung": 80,
+  "diem": 24
+ },
+ "umbra_vessel": {
+  "sha": "e2460992b66485322be398330aa17d066215a149d45ed2ae1ac7d61331814c34",
+  "khung": 108,
+  "diem": 36
+ },
+ "rooted_colossus": {
+  "sha": "75632c41f976b427ddb3b8ec80a82a56758e0be7cd97a3ea7007f523b8596017",
+  "khung": 80,
+  "diem": 24
+ },
+ "blind_stormbird": {
+  "sha": "305e0d1719e29ada9faf407665ed21f3c678027994321910bca83b0b811bebba",
+  "khung": 80,
+  "diem": 24
+ },
+ "sleepless_moth": {
+  "sha": "1db26f15fd4b1e931a7978f949336ae4b40783d4e6bc27c385730cf5c1c56287",
+  "khung": 80,
+  "diem": 24
+ },
+ "lamp_eater": {
+  "sha": "38c399b96c892adbcf7e2e403dbf2a6d33296c9329dbff60b0844fa25f6ded7c",
+  "khung": 80,
+  "diem": 24
+ },
+ "guard_hollow_armor": {
+  "sha": "08922c907ce3c454a449013954df9319d7d12596426bfd27b570e8a40eef62b9",
+  "khung": 40,
+  "diem": 12
+ },
+ "guard_one_voice": {
+  "sha": "f28253f0e4bdcb8be3be410ed519e148abd5b5c22883d082dbdcf76ca7ffc2fa",
+  "khung": 40,
+  "diem": 12
+ },
+ "guard_crooked_mirror": {
+  "sha": "44e65cf3885b5ab67d32a36a5f3075e6281af69e63e8963b0454221f8e86f2c4",
+  "khung": 40,
+  "diem": 12
+ }
+}

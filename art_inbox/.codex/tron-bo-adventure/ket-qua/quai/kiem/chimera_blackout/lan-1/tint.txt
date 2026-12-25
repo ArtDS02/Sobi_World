@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+quai/chimera_blackout_map.png      creature (71, 131, 94) -> (71, 131, 94)  ok
+1 files, 0 failing

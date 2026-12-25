@@ -1,0 +1,39 @@
+{
+ "khung": {
+  "shadow_priest": [
+   44,
+   16
+  ]
+ },
+ "duong": [
+  [
+   "shadow_priest_corr_stun_1.png",
+   32,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_stun_3.png",
+   37,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_stun_4.png",
+   25,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_ultimate_2.png",
+   52,
+   0,
+   [
+    402,
+    103
+   ]
+  ]
+ ],
+ "am": 1,
+ "nguon_neo": "a1f236a53cd7b5e1d6255ae652ca2b5994185bdef48f014299bcdd106a6d1d03"
+}

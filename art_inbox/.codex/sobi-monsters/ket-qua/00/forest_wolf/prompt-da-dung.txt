@@ -1,0 +1,160 @@
+
+
+forest_wolf_pure_calm_idle.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_forest_wolf.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: forest wolf. Element accent: deep indigo-violet.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: an indigo wolf with a crescent mark on its forehead and a pale violet tail tip.
+One full-body CALM IDLE sprite: relaxed, gentle, centered; one creature, no grid, generous margins. Flat uniform #C8C8C8 with no paper texture or vignette. Attached image 1 is identity and markings only. Aim for at least 1024 px along the long edge.
+
+
+forest_wolf_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/goc/forest_wolf_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: forest wolf. Element accent: deep indigo-violet.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: head low, hackles raised, lips drawn back over fangs, crescent mark cracked and glowing, black stone cluster bursting from one shoulder, smoky ragged tail.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+Input image 1 is the purified identity of this same individual. Preserve readable anatomy and landmarks. Output only one full-body creature, generous margins, one even neutral gray backdrop.
+
+
+forest_wolf_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/goc/forest_wolf_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: forest wolf. Element accent: deep indigo-violet.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: head low, hackles raised, lips drawn back over fangs, crescent mark cracked and glowing, black stone cluster bursting from one shoulder, smoky ragged tail.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+Input image 1 is the purified identity of this same individual. Preserve readable anatomy and landmarks. Output only one full-body creature, generous margins, one even neutral gray backdrop.
+Keep normal-rank corruption local: one compact black-stone cluster physically rooted in the near shoulder, only two or three short hairline magenta cracks immediately around that cluster, plus the dim cracked crescent and eyes. No fissures elsewhere and no detached shards or smoke wisps. Make the tail smoky through its attached ragged outline.
+
+
+forest_wolf_corr_master-sua.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/goc/forest_wolf_corr_master-2.png
+public/assets/props/combat/cb_pig_knight_idle.png
+
+One original full-body 2D game sprite, 3/4 side view facing RIGHT, isolated on a plain uniform #C8C8C8 field. Keep complete silhouette in frame with clear margins, no typography, no ground, no cast shadow, no floating effects, no blood or gore. Soft painted cel shading, big matte color fields, thin locally colored outlines, broad simple shadow and highlight shapes and just a hint of texture, warm upper-left light. Attachment 2 is the party pig and is only a reference for visual simplicity, outline weight and cel shading. Draw only the monster.
+Attachment 1 is the selected previous MASTER of Sói Đêm. Keep the original 4-legged indigo wolf identity, cracked forehead crescent and ragged tail; same size class as a party pig. Dramatically change the black silhouette on only the NEAR shoulder: make the near shoulder visibly oversized and pushed UP and OUT, with ONE very prominent asymmetrical cluster of attached near-black stone breaking the TOP outline above the hackles, about as tall as the wolf's head and about one third of its torso length, 3 or 4 broad obsidian shards. Nothing on the opposite shoulder, head, hindquarters or tail. Lead one clear magenta fissure down from that cluster, across the NEAR chest into the SAME near foreleg, with only a couple of branches, leg anatomy intact. Darken the coat from medium violet to a deep charcoal indigo with restrained cool highlights; retain leg separation and eyes clearly visible. Low forward head, angry eyes and mature aggressive muzzle. Simplify hair into 4–6 large graphic clumps, paws into large simple shapes, no fine furry texture. Keep a small normal-rank wolf with one localized mutation, visually below the Chimera in scope and anatomy. One single subject only, no props. Use a horizontal 3:2 canvas.
+
+
+forest_wolf_corr_sheet_a.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER image: identical anatomy, colours, shard and crack placement and relative size. 2x2 grid of four equal cells, no grid lines, wide empty gaps, nothing crosses a cell edge, every pose faces RIGHT, same scale and same foot line in all cells (flying creatures: same hover height).
+1 IDLE: tense threatening stance, breathing, ready to strike
+2 ATTACK: full-force lunge or strike toward the right, strongest silhouette
+3 CAST: gathering power, body reared back, element energy glowing at the source (keep effects tight to the body)
+4 HURT: recoiling to the left, snarling in pain
+Preserve the approved MASTER's detailed hand-painted fur texture and proportions, four wolf legs, compact single black stone at near shoulder, violet-indigo palette, crescent and smoky ragged tail. Details on the same side. No style simplification. Full bodies in a 2x2 grid with an invisible center gutter, broad margins inside each cell, same camera and torso size in every cell, all face right even in poses on the ground. Plain completely flat neutral #C8C8C8, no ground, no cast shadow.
+
+
+forest_wolf_pure_sheet.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/cat/forest_wolf_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: forest wolf. Element accent: deep indigo-violet.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: an indigo wolf with a crescent mark on its forehead and a pale violet tail tip.
+2x2 grid, four equal cells, same scale, wide gaps:
+1 CALM IDLE: relaxed, gentle
+2 JOYFUL: happy, freed
+3 RESTING: lying down or sleeping peacefully
+4 WAKING: just freed, dazed and relieved, no stone or detached particles
+Image 1 is the existing purified calm idle, exactly preserve its distinct indigo coat, pale violet tail tip, forehead crescent, kindly eyes, rich painted fur, four legs and age proportions. The top-left cell is its calm pose for scale. All cells look right with full body, keep torso the same scale in all four cells, with broad blank margin on all sides of each cell. Clean #C8C8C8, no ground or cast shadow.
+
+
+forest_wolf_corr_sheet_b.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER image: identical anatomy, colours, shard and crack placement and relative size. 2x2 grid of four equal cells, no grid lines, wide empty gaps, nothing crosses a cell edge, every pose faces RIGHT, same scale and same foot line in all cells (flying creatures: same hover height).
+1 KNOCKED OUT: collapsed and limp, eyes dim, cracks fading, black stone starting to crumble (calm, no gore)
+2 VICTORY: dominant roar or taunt
+3 PROWL (world map): menacing walking or hovering pose, readable at very small size
+4 SLEEP (world map, ambush): curled or slumped asleep, cracks pulsing faintly, still clearly dangerous
+Preserve the approved MASTER's detailed hand-painted fur texture and proportions, four wolf legs, compact single black stone at near shoulder, violet-indigo palette, crescent and smoky ragged tail. Details on the same side. No style simplification. Full bodies in a 2x2 grid with an invisible center gutter, broad margins inside each cell, same camera and torso size in every cell, all face right even in poses on the ground. Plain completely flat neutral #C8C8C8, no ground, no cast shadow.
+
+
+forest_wolf_pure_waking.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/cat/forest_wolf_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: forest wolf. Element accent: deep indigo-violet.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: an indigo wolf with a crescent mark on its forehead and a pale violet tail tip.
+One single full-body WAKING sprite of the exact attached purified wolf, same rich indigo fur, four legs, pale violet tail tip, pale crescent. The wolf is just waking up and recovering, upper body half-risen with both front paws pressing ahead on no visible ground, rear legs still tucked in sleep position, tail lowered behind, sleepy half-open eyes with a relieved face. Head turned right, full body clear and generous margins. No stone, floating details, or ground shadow. A landscape 3:2 composition with a completely flat #C8C8C8 backdrop.
+
+
+forest_wolf_corr_hurt-ve-lai.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Single original full-body 2D game sprite, use the attached approved MASTER as the exact creature model. Preserve richly detailed hand-painted textured illustration, colored soft outlines, fine fur or bark brushwork, stone shapes and placements, and existing palette. Preserve creature proportions precisely, original anatomy, right-facing 3/4 camera, no simplification or redesign. One figure in a horizontal 3:2 image, approximately 1536 × 1024 with generous margins so every tip stays in frame. Flat uniform #C8C8C8, transparent-ready separation. No text, watermark, blood, surface, ground shadow, or effect outside the silhouette. No text or arrows.
+HURT, the exact instant the wolf is hit from the RIGHT and knocked backward toward screen LEFT. Still faces right. Throw its torso and center of mass strongly left; nose and chin snap backward and up toward its shoulder, ears pinned down, BOTH eyes visibly squeezed shut (closed wrinkled lids, NO glowing visible eye). Front paws skid forward right, one bent and lifted, the other stretched awkwardly to catch balance, as the shoulder travels left. Rear legs buckle and slightly stagger under the hips; tail whips left. Neither crouch forward nor make a walking pose. Avoid looking like an attack or a roar. Snarl through clenched fangs. Retain 4 legs, one stone cluster on the near shoulder and cracked glowing forehead crescent. Clear readable asymmetric silhouette, broad air gaps between limbs, no floating effects.
+
+
+forest_wolf_corr_hurt-ve-lai.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+One large 1536x1024 frame, only the HURT pose. The image is an exact reference for the detailed fur brushwork and all anatomical landmarks. Show an impact RECOIL: torso and shoulders rock back toward the tail on the left, the forepaws lose balance and slide ahead, one curled up and the other reaching to the right. The muzzle keeps pointing directly to the right edge of the screen, clearly protrudes past the brow on the right of the face, as in the approved MASTER. Pull the whole neck back and tuck the chin, keeping the head oriented right in a right-facing side profile at all times. Do not twist the head around or look over the shoulder. Shut both eyes completely with pinched lids, close the mouth into a pained grimace, lay ears back, lower the hindquarters. Show four legs and the same one near-shoulder rock group, violet coat, magenta crescent and torn tail. Detailed painted fur, no effects, generous #C8C8C8 safety margins.
+
+
+idle · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Idle 2×2. Frame 1 same ready pose as the MASTER. Frame 2 subtly inhale; breast rises, wings shift a short increment and head held steady. Frame 3 clear blink and slight neck tuck, wings return gently close. Frame 4 exhale and return smoothly toward frame 1, body stable. Even exact body anatomy and unchanged feet/y.
+
+
+guard · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Guard 2×2. 1 lowers head, 2 shields torso using its own physically attached wing or armor structure, 3 absorbs impact and recoils while maintaining cover, 4 relaxes cover to neutral. Same screen-right angle, no shield effect or extra objects. Tuck jaw behind its own two front legs and broad furry shoulders, no artificial shield.
+
+
+attack · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Attack 2×2, facing right. 1 coils for launch with weight on back, 2 thrusts forward, 3 body commits to clearly readable contact with target, 4 stops momentum while staying angled right. Keep exact anatomy, no effect marks. Motion visible through shoulder, neck and grip.
+
+
+hurt · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Hurt four chronological frames. 1 surprised flinch just struck, 2 recoils backward left while still facing right, 3 stabilizes with planted foot or same body center height, 4 recovers guard posture. No pain FX, scattered particles, weapon or other creature.
+
+
+ko · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Knockout sequence nonviolent and without wounds. 1 visibly loses balance, 2 body lowers and foot buckles, 3 reaches floor, 4 remaining on the floor in a readable quiet collapsed pose with dim eyes. It still faces the right in all cells. Do not dissolve into fragments or add effects. Keep each whole silhouette inside the square so that the tail never spans the vertical divider.
+
+
+victory · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Four frame restrained victory. 1 crouches slightly to gather movement, 2 small buoyant hop, 3 recognizable high proud silhouette, 4 lands and regains posture facing right. No FX, stars, rings, graphic trails and no props. Keep all body anatomy inside cell. Keep each whole silhouette inside the square so that the tail never spans the vertical divider.
+
+
+dodge · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Dodge four frames. 1 lowers center of mass to prepare, 2 moves quickly backward and away from incoming path while facing RIGHT, 3 lands with feet/center returning to stable height, 4 rebalances. No motion trail, no scenery. Keep each whole silhouette inside the square so that the tail never spans the vertical divider.
+
+
+ultimate · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Ultimate movement only in four frames. 1 decisive cast-ready opening with clear free space below the creature, low strong posture visibly larger gesture than regular cast, 2 lift posture to gather power confined to the body, 3 strongly readable ultimate release posture aiming the open beak/limb to the RIGHT, 4 land steady on the ground or stabilize at exact initial hover height. No effects, circle or other marks. Keep all body parts within their own cell. Use a very low, visibly different muzzle and bent front-leg stance for frame 1, and a raised opened muzzle with ears pulled back for frame 3. Keep each whole silhouette inside the square so that the tail never spans the vertical divider.
+
+
+cast · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Cast 2×2. 1 clearly different active cast-ready pose with head aimed at target right and body low, clean free space under body. 2 holds gathering posture, intensity only a mild integrated material sheen. 3 open attack release gesture with face/beak clearly aimed right, no drawn emitted effects of any kind. 4 folds limbs and returns to ready. No symbols or ring.
+
+
+stun · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Stun four frames. 1 tilts losing balance, 2 slight forward sag, 3 slight backward sway, 4 regains balance. Frames 2 and 3 loop. Keep both fully contained and same contact or exact hover center. No dazed stars.
+
+
+sacrifice · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Four frames of a gentle sacrificial animation without injury. 1 lowers head, 2 gathers a cue of strength via body stance, 3 extends body and expresses sharing strength without any magical effects, 4 weakens and slumps, still whole. Nothing leaves body. Keep strict anatomy and four distinct poses. Keep each whole silhouette inside the square so that the tail never spans the vertical divider.

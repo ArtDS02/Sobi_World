@@ -1,0 +1,182 @@
+
+> sobi-world@0.13.0 build
+> npm run typecheck && vite build && vite build --config vite.electron.config.ts
+
+
+> sobi-world@0.13.0 typecheck
+> tsc --noEmit && tsc --noEmit -p tsconfig.core.json && tsc -p tsconfig.electron.json && tsc -p tsconfig.scripts.json
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/dev/saveApi" without a file extension (vite.config.ts:2:28). Add the file extension
+  - import "../../electron/dataDir" without a file extension (scripts/dev/saveApi.ts:9:72). Add the file extension
+  - import "../../electron/saveFiles" without a file extension (scripts/dev/saveApi.ts:10:58). Add the file extension
+  - import "../../src/platform/desktop/bridge" without a file extension (scripts/dev/saveApi.ts:11:42). Add the file extension
+  - import "../../src/platform/web/devSaveApi" without a file extension (scripts/dev/saveApi.ts:12:63). Add the file extension
+  - import "./importExport" without a file extension (electron/saveFiles.ts:7:49). Add the file extension
+  - import "./saveWatcher" without a file extension (electron/saveFiles.ts:8:51). Add the file extension
+  - import "../src/platform/desktop/bridge" without a file extension (electron/saveFiles.ts:13:8). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.1 building client environment for production...
+transforming...
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+11 │   @media (min-width: map-get($_breakpoints, $name)) {
+   │                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\core\_mixins.scss 11:22  mq()
+    src\styles\core\_layout.scss 142:5  @forward
+    src\styles\core\_index.scss 7:1     @use
+    src\styles\main.scss 2:1            root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass($force): !important)
+
+More info: https://sass-lang.com/d/if-function
+
+    ╷
+200 │   $important: if($force, !important, null);
+    │               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\core\_popupKit.scss 200:15  @forward
+    src\styles\core\_index.scss 10:1       @use
+    src\styles\main.scss 2:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+270 │         border-color: var(--c-rarity-rare, #{map-get($c-rarity, rare)});
+    │                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_farm.scss 270:46  @forward
+    src\styles\features\_index.scss 2:1    @use
+    src\styles\main.scss 3:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+274 │         border-color: var(--c-rarity-epic, #{map-get($c-rarity, epic)});
+    │                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_farm.scss 274:46  @forward
+    src\styles\features\_index.scss 2:1    @use
+    src\styles\main.scss 3:1               root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+    ╷
+261 │     --rar: var(--c-rarity-common, #{map-get($c-rarity, common)});
+    │                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ╵
+    src\styles\features\_inventory.scss 261:37  @forward
+    src\styles\features\_index.scss 5:1         @use
+    src\styles\main.scss 3:1                    root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.get instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+26 │     border-color: map-get($c-rarity, rare);
+   │                   ^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 26:19  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+DEPRECATION WARNING [color-functions]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -14.7292418773%)
+color.adjust($color, $lightness: -8%)
+
+More info: https://sass-lang.com/d/color-functions
+
+   ╷
+27 │     color: darken(map-get($c-rarity, rare), 8%);
+   │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 27:12  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+DEPRECATION WARNING [color-functions]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -13.7373737374%)
+color.adjust($color, $lightness: -8%)
+
+More info: https://sass-lang.com/d/color-functions
+
+   ╷
+32 │     color: darken(map-get($c-rarity, epic), 8%);
+   │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    src\styles\features\_heredity.scss 32:12  @forward
+    src\styles\features\_index.scss 11:1      @use
+    src\styles\main.scss 3:1                  root stylesheet
+
+WARNING: 8 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.
+
+✓ 1199 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                               0.51 kB │ gzip:     0.31 kB
+dist/assets/baloo-2-vietnamese-500-normal-Cj5RGu3k.woff2      5.40 kB
+dist/assets/baloo-2-vietnamese-700-normal-h4tlcePq.woff2      5.41 kB
+dist/assets/baloo-2-vietnamese-500-normal-ClyrcyJC.woff       7.23 kB
+dist/assets/baloo-2-vietnamese-700-normal-DoF59Mjc.woff       7.27 kB
+dist/assets/baloo-2-latin-ext-500-normal-Ba7mhTsk.woff2      15.95 kB
+dist/assets/baloo-2-latin-ext-700-normal-Mlh7kdab.woff2      16.03 kB
+dist/assets/baloo-2-latin-700-normal-CqTg7A15.woff2          19.43 kB
+dist/assets/baloo-2-latin-500-normal-CmLZ27r7.woff2          19.55 kB
+dist/assets/baloo-2-latin-ext-500-normal-D1XZow3C.woff       20.31 kB
+dist/assets/baloo-2-latin-ext-700-normal-D6LeXASg.woff       20.42 kB
+dist/assets/baloo-2-latin-700-normal-Ld3Zm3l2.woff           23.40 kB
+dist/assets/baloo-2-latin-500-normal-BSdEhq8m.woff           23.50 kB
+dist/assets/baloo-2-devanagari-500-normal-Ddzk8H1G.woff2     65.43 kB
+dist/assets/baloo-2-devanagari-700-normal-D37Te3iF.woff2     65.85 kB
+dist/assets/baloo-2-devanagari-700-normal-CEIF4sJg.woff      97.58 kB
+dist/assets/baloo-2-devanagari-500-normal-BGpOhOmM.woff      98.08 kB
+dist/assets/start-D0HQ-gvJ.css                                2.90 kB │ gzip:     0.64 kB
+dist/assets/index-uxR7zPrV.css                              282.95 kB │ gzip:    48.65 kB
+dist/assets/map2dRenderer-By7nqntE.js                        30.91 kB │ gzip:    12.04 kB
+dist/assets/index-BqHs3hZU.js                               389.30 kB │ gzip:   122.03 kB
+dist/assets/start-CN5GMdJz.js                             4,705.25 kB │ gzip: 1,144.65 kB
+
+✓ built in 9.80s
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 8.7s of this 9.8s build (89%).
+The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - plugin vite:prepare-out-dir renderStart (75%, 7.3s, 1 call)
+Additional callback time came from the callbacks below and from callbacks under 1s.
+1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:
+  - plugin vite:css transform (3 calls)
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+
+vite v8.3.1 building client environment for production...
+transforming...
+✓ 13 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-electron/preload.cjs   1.68 kB │ gzip: 0.60 kB
+dist-electron/main.cjs     30.52 kB │ gzip: 9.91 kB
+
+✓ built in 49ms

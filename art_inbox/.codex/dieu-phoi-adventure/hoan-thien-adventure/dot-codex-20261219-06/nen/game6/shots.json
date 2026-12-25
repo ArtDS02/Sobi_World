@@ -1,0 +1,890 @@
+[
+ {
+  "k": "mossling",
+  "tag": "o",
+  "pass": 0,
+  "ms": 309.80000000074506,
+  "first": 218.80000000074506,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "png",
+    225761
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "png",
+    229907
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "png",
+    220468
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "png",
+    221657
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.371856689453125,
+    0.371856689453125
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "mossling",
+  "tag": "a",
+  "pass": 0,
+  "ms": 77.39999999850988,
+  "first": 47.399999998509884,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "a",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "png",
+    221236
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "png",
+    227341
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "png",
+    218079
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "png",
+    219528
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.371856689453125,
+    0.371856689453125
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "mossling",
+  "tag": "b",
+  "pass": 0,
+  "ms": 46.899999998509884,
+  "first": 14.599999997764826,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "b",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "png",
+    136575
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "png",
+    137751
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "png",
+    131962
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "png",
+    132788
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.49971292650918636,
+    0.49971292650918636
+   ],
+   "origin": [
+    190.5,
+    366.1171875
+   ],
+   "size": [
+    381,
+    381
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "mossling",
+  "tag": "c",
+  "pass": 0,
+  "ms": 53,
+  "first": 28,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_1",
+    "webp",
+    52594
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_2",
+    "webp",
+    54484
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_3",
+    "webp",
+    53020
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_mossling_idle_4",
+    "webp",
+    52658
+   ]
+  ],
+  "pose": {
+   "id": "enemy_mossling#0",
+   "key": "adv_enemy_mossling_idle_1",
+   "art": "enemy_mossling",
+   "box": [
+    190.390625,
+    190.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.371856689453125,
+    0.371856689453125
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "o",
+  "pass": 0,
+  "ms": 111.30000000074506,
+  "first": 60.100000001490116,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "png",
+    169806
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "png",
+    173577
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "png",
+    169714
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "png",
+    170872
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "a",
+  "pass": 0,
+  "ms": 234.30000000074506,
+  "first": 230.80000000074506,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "a",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "png",
+    165285
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "png",
+    170467
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "png",
+    166390
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "png",
+    168056
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "b",
+  "pass": 0,
+  "ms": 45.899999998509884,
+  "first": 25.099999997764826,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "b",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "png",
+    169806
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "png",
+    173577
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "png",
+    169714
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "png",
+    170872
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "forest_wolf",
+  "tag": "c",
+  "pass": 0,
+  "ms": 56.80000000074506,
+  "first": 25,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_1",
+    "webp",
+    37560
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_2",
+    "webp",
+    39526
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_3",
+    "webp",
+    38896
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_forest_wolf_idle_4",
+    "webp",
+    39268
+   ]
+  ],
+  "pose": {
+   "id": "enemy_forest_wolf#0",
+   "key": "adv_enemy_forest_wolf_idle_1",
+   "art": "enemy_forest_wolf",
+   "box": [
+    570.71875,
+    570.71875
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    1.11468505859375,
+    1.11468505859375
+   ],
+   "origin": [
+    256,
+    492
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "o",
+  "pass": 0,
+  "ms": 278.5,
+  "first": 47.80000000074506,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "png",
+    744131
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "png",
+    770006
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "png",
+    743008
+   ],
+   [
+    "o",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "png",
+    749957
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5172948105031197,
+    0.5172948105031197
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "a",
+  "pass": 0,
+  "ms": 84.10000000149012,
+  "first": 41.19999999925494,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "a",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "png",
+    727463
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "png",
+    752600
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "png",
+    725851
+   ],
+   [
+    "a",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "png",
+    732828
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5172948105031197,
+    0.5172948105031197
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "b",
+  "pass": 0,
+  "ms": 60.80000000074506,
+  "first": 29.199999999254942,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "b",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "png",
+    467295
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "png",
+    484205
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "png",
+    467673
+   ],
+   [
+    "b",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "png",
+    472132
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.6924312234708425,
+    0.6924312234708425
+   ],
+   "origin": [
+    382.5,
+    717.1875
+   ],
+   "size": [
+    765,
+    765
+   ],
+   "rot": 0,
+   "source": null
+  }
+ },
+ {
+  "k": "old_treant",
+  "tag": "c",
+  "pass": 0,
+  "ms": 120.40000000223517,
+  "first": 86.69999999925494,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "files": [
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_1",
+    "webp",
+    191100
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_2",
+    "webp",
+    196516
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_3",
+    "webp",
+    190020
+   ],
+   [
+    "c",
+    "0",
+    "adv_enemy_old_treant_idle_4",
+    "webp",
+    190918
+   ]
+  ],
+  "pose": {
+   "id": "enemy_old_treant#0",
+   "key": "adv_enemy_old_treant_idle_1",
+   "art": "enemy_old_treant",
+   "box": [
+    382.390625,
+    382.390625
+   ],
+   "feet": {
+    "x": 1270,
+    "y": 757.703125
+   },
+   "flip": true,
+   "visible": true,
+   "xy": [
+    1270,
+    757.703125
+   ],
+   "scale": [
+    0.5172948105031197,
+    0.5172948105031197
+   ],
+   "origin": [
+    512,
+    960
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "rot": 0,
+   "source": null
+  }
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "prompt": "Paint one original overworld enemy sprite for our 2D game. Reference 1 is the uploaded master of this exact original animal: keep species, anatomy, signature shapes, color families and corruption locations, but simplify and mute it for a small overworld icon. Image 2 is the pale neutral storm-cloud map for tonal reference only. The final two uploaded creatures are examples for matching brushwork, camera and simplification, do not incorporate their anatomy or markings.\nSpark squirrel. A single compact quadruped with exactly four clawed feet braced on the same level plane, far paws higher in the image than near paws. Still on guard, no attack, jump or running. Short squirrel muzzle with two prominent incisors visible in a tight snarl, pale cheeks, rusty pointed ears, angry hot magenta eyes. Thick cool smoky silver-gray fur with a faint violet tint. Two muted rusty brown bands on its hindquarters and two on the base of its huge bristling squirrel tail arching from the rump up over the back like a wave, tapered electric-yellow tuft sweeping forward above the ears. Keep the yellow tip distinct but matte. One cluster of uneven angular black stone emerging from the visible shoulder, short vivid violet-pink cracks radiating into the surrounding fur.\nTrue three-quarter overhead view looking down about 40 degrees. Show the crown of head and broad back at the same time. Face RIGHT with alert, angry expression, eyes large enough to read even at 44 pixels. The body is in shadow: muted charcoal, silvery gray and very lightly tinted slate midtones (overall saturation around 12 percent), no rim light. Sharp magenta eyes and a few thick connected pink fissures are the only lights. No aura, haze, detached particles or electricity outside the silhouette. Hand-painted soft volume in broad grouped shapes, fine darker local outlines, diffuse upper left light. Original design, no text, logo, frame or watermark. No scenery, background color, pedestal, surface or cast shadow whatsoever. Genuine transparent RGBA background. Keep entire subject intact with clean transparent space around every extremity. Square canvas, subject fills 87 percent of the long edge.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/06/spark_squirrel/cat/spark_squirrel_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/ember_fox_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "spark_squirrel",
+  "attempt": 1,
+  "hashes": [
+    "1dc8e2ab2ae3be4e87f62b7d148d30fb2f8640401a6f5b87270116d1d27ef9d1",
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "652c5b82f653a7f916f1a3ebe01ac34f408519aa25c2e0c0c3502bc056e94ce1",
+    "fa539213d95e46efb4007da8957a305ec700b6c1151656bef7a5d5c146cb7f67"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "before": "19f92e0e0ea3c331167af17eed3e3e0b29a98bb2e27db517f7ceced47fd044f8",
+ "source": "42188615660978e1804bf592c9ac28ef9c2d1f4fda7e93e9347d3127b71b67aa",
+ "extra": 0,
+ "changes": {
+  "exit_r2_west": [
+   0.04119,
+   0.08082
+  ],
+  "exit_r2_east": [
+   0.03901,
+   0.08609
+  ]
+ },
+ "values": {
+  "chest_r2_lightning": 0.06416,
+  "chest_r2_dark": 0.08027,
+  "chest_r2_hidden": 0.0986,
+  "chest_r2_vault": 0.07842,
+  "gate_r2_lightning": 0.12707,
+  "gate_r2_dark": 0.19091,
+  "map_ruins_hall": 0.2063,
+  "exit_r2_west": 0.08082,
+  "exit_r2_east": 0.08609,
+  "exit_r2_south": 0.07995,
+  "exit_r2_tunnels": 0.13282
+ }
+}

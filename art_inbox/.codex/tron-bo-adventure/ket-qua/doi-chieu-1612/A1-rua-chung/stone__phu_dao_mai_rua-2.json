@@ -1,0 +1,13 @@
+{
+  "prompt": "Paint one compact opaque natural rocky roof for a secret area in a hand painted 2D adventure map. Landscape view 4:3. Use the first image only for terrain palette, the second for camera angle and level of finish, third for brushwork and the fourth only for the wide filled-in silhouette. Instead of leaves paint tightly packed, large overlapping dark weathered scales of slate and shale, like the shell of an enormous stony island. Interlocking broad stone plates with irregular polygonal contours, varied sizes, dark shadowed lips, scattered tiny patches of subdued olive lichen. Three-quarter overhead from high above, varied overlapping levels, about six stones across and five rows deep, natural and connected, NO masonry grid. Warm key from upper left, deep cool shadows lower right. Overall smoky brown-plum slate #554849, only slim warm ochre rim highlights. One completely solid, opaque, continuous mass, deep dark stone even in every crevice. Full bleed OPAQUE rocky surface covering the entire 4:3 canvas from edge to edge including ALL four corners, with overlapping slabs continuing beyond every boundary. No background visible anywhere, no margins, no empty pixels, no transparency. No detached rubble. No scenery, landscape, platforms, land, soil, cast shadow, water, glow, arch, text, frame or symbols. Not a creature, no actual turtle, no 3D, vector or pixel art.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/phu_khu_an.png"
+  ],
+  "transparent_background": false,
+  "change": "Full bleed OPAQUE rocky surface covering the entire 4:3 canvas from edge to edge including ALL four corners, with overlapping slabs continuing beyond every boundary. No background visible anywhere, no margins, no empty pixels, no transparency.",
+  "id": "stone__phu_dao_mai_rua",
+  "attempt": 2
+}

@@ -1,0 +1,20 @@
+{
+ "git": "7ceb6128f3137a2ce28dfab14109aab402c69dbd",
+ "u82": "bc1730b4c50431a7c08d767a9abb7539ccf8207b",
+ "sha": {
+  "so-trang-thai.json": "20014310c232b2b33e50aa4f9cf53a2cd56b70c67ff81e429bd1247072f10f08",
+  "so-luot.json": "73e1408969fe08d1084e53670c2c43d6efb53bc799c7c6bc3f034cde0bb61f5a",
+  "dot-codex-20261219-02/kiem/cong-kiem.json": "36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb",
+  "TRANG-THAI.md": "e24dbed793b4f4cd86d9e47c0545c4eb76fa211078305aa0fea79e566c735b01",
+  "../../../../docs/maps/MAP_2D_LESSONS.md": "9760af8f612d06931857c6eeed54fe8e689ae9073f02fdab21be2282bd684ad0",
+  "../dot-codex-20261219-01/cong-cu/neo.py": "a1f236a53cd7b5e1d6255ae652ca2b5994185bdef48f014299bcdd106a6d1d03",
+  "../dot-20261216-01/M0/xuat_tran.py": "d923e6e1e80f9befca251f9675ff11cb3b75c6bb83c070f1f909a0dbbd935f01"
+ },
+ "phieu": [],
+ "kiem": [
+  20,
+  167,
+  81,
+  356
+ ]
+}

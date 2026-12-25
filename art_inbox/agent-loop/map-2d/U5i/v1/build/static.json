@@ -1,0 +1,76 @@
+[
+ {
+  "step": "C1_files_le_300_lines",
+  "pass": true,
+  "detail": {
+   "filesChecked": 56,
+   "over300": []
+  }
+ },
+ {
+  "step": "C5_classic_changes_since_pre_U5",
+  "pass": true,
+  "detail": {
+   "classicSceneFilesChanged": [
+    "src/areas/adventure/scene/foeMarks.ts",
+    "src/areas/adventure/scene/mapView.ts",
+    "src/areas/adventure/scene/rendererSwitch.ts"
+   ],
+   "terrainTilesChangedOnDeepForest": 399,
+   "note": "no render of the pre-U5 commit: the diff of the classic drawing code and the terrain is what could change a classic P1 picture"
+  }
+ },
+ {
+  "step": "C6_build",
+  "pass": true,
+  "detail": {
+   "exit": 0,
+   "tail": [
+    "1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:",
+    "  - plugin vite:css transform (3 calls)",
+    "See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.",
+    "\u001b[39m"
+   ]
+  }
+ },
+ {
+  "step": "C6_verify_build",
+  "pass": true,
+  "detail": {
+   "exit": 1,
+   "problems": [
+    "  dist/assets/start-B4jboFxn.js holds an external URL: http://developer.download.nvidia.com/assets/gamedev/files/sdk/11/FXAA_WhitePaper.pdf",
+    "  dist/assets/start-B4jboFxn.js holds an external URL: https://catlikecoding.com/unity/tutorials/advanced-rendering/fxaa/"
+   ],
+   "notFXAAShader": []
+  }
+ },
+ {
+  "step": "C6_dist_has_no_m2d_or_art_inbox",
+  "pass": true,
+  "detail": {
+   "leakFiles": 0,
+   "hits": [],
+   "unreachableNamesWithM2d": [
+    "dist\\assets\\map2dRenderer-B4897-iE.js:1",
+    "dist\\assets\\start-B4jboFxn.js:5"
+   ]
+  }
+ },
+ {
+  "step": "C6_mutated_build_goes_red",
+  "pass": true,
+  "detail": {
+   "exit": 0,
+   "replaced": 3,
+   "filesWithM2d": 1
+  }
+ },
+ {
+  "step": "C6_gate_restored",
+  "pass": true,
+  "detail": {
+   "file": "src/areas/adventure/scene/map2d/map2dGate.ts"
+  }
+ }
+]

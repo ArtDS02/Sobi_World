@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+magic__suoi_hoi_tan_tich.png       magic    (109, 160, 57) -> (109, 160, 57)  ok
+1 files, 0 failing

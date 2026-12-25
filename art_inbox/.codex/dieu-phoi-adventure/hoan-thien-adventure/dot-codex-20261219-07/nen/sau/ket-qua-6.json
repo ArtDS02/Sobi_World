@@ -1,0 +1,389 @@
+[
+ {
+  "id": "enemy_abyss_kraken",
+  "co": [
+   376.796875,
+   376.796875
+  ],
+  "nhom": {
+   "kind": "boss",
+   "map": "map_coast_cove",
+   "g": "g_c3_boss"
+  },
+  "phep": "skill_e_bubble",
+  "fx": [
+   "bubble_spray"
+  ],
+  "nguon": {
+   "x": 1183.0836638119072,
+   "y": 560.1605478022248
+  },
+  "sai_so": 1.7857260414206375e-05,
+  "phep_chieu": 132,
+  "sai_so_chieu": 7.958078640513122e-13,
+  "fps": 140.64734173924347,
+  "so_khung": 542,
+  "cho": 113.39999999850988,
+  "khung": [
+   "adv_enemy_abyss_kraken_idle_2",
+   "adv_enemy_abyss_kraken_idle_3",
+   "adv_enemy_abyss_kraken_idle_4",
+   "adv_enemy_abyss_kraken_idle_1",
+   "adv_enemy_abyss_kraken_idle_2",
+   "adv_enemy_abyss_kraken_idle_3",
+   "adv_enemy_abyss_kraken_idle_4",
+   "adv_enemy_abyss_kraken_idle_1",
+   "adv_enemy_abyss_kraken_idle_2",
+   "adv_enemy_abyss_kraken_idle_3",
+   "adv_enemy_abyss_kraken_cast_1",
+   "adv_enemy_abyss_kraken_cast_2",
+   "adv_enemy_abyss_kraken_cast_1",
+   "adv_enemy_abyss_kraken_cast_2",
+   "adv_enemy_abyss_kraken_cast_3",
+   "adv_enemy_abyss_kraken_cast_4",
+   "adv_enemy_abyss_kraken_idle_1",
+   "adv_enemy_abyss_kraken_hurt_1",
+   "adv_enemy_abyss_kraken_hurt_2",
+   "adv_enemy_abyss_kraken_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_abyss_kraken-old.jpg",
+    "sha": "272c1ce76e5934484941c738ecd407635115577f53a59ea742a4289c1009107b"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_abyss_kraken-idle.jpg",
+    "sha": "7a6de26436151e91b86cac87819143eb7094d17cd0f98285cd0d53132efe5e32"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_abyss_kraken-cast.jpg",
+    "sha": "b8fe4960af753bfad4ba2a627bc19df08091c2e722e289ae85cc89f30799f755"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_abyss_kraken-hurt.jpg",
+    "sha": "3177349e8478e5aefe91ea6531f8b72e6a4d53c219663fed83b8176d31d1d3cb"
+   }
+  }
+ },
+ {
+  "id": "enemy_forest_wolf",
+  "co": [
+   570.71875,
+   570.71875
+  ],
+  "nhom": {
+   "kind": "special",
+   "map": "map_forest_falls",
+   "g": "g_n2_special"
+  },
+  "phep": "skill_e_shadow_bite",
+  "fx": [
+   "shadow_bite"
+  ],
+  "nguon": {
+   "x": 486.533111974597,
+   "y": 737.291431825608
+  },
+  "sai_so": 2.5338533691357524e-06,
+  "phep_chieu": 130,
+  "sai_so_chieu": 7.958078640513122e-13,
+  "fps": 135.92410144128124,
+  "so_khung": 448,
+  "cho": 56,
+  "khung": [
+   "adv_enemy_forest_wolf_idle_2",
+   "adv_enemy_forest_wolf_idle_3",
+   "adv_enemy_forest_wolf_idle_4",
+   "adv_enemy_forest_wolf_idle_1",
+   "adv_enemy_forest_wolf_idle_2",
+   "adv_enemy_forest_wolf_idle_3",
+   "adv_enemy_forest_wolf_idle_4",
+   "adv_enemy_forest_wolf_idle_1",
+   "adv_enemy_forest_wolf_idle_2",
+   "adv_enemy_forest_wolf_attack_1",
+   "adv_enemy_forest_wolf_attack_2",
+   "adv_enemy_forest_wolf_attack_3",
+   "adv_enemy_forest_wolf_attack_4",
+   "adv_enemy_forest_wolf_idle_1",
+   "adv_enemy_forest_wolf_idle_2",
+   "adv_enemy_forest_wolf_hurt_1",
+   "adv_enemy_forest_wolf_hurt_2",
+   "adv_enemy_forest_wolf_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_forest_wolf-old.jpg",
+    "sha": "f8925ddcba5219724e1ede2ca6132306a920f87b469adcbd9dce78d497f88348"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_forest_wolf-idle.jpg",
+    "sha": "08ce7f018903587d831a457fd53f7e5533f1ca27f19771f68565249b7ebc32ec"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_forest_wolf-cast.jpg",
+    "sha": "b10155bbe8c197675213904bc46ef6193030ffb052ad9552a94334d53f3e9678"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_forest_wolf-hurt.jpg",
+    "sha": "bc518f6eb8922902abc3959ab55ba90f61eaccfdb5ff5f3d30733620306d3f04"
+   }
+  }
+ },
+ {
+  "id": "enemy_mossling",
+  "co": [
+   190.390625,
+   190.390625
+  ],
+  "nhom": {
+   "kind": "normal",
+   "map": "map_forest_edge",
+   "g": "g_f1_a"
+  },
+  "phep": "skill_e_vine_lash",
+  "fx": [
+   "vine_whip"
+  ],
+  "nguon": {
+   "x": 1211.4475944042206,
+   "y": 710.4752612709999
+  },
+  "sai_so": 1.7001112741838966e-06,
+  "phep_chieu": 111,
+  "sai_so_chieu": 7.958078640513122e-13,
+  "fps": 134.7823619545146,
+  "so_khung": 476,
+  "cho": 118.90000000223517,
+  "khung": [
+   "adv_enemy_mossling_idle_3",
+   "adv_enemy_mossling_idle_4",
+   "adv_enemy_mossling_idle_1",
+   "adv_enemy_mossling_idle_2",
+   "adv_enemy_mossling_idle_3",
+   "adv_enemy_mossling_idle_4",
+   "adv_enemy_mossling_idle_1",
+   "adv_enemy_mossling_idle_2",
+   "adv_enemy_mossling_idle_3",
+   "adv_enemy_mossling_idle_4",
+   "adv_enemy_mossling_attack_1",
+   "adv_enemy_mossling_attack_2",
+   "adv_enemy_mossling_attack_3",
+   "adv_enemy_mossling_attack_4",
+   "adv_enemy_mossling_idle_1",
+   "adv_enemy_mossling_idle_2",
+   "adv_enemy_mossling_hurt_1",
+   "adv_enemy_mossling_hurt_2",
+   "adv_enemy_mossling_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_mossling-old.jpg",
+    "sha": "b142938f59dc65f233ba1939b3ea49a6ed2236d119455c271921468cf0ec15db"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_mossling-idle.jpg",
+    "sha": "35966567a0908ac9980a532951c10a0e5682cb7c66254059e5455d18f944c6b7"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_mossling-cast.jpg",
+    "sha": "cfa2e6562949734efdaada1f0555b94340423b8d6f1b493685ebba3b06e75b59"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_mossling-hurt.jpg",
+    "sha": "375b097656cb14b65f22ab1c594f8d8c1757df8992e18adba973d89ddfe5d1a9"
+   }
+  }
+ },
+ {
+  "id": "enemy_old_treant",
+  "co": [
+   382.390625,
+   382.390625
+  ],
+  "nhom": {
+   "kind": "boss",
+   "map": "map_forest_heart",
+   "g": "g_f3_boss"
+  },
+  "phep": "skill_e_vine_lash",
+  "fx": [
+   "vine_whip"
+  ],
+  "nguon": {
+   "x": 1061.1204099655151,
+   "y": 726.5968741774559
+  },
+  "sai_so": 2.386266733368712e-06,
+  "phep_chieu": 147,
+  "sai_so_chieu": 9.094947017729282e-13,
+  "fps": 141.61703206190947,
+  "so_khung": 448,
+  "cho": 118.69999999925494,
+  "khung": [
+   "adv_enemy_old_treant_idle_2",
+   "adv_enemy_old_treant_idle_3",
+   "adv_enemy_old_treant_idle_4",
+   "adv_enemy_old_treant_idle_1",
+   "adv_enemy_old_treant_idle_2",
+   "adv_enemy_old_treant_idle_3",
+   "adv_enemy_old_treant_idle_4",
+   "adv_enemy_old_treant_idle_1",
+   "adv_enemy_old_treant_idle_2",
+   "adv_enemy_old_treant_attack_1",
+   "adv_enemy_old_treant_attack_2",
+   "adv_enemy_old_treant_attack_3",
+   "adv_enemy_old_treant_attack_4",
+   "adv_enemy_old_treant_idle_1",
+   "adv_enemy_old_treant_idle_2",
+   "adv_enemy_old_treant_hurt_1",
+   "adv_enemy_old_treant_hurt_2",
+   "adv_enemy_old_treant_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_old_treant-old.jpg",
+    "sha": "eec08777dee539e556c337ab30098bc18c28d774a3eb52c8a73749a3cadbde57"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_old_treant-idle.jpg",
+    "sha": "79961ce2edcbfe225bc1d3eb4a3c1b681495cf700bd974834bc37738b77ff7d0"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_old_treant-cast.jpg",
+    "sha": "064f5b0dfc46943551635a8c55972a70381baea08710fafa137308d4027be11f"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_old_treant-hurt.jpg",
+    "sha": "87b2937c76444cf61e031d9cbf9ff144cfafb1eabeea334d2157389a9d106e1d"
+   }
+  }
+ },
+ {
+  "id": "enemy_salt_gull",
+  "co": [
+   184,
+   184
+  ],
+  "nhom": {
+   "kind": "normal",
+   "map": "map_coast_beach",
+   "g": "g_c1_b"
+  },
+  "phep": "skill_e_dive",
+  "fx": [
+   "lightning_dive"
+  ],
+  "nguon": {
+   "x": 832.0181522071362,
+   "y": 371.24744388461113
+  },
+  "sai_so": 8.809294800695369e-06,
+  "phep_chieu": 166,
+  "sai_so_chieu": 7.958078640513122e-13,
+  "fps": 143.07415127004154,
+  "so_khung": 406,
+  "cho": 60.100000001490116,
+  "khung": [
+   "adv_enemy_salt_gull_idle_2",
+   "adv_enemy_salt_gull_idle_3",
+   "adv_enemy_salt_gull_idle_4",
+   "adv_enemy_salt_gull_idle_1",
+   "adv_enemy_salt_gull_idle_2",
+   "adv_enemy_salt_gull_idle_3",
+   "adv_enemy_salt_gull_idle_4",
+   "adv_enemy_salt_gull_idle_1",
+   "adv_enemy_salt_gull_attack_1",
+   "adv_enemy_salt_gull_attack_2",
+   "adv_enemy_salt_gull_attack_3",
+   "adv_enemy_salt_gull_attack_4",
+   "adv_enemy_salt_gull_idle_1",
+   "adv_enemy_salt_gull_idle_2",
+   "adv_enemy_salt_gull_hurt_1",
+   "adv_enemy_salt_gull_hurt_2",
+   "adv_enemy_salt_gull_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_salt_gull-old.jpg",
+    "sha": "a8f0b7672ddaef7c2b338708128a6eff7400e0b166fb665ac4fa6cb8fcc20055"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_salt_gull-idle.jpg",
+    "sha": "8839664a06e75cde46ee5231e38ae93511e75b2f82288d7b38550312b5c1c2eb"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_salt_gull-cast.jpg",
+    "sha": "0637468e8de7530cdea68dc487f7bfd52ecad30901322d42344a99011c2056df"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_salt_gull-hurt.jpg",
+    "sha": "d5227479d06c1fbcb6abe08555d9c5cd6e8a2bf5980bfa392ab20ecb504d03da"
+   }
+  }
+ },
+ {
+  "id": "enemy_shadow_priest",
+  "co": [
+   252,
+   252
+  ],
+  "nhom": {
+   "kind": "elite",
+   "map": "map_ruins_hall",
+   "g": "g_r2_elite"
+  },
+  "phep": "skill_e_curse",
+  "fx": [
+   "curse_eyes"
+  ],
+  "nguon": {
+   "x": 1201.683316230774,
+   "y": 644.2989531159401
+  },
+  "sai_so": 2.9378076431188227e-05,
+  "phep_chieu": 163,
+  "sai_so_chieu": 9.094947017729282e-13,
+  "fps": 142.58062757279995,
+  "so_khung": 524,
+  "cho": 75,
+  "khung": [
+   "adv_enemy_shadow_priest_idle_2",
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_idle_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_idle_2",
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_idle_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_idle_2",
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_3",
+   "adv_enemy_shadow_priest_cast_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_hurt_1",
+   "adv_enemy_shadow_priest_hurt_2",
+   "adv_enemy_shadow_priest_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "nen/sau/enemy_shadow_priest-old.jpg",
+    "sha": "a1d2b6f291b11a76363906ac4e31bbc57a21fe086d775bcacb6df9ec6286dc47"
+   },
+   "idle": {
+    "path": "nen/sau/enemy_shadow_priest-idle.jpg",
+    "sha": "6954d6debe9438949e3b1c1ccaf756bfeb6eca22319eea3a9c079a7534b892d6"
+   },
+   "cast": {
+    "path": "nen/sau/enemy_shadow_priest-cast.jpg",
+    "sha": "8730d77800d8d23c5443fca8c87f464db457513d4b4e18121dde716f9efec930"
+   },
+   "hurt": {
+    "path": "nen/sau/enemy_shadow_priest-hurt.jpg",
+    "sha": "b540f479e3d9a071afdca3bd18ab7938abe6c74f023d3e20c937fdcd271de85f"
+   }
+  }
+ }
+]

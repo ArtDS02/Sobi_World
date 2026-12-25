@@ -69,8 +69,8 @@ describe('breeding rules (§6.5 as rules, U00-1 D4)', () => {
       ['PIG_BEE', 'PIG_PUMPKIN', 'PIG_SUNFLOWER'],
       ['PIG_BOAR', 'PIG_SHEEP', 'PIG_HEDGEHOG'],
       ['PIG_PENGUIN', 'PIG_STRIPED_MELON', 'PIG_TURTLE'],
-      ['PIG_SUPERMAN', 'PIG_PENGUIN', 'PIG_ROBOT'],
-      ['PIG_SHEEP', 'PIG_SUPERMAN', 'PIG_UNICORN'],
+      ['PIG_HERO', 'PIG_PENGUIN', 'PIG_ROBOT'],
+      ['PIG_SHEEP', 'PIG_HERO', 'PIG_UNICORN'],
     ];
     for (const [a, b, child] of cases) expect(odds(a, b)[child], child).toBeGreaterThan(0);
   });
@@ -121,7 +121,7 @@ describe('levels (§6.4)', () => {
     expect(levelFromXp(100)).toBe(2);
     expect(levelFromXp(383)).toBe(3); // GAME_BALANCE §7: step n = 100 x n^1.5
     expect(levelFromXp(6143)).toBe(8);
-    expect(levelFromXp(999999)).toBe(WORLD_LEVELS.maxLevel);
+    expect(levelFromXp(9_999_999)).toBe(WORLD_LEVELS.maxLevel);
   });
 
   it('the old per-player-level trough rule survives for migrations only: 20 + 10 per level, max 120 (Q6)', () => {

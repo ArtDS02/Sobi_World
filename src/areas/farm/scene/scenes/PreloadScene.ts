@@ -1,14 +1,8 @@
-// Preload (spec §11): environment, structures, trough states, fx, ui icons and the art of every
-// species, behind the loading screen. Progress is real (AM-1): config (manifest + save already read
-// by main.ts) → farm files → pig art (file loader progress) → building the world → ready.
-// Failed files fall back later.
-import { FARM_LAYOUT } from '../config/layout';
+// Preload shared scene art and report the file loader's progress to the app. Failed files use fallbacks.
 import * as Phaser from 'phaser';
 import { BREEDS } from '../../logic/config/breeds';
-import { LOADING_FILES_SPAN } from '../config/loadingScreen';
 import { SCENE_KEYS } from '../config/phaser';
-import { LoadingScreen } from '../prefabs/LoadingScreen';
-import { artLoadList, farmLoadList, fxAnimKey, type LoadList, type SheetItem } from '../view/textureKeys';
+import { farmLoadList, fxAnimKey, type LoadList, type SheetItem } from '../view/textureKeys';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { farmSeason } from '../state/seasonClock';
 
@@ -45,7 +39,6 @@ export function warnLoadErrors(load: Phaser.Loader.LoaderPlugin) {
 
 export class PreloadScene extends Phaser.Scene {
   private list: LoadList | null = null;
-  private screen: LoadingScreen | null = null;
 
   constructor(
     private readonly deps: FarmDeps,
@@ -56,36 +49,21 @@ export class PreloadScene extends Phaser.Scene {
 
   preload() {
     const season = farmSeason(this.deps.now(), this.bridge.seasonPreview);
-    const reduceMotion = this.deps.store.getSnapshot().save?.settings.reduceMotion ?? false;
-    const screen = new LoadingScreen(this, FARM_LAYOUT, season, reduceMotion);
-    this.screen = screen;
     warnLoadErrors(this.load);
 
     const artIds = Object.values(BREEDS).map((b) => b.artId);
     this.list = farmLoadList(this.deps.assets, artIds, season); // only this season's variants (SE-1)
-    // Farm files are queued before pig art: the step follows which kind finishes now.
-    const pigKeys = new Set(artIds.flatMap((id) => artLoadList(this.deps.assets, id).images.map((i) => i.key)));
-    const total = queueLoadList(this.load, this.list);
-    const farmFiles = Math.max(0, total - pigKeys.size);
-    let done = 0;
-    screen.setStep('farm');
-    const span = LOADING_FILES_SPAN.to - LOADING_FILES_SPAN.from;
-    this.load.on(Phaser.Loader.Events.PROGRESS, (p: number) => screen.setProgress(LOADING_FILES_SPAN.from + span * p));
-    const fileDone = () => {
-      done += 1;
-      if (done === farmFiles) screen.setStep('pigs');
-    };
-    this.load.on(Phaser.Loader.Events.FILE_COMPLETE, fileDone);
-    this.load.on(Phaser.Loader.Events.FILE_LOAD_ERROR, fileDone);
-    this.load.once(Phaser.Loader.Events.COMPLETE, () => screen.setStep('world'));
+    queueLoadList(this.load, this.list);
+    this.load.on(Phaser.Loader.Events.PROGRESS, this.deps.onLoadProgress);
+    this.load.once(Phaser.Loader.Events.COMPLETE, () =>
+      this.load.off(Phaser.Loader.Events.PROGRESS, this.deps.onLoadProgress));
   }
 
   create() {
     createFxAnims(this, this.list?.sheets ?? []);
-    this.screen?.setStep('ready');
+    this.deps.onLoadProgress(1);
     // Dev only: `?loading=hold` keeps the loading screen up to look at it (AM-2).
     if (import.meta.env.DEV && new URLSearchParams(location.search).get('loading') === 'hold') return;
-    this.bridge.loaded(); // the loading screen is done
     // The first scene reads the saved player, so it waits for the save (a recovery screen may come first).
     const open = () => {
       const first = this.deps.firstScene();

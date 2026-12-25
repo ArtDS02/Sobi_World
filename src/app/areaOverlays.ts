@@ -1,6 +1,8 @@
 // The DOM layers of the Areas that are played with clicks (the Garden, the Aquarium, the Cloud): one overlay the shell places over
 // the world, each Area's HUD showing only while the player is in it, plus what the app asks of them as a group — the
 // place the shell should show, the away-screen lines and the presentation of their events.
+import { keyLabel, type KeyBindings } from '../core/settings/keys';
+import { trialMap } from '../areas/adventure/logic/config/reviewScope';
 import { adventureArea } from '../areas/adventure';
 import { adventurePresentation } from '../areas/adventure/feedback';
 import { ADVENTURE_AREA_ID } from '../areas/adventure/logic/config/content';
@@ -23,12 +25,15 @@ import { GARDEN_AREA_ID } from '../areas/garden/logic/config/content';
 import { hasGarden } from '../areas/garden/logic/save/lens';
 import { createGardenUi } from '../areas/garden/ui/gardenUi';
 import type { CreatureGift, GiftResult, RosterEntry, SummaryLine } from '../core/area-registry/registry';
+import type { AudioKey } from '../core/config/assetIds';
 import type { ActionContext } from '../core/types';
 import type { EventBase } from '../core/events';
 import { PLAZA_ID } from '../core/player/player';
 import type { WorldSave } from '../core/save/world';
 import type { GameStore } from '../core/world/gameStore';
 import { el } from '../ui/dom';
+import type { ControlInput } from '../ui/world/controlInput';
+import { GOALS } from './goals';
 import type { PanelId } from '../ui/components/popup';
 
 export interface AreaOverlaysDeps {
@@ -39,7 +44,19 @@ export interface AreaOverlaysDeps {
   /** The creatures of every Area the Adventure may use, and the way to hand one to the Area that keeps it. */
   roster: (world: WorldSave) => RosterEntry[];
   give: (world: WorldSave, gift: CreatureGift, ctx: ActionContext) => GiftResult;
+  /** The player's key bindings (the Adventure's map hint says which keys interact: Space and the bound ones). */
+  keys?: () => KeyBindings;
+  /** Something else owns the key that hides the Adventure's HUD (the dev pilot). */
+  hudKeyTaken?: () => boolean;
+  /** Plays a sound effect (the Adventure's battle and map cue their sounds on their own clock). */
+  sound?: (key: AudioKey) => void;
+  /** The key layer and "a popup is open" test: the "dock" key folds the Cloud's and the Aquarium's tray. */
+  input?: Pick<ControlInput, 'onPress' | 'held'>;
+  modalOpen?: () => boolean;
 }
+
+/** "Space / E": Space always interacts on the Adventure's map, plus the keys bound to "interact". */
+const interactLabel = (keys: KeyBindings): string => ['Space', ...keys.interact.filter((k): k is string => !!k && k !== 'Space').map(keyLabel)].join(' / ');
 
 export function createAreaOverlays(d: AreaOverlaysDeps) {
   const gardenHost = el('div', { class: 'garden-host' });
@@ -47,22 +64,42 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
   const cloudHost = el('div', { class: 'cloud-host' });
   const adventureHost = el('div', { class: 'adventure-host' });
   const root = el('div', { class: 'area-overlays' }, gardenHost, aquariumHost, cloudHost, adventureHost);
-  const common = { world: d.world, now: d.now, leave: d.leave, openPanel: d.openPanel };
-  const gardenUi = createGardenUi({ ...common, host: gardenHost });
+  // Walking dispatches position updates. The three hidden HUDs rebuild their docks on
+  // every notification. setActive refreshes each one from the latest snapshot on return.
+  let reviewing = false;
+  const background: AreaOverlaysDeps['world'] = import.meta.env.DEV && trialMap() ? {
+    getSnapshot: d.world.getSnapshot,
+    dispatch: d.world.dispatch,
+    subscribe: (notify) => d.world.subscribe((snapshot) => {
+      if (!reviewing) notify(snapshot);
+    }),
+  } : d.world;
+  const common = { world: background, now: d.now, leave: d.leave, openPanel: d.openPanel };
+  const dockKey = { ...(d.input ? { input: d.input } : {}), ...(d.modalOpen ? { modalOpen: d.modalOpen } : {}) };
+  const gardenUi = createGardenUi({ ...common, ...dockKey, host: gardenHost, forgeSkin: GOALS.forgeSkin });
   const aquariumUi = createAquariumUi({
     ...common,
+    ...dockKey,
     host: aquariumHost,
     frame: (fn) => {
       const id = window.setInterval(fn, 33);
       return () => window.clearInterval(id);
     },
   });
-  const cloudUi = createCloudUi({ ...common, host: cloudHost });
+  const cloudUi = createCloudUi({ ...common, ...dockKey, host: cloudHost, forgeSkin: GOALS.forgeSkin });
   const adventureUi = createAdventureUi({
     ...common,
+    world: d.world,
     host: adventureHost,
     roster: d.roster,
     give: d.give,
+    ...(d.keys ? { interactKey: () => interactLabel(d.keys!()) } : {}),
+    ...(d.sound ? { sound: d.sound } : {}),
+    ...(d.keys ? { controlKey: (c: 'inventory' | 'menu') => { const code = d.keys!()[c].find((k): k is string => !!k); return code ? keyLabel(code) : null; } } : {}),
+    ...dockKey,
+    ...(d.hudKeyTaken ? { hudKeyTaken: d.hudKeyTaken } : {}),
+    keys: document,
+    stage: true,
     frame: (fn, ms) => {
       const id = window.setInterval(fn, ms);
       return () => window.clearInterval(id);
@@ -76,6 +113,7 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
     adventureUi,
     /** The player moved to `to`: the shell's place, and whose HUD shows. */
     enter(to: string): Place {
+      reviewing = to === ADVENTURE_AREA_ID;
       gardenUi.setActive(to === GARDEN_AREA_ID);
       aquariumUi.setActive(to === AQUARIUM_AREA_ID);
       cloudUi.setActive(to === CLOUD_AREA_ID);

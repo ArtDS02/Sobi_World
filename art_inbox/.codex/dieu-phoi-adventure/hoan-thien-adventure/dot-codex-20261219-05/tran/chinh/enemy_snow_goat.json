@@ -1,0 +1,424 @@
+{
+  "art": "enemy_snow_goat",
+  "realKey": "adv_enemy_snow_goat_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_snow_goat_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_cast_1",
+      "pt": {
+        "x": 68.375,
+        "y": 480.0234375
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_cast_2",
+      "pt": {
+        "x": 322.28125,
+        "y": 442.8515625
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_cast_3",
+      "pt": {
+        "x": 566.65625,
+        "y": 429.03125
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_cast_4",
+      "pt": {
+        "x": 830.09375,
+        "y": 452.859375
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ultimate_1",
+      "pt": {
+        "x": 84.1015625,
+        "y": 1789.5546875
+      },
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ultimate_2",
+      "pt": {
+        "x": 331.8125,
+        "y": 1740.46875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ultimate_3",
+      "pt": {
+        "x": 572.375,
+        "y": 1700.4375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_ultimate_4",
+      "pt": {
+        "x": 831.5234375,
+        "y": 1734.2734375
+      },
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_attack_1",
+      "pt": {
+        "x": 51.21875,
+        "y": 2525.234375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_attack_2",
+      "pt": {
+        "x": 299.40625,
+        "y": 2494.734375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_attack_3",
+      "pt": {
+        "x": 545.6875,
+        "y": 2461.375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_attack_4",
+      "pt": {
+        "x": 805.3125,
+        "y": 2505.21875
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_sacrifice_1",
+      "pt": {
+        "x": 86.484375,
+        "y": 2797.625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_sacrifice_2",
+      "pt": {
+        "x": 332.765625,
+        "y": 2788.09375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_sacrifice_3",
+      "pt": {
+        "x": 573.328125,
+        "y": 2738.53125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_snow_goat_sacrifice_4",
+      "pt": {
+        "x": 849.15625,
+        "y": 2797.625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000028948390380393673,
+  "fps": 17.318110401294213,
+  "ms": [
+    49.59999999962747,
+    40.5,
+    44.40000000037253,
+    36.90000000037253,
+    38.29999999888241,
+    38.90000000037253,
+    36.59999999962747,
+    37.59999999962747,
+    39.80000000074506,
+    37.40000000037253,
+    37.29999999888241,
+    39.100000001490116,
+    37.69999999925494
+  ]
+}

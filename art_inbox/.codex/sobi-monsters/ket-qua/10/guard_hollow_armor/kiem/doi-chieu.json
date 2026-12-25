@@ -1,0 +1,1189 @@
+{
+ "thong_ke": {
+  "dir": "art_inbox/.codex/sobi-monsters/ket-qua/10/guard_hollow_armor",
+  "frames": 40,
+  "points": 12,
+  "other": {
+   "guard_hollow_armor_corr_prowl.png": "f5a17753bd1b9f1b9dfd15b23a33d524e2690b1744e2bb974b6369acb1f3ba4b",
+   "guard_hollow_armor_corr_sleep.png": "893d9c3806ef39917841c8d595e6f337f3116d341100b4aebcabfd202ee32675"
+  },
+  "master": "guard_hollow_armor_corr_idle_master.png",
+  "status": "Đạt tĩnh",
+  "note": "Giáp tách theo dây bóng ở các khớp. Điểm phát ở bàn tay, kiểm vị trí móng khi lật trong game.",
+  "record": {
+   "id": "guard_hollow_armor",
+   "ten": "Giáp Rỗng",
+   "goi": "10",
+   "so_anh_goc": 15,
+   "so_anh_thanh_tay": 0,
+   "master": "guard_hollow_armor_corr_idle_master.png",
+   "hanh_dong_dat": [
+    "idle",
+    "attack",
+    "guard",
+    "cast",
+    "hurt",
+    "stun",
+    "dodge",
+    "ultimate",
+    "ko",
+    "victory"
+   ],
+   "hanh_dong_thieu": [],
+   "ngoai_tran_dat": [
+    "prowl",
+    "sleep"
+   ],
+   "ngoai_tran_thieu": [],
+   "so_anh_cat_tran": 42,
+   "luot_tao": {
+    "corr_master": 1,
+    "corr_idle_sheet": 2,
+    "corr_attack_sheet": 1,
+    "corr_guard_sheet": 1,
+    "corr_cast_sheet": 2,
+    "corr_hurt_sheet": 1,
+    "corr_stun_sheet": 1,
+    "corr_dodge_sheet": 1,
+    "corr_ultimate_sheet": 2,
+    "corr_ko_sheet": 1,
+    "corr_victory_sheet": 1,
+    "corr_prowl_sleep_sheet": 1
+   }
+  }
+ },
+ "kiem": [
+  {
+   "file": "guard_hollow_armor_corr_idle_1.png",
+   "hanh_dong": "idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    330,
+    462,
+    699,
+    960
+   ],
+   "sha256": "7d97ad19c4ecc1fad174bfc6e5a7ed53faa760d3b011cf400fe9cb0dad3efb75",
+   "ty_le": 0.8971119133574007,
+   "chieu_cao": 498
+  },
+  {
+   "file": "guard_hollow_armor_corr_idle_2.png",
+   "hanh_dong": "idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    320,
+    445,
+    723,
+    960
+   ],
+   "sha256": "17422ed90e3f04519f3a42e6b8e9b9d78ff21baffef0aa7f0aec99f1ea964d0d",
+   "ty_le": 0.8971119133574007,
+   "chieu_cao": 515
+  },
+  {
+   "file": "guard_hollow_armor_corr_idle_3.png",
+   "hanh_dong": "idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    324,
+    464,
+    700,
+    960
+   ],
+   "sha256": "fd6d32bb16a44b8dd506c71a1a033a49870a2d80969b84cf3a6cb31853fb4a86",
+   "ty_le": 0.8971119133574007,
+   "chieu_cao": 496
+  },
+  {
+   "file": "guard_hollow_armor_corr_idle_4.png",
+   "hanh_dong": "idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    318,
+    481,
+    700,
+    960
+   ],
+   "sha256": "0a7cc39aaef0fe3f3702f802294b013eea7caff7662ee3d29bb5f32b8d1e70e9",
+   "ty_le": 0.8971119133574007,
+   "chieu_cao": 479
+  },
+  {
+   "file": "guard_hollow_armor_corr_attack_1.png",
+   "hanh_dong": "attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    772,
+    797
+   ],
+   "bbox": [
+    292,
+    458,
+    792,
+    960
+   ],
+   "sha256": "222c6b1a56fcd2a50b77679d3188331c204be51f4d758f69c338e068b466d94b",
+   "ty_le": 0.9678675754625121,
+   "chieu_cao": 502
+  },
+  {
+   "file": "guard_hollow_armor_corr_attack_2.png",
+   "hanh_dong": "attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    593,
+    766
+   ],
+   "bbox": [
+    149,
+    468,
+    633,
+    960
+   ],
+   "sha256": "7394686cb92d02005b9fbbcf2867aabfa9220b38181ab8733097530629f6f398",
+   "ty_le": 0.9678675754625121,
+   "chieu_cao": 492
+  },
+  {
+   "file": "guard_hollow_armor_corr_attack_3.png",
+   "hanh_dong": "attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    808,
+    680
+   ],
+   "bbox": [
+    259,
+    484,
+    810,
+    960
+   ],
+   "sha256": "58ad0ff8aafe6a0f3bc3f1aa1a7524181554293da5d588cd6786d0ad6556d04b",
+   "ty_le": 0.9678675754625121,
+   "chieu_cao": 476
+  },
+  {
+   "file": "guard_hollow_armor_corr_attack_4.png",
+   "hanh_dong": "attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    777,
+    785
+   ],
+   "bbox": [
+    288,
+    441,
+    799,
+    960
+   ],
+   "sha256": "b18a57313623cc4dba9d53f2b2be8a09ffdf80f9137cb67287bff62bac70ee77",
+   "ty_le": 0.9678675754625121,
+   "chieu_cao": 519
+  },
+  {
+   "file": "guard_hollow_armor_corr_guard_1.png",
+   "hanh_dong": "guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    333,
+    461,
+    698,
+    960
+   ],
+   "sha256": "bced9e4eb6afa33cb73179f878e744fb254dfcff47ebd014afa7d48623ff8d9e",
+   "ty_le": 0.9044585987261147,
+   "chieu_cao": 499
+  },
+  {
+   "file": "guard_hollow_armor_corr_guard_2.png",
+   "hanh_dong": "guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    330,
+    465,
+    695,
+    960
+   ],
+   "sha256": "bc555d46175b9281fb21047d51491e0b6f235c009b0edc2b6ae99c51b6f3f4af",
+   "ty_le": 0.9044585987261147,
+   "chieu_cao": 495
+  },
+  {
+   "file": "guard_hollow_armor_corr_guard_3.png",
+   "hanh_dong": "guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    291,
+    469,
+    720,
+    960
+   ],
+   "sha256": "172b1a781bcc126a9a67f943bdac854a29a5bf211580d2ff3418d98802908f61",
+   "ty_le": 0.9044585987261147,
+   "chieu_cao": 491
+  },
+  {
+   "file": "guard_hollow_armor_corr_guard_4.png",
+   "hanh_dong": "guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    306,
+    455,
+    726,
+    960
+   ],
+   "sha256": "945ee330d9526b0fc61d72db69731cf5ac8842f757c1a2c02570327aa27e44a1",
+   "ty_le": 0.9044585987261147,
+   "chieu_cao": 505
+  },
+  {
+   "file": "guard_hollow_armor_corr_cast_1.png",
+   "hanh_dong": "cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    784,
+    716
+   ],
+   "bbox": [
+    294,
+    474,
+    787,
+    960
+   ],
+   "sha256": "da284c59fa051ba3fc6f9dfad7dfc0ecb8934cc3a4a2cea6d6ea515d41b619d9",
+   "ty_le": 0.8954954954954955,
+   "chieu_cao": 486
+  },
+  {
+   "file": "guard_hollow_armor_corr_cast_2.png",
+   "hanh_dong": "cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    605,
+    711
+   ],
+   "bbox": [
+    313,
+    467,
+    685,
+    960
+   ],
+   "sha256": "dffca9faf15bdf20fb0b74a6aaf58b67803afd0a79b94451a64b6385a5794d77",
+   "ty_le": 0.8954954954954955,
+   "chieu_cao": 493
+  },
+  {
+   "file": "guard_hollow_armor_corr_cast_3.png",
+   "hanh_dong": "cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    786,
+    620
+   ],
+   "bbox": [
+    289,
+    459,
+    789,
+    960
+   ],
+   "sha256": "21b68a0328449d24939cad739b14cad731a2ddf0824015bea9620079d3cfed13",
+   "ty_le": 0.8954954954954955,
+   "chieu_cao": 501
+  },
+  {
+   "file": "guard_hollow_armor_corr_cast_4.png",
+   "hanh_dong": "cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    703,
+    734
+   ],
+   "bbox": [
+    313,
+    459,
+    705,
+    960
+   ],
+   "sha256": "278c730e4f1b2131cc6bf0ec9d3100edc6f2e5c4aad5cea3120d5af63e9796d8",
+   "ty_le": 0.8954954954954955,
+   "chieu_cao": 501
+  },
+  {
+   "file": "guard_hollow_armor_corr_hurt_1.png",
+   "hanh_dong": "hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    271,
+    462,
+    730,
+    960
+   ],
+   "sha256": "d62dcc39cc964cbe02ccc4562cb70e28b294143f48f82f1224559fa5a7e76726",
+   "ty_le": 0.8987341772151899,
+   "chieu_cao": 498
+  },
+  {
+   "file": "guard_hollow_armor_corr_hurt_2.png",
+   "hanh_dong": "hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    230,
+    474,
+    727,
+    960
+   ],
+   "sha256": "f7ee6414a09cd6b9fffc04d879dd43f3db88012edd22473937dd3907289add92",
+   "ty_le": 0.8987341772151899,
+   "chieu_cao": 486
+  },
+  {
+   "file": "guard_hollow_armor_corr_hurt_3.png",
+   "hanh_dong": "hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    308,
+    464,
+    719,
+    960
+   ],
+   "sha256": "ff4d203560728a20fb5a27c9efd5ab48b0dfbce7f12379fa4e48a8250b3a1a03",
+   "ty_le": 0.8987341772151899,
+   "chieu_cao": 496
+  },
+  {
+   "file": "guard_hollow_armor_corr_hurt_4.png",
+   "hanh_dong": "hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    310,
+    451,
+    697,
+    960
+   ],
+   "sha256": "aab7f52d221f26d8cdd85e4ea2073ca8034c6de4f21a7e04c9a0de63105e486f",
+   "ty_le": 0.8987341772151899,
+   "chieu_cao": 509
+  },
+  {
+   "file": "guard_hollow_armor_corr_stun_1.png",
+   "hanh_dong": "stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    318,
+    460,
+    745,
+    960
+   ],
+   "sha256": "512e7aaf2b91acb1c81c200a1b213f9f526e59604e603c59310dbab97ce2d891",
+   "ty_le": 0.8946894689468947,
+   "chieu_cao": 500
+  },
+  {
+   "file": "guard_hollow_armor_corr_stun_2.png",
+   "hanh_dong": "stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    345,
+    479,
+    766,
+    960
+   ],
+   "sha256": "e34805b7264b026209e0b470fc6a4b63f5bcf1499a9b20dc161d15ea9316c5c8",
+   "ty_le": 0.8946894689468947,
+   "chieu_cao": 481
+  },
+  {
+   "file": "guard_hollow_armor_corr_stun_3.png",
+   "hanh_dong": "stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    249,
+    466,
+    727,
+    960
+   ],
+   "sha256": "8ba8e5fd8676fa66962a370bf24db69a8370a14c15e18cbe6abe4cb9b13e77cb",
+   "ty_le": 0.8946894689468947,
+   "chieu_cao": 494
+  },
+  {
+   "file": "guard_hollow_armor_corr_stun_4.png",
+   "hanh_dong": "stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    325,
+    451,
+    705,
+    960
+   ],
+   "sha256": "84171cdf4e0eff85ea4675157d55ccf6c9112ae5b0fbf03e6b828438bf868b79",
+   "ty_le": 0.8946894689468947,
+   "chieu_cao": 509
+  },
+  {
+   "file": "guard_hollow_armor_corr_dodge_1.png",
+   "hanh_dong": "dodge",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    240,
+    513,
+    784,
+    960
+   ],
+   "sha256": "4d9bc7103c9c691e84b2c588c0356a8f86840e2b745da068e3d9b439e48150b3",
+   "ty_le": 0.9412878787878788,
+   "chieu_cao": 447
+  },
+  {
+   "file": "guard_hollow_armor_corr_dodge_2.png",
+   "hanh_dong": "dodge",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    285,
+    413,
+    771,
+    902
+   ],
+   "sha256": "462cc9172c94a74eac72c97bb06e0914a8ddf8ae61eef3df1cc3ee328a42ff21",
+   "ty_le": 0.9412878787878788,
+   "chieu_cao": 489
+  },
+  {
+   "file": "guard_hollow_armor_corr_dodge_3.png",
+   "hanh_dong": "dodge",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    371,
+    455,
+    912,
+    960
+   ],
+   "sha256": "f9f0cdcdf9ab027c1df19b537c00ae0b23ea298321d3fa28adc3dc15bbf5278a",
+   "ty_le": 0.9412878787878788,
+   "chieu_cao": 505
+  },
+  {
+   "file": "guard_hollow_armor_corr_dodge_4.png",
+   "hanh_dong": "dodge",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    276,
+    445,
+    744,
+    960
+   ],
+   "sha256": "4f343b1de7627b71e8cac85ad022704962764baa1f1b97f25359b08d5fdf12d9",
+   "ty_le": 0.9412878787878788,
+   "chieu_cao": 515
+  },
+  {
+   "file": "guard_hollow_armor_corr_ultimate_1.png",
+   "hanh_dong": "ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    823,
+    771
+   ],
+   "bbox": [
+    231,
+    500,
+    825,
+    960
+   ],
+   "sha256": "255b9d873f94ed1d23c38c58ccd6e1afc7455f74891faa3091e3bbe4fcdde44b",
+   "ty_le": 1.0,
+   "chieu_cao": 460
+  },
+  {
+   "file": "guard_hollow_armor_corr_ultimate_2.png",
+   "hanh_dong": "ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    670,
+    562
+   ],
+   "bbox": [
+    310,
+    410,
+    710,
+    960
+   ],
+   "sha256": "d0ecfdd30850d3a25508b31f3eb4dd18ee31e83a7df2c8643e8acd3f13700a31",
+   "ty_le": 1.0,
+   "chieu_cao": 550
+  },
+  {
+   "file": "guard_hollow_armor_corr_ultimate_3.png",
+   "hanh_dong": "ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    875,
+    663
+   ],
+   "bbox": [
+    320,
+    463,
+    878,
+    960
+   ],
+   "sha256": "d53cc980ebd2538b4debb053fe749622fa42341c8052fa3061d6384fd7ee7e19",
+   "ty_le": 1.0,
+   "chieu_cao": 497
+  },
+  {
+   "file": "guard_hollow_armor_corr_ultimate_4.png",
+   "hanh_dong": "ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    706,
+    892
+   ],
+   "bbox": [
+    264,
+    463,
+    776,
+    960
+   ],
+   "sha256": "9be7394b274c9a38d0961c90685d0de9d9a94fb4e1462f1e9eabd0bdbd2125ec",
+   "ty_le": 1.0,
+   "chieu_cao": 497
+  },
+  {
+   "file": "guard_hollow_armor_corr_ko_1.png",
+   "hanh_dong": "ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    344,
+    463,
+    735,
+    960
+   ],
+   "sha256": "6a185ff1cf01504790ad380a7d0687c522723169e99eab67d95ceffc2d991574",
+   "ty_le": 0.879646017699115,
+   "chieu_cao": 497
+  },
+  {
+   "file": "guard_hollow_armor_corr_ko_2.png",
+   "hanh_dong": "ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    258,
+    559,
+    710,
+    960
+   ],
+   "sha256": "2a58f4ef34312045382fa9c8023dc3c823e84fe47c00954d112cb1713ad94297",
+   "ty_le": 0.879646017699115,
+   "chieu_cao": 401
+  },
+  {
+   "file": "guard_hollow_armor_corr_ko_3.png",
+   "hanh_dong": "ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    201,
+    708,
+    714,
+    960
+   ],
+   "sha256": "5e21304c4c4d81ecc46d3caaab02b0be99c491ec7a30a716965271e9d0b0ab66",
+   "ty_le": 0.879646017699115,
+   "chieu_cao": 252
+  },
+  {
+   "file": "guard_hollow_armor_corr_ko_4.png",
+   "hanh_dong": "ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    189,
+    781,
+    703,
+    960
+   ],
+   "sha256": "e6901d146d678b0fe20aee0904273fc387b6c154db73f69adbb2c204adc7a85e",
+   "ty_le": 0.879646017699115,
+   "chieu_cao": 179
+  },
+  {
+   "file": "guard_hollow_armor_corr_victory_1.png",
+   "hanh_dong": "victory",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    318,
+    477,
+    710,
+    960
+   ],
+   "sha256": "cc87f5a4c4aab5b5b1b94b991f2b51542f134143e057a6b724e14631eab9fa4e",
+   "ty_le": 0.9229340761374187,
+   "chieu_cao": 483
+  },
+  {
+   "file": "guard_hollow_armor_corr_victory_2.png",
+   "hanh_dong": "victory",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    321,
+    451,
+    736,
+    960
+   ],
+   "sha256": "2fde5b6c2a2fe5a95dc42b2ff87344a4f9d532a35f9cc2b204145af75af54109",
+   "ty_le": 0.9229340761374187,
+   "chieu_cao": 509
+  },
+  {
+   "file": "guard_hollow_armor_corr_victory_3.png",
+   "hanh_dong": "victory",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    284,
+    287,
+    745,
+    820
+   ],
+   "sha256": "889c63ae514074c0af9b0b85bf09be4b5a5b804e6f19e4e31ae3374a9137af65",
+   "ty_le": 0.9229340761374187,
+   "chieu_cao": 533
+  },
+  {
+   "file": "guard_hollow_armor_corr_victory_4.png",
+   "hanh_dong": "victory",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    267,
+    475,
+    753,
+    960
+   ],
+   "sha256": "a330e3b23e224b42ed1ace1c7611fec668feaacb77395271cca71c8c97e2438c",
+   "ty_le": 0.9229340761374187,
+   "chieu_cao": 485
+  }
+ ],
+ "can_xem": [],
+ "so_sanh": [
+  [
+   0.35746,
+   "idle",
+   1,
+   3
+  ],
+  [
+   0.69938,
+   "guard",
+   1,
+   2
+  ],
+  [
+   0.71017,
+   "cast",
+   2,
+   4
+  ],
+  [
+   0.73741,
+   "idle",
+   1,
+   4
+  ],
+  [
+   0.75036,
+   "idle",
+   3,
+   4
+  ],
+  [
+   0.81326,
+   "guard",
+   1,
+   4
+  ],
+  [
+   0.87915,
+   "idle",
+   2,
+   3
+  ],
+  [
+   0.89924,
+   "stun",
+   1,
+   4
+  ],
+  [
+   0.91536,
+   "idle",
+   1,
+   2
+  ],
+  [
+   0.93447,
+   "cast",
+   3,
+   4
+  ],
+  [
+   0.93683,
+   "cast",
+   1,
+   2
+  ],
+  [
+   0.95778,
+   "attack",
+   1,
+   4
+  ],
+  [
+   0.97473,
+   "ko",
+   3,
+   4
+  ],
+  [
+   0.99851,
+   "idle",
+   2,
+   4
+  ],
+  [
+   1.03006,
+   "stun",
+   1,
+   3
+  ],
+  [
+   1.0381,
+   "stun",
+   3,
+   4
+  ],
+  [
+   1.04007,
+   "guard",
+   2,
+   4
+  ],
+  [
+   1.04377,
+   "cast",
+   2,
+   3
+  ],
+  [
+   1.06795,
+   "victory",
+   2,
+   4
+  ],
+  [
+   1.07426,
+   "cast",
+   1,
+   4
+  ],
+  [
+   1.09183,
+   "guard",
+   1,
+   3
+  ],
+  [
+   1.10525,
+   "guard",
+   2,
+   3
+  ],
+  [
+   1.11455,
+   "hurt",
+   1,
+   2
+  ],
+  [
+   1.14682,
+   "hurt",
+   1,
+   4
+  ],
+  [
+   1.17269,
+   "victory",
+   1,
+   4
+  ],
+  [
+   1.20389,
+   "victory",
+   1,
+   2
+  ],
+  [
+   1.2128,
+   "guard",
+   3,
+   4
+  ],
+  [
+   1.22283,
+   "attack",
+   1,
+   3
+  ],
+  [
+   1.22353,
+   "hurt",
+   3,
+   4
+  ],
+  [
+   1.22512,
+   "attack",
+   3,
+   4
+  ],
+  [
+   1.2316,
+   "cast",
+   1,
+   3
+  ],
+  [
+   1.24557,
+   "stun",
+   1,
+   2
+  ],
+  [
+   1.25152,
+   "stun",
+   2,
+   4
+  ],
+  [
+   1.25495,
+   "hurt",
+   1,
+   3
+  ],
+  [
+   1.26265,
+   "ultimate",
+   1,
+   4
+  ],
+  [
+   1.26983,
+   "hurt",
+   2,
+   3
+  ],
+  [
+   1.3021,
+   "ko",
+   1,
+   2
+  ],
+  [
+   1.31053,
+   "stun",
+   2,
+   3
+  ],
+  [
+   1.3176,
+   "dodge",
+   2,
+   4
+  ],
+  [
+   1.33426,
+   "hurt",
+   2,
+   4
+  ],
+  [
+   1.36823,
+   "ultimate",
+   1,
+   3
+  ],
+  [
+   1.40448,
+   "dodge",
+   1,
+   4
+  ],
+  [
+   1.41401,
+   "ko",
+   2,
+   3
+  ],
+  [
+   1.42361,
+   "ultimate",
+   2,
+   3
+  ],
+  [
+   1.46961,
+   "ultimate",
+   3,
+   4
+  ],
+  [
+   1.48641,
+   "ultimate",
+   2,
+   4
+  ],
+  [
+   1.50712,
+   "ultimate",
+   1,
+   2
+  ],
+  [
+   1.51631,
+   "ko",
+   2,
+   4
+  ],
+  [
+   1.56876,
+   "attack",
+   2,
+   4
+  ],
+  [
+   1.57554,
+   "attack",
+   2,
+   3
+  ],
+  [
+   1.5821,
+   "dodge",
+   2,
+   3
+  ],
+  [
+   1.58736,
+   "attack",
+   1,
+   2
+  ],
+  [
+   1.58754,
+   "dodge",
+   1,
+   2
+  ],
+  [
+   1.61882,
+   "ko",
+   1,
+   3
+  ],
+  [
+   1.63506,
+   "dodge",
+   1,
+   3
+  ],
+  [
+   1.66275,
+   "victory",
+   2,
+   3
+  ],
+  [
+   1.68086,
+   "victory",
+   1,
+   3
+  ],
+  [
+   1.68868,
+   "dodge",
+   3,
+   4
+  ],
+  [
+   1.71218,
+   "victory",
+   3,
+   4
+  ],
+  [
+   1.73479,
+   "ko",
+   1,
+   4
+  ]
+ ],
+ "canh_bao": []
+}

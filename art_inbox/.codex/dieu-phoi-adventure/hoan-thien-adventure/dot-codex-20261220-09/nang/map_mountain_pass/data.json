@@ -1,0 +1,19 @@
+{
+ "before": "7d886640ec6cf41417f284492d7dee942ebe7360ae66b6863a69b459eee62f4f",
+ "source": "57e987423e99ee56c3ca45bebfaacabefdd08529411e6caa325b1103188cee29",
+ "extra": 4,
+ "changes": {},
+ "values": {
+  "chest_n4_shelf": 0.06737,
+  "chest_n4_nook": 0.06056,
+  "chest_n4_hidden": 0.08027,
+  "chest_n4_ledge": 0.07023,
+  "gate_n4_lightning": 0.18882,
+  "puzzle_n4_rod_a": 0.14259,
+  "puzzle_n4_rod_b": 0.12579,
+  "map_mountain_pass": 0.08608,
+  "exit_n4_south": 0.08827,
+  "exit_n4_east": 0.12037,
+  "exit_n4_north": 0.06903
+ }
+}

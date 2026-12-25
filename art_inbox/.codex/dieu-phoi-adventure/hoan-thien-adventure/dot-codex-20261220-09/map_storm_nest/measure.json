@@ -1,0 +1,47 @@
+{
+ "distances": {
+  "g_s4_a": 0.0,
+  "g_s4_b": 0.0,
+  "g_s4_c": 0.0,
+  "g_s4_d": 0.0,
+  "g_s4_e": 0.0,
+  "g_s4_f": 0.0,
+  "g_s4_g": 0.0,
+  "g_s4_h": 0.0,
+  "g_s4_i": 0.0,
+  "g_s4_j": 0.0,
+  "g_s4_k": 0.0,
+  "g_s4_l": 0.0,
+  "g_s4_elite": 0.0,
+  "g_s4_boss": 0.0,
+  "g_s4_night": 0.0,
+  "g_s4_mut": 0.0
+ },
+ "diff": {
+  "chest_s4_a": 0.07805,
+  "chest_s4_b": 0.0633,
+  "chest_s4_hidden": 0.09382,
+  "chest_s4_c": 0.07964,
+  "chest_s4_vault": 0.06114,
+  "gate_s4_storm": 0.18287,
+  "puzzle_s4_a": 0.09301,
+  "puzzle_s4_b": 0.10504,
+  "map_storm_nest": 0.24216,
+  "exit_s4_e": 0.1042
+ },
+ "points": 37,
+ "moves": [
+  {
+   "n": 957,
+   "moved": 36,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1016,
+   "moved": 41,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

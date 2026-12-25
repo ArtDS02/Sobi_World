@@ -1,0 +1,100 @@
+{
+ "mossling": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mossling\\cat\\mossling_corr_idle_master.png",
+  "sha": "ab6e042c50d43e64d6481e56e3076342a8568feb3aa1b6c404019573c712daa1",
+  "bbox": [
+   79,
+   21,
+   432,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "mossling_corr_attack_1.png": [
+    340,
+    428,
+    0
+   ],
+   "mossling_corr_attack_2.png": [
+    392,
+    376,
+    0
+   ],
+   "mossling_corr_attack_3.png": [
+    414,
+    366,
+    0
+   ],
+   "mossling_corr_attack_4.png": [
+    386,
+    366,
+    0
+   ],
+   "mossling_corr_cast_1.png": [
+    360,
+    418,
+    0
+   ],
+   "mossling_corr_cast_2.png": [
+    328,
+    384,
+    0
+   ],
+   "mossling_corr_cast_3.png": [
+    358,
+    350,
+    0
+   ],
+   "mossling_corr_cast_4.png": [
+    344,
+    372,
+    0
+   ],
+   "mossling_corr_ultimate_1.png": [
+    332,
+    430,
+    0
+   ],
+   "mossling_corr_ultimate_2.png": [
+    340,
+    374,
+    0
+   ],
+   "mossling_corr_ultimate_3.png": [
+    370,
+    330,
+    0
+   ],
+   "mossling_corr_ultimate_4.png": [
+    342,
+    372,
+    0
+   ],
+   "mossling_corr_sacrifice_1.png": [
+    322,
+    406,
+    0
+   ],
+   "mossling_corr_sacrifice_2.png": [
+    334,
+    390,
+    0
+   ],
+   "mossling_corr_sacrifice_3.png": [
+    348,
+    358,
+    0
+   ],
+   "mossling_corr_sacrifice_4.png": [
+    322,
+    412,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": true
+ }
+}

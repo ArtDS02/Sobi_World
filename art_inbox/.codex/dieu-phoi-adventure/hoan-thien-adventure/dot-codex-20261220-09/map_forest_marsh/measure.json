@@ -1,0 +1,50 @@
+{
+ "distances": {
+  "g_n3_boss": 0.0,
+  "g_n3_elite": 0.0,
+  "g_n3_special": 0.0,
+  "g_n3_a": 0.0,
+  "g_n3_b": 0.0,
+  "g_n3_c": 0.0,
+  "g_n3_d": 0.0,
+  "g_n3_e": 0.0,
+  "g_n3_f": 0.0,
+  "g_n3_g": 0.0,
+  "g_n3_h": 0.0,
+  "g_n3_i": 0.0,
+  "g_n3_j": 0.0,
+  "g_n3_k": 0.0,
+  "g_n3_l": 0.0,
+  "g_n3_m": 0.0,
+  "g_n3_n": 0.0,
+  "g_n3_o": 0.0,
+  "g_n3_mimic": 0.0
+ },
+ "diff": {
+  "chest_n3_island": 0.05547,
+  "chest_n3_reeds": 0.08427,
+  "chest_n3_guarded": 0.05435,
+  "chest_n3_bank": 0.06921,
+  "chest_n3_north": 0.06773,
+  "gate_n3_water": 0.11989,
+  "puzzle_n3_wheel": 0.06048,
+  "map_forest_marsh": 0.27503,
+  "exit_n3_west": 0.26065,
+  "exit_n3_east": 0.15459
+ },
+ "points": 35,
+ "moves": [
+  {
+   "n": 3372,
+   "moved": 148,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 3454,
+   "moved": 162,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

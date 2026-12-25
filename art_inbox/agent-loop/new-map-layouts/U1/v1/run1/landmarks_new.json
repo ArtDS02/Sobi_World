@@ -1,0 +1,44 @@
+{
+ "landmarks": [
+  {
+   "nameVi": "Mảng mai nứt",
+   "x": 31,
+   "y": 6,
+   "w": 4,
+   "h": 5,
+   "map": "map_turtle_shore"
+  },
+  {
+   "nameVi": "Đầu rùa đá ngủ",
+   "x": 52,
+   "y": 2,
+   "w": 7,
+   "h": 4,
+   "map": "map_turtle_ridge"
+  },
+  {
+   "nameVi": "Cây cổ trên mai",
+   "x": 21,
+   "y": 2,
+   "w": 6,
+   "h": 5,
+   "map": "map_turtle_crown"
+  },
+  {
+   "nameVi": "Bộ xương đá vảy",
+   "x": 30,
+   "y": 18,
+   "w": 12,
+   "h": 4,
+   "map": "map_turtle_fossil"
+  },
+  {
+   "nameVi": "Cột mốc nghiêng",
+   "x": 60,
+   "y": 32,
+   "w": 3,
+   "h": 5,
+   "map": "map_turtle_slide"
+  }
+ ]
+}

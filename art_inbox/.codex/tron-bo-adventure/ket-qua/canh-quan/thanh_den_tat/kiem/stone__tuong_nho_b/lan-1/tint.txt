@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+stone__tuong_nho_b.png             stone    (101, 142, 52) -> (101, 142, 52)  ok
+1 files, 0 failing

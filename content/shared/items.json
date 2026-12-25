@@ -3,6 +3,7 @@
     {
       "id": "FOOD_BASIC",
       "category": "FOOD",
+      "area": "sobi_farm",
       "rarity": "COMMON",
       "priceGold": 25,
       "hungerRestore": 50,
@@ -11,6 +12,7 @@
     {
       "id": "item_manure",
       "category": "MATERIAL",
+      "area": "sobi_farm",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 6,
@@ -20,121 +22,135 @@
     {
       "id": "MEDICINE_COMMON",
       "category": "MEDICINE",
+      "area": "sobi_farm",
       "rarity": "COMMON",
       "priceGold": 100,
       "hungerRestore": 0,
       "curesSickness": true
     },
     {
+      "id": "item_seed_grass",
+      "category": "SEED",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 2,
-      "id": "item_seed_grass",
-      "category": "SEED",
       "sellGold": 1
     },
     {
+      "id": "item_seed_wheat",
+      "category": "SEED",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 4,
-      "id": "item_seed_wheat",
-      "category": "SEED",
       "sellGold": 2
     },
     {
+      "id": "item_seed_corn",
+      "category": "SEED",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 5,
-      "id": "item_seed_corn",
-      "category": "SEED",
       "sellGold": 2
     },
     {
+      "id": "item_seed_potato",
+      "category": "SEED",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 6,
-      "id": "item_seed_potato",
-      "category": "SEED",
       "sellGold": 3
     },
     {
+      "id": "item_seed_carrot",
+      "category": "SEED",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 8,
-      "id": "item_seed_carrot",
-      "category": "SEED",
       "sellGold": 4
     },
     {
+      "id": "item_grass",
+      "category": "CROP",
+      "area": "sobi_garden",
       "hungerRestore": 14,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 0,
-      "id": "item_grass",
-      "category": "CROP",
       "sellGold": 1
     },
     {
+      "id": "item_wheat",
+      "category": "CROP",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 0,
-      "id": "item_wheat",
-      "category": "CROP",
       "sellGold": 3
     },
     {
+      "id": "item_corn",
+      "category": "CROP",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 0,
-      "id": "item_corn",
-      "category": "CROP",
       "sellGold": 4
     },
     {
+      "id": "item_potato",
+      "category": "CROP",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 0,
-      "id": "item_potato",
-      "category": "CROP",
       "sellGold": 5
     },
     {
+      "id": "item_carrot",
+      "category": "CROP",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 0,
-      "id": "item_carrot",
-      "category": "CROP",
       "sellGold": 10
     },
     {
+      "id": "FOOD_PREMIUM",
+      "category": "FOOD",
+      "area": "sobi_farm",
       "hungerRestore": 70,
       "curesSickness": false,
       "rarity": "UNCOMMON",
-      "priceGold": 60,
-      "id": "FOOD_PREMIUM",
-      "category": "FOOD"
+      "priceGold": 60
     },
     {
+      "id": "item_fertilizer",
+      "category": "MATERIAL",
+      "area": "sobi_garden",
       "hungerRestore": 0,
       "curesSickness": false,
       "rarity": "COMMON",
       "priceGold": 50,
-      "id": "item_fertilizer",
-      "category": "MATERIAL",
       "sellGold": 12
     },
     {
       "id": "item_fish_goldfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 20,
@@ -144,6 +160,7 @@
     {
       "id": "item_fish_perch",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 24,
@@ -153,6 +170,7 @@
     {
       "id": "item_fish_carp",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 28,
@@ -162,6 +180,7 @@
     {
       "id": "item_fish_clownfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 60,
@@ -171,6 +190,7 @@
     {
       "id": "item_fish_pufferfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 75,
@@ -180,6 +200,7 @@
     {
       "id": "item_fish_angelfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 90,
@@ -189,6 +210,7 @@
     {
       "id": "item_fish_glowfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 120,
@@ -198,6 +220,7 @@
     {
       "id": "item_fish_betta",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 220,
@@ -207,6 +230,7 @@
     {
       "id": "item_fish_lanternfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 280,
@@ -216,6 +240,7 @@
     {
       "id": "item_fish_seahorse",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 380,
@@ -225,6 +250,7 @@
     {
       "id": "item_fish_dragon_koi",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 800,
@@ -234,6 +260,7 @@
     {
       "id": "item_fish_moonfish",
       "category": "FISH",
+      "area": "sobi_aquarium",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 1200,
@@ -243,6 +270,7 @@
     {
       "id": "item_scale",
       "category": "MATERIAL",
+      "area": "sobi_aquarium",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 40,
@@ -252,6 +280,7 @@
     {
       "id": "item_pearl",
       "category": "MATERIAL",
+      "area": "sobi_aquarium",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 300,
@@ -261,6 +290,7 @@
     {
       "id": "FOOD_FISH",
       "category": "FOOD",
+      "area": "sobi_aquarium",
       "rarity": "COMMON",
       "priceGold": 20,
       "hungerRestore": 50,
@@ -269,6 +299,7 @@
     {
       "id": "item_seed_cloud_daisy",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "COMMON",
       "priceGold": 12,
       "hungerRestore": 0,
@@ -278,6 +309,7 @@
     {
       "id": "item_seed_dandelion",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "COMMON",
       "priceGold": 16,
       "hungerRestore": 0,
@@ -287,6 +319,7 @@
     {
       "id": "item_seed_rainbow_rose",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "RARE",
       "priceGold": 120,
       "hungerRestore": 0,
@@ -296,6 +329,7 @@
     {
       "id": "item_seed_star_orchid",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "EPIC",
       "priceGold": 150,
       "hungerRestore": 0,
@@ -305,6 +339,7 @@
     {
       "id": "item_seed_moon_lily",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 36,
       "hungerRestore": 0,
@@ -314,6 +349,7 @@
     {
       "id": "item_seed_dream_bell",
       "category": "SEED",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 56,
       "hungerRestore": 0,
@@ -323,6 +359,7 @@
     {
       "id": "item_flower_cloud_daisy",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 12,
@@ -332,6 +369,7 @@
     {
       "id": "item_flower_dandelion",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 14,
@@ -341,6 +379,7 @@
     {
       "id": "item_flower_rainbow_rose",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 85,
@@ -351,6 +390,7 @@
     {
       "id": "item_flower_star_orchid",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 220,
@@ -361,6 +401,7 @@
     {
       "id": "item_flower_moon_lily",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 22,
@@ -371,6 +412,7 @@
     {
       "id": "item_flower_dream_bell",
       "category": "FLOWER",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 34,
@@ -381,6 +423,7 @@
     {
       "id": "item_pure_water",
       "category": "MATERIAL",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 6,
@@ -390,6 +433,7 @@
     {
       "id": "item_potion_healing",
       "category": "POTION",
+      "area": "sobi_cloud",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 120,
@@ -401,6 +445,7 @@
     {
       "id": "item_potion_mood",
       "category": "POTION",
+      "area": "sobi_cloud",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 60,
@@ -412,6 +457,7 @@
     {
       "id": "item_potion_battle",
       "category": "POTION",
+      "area": "sobi_cloud",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 160,
@@ -421,6 +467,7 @@
     {
       "id": "item_equip_wood_sword",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 15,
@@ -430,6 +477,7 @@
     {
       "id": "item_equip_iron_sword",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 40,
@@ -439,6 +487,7 @@
     {
       "id": "item_equip_flame_blade",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 100,
@@ -448,6 +497,7 @@
     {
       "id": "item_equip_leaf_vest",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 15,
@@ -457,6 +507,7 @@
     {
       "id": "item_equip_bark_armor",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 40,
@@ -466,6 +517,7 @@
     {
       "id": "item_equip_moss_plate",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 100,
@@ -475,6 +527,7 @@
     {
       "id": "item_equip_lucky_clover",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 15,
@@ -484,6 +537,7 @@
     {
       "id": "item_equip_wind_feather",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 40,
@@ -493,6 +547,7 @@
     {
       "id": "item_equip_sun_amulet",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 100,
@@ -502,6 +557,7 @@
     {
       "id": "item_forest_herb",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 18,
@@ -511,6 +567,7 @@
     {
       "id": "item_beast_fang",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 45,
@@ -520,6 +577,7 @@
     {
       "id": "item_mountain_ore",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "COMMON",
       "priceGold": 0,
       "sellGold": 15,
@@ -529,6 +587,7 @@
     {
       "id": "item_ancient_cog",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 40,
@@ -538,6 +597,7 @@
     {
       "id": "item_ancient_rune",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 120,
@@ -547,6 +607,7 @@
     {
       "id": "item_ration_hearty",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 60,
@@ -556,6 +617,7 @@
     {
       "id": "item_ration_spicy",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 60,
@@ -565,6 +627,7 @@
     {
       "id": "item_ration_swift",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "UNCOMMON",
       "priceGold": 0,
       "sellGold": 60,
@@ -574,6 +637,7 @@
     {
       "id": "item_pig_egg_wild",
       "category": "MATERIAL",
+      "area": "sobi_adventure",
       "rarity": "RARE",
       "priceGold": 0,
       "sellGold": 250,
@@ -584,6 +648,7 @@
     {
       "id": "item_equip_rune_blade",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 150,
@@ -593,6 +658,7 @@
     {
       "id": "item_equip_golem_plate",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 150,
@@ -602,9 +668,698 @@
     {
       "id": "item_equip_rune_charm",
       "category": "EQUIPMENT",
+      "area": "sobi_adventure",
       "rarity": "EPIC",
       "priceGold": 0,
       "sellGold": 150,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_guppy",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 22,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_neon_tetra",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 24,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_catfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 30,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_loach",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 26,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_gourami",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 65,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_molly",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 70,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_butterflyfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 85,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_boxfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 95,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_blue_tang",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_discus",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 230,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_lionfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 270,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_parrotfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 250,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_jellyfish",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 300,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_octopus",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 360,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_sea_turtle",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 400,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_manta",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 950,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_arowana",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 1100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_dolphin",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "LEGENDARY",
+      "priceGold": 0,
+      "sellGold": 2400,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_tomato",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "COMMON",
+      "priceGold": 7,
+      "sellGold": 3,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_tomato",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 7,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_cabbage",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "COMMON",
+      "priceGold": 9,
+      "sellGold": 4,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_cabbage",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 12,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_sweet_potato",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "UNCOMMON",
+      "priceGold": 16,
+      "sellGold": 8,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_sweet_potato",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 16,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_pumpkin",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "UNCOMMON",
+      "priceGold": 20,
+      "sellGold": 10,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_pumpkin",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 26,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_strawberry",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 30,
+      "sellGold": 15,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_strawberry",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 30,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_sugarcane",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 36,
+      "sellGold": 18,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_sugarcane",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 34,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_watermelon",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 45,
+      "sellGold": 22,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_watermelon",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 110,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_sunflower",
+      "category": "SEED",
+      "area": "sobi_garden",
+      "rarity": "EPIC",
+      "priceGold": 70,
+      "sellGold": 35,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_sunflower",
+      "category": "CROP",
+      "area": "sobi_garden",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 120,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_seed_sun_tulip",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "COMMON",
+      "priceGold": 18,
+      "sellGold": 9,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_sun_tulip",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 16,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 2
+    },
+    {
+      "id": "item_seed_rain_hydrangea",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "COMMON",
+      "priceGold": 22,
+      "sellGold": 11,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_rain_hydrangea",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "COMMON",
+      "priceGold": 0,
+      "sellGold": 20,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 2
+    },
+    {
+      "id": "item_seed_comet_lavender",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "UNCOMMON",
+      "priceGold": 60,
+      "sellGold": 30,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_comet_lavender",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 40,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 4
+    },
+    {
+      "id": "item_seed_sunset_hibiscus",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 90,
+      "sellGold": 45,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_sunset_hibiscus",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 70,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 4
+    },
+    {
+      "id": "item_seed_thunder_iris",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 110,
+      "sellGold": 55,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_thunder_iris",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 95,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 5
+    },
+    {
+      "id": "item_seed_snow_camellia",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 110,
+      "sellGold": 55,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_snow_camellia",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 95,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 5
+    },
+    {
+      "id": "item_seed_crystal_peony",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "EPIC",
+      "priceGold": 200,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_crystal_peony",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 260,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 9
+    },
+    {
+      "id": "item_seed_sky_lotus",
+      "category": "SEED",
+      "area": "sobi_cloud",
+      "rarity": "LEGENDARY",
+      "priceGold": 280,
+      "sellGold": 140,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_flower_sky_lotus",
+      "category": "FLOWER",
+      "area": "sobi_cloud",
+      "rarity": "LEGENDARY",
+      "priceGold": 0,
+      "sellGold": 340,
+      "hungerRestore": 0,
+      "curesSickness": false,
+      "mutationBoost": 10
+    },
+    {
+      "id": "item_equip_fire_staff",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_tide_rod",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_thunder_horn",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_nature_ring",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 40,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_stone_shield",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_bronze_gauntlet",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_moon_veil",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 110,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_lantern_charm",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 110,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_equip_void_pearl",
+      "category": "EQUIPMENT",
+      "area": "sobi_adventure",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 150,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_skill_scroll",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 80,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_exp_small",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "UNCOMMON",
+      "priceGold": 0,
+      "sellGold": 30,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_exp_medium",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 80,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_exp_large",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 200,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_potion_mana",
+      "category": "POTION",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 90,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_potion_rage",
+      "category": "POTION",
+      "area": "sobi_adventure",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 150,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_core_forest",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 100,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_core_mountain",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 140,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_adv_core_ruins",
+      "category": "MATERIAL",
+      "area": "sobi_adventure",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 200,
       "hungerRestore": 0,
       "curesSickness": false
     }

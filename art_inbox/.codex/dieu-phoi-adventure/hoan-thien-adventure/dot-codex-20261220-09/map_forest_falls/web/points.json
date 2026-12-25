@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 820
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2220,
+  "y": 854
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2220,
+  "y": 969
+ },
+ {
+  "name": "cover_n2_a",
+  "x": 2380,
+  "y": 280
+ },
+ {
+  "name": "gate_n2_boulder · đóng",
+  "x": 380,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "gate_n2_boulder · mở",
+  "x": 380,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "exit_n2_west · đóng",
+  "x": 20,
+  "y": 800,
+  "opened": false
+ },
+ {
+  "name": "exit_n2_west · mở",
+  "x": 20,
+  "y": 800,
+  "opened": true
+ },
+ {
+  "name": "exit_n2_south · đóng",
+  "x": 1000,
+  "y": 1580,
+  "opened": false
+ },
+ {
+  "name": "exit_n2_south · mở",
+  "x": 1000,
+  "y": 1580,
+  "opened": true
+ },
+ {
+  "name": "exit_n2_east · đóng",
+  "x": 2860,
+  "y": 1120,
+  "opened": false
+ },
+ {
+  "name": "exit_n2_east · mở",
+  "x": 2860,
+  "y": 1120,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "chest_n2_shelf · đóng",
+  "x": 1940,
+  "y": 260,
+  "opened": false
+ },
+ {
+  "name": "chest_n2_shelf · mở",
+  "x": 1940,
+  "y": 260,
+  "opened": true
+ },
+ {
+  "name": "chest_n2_cave · đóng",
+  "x": 2460,
+  "y": 340,
+  "opened": false
+ },
+ {
+  "name": "chest_n2_cave · mở",
+  "x": 2460,
+  "y": 340,
+  "opened": true
+ },
+ {
+  "name": "chest_n2_nook · đóng",
+  "x": 420,
+  "y": 1300,
+  "opened": false
+ },
+ {
+  "name": "chest_n2_nook · mở",
+  "x": 420,
+  "y": 1300,
+  "opened": true
+ },
+ {
+  "name": "chest_n2_glade · đóng",
+  "x": 1020,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "chest_n2_glade · mở",
+  "x": 1020,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "chest_n2_bank · đóng",
+  "x": 1540,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "chest_n2_bank · mở",
+  "x": 1540,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "Gốc cây cổ",
+  "x": 1100,
+  "y": 1360
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1500,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 2620,
+  "y": 1020
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1060,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1900,
+  "y": 1300
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1180,
+  "y": 1340
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 420,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 340,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2140,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 2340,
+  "y": 1380
+ }
+]

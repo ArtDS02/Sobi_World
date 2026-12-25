@@ -1,12 +1,22 @@
 {
   "startPlots": 6,
+  "plotsPerZone": 24,
   "plotExpansions": [
     { "plots": 9, "price": 200 },
     { "plots": 12, "price": 500 },
     { "plots": 15, "price": 1200 },
     { "plots": 18, "price": 3000 },
     { "plots": 21, "price": 7000 },
-    { "plots": 24, "price": 15000 }
+    { "plots": 24, "price": 15000 },
+    { "plots": 48, "price": 25000, "level": 8 },
+    { "plots": 72, "price": 50000, "level": 12 },
+    { "plots": 96, "price": 90000, "level": 16 },
+    { "plots": 120, "price": 150000, "level": 20 },
+    { "plots": 144, "price": 240000, "level": 24 },
+    { "plots": 168, "price": 380000, "level": 28 },
+    { "plots": 192, "price": 600000, "level": 33 },
+    { "plots": 216, "price": 900000, "level": 38 },
+    { "plots": 240, "price": 1400000, "level": 44 }
   ],
   "dryGrowthRate": 0.5,
   "waterHours": 3,
@@ -16,7 +26,19 @@
   "sprinkler": [
     { "plots": 6, "price": 500 },
     { "plots": 12, "price": 1500, "materials": { "item_scale": 10 } },
-    { "plots": 24, "price": 4000, "materials": { "item_scale": 20, "item_pearl": 3, "item_ancient_cog": 3 } }
+    { "plots": 24, "price": 4000, "materials": { "item_scale": 20, "item_pearl": 3, "item_ancient_cog": 3 } },
+    { "plots": 48, "price": 10000, "materials": { "item_scale": 30, "item_pearl": 5, "item_ancient_cog": 5 } },
+    { "plots": 96, "price": 25000, "materials": { "item_scale": 50, "item_pearl": 8, "item_ancient_cog": 8 } },
+    {
+      "plots": 168,
+      "price": 80000,
+      "materials": { "item_scale": 80, "item_pearl": 12, "item_ancient_cog": 12 }
+    },
+    {
+      "plots": 240,
+      "price": 200000,
+      "materials": { "item_scale": 120, "item_pearl": 18, "item_ancient_cog": 18 }
+    }
   ],
   "buildings": {
     "mill": {
@@ -32,6 +54,22 @@
       "art": "bld_composter"
     }
   },
+  "shop": [
+    { "itemId": "item_seed_grass", "price": 2 },
+    { "itemId": "item_seed_wheat", "price": 4 },
+    { "itemId": "item_seed_corn", "price": 5 },
+    { "itemId": "item_seed_potato", "price": 6 },
+    { "itemId": "item_seed_carrot", "price": 8 },
+    { "itemId": "item_seed_tomato", "price": 7 },
+    { "itemId": "item_seed_cabbage", "price": 9 },
+    { "itemId": "item_seed_sweet_potato", "price": 16 },
+    { "itemId": "item_seed_pumpkin", "price": 20 },
+    { "itemId": "item_seed_strawberry", "price": 30 },
+    { "itemId": "item_seed_sugarcane", "price": 36 },
+    { "itemId": "item_seed_watermelon", "price": 45 },
+    { "itemId": "item_seed_sunflower", "price": 70 },
+    { "itemId": "item_fertilizer", "price": 50 }
+  ],
   "maxBatches": 10,
   "xp": { "plant": 1, "water": 0, "harvest": 2, "craft": 3, "fertilize": 1 }
 }

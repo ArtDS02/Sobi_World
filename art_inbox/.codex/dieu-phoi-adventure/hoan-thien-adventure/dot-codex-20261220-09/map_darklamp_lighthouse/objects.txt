@@ -1,0 +1,52 @@
+objects of map_darklamp_lighthouse (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_l5_a             closed   vat/obj-chest_l5_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_l5_a             open     vat/obj-chest_l5_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_l5_b             closed   vat/obj-chest_l5_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_l5_b             open     vat/obj-chest_l5_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_l5_c             closed   vat/obj-chest_l5_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_l5_c             open     vat/obj-chest_l5_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_l5_hidden        closed   vat/obj-chest_l5_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_l5_hidden        open     vat/obj-chest_l5_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_l5_boss          closed   vat/obj-chest_l5_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_l5_boss          open     vat/obj-chest_l5_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+node    herb_l5_a              default  vat/obj-herb_l5_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_l5_b               default  vat/obj-ore_l5_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_l5              default  vat/obj-spring_l5-default.png         102x92    magic__thanh_den_tat__suoi_hoi_thanh_den_tat x1
+lore    lore_l5_beacon         default  vat/obj-lore_l5_beacon-default.png     74x84    stone__thanh_den_tat__bia_thanh_den_tat x1
+portal  map_darklamp_lighthouse off      vat/obj-map_darklamp_lighthouse-off.png  144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_darklamp_lighthouse on       vat/obj-map_darklamp_lighthouse-on.png  144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_l5_n              locked   vat/obj-exit_l5_n-locked.png          208x101   stone__thanh_den_tat__loi_thanh_den_tat_khoa_ngang x1
+exit    exit_l5_n              open     vat/obj-exit_l5_n-open.png            208x101   stone__thanh_den_tat__loi_thanh_den_tat_mo_ngang x1
+18 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_darklamp_lighthouse\contact-sheet.png
+g_l5_a           closed=True  open=True  ok
+g_l5_b           closed=True  open=True  ok
+g_l5_c           closed=True  open=True  ok
+g_l5_d           closed=True  open=True  ok
+g_l5_e           closed=True  open=True  ok
+g_l5_f           closed=True  open=True  ok
+g_l5_g           closed=True  open=True  ok
+g_l5_h           closed=True  open=True  ok
+g_l5_i           closed=True  open=True  ok
+g_l5_j           closed=True  open=True  ok
+g_l5_k           closed=True  open=True  ok
+g_l5_l           closed=True  open=True  ok
+g_l5_elite       closed=True  open=True  ok
+g_l5_boss        closed=True  open=True  ok
+g_l5_night       closed=True  open=True  ok
+g_l5_mut         closed=True  open=True  ok
+exit_l5_n        closed=True  open=True  ok
+chest_l5_a       closed=True  open=True  ok
+chest_l5_b       closed=True  open=True  ok
+chest_l5_c       closed=True  open=True  ok
+chest_l5_hidden  closed=True  open=True  ok
+chest_l5_boss    closed=True  open=True  ok
+spring_l5        closed=True  open=True  ok
+herb_l5_a        closed=True  open=True  ok
+ore_l5_b         closed=True  open=True  ok
+lore_l5_beacon   closed=True  open=True  ok
+cover_l5_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_darklamp_clock closed=True  open=True  ok
+walk check: 29 places, 0 failing

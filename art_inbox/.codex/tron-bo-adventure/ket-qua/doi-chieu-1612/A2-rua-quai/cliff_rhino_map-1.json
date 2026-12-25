@@ -1,0 +1,22 @@
+{
+  "id": "cliff_rhino_map",
+  "attempt": 1,
+  "prompt": "Use case: identity-preserve. Paint ONE new overworld creature sprite on a fully transparent PNG for our original game. Image 1 is identity only, preserve the original creature. Image 2 is local terrain for color separation only. Images 3 through 5 are the approved hand-painted map style, lighting, scale of detail and controlled contrast only. Never draw their species or any background.\nA broad heavily built cliff rhinoceros. Very clear view down over the top of his wrinkled dark muted purple-grey hide, overlapping flat broken ochre stone plates layered across the spine like rock ledges. Rough black stone shards on shoulders, brow and near foreleg, fractured by pink fissures. His distinctive double horn on his broad rhinoceros nose curves UP and BACK: very large forward horn of dark notched black stone with a broad glowing pink fissure, a smaller horn behind it. Preserve small cupped ears, short thin tufted tail, a tight-lipped snarl showing a couple of ivory teeth, furious glowing eyes. Exactly four stout, firmly planted rhino legs with broad three-toed feet. No charging or running, still and alert. Leave breathing room for every horn and the tail.\nThree-quarter view from ABOVE, clearly showing top of head and broad back, FACING RIGHT, an alert stationary guard, planted and threatening, no action pose, no roaring. Rearward feet farther up in the image on the same flat ground. Big clear silhouette readable at icon size. Keep furious slanted hot magenta eyes bold even at thumbnail size. Rough uneven black stone clusters growing from within, a few strong magenta fissures. Only eyes, cracks and corruption core may glow. Soft compact hand-painted masses, thin darker local edges, restrained warm upper-left lighting, muted cool violet shadows on lower right, deep midtones (median luminance around 78/255, p90 under 145). No bright rims, tiny noise, aura or floating particles. No ground, no base, no cast shadow, no text, symbols, gore or logos. Clear transparent openings, clean transparent outside margins. Full body entirely visible with the subject occupying at least 800 pixels.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/05/cliff_rhino/cat/cliff_rhino_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/dew_frog_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png"
+  ],
+  "hashes": [
+    "f3800138a02da33a03644263401f4788e983c5788aa999a773baa566bc985c00",
+    "b2f8962a4c8c6015054fa86c69ea1a122daa367fe6c6f6764b354fc0a963ca74",
+    "e9ed9ecd2c871a64c5711bb483e76f7ee85bc1762d8d6726592f50b5c86818d0",
+    "fa539213d95e46efb4007da8957a305ec700b6c1151656bef7a5d5c146cb7f67",
+    "6c41cb56a5a6a902e4f00889a0dee2a70aaf6a95bb667560f86e50502e639e0f"
+  ],
+  "change": "không",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}

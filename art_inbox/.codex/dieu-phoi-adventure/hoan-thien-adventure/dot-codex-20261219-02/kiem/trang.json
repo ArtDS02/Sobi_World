@@ -1,0 +1,62 @@
+[
+  {
+    "html": "DUYET-CACH-LY.html",
+    "n": 1,
+    "evidence": [],
+    "errors": [],
+    "export": {
+      "pack": "cach-ly",
+      "version": "7de4a260fa67663651f029ada82316fb3add5eecbec8101be91f505d4937f9f0",
+      "results": {}
+    }
+  },
+  {
+    "html": "DUYET-CP3.html",
+    "n": 17,
+    "evidence": [],
+    "errors": [],
+    "export": {
+      "pack": "cp3",
+      "version": "b106bc0048a01809b17ff1a7762a47fa298133080da28e8a36c51cf814677acb",
+      "results": {}
+    }
+  },
+  {
+    "html": "DUYET-CP4.html",
+    "n": 6,
+    "evidence": [],
+    "errors": [],
+    "export": {
+      "pack": "cp4",
+      "version": "074988c3435031f28c9a13339e94858acb5c3b62e550dbeec8091a8bd4f47be4",
+      "results": {}
+    }
+  },
+  {
+    "html": "DUYET-T9.html",
+    "n": 962,
+    "evidence": [
+      [
+        0,
+        1,
+        "4 fps · ô 1 · vòng 8 fps × 3 / 4 fps × 3"
+      ],
+      [
+        137,
+        2,
+        "8 fps · ô 4 · vòng 8 fps × 0 / 4 fps × 0"
+      ],
+      [
+        961,
+        1,
+        "4 fps · ô 1 · vòng 8 fps × 3 / 4 fps × 3"
+      ]
+    ],
+    "errors": [],
+    "export": {
+      "pack": "t9",
+      "version": "2e81e01462aa13a54ea074ceec06c09ca82fa8ae2ea9dbdde521916554ea3ce5",
+      "results": {}
+    }
+  }
+]

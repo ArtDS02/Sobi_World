@@ -1,0 +1,49 @@
+{
+ "distances": {
+  "g_n4_boss": 0.0,
+  "g_n4_elite": 0.0,
+  "g_n4_special": 0.0,
+  "g_n4_a": 0.0,
+  "g_n4_b": 0.0,
+  "g_n4_c": 0.0,
+  "g_n4_d": 0.0,
+  "g_n4_e": 0.0,
+  "g_n4_f": 0.0,
+  "g_n4_g": 0.0,
+  "g_n4_h": 0.0,
+  "g_n4_i": 0.0,
+  "g_n4_j": 0.0,
+  "g_n4_k": 0.0,
+  "g_n4_l": 0.0,
+  "g_n4_m": 0.0,
+  "g_n4_mimic": 0.0
+ },
+ "diff": {
+  "chest_n4_shelf": 0.06737,
+  "chest_n4_nook": 0.06056,
+  "chest_n4_hidden": 0.08027,
+  "chest_n4_ledge": 0.07023,
+  "gate_n4_lightning": 0.18882,
+  "puzzle_n4_rod_a": 0.14259,
+  "puzzle_n4_rod_b": 0.12579,
+  "map_mountain_pass": 0.08608,
+  "exit_n4_south": 0.08827,
+  "exit_n4_east": 0.12037,
+  "exit_n4_north": 0.06903
+ },
+ "points": 37,
+ "moves": [
+  {
+   "n": 2370,
+   "moved": 327,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2420,
+   "moved": 330,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

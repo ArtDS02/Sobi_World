@@ -30,7 +30,18 @@ const mathRandom = {
 };
 
 export default tseslint.config(
-  { ignores: ['dist', 'dist-electron', 'release', 'coverage', 'node_modules', '.claude'] },
+  {
+    ignores: [
+      'dist',
+      'dist-electron',
+      'release',
+      'coverage',
+      'node_modules',
+      '.claude',
+      // git-ignored art workspace (pilot scripts of the art tools live there)
+      'art_inbox',
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

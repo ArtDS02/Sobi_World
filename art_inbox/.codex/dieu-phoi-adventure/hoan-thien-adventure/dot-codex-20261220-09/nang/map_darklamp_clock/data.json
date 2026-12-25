@@ -1,0 +1,19 @@
+{
+ "before": "eb52abf26c2442cfca7431cda343845fb67dfed6196a7d49079f560fe6bcca31",
+ "source": "34fc54ea19f0f7d0bb1ec01810f74d5f33ea3a128da7fdcd09de1f4d0f495aad",
+ "extra": 6,
+ "changes": {},
+ "values": {
+  "chest_l1_a": 0.06437,
+  "chest_l1_b": 0.07236,
+  "chest_l1_c": 0.05696,
+  "chest_l1_hidden": 0.08734,
+  "chest_l1_pocket": 0.05991,
+  "gate_l1_door": 0.14011,
+  "map_darklamp_clock": 0.23712,
+  "exit_l1_n": 0.11364,
+  "exit_l1_e": 0.05652,
+  "exit_l1_s": 0.10262,
+  "exit_darklamp_clock_turtle_crown": 0.07368
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "before": "df8ad54ee34390da4a0d367f16d826b9822500f7e5f4b8dc1474ed04773ebb2a",
+ "source": "279c73b3c2f5450ae537592e68dd878e3e6b920f47213970db0c2eb9c34daba4",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_c1_nook": 0.06703,
+  "chest_c1_hidden": 0.11775,
+  "chest_c1_dune": 0.08615,
+  "chest_c1_shore": 0.08878,
+  "gate_c1_coral": 0.36681,
+  "map_coast_beach": 0.35381,
+  "exit_n7_west": 0.20562,
+  "exit_n7_east": 0.20531,
+  "exit_n7_dock": 0.21614
+ }
+}

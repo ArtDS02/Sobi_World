@@ -1,0 +1,276 @@
+{
+ "chain_censer": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\chain_censer\\cat\\chain_censer_corr_idle_master.png",
+  "sha": "a9277614b0d2106993a39dfc6b4689abe391d082a628bf9dd3a9baf62cdd5c65",
+  "bbox": [
+   20,
+   162,
+   492,
+   492
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "chain_censer_corr_attack_1.png": [
+    393,
+    457,
+    0
+   ],
+   "chain_censer_corr_attack_2.png": [
+    449,
+    424,
+    0
+   ],
+   "chain_censer_corr_attack_3.png": [
+    460,
+    416,
+    0
+   ],
+   "chain_censer_corr_attack_4.png": [
+    447,
+    440,
+    0
+   ],
+   "chain_censer_corr_cast_1.png": [
+    447,
+    451,
+    0
+   ],
+   "chain_censer_corr_cast_2.png": [
+    444,
+    423,
+    0
+   ],
+   "chain_censer_corr_cast_3.png": [
+    468,
+    364,
+    0
+   ],
+   "chain_censer_corr_cast_4.png": [
+    408,
+    421,
+    0
+   ],
+   "chain_censer_corr_ultimate_1.png": [
+    456,
+    461,
+    0
+   ],
+   "chain_censer_corr_ultimate_2.png": [
+    452,
+    436,
+    0
+   ],
+   "chain_censer_corr_ultimate_3.png": [
+    460,
+    451,
+    0
+   ],
+   "chain_censer_corr_ultimate_4.png": [
+    452,
+    448,
+    0
+   ],
+   "chain_censer_corr_sacrifice_1.png": [
+    185,
+    369,
+    0
+   ],
+   "chain_censer_corr_sacrifice_2.png": [
+    208,
+    353,
+    0
+   ],
+   "chain_censer_corr_sacrifice_3.png": [
+    193,
+    355,
+    0
+   ],
+   "chain_censer_corr_sacrifice_4.png": [
+    187,
+    372,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "shadow_priest": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\shadow_priest\\cat\\shadow_priest_corr_master.png",
+  "sha": "0bff1f0b28b83c115ef10c063cacf9f515c6160b7d0910ba0f36c74f66dfb748",
+  "bbox": [
+   85,
+   74,
+   471,
+   493
+  ],
+  "co": [
+   512,
+   512
+  ],
+  "diem": {
+   "shadow_priest_corr_attack_1.png": [
+    284,
+    382,
+    0
+   ],
+   "shadow_priest_corr_attack_2.png": [
+    396,
+    371,
+    0
+   ],
+   "shadow_priest_corr_attack_3.png": [
+    397,
+    310,
+    0
+   ],
+   "shadow_priest_corr_attack_4.png": [
+    373,
+    408,
+    0
+   ],
+   "shadow_priest_corr_cast_1.png": [
+    363,
+    381,
+    0
+   ],
+   "shadow_priest_corr_cast_2.png": [
+    218,
+    204,
+    0
+   ],
+   "shadow_priest_corr_cast_3.png": [
+    396,
+    259,
+    0
+   ],
+   "shadow_priest_corr_cast_4.png": [
+    369,
+    338,
+    0
+   ],
+   "shadow_priest_corr_ultimate_1.png": [
+    383,
+    448,
+    0
+   ],
+   "shadow_priest_corr_ultimate_2.png": [
+    402,
+    103,
+    0
+   ],
+   "shadow_priest_corr_ultimate_3.png": [
+    406,
+    394,
+    0
+   ],
+   "shadow_priest_corr_ultimate_4.png": [
+    361,
+    373,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_1.png": [
+    337,
+    380,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_2.png": [
+    354,
+    265,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_3.png": [
+    399,
+    255,
+    0
+   ],
+   "shadow_priest_corr_sacrifice_4.png": [
+    323,
+    380,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ },
+ "guard_crooked_mirror": {
+  "master": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_crooked_mirror\\cat\\guard_crooked_mirror_corr_idle_master.png",
+  "sha": "7235e47274a86b20405d8879e7061e61988656df9a7ed01580bbb6c69bf4d955",
+  "bbox": [
+   312,
+   605,
+   817,
+   960
+  ],
+  "co": [
+   1024,
+   1024
+  ],
+  "diem": {
+   "guard_crooked_mirror_corr_attack_1.png": [
+    675,
+    755,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_2.png": [
+    831,
+    722,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_3.png": [
+    828,
+    760,
+    0
+   ],
+   "guard_crooked_mirror_corr_attack_4.png": [
+    759,
+    756,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_1.png": [
+    812,
+    634,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_2.png": [
+    735,
+    720,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_3.png": [
+    863,
+    701,
+    0
+   ],
+   "guard_crooked_mirror_corr_cast_4.png": [
+    741,
+    774,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_1.png": [
+    648,
+    642,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_2.png": [
+    663,
+    495,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_3.png": [
+    718,
+    822,
+    0
+   ],
+   "guard_crooked_mirror_corr_ultimate_4.png": [
+    792,
+    746,
+    0
+   ]
+  },
+  "du_cong": true,
+  "san": false
+ }
+}

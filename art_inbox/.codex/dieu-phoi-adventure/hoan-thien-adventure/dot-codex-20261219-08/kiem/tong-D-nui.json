@@ -1,0 +1,912 @@
+{
+ "D/nui/stone__da_tang_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   94,
+   150,
+   59
+  ],
+  "dong_bo": [
+   80,
+   128,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   80,
+   128,
+   60
+  ],
+  "loi": []
+ },
+ "D/nui/stone__da_tang_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   110,
+   157,
+   57
+  ],
+  "dong_bo": [
+   89,
+   128,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   89,
+   128,
+   60
+  ],
+  "loi": []
+ },
+ "D/nui/stone__da_tang_c": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   110,
+   157,
+   58
+  ],
+  "dong_bo": [
+   89,
+   127,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   89,
+   127,
+   60
+  ],
+  "loi": []
+ },
+ "D/nui/stone__cot_da_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   86,
+   146,
+   75
+  ],
+  "dong_bo": [
+   75,
+   128,
+   76
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   75,
+   128,
+   76
+  ],
+  "loi": []
+ },
+ "D/nui/stone__cot_da_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   93,
+   151,
+   80
+  ],
+  "dong_bo": [
+   79,
+   128,
+   81
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   128,
+   81
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vach_doan_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   92,
+   137,
+   64
+  ],
+  "dong_bo": [
+   87,
+   129,
+   65
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   129,
+   65
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vach_doan_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   99,
+   147,
+   62
+  ],
+  "dong_bo": [
+   86,
+   128,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   86,
+   128,
+   63
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vach_doan_c": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   94,
+   139,
+   61
+  ],
+  "dong_bo": [
+   87,
+   129,
+   62
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   87,
+   129,
+   62
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vach_dau_trai": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   89,
+   138,
+   64
+  ],
+  "dong_bo": [
+   83,
+   128,
+   65
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   128,
+   65
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vach_dau_phai": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   85,
+   132,
+   53
+  ],
+  "dong_bo": [
+   83,
+   128,
+   54
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   128,
+   54
+  ],
+  "loi": []
+ },
+ "D/nui/sapling__thong_kho_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   100,
+   158,
+   62
+  ],
+  "dong_bo": [
+   72,
+   106,
+   62
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   72,
+   106,
+   62
+  ],
+  "loi": []
+ },
+ "D/nui/sapling__thong_kho_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   103,
+   161,
+   55
+  ],
+  "dong_bo": [
+   73,
+   109,
+   56
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   109,
+   56
+  ],
+  "loi": []
+ },
+ "D/nui/foliage__bui_kho_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   117,
+   169,
+   82
+  ],
+  "dong_bo": [
+   84,
+   122,
+   81
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   84,
+   122,
+   81
+  ],
+  "loi": []
+ },
+ "D/nui/foliage__bui_kho_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   105,
+   163,
+   77
+  ],
+  "dong_bo": [
+   79,
+   122,
+   76
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   122,
+   76
+  ],
+  "loi": []
+ },
+ "D/nui/foliage__bui_kho_c": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   117,
+   176,
+   88
+  ],
+  "dong_bo": [
+   81,
+   121,
+   87
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   81,
+   121,
+   87
+  ],
+  "loi": []
+ },
+ "D/nui/stone__soi_nui_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   109,
+   152,
+   79
+  ],
+  "dong_bo": [
+   92,
+   128,
+   80
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   128,
+   80
+  ],
+  "loi": []
+ },
+ "D/nui/stone__soi_nui_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   105,
+   152,
+   73
+  ],
+  "dong_bo": [
+   88,
+   128,
+   73
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   88,
+   128,
+   73
+  ],
+  "loi": []
+ },
+ "D/nui/magic__tinh_the_quang_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   118,
+   169,
+   101
+  ],
+  "dong_bo": [
+   92,
+   132,
+   100
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   132,
+   100
+  ],
+  "loi": []
+ },
+ "D/nui/magic__tinh_the_quang_b": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   103,
+   158,
+   105
+  ],
+  "dong_bo": [
+   86,
+   133,
+   104
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   86,
+   133,
+   104
+  ],
+  "loi": []
+ },
+ "D/nui/magic__tinh_the_quang_c": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   100,
+   151,
+   83
+  ],
+  "dong_bo": [
+   88,
+   133,
+   83
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   88,
+   133,
+   83
+  ],
+  "loi": []
+ },
+ "D/nui/wood__ray_mo_ngang": {
+  "nen": "B/map_mountain_mine",
+  "so_nen": [
+   75,
+   122,
+   50
+  ],
+  "goc": [
+   95,
+   149,
+   53
+  ],
+  "dong_bo": [
+   78,
+   123,
+   55
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   78,
+   123,
+   55
+  ],
+  "loi": []
+ },
+ "D/nui/wood__ray_mo_doc": {
+  "nen": "B/map_mountain_mine",
+  "so_nen": [
+   75,
+   122,
+   50
+  ],
+  "goc": [
+   111,
+   144,
+   51
+  ],
+  "dong_bo": [
+   81,
+   106,
+   54
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   81,
+   106,
+   54
+  ],
+  "loi": []
+ },
+ "D/nui/wood__xe_gooong": {
+  "nen": "B/map_mountain_mine",
+  "so_nen": [
+   75,
+   122,
+   50
+  ],
+  "goc": [
+   93,
+   146,
+   58
+  ],
+  "dong_bo": [
+   78,
+   123,
+   56
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   78,
+   123,
+   56
+  ],
+  "loi": []
+ },
+ "D/nui/stone__cau_da_mat": {
+  "nen": "B/map_mountain_peak",
+  "so_nen": [
+   102,
+   126,
+   97
+  ],
+  "goc": [
+   97,
+   127,
+   76
+  ],
+  "dong_bo": [
+   97,
+   127,
+   76
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   97,
+   127,
+   76
+  ],
+  "loi": []
+ },
+ "D/nui/stone__cau_da_lan_can_sau": {
+  "nen": "B/map_mountain_peak",
+  "so_nen": [
+   102,
+   126,
+   97
+  ],
+  "goc": [
+   83,
+   147,
+   81
+  ],
+  "dong_bo": [
+   73,
+   130,
+   82
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   130,
+   82
+  ],
+  "loi": []
+ },
+ "D/nui/stone__cau_da_lan_can_truoc": {
+  "nen": "B/map_mountain_peak",
+  "so_nen": [
+   102,
+   126,
+   97
+  ],
+  "goc": [
+   76,
+   133,
+   79
+  ],
+  "dong_bo": [
+   75,
+   131,
+   79
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   75,
+   131,
+   79
+  ],
+  "loi": []
+ },
+ "D/nui/wood__cau_go_nui": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   121,
+   159,
+   92
+  ],
+  "dong_bo": [
+   95,
+   125,
+   91
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   95,
+   125,
+   91
+  ],
+  "loi": []
+ },
+ "D/nui/wood__vat_moc_m1": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   88,
+   155,
+   96
+  ],
+  "dong_bo": [
+   71,
+   125,
+   96
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   71,
+   125,
+   96
+  ],
+  "loi": []
+ },
+ "D/nui/wood__vat_moc_m2": {
+  "nen": "B/map_mountain_mine",
+  "so_nen": [
+   75,
+   122,
+   50
+  ],
+  "goc": [
+   83,
+   138,
+   68
+  ],
+  "dong_bo": [
+   73,
+   123,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   123,
+   58
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vat_moc_m3": {
+  "nen": "B/map_mountain_peak",
+  "so_nen": [
+   102,
+   126,
+   97
+  ],
+  "goc": [
+   112,
+   177,
+   85
+  ],
+  "dong_bo": [
+   82,
+   129,
+   85
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   82,
+   129,
+   85
+  ],
+  "loi": []
+ },
+ "D/nui/stone__vat_moc_n4": {
+  "nen": "B/map_mountain_pass",
+  "so_nen": [
+   100,
+   140,
+   87
+  ],
+  "goc": [
+   107,
+   165,
+   74
+  ],
+  "dong_bo": [
+   94,
+   144,
+   75
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   94,
+   144,
+   75
+  ],
+  "loi": []
+ },
+ "D/nui/stone__phu_m1_a": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   104,
+   151,
+   63
+  ],
+  "dong_bo": [
+   88,
+   128,
+   64
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   88,
+   128,
+   64
+  ],
+  "loi": []
+ },
+ "D/nui/stone__phu_m2_a": {
+  "nen": "B/map_mountain_mine",
+  "so_nen": [
+   75,
+   122,
+   50
+  ],
+  "goc": [
+   97,
+   141,
+   37
+  ],
+  "dong_bo": [
+   78,
+   113,
+   40
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   78,
+   113,
+   40
+  ],
+  "loi": []
+ },
+ "D/nui/stone__phu_m3_a": {
+  "nen": "B/map_mountain_peak",
+  "so_nen": [
+   102,
+   126,
+   97
+  ],
+  "goc": [
+   102,
+   145,
+   71
+  ],
+  "dong_bo": [
+   92,
+   130,
+   73
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   130,
+   73
+  ],
+  "loi": []
+ },
+ "D/nui/stone__phu_n4_a": {
+  "nen": "B/map_mountain_pass",
+  "so_nen": [
+   100,
+   140,
+   87
+  ],
+  "goc": [
+   102,
+   160,
+   66
+  ],
+  "dong_bo": [
+   92,
+   145,
+   67
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   145,
+   67
+  ],
+  "loi": []
+ }
+}

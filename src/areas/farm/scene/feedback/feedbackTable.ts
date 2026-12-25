@@ -27,6 +27,8 @@ export interface FeedbackRow {
   float?: boolean;
   /** Handed to the pigs' life simulation (PL-1), which plays the behaviour itself. */
   life?: boolean;
+  /** A medicine shot pokes each pig first (treat, treat all); the animation and VFX follow it. */
+  inject?: boolean;
 }
 
 const row = (
@@ -47,7 +49,8 @@ export const FEEDBACK_TABLE: Record<GameEventType, FeedbackRow> = {
   PIG_CLEANED: row('clean', ['fx_bubble'], 'water_splash', false, true),
   MANURE_CLEANED: row(null, ['fx_bubble'], 'water_splash', true),
   ITEM_SOLD: row(null, ['fx_coin'], 'coin_collect', true),
-  PIG_TREATED: row('happy', ['fx_sparkle'], 'ui_click', true),
+  PIG_TREATED: { ...row('happy', ['fx_sparkle'], 'ui_click', true), inject: true },
+  PIG_TREATED_ALL: { ...row('happy', ['fx_sparkle'], 'ui_click', true, true), inject: true },
   PIG_POTION_USED: row('happy', ['fx_sparkle', 'fx_heart'], 'ui_click', true),
   PIG_SOLD: row('exit', ['fx_coin'], 'coin_collect', true),
   BREEDING_STARTED: row('happy', ['fx_heart'], 'breed_chime', true),
@@ -80,6 +83,7 @@ export const FEEDBACK_TABLE: Record<GameEventType, FeedbackRow> = {
   // GĐ7: a hidden trait opens: a little celebration.
   PIG_TRAIT_REVEALED: row('happy', ['fx_heart', 'fx_sparkle'], 'birth_fanfare', true),
   // The toggle itself is the feedback (the button's ui_click; music starts / stops).
+  SHOW_ENTERED: row('happy', ['fx_sparkle', 'fx_coin'], 'level_up', true), // D3
   SETTING_CHANGED: row(null, [], null, false),
   // Not in the §11.3 table: toast only, as before (DECISIONS R05B-1).
   PIG_HUNGRY_ZERO: row(null, [], null, true),

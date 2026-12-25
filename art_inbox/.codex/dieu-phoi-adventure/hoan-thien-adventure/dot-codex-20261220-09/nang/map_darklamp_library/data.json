@@ -1,0 +1,27 @@
+{
+ "before": "75e268dc3294b69ec185e90306c42fbf0a49934f521430f39026e5cdd52f181c",
+ "source": "32d9090fb672f45309481ab18141ab69058a54c068d4ca1e1395b846f94ba79f",
+ "extra": 10,
+ "changes": {
+  "puzzle_l4_a": [
+   0.02619,
+   0.05337
+  ],
+  "puzzle_l4_b": [
+   0.02386,
+   0.05839
+  ]
+ },
+ "values": {
+  "chest_l4_a": 0.06956,
+  "chest_l4_b": 0.06871,
+  "chest_l4_c": 0.0539,
+  "chest_l4_hidden": 0.08018,
+  "chest_l4_vault": 0.06006,
+  "gate_l4_read": 0.10676,
+  "puzzle_l4_a": 0.05337,
+  "puzzle_l4_b": 0.05839,
+  "map_darklamp_library": 0.22874,
+  "exit_l4_w": 0.08387
+ }
+}

@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+quai/glass_moth_map.png            creature (76, 134, 101) -> (76, 134, 101)  ok
+1 files, 0 failing

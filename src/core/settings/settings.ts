@@ -1,7 +1,7 @@
 // Player settings (ARCHITECTURE core/settings): key bindings, kept in settings.json apart from the
 // save. A damaged or hand-edited file never stops the game: whatever is wrong falls back to defaults.
 import { z } from 'zod';
-import { CONTROLS, DEFAULT_KEYS, KEY_SLOTS, validKeys, type Control, type KeyBindings, type KeySlots } from './keys';
+import { CONTROLS, DEFAULT_KEYS, DOCK_KEY_FALLBACKS, KEY_SLOTS, validKeys, type Control, type KeyBindings, type KeySlots } from './keys';
 import type { SettingsStorage } from './port';
 
 export const SETTINGS_VERSION = 1;
@@ -19,15 +19,28 @@ export type TextSize = (typeof TEXT_SIZES)[number];
 export const COLOR_MODES = ['normal', 'easy'] as const;
 export type ColorMode = (typeof COLOR_MODES)[number];
 
+/** How an Adventure map is drawn: the Three.js diorama or the classic 2D, and how hard the diorama may work (`auto` measures the device). */
+export const MAP_VIEWS = ['diorama', 'classic'] as const;
+export type MapView = (typeof MAP_VIEWS)[number];
+export const MAP_QUALITIES = ['auto', 'full', 'light'] as const;
+export type MapQuality = (typeof MAP_QUALITIES)[number];
+
+/** The size of the exploration HUD's clusters, in percent (the Adventure's map screen only). */
+export const HUD_SCALES = [80, 100, 120] as const;
+export type HudScale = (typeof HUD_SCALES)[number];
+
 export interface DisplayPrefs {
   language: LanguageId;
   textSize: TextSize;
   colorMode: ColorMode;
   /** Off removes the shake of objects after an action; "reduce motion" (in the save) removes all movement. */
   screenShake: boolean;
+  mapView: MapView;
+  mapQuality: MapQuality;
+  hudScale: HudScale;
 }
 
-export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true };
+export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true, mapView: 'diorama', mapQuality: 'auto', hudScale: 100 };
 
 export interface GameSettings extends DisplayPrefs {
   version: typeof SETTINGS_VERSION;
@@ -51,6 +64,10 @@ const fileSchema = z.object({
   textSize: z.enum(TEXT_SIZES).optional(),
   colorMode: z.enum(COLOR_MODES).optional(),
   screenShake: z.boolean().optional(),
+  mapView: z.enum(MAP_VIEWS).optional(),
+  mapQuality: z.enum(MAP_QUALITIES).optional(),
+  // A file written before the HUD size existed has none: 100.
+  hudScale: z.union([z.literal(80), z.literal(100), z.literal(120)]).default(100).catch(100),
 });
 
 /**
@@ -72,12 +89,22 @@ export function parseSettings(text: string | null): GameSettings {
     const slots = file.data.keys?.[c];
     if (slots && slots.length === KEY_SLOTS) keys[c] = slots;
   }
+  // A file written before "dock" existed: if the player gave its default key to another control, take the next free one
+  // instead of throwing away every binding.
+  if (!file.data.keys?.dock) {
+    const taken = new Set(CONTROLS.filter((c) => c !== 'dock').flatMap((c) => keys[c]));
+    const free = DOCK_KEY_FALLBACKS.find((k) => !taken.has(k));
+    if (free) keys.dock = [free, null];
+  }
   const character = file.data.character ?? DEFAULT_CHARACTER;
   const display: DisplayPrefs = {
     language: file.data.language ?? DEFAULT_DISPLAY.language,
     textSize: file.data.textSize ?? DEFAULT_DISPLAY.textSize,
     colorMode: file.data.colorMode ?? DEFAULT_DISPLAY.colorMode,
     screenShake: file.data.screenShake ?? DEFAULT_DISPLAY.screenShake,
+    mapView: file.data.mapView ?? DEFAULT_DISPLAY.mapView,
+    mapQuality: file.data.mapQuality ?? DEFAULT_DISPLAY.mapQuality,
+    hudScale: file.data.hudScale,
   };
   // Clashing keys fall back to the defaults, but the player's character and display choices are kept.
   return validKeys(keys)

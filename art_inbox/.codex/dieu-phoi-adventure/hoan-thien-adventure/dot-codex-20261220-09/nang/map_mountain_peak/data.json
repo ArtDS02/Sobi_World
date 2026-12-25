@@ -1,0 +1,16 @@
+{
+ "before": "6cbcab22d4d198ad78d962cdac11686f02e31eb63040efd069bdf59059402263",
+ "source": "658bd70273d93969f6fdeb7e6001b8227300efd2e077233915a38d514553ff34",
+ "extra": 2,
+ "changes": {},
+ "values": {
+  "chest_m3_island": 0.07589,
+  "chest_m3_hidden": 0.0794,
+  "chest_m3_boss": 0.06318,
+  "gate_m3_boulder": 0.13264,
+  "map_mountain_peak": 0.22935,
+  "exit_m3_west": 0.12869,
+  "exit_m3_north": 0.05406,
+  "exit_m3_next": 0.07054
+ }
+}

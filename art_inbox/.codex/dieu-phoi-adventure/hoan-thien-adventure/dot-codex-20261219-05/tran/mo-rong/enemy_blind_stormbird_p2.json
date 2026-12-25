@@ -1,0 +1,348 @@
+{
+  "art": "enemy_blind_stormbird_p2",
+  "realKey": "adv_enemy_blind_stormbird_p2_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_blind_stormbird_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_attack_1",
+      "pt": {
+        "x": 94.34765625,
+        "y": 696.41796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_attack_2",
+      "pt": {
+        "x": 336.33984375,
+        "y": 701.8984375
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_attack_3",
+      "pt": {
+        "x": 595.25,
+        "y": 700.9453125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_attack_4",
+      "pt": {
+        "x": 853.20703125,
+        "y": 698.5625
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_cast_1",
+      "pt": {
+        "x": 100.06640625,
+        "y": 1227.6171875
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_cast_2",
+      "pt": {
+        "x": 343.01171875,
+        "y": 1215.703125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_cast_3",
+      "pt": {
+        "x": 589.29296875,
+        "y": 1214.98828125
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_cast_4",
+      "pt": {
+        "x": 854.3984375,
+        "y": 1216.41796875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ultimate_1",
+      "pt": {
+        "x": 108.64453125,
+        "y": 2015.00390625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ultimate_2",
+      "pt": {
+        "x": 343.25,
+        "y": 1982.59765625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ultimate_3",
+      "pt": {
+        "x": 573.08984375,
+        "y": 1999.75390625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ultimate_4",
+      "pt": {
+        "x": 855.3515625,
+        "y": 1999.75390625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_blind_stormbird_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000002016856038119478,
+  "fps": 12.962685252622087,
+  "ms": [
+    76.5,
+    44,
+    43.29999999888241,
+    45.20000000111759,
+    59.29999999888241,
+    60.20000000111759,
+    46.09999999962747,
+    44.90000000037253,
+    54.69999999925494,
+    44.80000000074506,
+    41.899999998509884,
+    39.70000000111759,
+    35.79999999888241
+  ]
+}

@@ -1,0 +1,80 @@
+{
+ "so_khung": 44,
+ "ngoai_tran": [],
+ "ho_so": "26155afaf18e0df1dd0c7ca5953d9bdbcb87412e375218595dc1fb687fd39b8d",
+ "giu_nguyen_json": true,
+ "doi_chieu": null,
+ "thay": [
+  {
+   "tep": "soot_cat_corr_idle_1.png",
+   "truoc": "815b9387291217cb1c1b552c7226c6b1cd5b905b2efca3c20c00dd440d33bcc4",
+   "sau": "4b7e0aea54abe8c95c6afb1d031597c4e93d3b79ad1ec20e8319e4d4c919bb51",
+   "nguon": "../dot-codex-20261219-02/tran/soot_cat/cat/soot_cat_corr_idle_1.png"
+  },
+  {
+   "tep": "soot_cat_corr_idle_2.png",
+   "truoc": "8749d0deda531dfaaec11ce2910d712fa41ce6476396e1db17097bd21d27b917",
+   "sau": "3fef6370cd04b479b132a3354d97e7079b293cdad7b3e0174b4406688625c2ec",
+   "nguon": "../dot-codex-20261219-02/tran/soot_cat/cat/soot_cat_corr_idle_2.png"
+  },
+  {
+   "tep": "soot_cat_corr_idle_3.png",
+   "truoc": "186aab6813ee8cb181780dedc30af4f6df09daf010023dee04a8095b793b047a",
+   "sau": "ac779120abac5dd12c62bc544c7a3005147bd940617062193d34b93017b075ae",
+   "nguon": "../dot-codex-20261219-02/tran/soot_cat/cat/soot_cat_corr_idle_3.png"
+  },
+  {
+   "tep": "soot_cat_corr_idle_4.png",
+   "truoc": "5d838573da8bda27700b4e805b83f425f136ea4093705cefc471affec8feae0b",
+   "sau": "e062d46679b6ffc0f001641ea5dd01febd2778396aa33258e3d71e3421240b34",
+   "nguon": "../dot-codex-20261219-02/tran/soot_cat/cat/soot_cat_corr_idle_4.png"
+  }
+ ],
+ "hanh_dong": [
+  {
+   "id": "soot_cat/idle",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/attack",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/cast",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/dodge",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/guard",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/hurt",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/ko",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/sacrifice",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/stun",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/ultimate",
+   "con_thieu": []
+  },
+  {
+   "id": "soot_cat/victory",
+   "con_thieu": []
+  }
+ ],
+ "du_cong": true
+}

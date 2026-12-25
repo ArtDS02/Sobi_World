@@ -1,0 +1,191 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 1620,
+  "y": 1340
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1300,
+  "y": 780
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1300,
+  "y": 895
+ },
+ {
+  "name": "cover_l2_a",
+  "x": 440,
+  "y": 720
+ },
+ {
+  "name": "gate_l2_door · đóng",
+  "x": 2260,
+  "y": 1080,
+  "opened": false
+ },
+ {
+  "name": "gate_l2_door · mở",
+  "x": 2260,
+  "y": 1080,
+  "opened": true
+ },
+ {
+  "name": "exit_l2_s · đóng",
+  "x": 1600,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_l2_s · mở",
+  "x": 1600,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "exit_l2_e · đóng",
+  "x": 2540,
+  "y": 560,
+  "opened": false
+ },
+ {
+  "name": "exit_l2_e · mở",
+  "x": 2540,
+  "y": 560,
+  "opened": true
+ },
+ {
+  "name": "npc_l2_a",
+  "x": 1540,
+  "y": 900
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1500,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1500,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "chest_l2_a · đóng",
+  "x": 260,
+  "y": 140,
+  "opened": false
+ },
+ {
+  "name": "chest_l2_a · mở",
+  "x": 260,
+  "y": 140,
+  "opened": true
+ },
+ {
+  "name": "chest_l2_b · đóng",
+  "x": 180,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "chest_l2_b · mở",
+  "x": 180,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "chest_l2_c · đóng",
+  "x": 1340,
+  "y": 540,
+  "opened": false
+ },
+ {
+  "name": "chest_l2_c · mở",
+  "x": 1340,
+  "y": 540,
+  "opened": true
+ },
+ {
+  "name": "chest_l2_hidden · đóng",
+  "x": 1220,
+  "y": 1340,
+  "opened": false
+ },
+ {
+  "name": "chest_l2_hidden · mở",
+  "x": 1220,
+  "y": 1340,
+  "opened": true
+ },
+ {
+  "name": "chest_l2_pocket · đóng",
+  "x": 2260,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "chest_l2_pocket · mở",
+  "x": 2260,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "Đài phun nước cạn",
+  "x": 1300,
+  "y": 840
+ },
+ {
+  "name": "Cầu chính",
+  "x": 620,
+  "y": 100
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1300,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 620,
+  "y": 1180
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1820,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1860,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 180,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1300,
+  "y": 620
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 140,
+  "y": 980
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 2380,
+  "y": 860
+ }
+]

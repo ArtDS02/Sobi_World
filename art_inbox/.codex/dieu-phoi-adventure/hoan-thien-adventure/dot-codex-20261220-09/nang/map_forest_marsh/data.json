@@ -1,0 +1,18 @@
+{
+ "before": "de4d8c2fc79925ba1b7967d0d078d0a5324fe12a0ba0f5421d22a27b3c3faba5",
+ "source": "f354d75d9dad0d1172f134de634e226b2326d0af62ab98ee61658526da133b64",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_n3_island": 0.05547,
+  "chest_n3_reeds": 0.08427,
+  "chest_n3_guarded": 0.05435,
+  "chest_n3_bank": 0.06921,
+  "chest_n3_north": 0.06773,
+  "gate_n3_water": 0.11989,
+  "puzzle_n3_wheel": 0.06048,
+  "map_forest_marsh": 0.27503,
+  "exit_n3_west": 0.26065,
+  "exit_n3_east": 0.15459
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_turtle_shore.png",
+ "sha": "0cb2e1adc8da698cbdfaba3ca6b0e987b1fc063194eb4950fb5322b2402e88d3",
+ "mau": {
+  "e28c46": "d1b284",
+  "ceb28c": "cbac7e",
+  "9e8668": "c6a779",
+  "462c22": "735247",
+  "704a3c": "695748",
+  "46b2ac": "398785"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  1
+ ],
+ "lat": 296,
+ "hep": [
+  [
+   24.875,
+   21.875,
+   170.28,
+   4.5,
+   4.78125
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_turtle_shore.md"
+}

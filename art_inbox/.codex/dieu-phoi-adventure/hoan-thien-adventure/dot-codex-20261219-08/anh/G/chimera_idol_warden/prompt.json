@@ -1,0 +1,10 @@
+{
+ "prompt": "One isolated game map cutout of the original creature in reference 1. Preserve its exact species, anatomy, proportions, signature motifs, colors and locations of embedded crystal growths. Render this same creature in a NEW POSE and CAMERA: a three-quarter overhead view from above with the back and crown visible, muzzle, head, gaze and front facing directly toward the RIGHT edge of the image. Alert idle sentry, fierce brows, clear magenta eyes, no lunging, roaring or attacking. Settled, attentive, feet resting on the same plane where present, far feet higher than near ones in the picture.\nImage 2 is the regional ground for color balance only, do not draw the environment. Use images 3 and 4 as the style and camera examples only, never blend in their anatomy. Hand-painted gouache in large distinct masses at tiny display scale, upper left warm light, cool dark right and underside, soft dark contour, no rim light. Keep silhouette distinct against image 2. Crude jagged black crystal outcrops erupt organically through the body, broad magenta cracks. Only fissures, eyes and core glow, restrained. Real transparent RGBA PNG around every edge and gap, no floor, cast shadow, haze, pedestal, glow outside, particles, text, watermark, borders or UI. One creature, entire silhouette within the frame with small clear margins, high resolution, subject occupies at least 1100 pixels on the longer side.",
+ "referenced_image_paths": [
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_idol_warden/cat/chimera_idol_warden_corr_master.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/map/map_ruins_gate/goc/U7-3.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/old_treant_map.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/wolf_alpha_map.png"
+ ],
+ "transparent_background": true
+}

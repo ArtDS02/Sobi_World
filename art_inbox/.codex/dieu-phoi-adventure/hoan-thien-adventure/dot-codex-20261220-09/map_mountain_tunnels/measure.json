@@ -1,0 +1,48 @@
+{
+ "distances": {
+  "g_n5_boss": 0.0,
+  "g_n5_elite": 0.0,
+  "g_n5_special": 0.0,
+  "g_n5_a": 0.0,
+  "g_n5_b": 0.0,
+  "g_n5_c": 0.0,
+  "g_n5_d": 0.0,
+  "g_n5_e": 0.0,
+  "g_n5_f": 0.0,
+  "g_n5_g": 0.0,
+  "g_n5_h": 0.0,
+  "g_n5_i": 0.0,
+  "g_n5_j": 0.0,
+  "g_n5_k": 0.0,
+  "g_n5_l": 0.0,
+  "g_n5_mimic": 0.0
+ },
+ "diff": {
+  "chest_n5_cavern": 0.05666,
+  "chest_n5_grotto": 0.07803,
+  "chest_n5_hall": 0.05017,
+  "chest_n5_entry": 0.06366,
+  "gate_n5_earth": 0.12343,
+  "gate_n5_metal": 0.08762,
+  "puzzle_n5_gear": 0.0562,
+  "map_mountain_tunnels": 0.2145,
+  "exit_n5_west": 0.16215,
+  "exit_n5_north": 0.08487,
+  "exit_n5_east": 0.13256
+ },
+ "points": 36,
+ "moves": [
+  {
+   "n": 1059,
+   "moved": 209,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1196,
+   "moved": 237,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Biển",
+  "path": "/assets/environment/bg_battle_coast.png"
+ },
+ {
+  "name": "Biển · Trùm",
+  "path": "/assets/environment/bg_battle_coast_boss.png"
+ },
+ {
+  "name": "Rừng",
+  "path": "/assets/environment/bg_battle_forest.png"
+ },
+ {
+  "name": "Rừng · Trùm",
+  "path": "/assets/environment/bg_battle_forest_boss.png"
+ },
+ {
+  "name": "Núi",
+  "path": "/assets/environment/bg_battle_mountain.png"
+ },
+ {
+  "name": "Núi · Trùm",
+  "path": "/assets/environment/bg_battle_mountain_boss.png"
+ },
+ {
+  "name": "Tàn tích",
+  "path": "/assets/environment/bg_battle_ruins.png"
+ },
+ {
+  "name": "Tàn tích · Trùm",
+  "path": "/assets/environment/bg_battle_ruins_boss.png"
+ },
+ {
+  "name": "Rùa · Thường",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_thuong.webp"
+ },
+ {
+  "name": "Rùa · Trùm",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_trum.webp"
+ },
+ {
+  "name": "Bão · Thường",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_thuong.webp"
+ },
+ {
+  "name": "Bão · Trùm",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_trum.webp"
+ },
+ {
+  "name": "Không ngủ · Thường",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_thuong.webp"
+ },
+ {
+  "name": "Không ngủ · Trùm",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_trum.webp"
+ },
+ {
+  "name": "Đèn tối · Thường",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_thuong.webp"
+ },
+ {
+  "name": "Đèn tối · Trùm",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_trum.webp"
+ },
+ {
+  "name": "Hư Không · Cận vệ",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_canve.webp"
+ },
+ {
+  "name": "Hư Không · Trùm cuối",
+  "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_trumcuoi.webp"
+ }
+]

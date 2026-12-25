@@ -1,0 +1,22 @@
+{
+  "id": "pebble_mole_map",
+  "attempt": 1,
+  "prompt": "Use case: identity-preserve. Paint ONE new overworld creature sprite on a fully transparent PNG for our original game. Image 1 is identity only, preserve the original creature. Image 2 is local terrain for color separation only. Images 3 through 5 are the approved hand-painted map style, lighting, scale of detail and controlled contrast only. Never draw their species or any background.\nA squat bristling dark plum mole with tiny eyes under a powerful frown, no visible external ears, a stubby tail and a distinctive short conical spiraling rock drill for a nose. Preserve the master's overlapping slate pebbles with several muted amber stones on its crown and back, the black shards emerging through the near shoulder and a few continuous pink fractures reaching the paws. Massive paired digging claws: precisely TWO big bluntly pointed stone talons on each of the TWO large front paws, partly splayed and securely down. Two tiny hind feet under its low rump, far one may be occluded. No extra feet.\nThree-quarter view from ABOVE, clearly showing top of head and broad back, FACING RIGHT, an alert stationary guard, planted and threatening, no action pose, no roaring. Rearward feet farther up in the image on the same flat ground. Big clear silhouette readable at icon size. Keep furious slanted hot magenta eyes bold even at thumbnail size. Rough uneven black stone clusters growing from within, a few strong magenta fissures. Only eyes, cracks and corruption core may glow. Soft compact hand-painted masses, thin darker local edges, restrained warm upper-left lighting, muted cool violet shadows on lower right, deep midtones (median luminance around 78/255, p90 under 145). No bright rims, tiny noise, aura or floating particles. No ground, no base, no cast shadow, no text, symbols, gore or logos. Clear transparent openings, clean transparent outside margins. Full body entirely visible with the subject occupying at least 800 pixels.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/05/pebble_mole/cat/pebble_mole_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/dew_frog_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png"
+  ],
+  "hashes": [
+    "7af145cfc72c8b7ce553e2c07be6b68185baac61d32f60ccc382c80db2cdf9d9",
+    "b2f8962a4c8c6015054fa86c69ea1a122daa367fe6c6f6764b354fc0a963ca74",
+    "e9ed9ecd2c871a64c5711bb483e76f7ee85bc1762d8d6726592f50b5c86818d0",
+    "fa539213d95e46efb4007da8957a305ec700b6c1151656bef7a5d5c146cb7f67",
+    "6c41cb56a5a6a902e4f00889a0dee2a70aaf6a95bb667560f86e50502e639e0f"
+  ],
+  "change": "không",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}

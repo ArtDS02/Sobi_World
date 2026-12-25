@@ -1,0 +1,13 @@
+{
+ "before": "0de89d2a60f3880cf1bef885c95860c4f23608a99871773174811667d70eb940",
+ "source": "8160f29e3934a870c7a8d3646ae07ecf6c59808744e8d4735b567c584dbbd069",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_v3_boss": 0.06546,
+  "chest_v3_a": 0.07289,
+  "chest_v3_hidden": 0.091,
+  "map_sleepless_hill": 0.1958,
+  "exit_v3_w": 0.2715
+ }
+}

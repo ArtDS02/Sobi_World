@@ -3,9 +3,12 @@ import { describe, expect, it } from 'vitest';
 import type { ErrorCode } from '../../src/core/config/errors';
 import { GAME_EVENT_TYPES, type GameEvent } from '../../src/areas/farm/logic/events';
 import type { FarmGame } from '../../src/areas/farm/logic/types';
+import { adventurePresentation } from '../../src/areas/adventure/feedback';
 import { createFeedbackDirector } from '../../src/areas/farm/scene/feedback/FeedbackDirector';
 import { feedbackPlan } from '../../src/areas/farm/scene/feedback/feedbackPlan';
 import { FEEDBACK_TABLE, REJECT_ROW } from '../../src/areas/farm/scene/feedback/feedbackTable';
+import { FEEDBACK } from '../../src/areas/farm/scene/config/feedback';
+import { SYRINGE_MS } from '../../src/ui/world/syringe';
 import { toastText } from '../../src/areas/farm/scene/feedback/toastText';
 import { vi } from '../../src/i18n/vi';
 import type { EventListener, EventOrigin, FarmSnapshot as StoreSnapshot } from '../../src/areas/farm/store';
@@ -36,6 +39,7 @@ const SAMPLES: Record<(typeof GAME_EVENT_TYPES)[number], GameEvent> = {
   PIG_FED: { type: 'PIG_FED', pigId: 'pig-1' },
   PIG_CLEANED: { type: 'PIG_CLEANED', pigIds: ['pig-1', 'pig-2'] },
   PIG_TREATED: { type: 'PIG_TREATED', pigId: 'pig-1' },
+  PIG_TREATED_ALL: { type: 'PIG_TREATED_ALL', pigIds: ['pig-1', 'pig-2'], left: 0 },
   PIG_POTION_USED: { type: 'PIG_POTION_USED', pigId: 'pig-1', itemId: 'item_potion_mood', cured: false },
   TROUGH_FILLED: { type: 'TROUGH_FILLED', units: 5, fromInventory: 5, gold: 0 },
   ITEM_BOUGHT: { type: 'ITEM_BOUGHT', itemId: 'FOOD_BASIC', quantity: 2, gold: -50 },
@@ -58,6 +62,7 @@ const SAMPLES: Record<(typeof GAME_EVENT_TYPES)[number], GameEvent> = {
   RELIEF_CLAIMED: { type: 'RELIEF_CLAIMED', gold: 0, food: 12, medicine: 1 },
   DECOR_BOUGHT: { type: 'DECOR_BOUGHT', decorId: 'DECOR_HAY_BALE', gold: -1500 },
   DECOR_ARRANGED: { type: 'DECOR_ARRANGED', decorId: 'DECOR_HAY_BALE', op: 'move' },
+  SHOW_ENTERED: { type: 'SHOW_ENTERED', pigId: 'p1', name: 'Bi', place: 2, score: 61, coins: 350, tokens: 3 },
 };
 
 describe('feedback table (§11.3)', () => {
@@ -71,6 +76,14 @@ describe('feedback table (§11.3)', () => {
       const row = FEEDBACK_TABLE[type];
       expect(toastText(SAMPLES[type], s, s) !== null, type).toBe(row.toast || !!row.float);
     }
+  });
+
+  it('a rake keeps every pile: the bag has no limit (decision 057), so nothing is ever "thrown away"', () => {
+    const s = farm([makePig()]);
+    const text = toastText({ type: 'MANURE_CLEANED', piles: 5, kept: 5 }, s, s) ?? '';
+    expect(text).toContain('5');
+    expect(text).not.toContain('bỏ đi');
+    expect(text).not.toContain('Túi đồ đầy');
   });
 
   it('matches the spec rows', () => {
@@ -112,6 +125,7 @@ describe('feedbackPlan', () => {
       animations: [],
       vfx: [],
       floats: [],
+      injections: [],
       life: false,
       sound: 'ui_click',
       toast: true,
@@ -132,6 +146,18 @@ describe('feedbackPlan', () => {
     expect(open.toast).toBe(false);
     const still = feedbackPlan(SAMPLES.GIFT_OPENED, 'action', true);
     expect(still).toMatchObject({ floats: [], toast: true, sound: 'coin_collect' });
+  });
+
+  it('treat all: a shot into each pig, staggered; the hop and sparkles wait for it; none under reduceMotion', () => {
+    const p = feedbackPlan(SAMPLES.PIG_TREATED_ALL, 'action', false);
+    expect(p.injections).toEqual([
+      { target: { kind: 'pig', pigId: 'pig-1' }, delayMs: 0 },
+      { target: { kind: 'pig', pigId: 'pig-2' }, delayMs: FEEDBACK.STAGGER_MS },
+    ]);
+    expect(p.animations.map((a) => a.delayMs)).toEqual([SYRINGE_MS, SYRINGE_MS + FEEDBACK.STAGGER_MS]);
+    expect(p.vfx.map((v) => v.fx)).toEqual(['fx_sparkle', 'fx_sparkle']);
+    expect(feedbackPlan(SAMPLES.PIG_TREATED, 'action', false).injections).toHaveLength(1);
+    expect(feedbackPlan(SAMPLES.PIG_TREATED_ALL, 'action', true)).toMatchObject({ injections: [], toast: true });
   });
 
   it('PIG_CLEANED animates each pig, staggered', () => {
@@ -187,6 +213,7 @@ function director(save: FarmGame) {
       burst: (fx, t) => log.push(`vfx:${fx}:${t.kind}`),
       float: (lines, t) => log.push(`float:${lines.join('|')}:${t.kind}`),
       life: (e) => log.push(`life:${e.type}`),
+      inject: (t) => log.push(`inject:${t.kind}`),
     }),
     audio: { play: (k) => log.push(`sound:${k}`) },
     toast: (m) => log.push(`toast:${m}`),
@@ -244,5 +271,23 @@ describe('FeedbackDirector', () => {
     });
     store.emit([SAMPLES.PIG_TREATED], 'action');
     expect(log).toEqual(['sound:ui_click', 'toast:Ủn Hồng đã khỏi bệnh.']);
+  });
+
+  it("an Area's one-shot picture plays before its sound and toast, told whether motion is reduced (decision 045)", () => {
+    const base = farm();
+    for (const reduceMotion of [false, true]) {
+      const store = fakeStore({ ...base, settings: { ...base.settings, reduceMotion } });
+      const log: string[] = [];
+      createFeedbackDirector({
+        store,
+        effects: () => ({ animate: () => {}, burst: () => {}, float: () => {}, life: () => {}, inject: () => {} }),
+        audio: { play: (k) => log.push(`sound:${k}`) },
+        toast: (m) => log.push(`toast:${m}`),
+        other: (e, origin) => adventurePresentation(e, origin),
+        areaVfx: (vfx, still) => log.push(`vfx:${vfx.fx}:${vfx.at}:${still}`),
+      });
+      store.emit([{ type: 'ADVENTURE_SECRET_FOUND', mapId: 'm', secretId: 'cover_a', kind: 'cover' } as unknown as GameEvent], 'action');
+      expect(log).toEqual([`vfx:fx_secret_found:cover_a:${reduceMotion}`, 'sound:birth_fanfare', `toast:${vi.adventure.toast.secret}`]);
+    }
   });
 });

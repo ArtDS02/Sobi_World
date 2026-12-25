@@ -1,0 +1,50 @@
+{
+ "distances": {
+  "g_n6_boss": 0.0,
+  "g_n6_elite": 0.0,
+  "g_n6_special": 0.0,
+  "g_n6_a": 0.0,
+  "g_n6_b": 0.0,
+  "g_n6_c": 0.0,
+  "g_n6_d": 0.0,
+  "g_n6_e": 0.0,
+  "g_n6_f": 0.0,
+  "g_n6_g": 0.0,
+  "g_n6_h": 0.0,
+  "g_n6_i": 0.0,
+  "g_n6_j": 0.0,
+  "g_n6_k": 0.0,
+  "g_n6_l": 0.0,
+  "g_n6_m": 0.0,
+  "g_n6_n": 0.0,
+  "g_n6_mimic": 0.0
+ },
+ "diff": {
+  "chest_n6_ossuary": 0.07006,
+  "chest_n6_vault": 0.0901,
+  "chest_n6_hall": 0.05426,
+  "chest_n6_entry": 0.07013,
+  "gate_n6_light": 0.23582,
+  "puzzle_n6_plate_a": 0.05782,
+  "puzzle_n6_plate_b": 0.0634,
+  "map_ruins_crypt": 0.23516,
+  "exit_n6_west": 0.07124,
+  "exit_n6_north": 0.0973,
+  "exit_n6_east": 0.06215
+ },
+ "points": 36,
+ "moves": [
+  {
+   "n": 1981,
+   "moved": 101,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2040,
+   "moved": 122,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

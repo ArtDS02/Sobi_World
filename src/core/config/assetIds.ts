@@ -1,7 +1,7 @@
 // Asset ids the game rules reference (spec §11, §12; art standard §3.1, §7.4). Paths never live
 // in src/: every id resolves through public/assets/manifest/assets.json.
 
-/** The 12 canonical audio keys (spec §12). */
+/** The 12 canonical audio keys (spec §12), then the Adventure's battle and map sounds (adventure-big-update-1, decision 044). */
 export const AUDIO_KEYS = [
   'music_farm',
   'ui_click',
@@ -15,6 +15,54 @@ export const AUDIO_KEYS = [
   'birth_fanfare',
   'level_up',
   'notify',
+  'adv_battle_start',
+  'adv_cast',
+  'adv_hit',
+  'adv_crit',
+  'adv_miss',
+  'adv_heal',
+  'adv_ko',
+  'adv_teleport',
+  'adv_victory',
+  'adv_exp_fill',
+  // The battle animation's sound layers (decision 044, AUDIO_SFX.md of batch adventure-12-animation).
+  'adv_bell',
+  'adv_bonk',
+  'adv_buff',
+  'adv_cheer',
+  'adv_dark_cast',
+  'adv_dark_hit',
+  'adv_debuff',
+  'adv_doom',
+  'adv_earth_cast',
+  'adv_earth_hit',
+  'adv_fire_cast',
+  'adv_fire_hit',
+  'adv_forge',
+  'adv_guard',
+  'adv_light_cast',
+  'adv_light_hit',
+  'adv_metal_cast',
+  'adv_metal_hit',
+  'adv_meteor',
+  'adv_nature_cast',
+  'adv_nature_hit',
+  'adv_phoenix',
+  'adv_pow',
+  'adv_quake',
+  'adv_roar',
+  'adv_shield_break',
+  'adv_stun',
+  'adv_thunder_cast',
+  'adv_thunder_hit',
+  'adv_ult_cutin',
+  'adv_void_cast',
+  'adv_void_hit',
+  'adv_water_cast',
+  'adv_water_hit',
+  'adv_wave',
+  'adv_whale_song',
+  'adv_whoosh',
 ] as const;
 export type AudioKey = (typeof AUDIO_KEYS)[number];
 
@@ -73,6 +121,27 @@ export const UI_ICON = {
   items: 'ui_btn_items',
 } as const;
 export type UiIcon = keyof typeof UI_ICON;
+
+/** The Areas' shared HUD (decision 031): pills, the level star and the square buttons. */
+export const AREA_HUD_ART = {
+  coin: 'ui_icon_coin',
+  star: 'ui_icon_star',
+  plaza: 'ui_hud_hub',
+  shop: 'ui_btn_shop',
+  items: 'ui_hud_bag',
+  menu: 'ui_hud_menu',
+} as const;
+
+/**
+ * The round button that opens an Area's fold-away dock (ui-update-01). Stand-ins: ids that already exist, one per Area and all
+ * different, until `ui_dock_open_*` is drawn (docs/ASSET_TODO.md).
+ */
+export const DOCK_OPEN_ART = {
+  garden: 'ui_btn_breed',
+  cloud: 'ui_item_flower_cloud_daisy',
+  aquarium: 'ui_aqua_fish',
+  farm: 'ui_btn_feed',
+} as const;
 
 /** Ambient life (spec §11.1 "clouds may drift slowly"): placements that drift or sway. */
 export const AMBIENT_DRIFT_PREFIX = 'env_cloud_';

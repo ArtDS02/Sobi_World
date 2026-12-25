@@ -1,0 +1,45 @@
+{
+ "distances": {
+  "g_l2_a": 0.0,
+  "g_l2_b": 0.0,
+  "g_l2_c": 0.0,
+  "g_l2_d": 0.0,
+  "g_l2_e": 0.0,
+  "g_l2_f": 0.0,
+  "g_l2_g": 0.0,
+  "g_l2_h": 0.0,
+  "g_l2_i": 0.0,
+  "g_l2_j": 0.0,
+  "g_l2_k": 0.0,
+  "g_l2_l": 0.0,
+  "g_l2_m": 0.0,
+  "g_l2_n": 0.0,
+  "g_l2_elite": 0.0
+ },
+ "diff": {
+  "chest_l2_a": 0.06977,
+  "chest_l2_b": 0.07394,
+  "chest_l2_c": 0.06267,
+  "chest_l2_hidden": 0.07953,
+  "chest_l2_pocket": 0.05921,
+  "gate_l2_door": 0.18548,
+  "map_darklamp_fountain": 0.1784,
+  "exit_l2_s": 0.10574,
+  "exit_l2_e": 0.07203
+ },
+ "points": 34,
+ "moves": [
+  {
+   "n": 1180,
+   "moved": 32,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1229,
+   "moved": 38,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

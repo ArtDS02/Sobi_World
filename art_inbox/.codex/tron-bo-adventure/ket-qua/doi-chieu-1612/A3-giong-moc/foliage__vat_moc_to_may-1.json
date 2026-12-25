@@ -1,0 +1,17 @@
+{
+  "prompt": "Image 1 is the mountain palette only. Other images show the painting quality, angle and modelling only. Create ONE original isolated 2D hand-painted map prop. One giant EMPTY cloud pig nest woven of wind-swept meadow grass. A thick deep, nearly circular bowl of interlaced broad ribbons of silver-grey dry grass, raised curled bundles on the far rim, a deep comfortable depression lined with a few tufts of soft down, 3 graceful bent seed heads on the left, loose grass ends sweep right. No branches, eggs, pigs, animals or surrounding ground. Grey silver straw with a whisper of sage. Width 1.2 times its height.\nExtremely low saturation, nearly monochrome cool neutral silver grey. HSV saturation median 4%, median value 115 of 255. A whisper of blue in shadow, hint of pale warm edge light; muted, no black or white.\nThree-quarter view from above, visible front and top planes. Big readable shapes, soft brushwork, delicate dark local outlines. Soft light upper left, cooler shadows bottom right, darken feet. Fully visible, centered with empty margin ALL sides, on true transparent alpha. Transparent enclosed gaps between parts. No surrounding ground, soil, cast shadow, glow outside subject, scenery, detached pieces, text, icon, watermark, logos. No thick outlines, 3D render, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/lau_say_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/bui_b.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "foliage__vat_moc_to_may",
+  "attempt": 1,
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "a3940eb953cfefbe6014bbe65342d2bf92d668e4f5e7579b849bfee946a1b6de",
+    "f6ea8db497b91cfcb4f4dff0b9b081e3df88042bd6bc3a66e8bd32e360f4d341"
+  ]
+}

@@ -9,6 +9,12 @@ export interface EventBase {
   readonly type: string;
 }
 
+/** An Area's one-shot picture for an event, chosen by its feedback table and played by its scene: the fx art id and the thing it plays on (null: on the player). */
+export interface AreaVfx {
+  readonly fx: string;
+  readonly at: string | null;
+}
+
 export type WorldEvent =
   | { type: 'item.added'; area: string; itemId: string; quantity: number }
   | { type: 'item.removed'; area: string; itemId: string; quantity: number }
@@ -23,7 +29,7 @@ export type WorldEvent =
   | { type: 'creature.purposeSet'; area: string; creatureId: string; purpose: string }
   | { type: 'crop.planted'; area: string; plotId: string; cropId: string }
   | { type: 'crop.harvested'; area: string; plotId: string; cropId: string; quantity: number }
-  | { type: 'fish.caught'; area: string; speciesId: string; itemId: string }
+  | { type: 'fish.caught'; area: string; speciesId: string; itemId: string; /** Shadow size and cast depth (decision 061), when the rod's screen gave them. */ shadow?: string; depth?: number }
   | { type: 'tank.cleaned'; area: string }
   | { type: 'flower.harvested'; area: string; flowerId: string; itemId: string; quantity: number }
   | { type: 'potion.brewed'; area: string; itemId: string; quantity: number }
@@ -37,6 +43,9 @@ export type WorldEvent =
   | { type: 'adventure.finished'; area: string; zoneId: string; won: boolean }
   | { type: 'tech.upgraded'; area: string; techId: string; level: number }
   | { type: 'creature.hatched'; area: string; creatureId: string; breed: string }
+  | { type: 'plot.tierUpgraded'; area: string; group: number; tier: number }
+  | { type: 'plot.skinForged'; area: string; skinId: string }
+  | { type: 'plot.skinApplied'; area: string; group: number; skinId: string | null }
   | { type: 'time.dayChanged'; day: number };
 
 export type WorldEventType = WorldEvent['type'];
@@ -70,6 +79,9 @@ export const WORLD_EVENT_TYPES = [
   'adventure.finished',
   'tech.upgraded',
   'creature.hatched',
+  'plot.tierUpgraded',
+  'plot.skinForged',
+  'plot.skinApplied',
   'time.dayChanged',
 ] as const satisfies readonly WorldEventType[];
 

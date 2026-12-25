@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+quai/soot_cat_map.png              creature (66, 102, 68) -> (66, 102, 68)  ok
+1 files, 0 failing

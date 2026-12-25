@@ -12,7 +12,7 @@ export const TUTORIAL_STEPS = [
   vi.tutorial.step4, // see growth
   vi.tutorial.step5, // read the happiness → price line
   vi.tutorial.step6, // pet the pig (Bond)
-  vi.tutorial.step7, // plaza order board + next-step chip
+  vi.tutorial.step7, // plaza order board + the notice bell
 ] as const;
 
 /** Whether step `i` is done in this save (only steps that ask for an action check anything). */
@@ -29,7 +29,12 @@ export interface TutorialVm {
   /** "Tiếp" / "Bắt đầu chơi"; disabled with a reason until the step's action is done. */
   next: { label: string; reason: string | null };
   last: boolean;
+  /** The step points at a button in the dock: the dock opens when it shows. */
+  needsDock: boolean;
 }
+
+/** Steps (0-based) whose words send the player to the dock: step 1, "buy the first pig", is the dock's Shop button. */
+const DOCK_STEPS: ReadonlySet<number> = new Set([0]);
 
 export function tutorialVm(save: FarmGame, step: number): TutorialVm | null {
   if (save.settings.tutorialDone || step >= TUTORIAL_STEPS.length) return null;
@@ -43,5 +48,6 @@ export function tutorialVm(save: FarmGame, step: number): TutorialVm | null {
       reason: stepDone(save, step) ? null : vi.tutorial.waiting,
     },
     last,
+    needsDock: DOCK_STEPS.has(step),
   };
 }

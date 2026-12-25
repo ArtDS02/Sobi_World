@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+magic__den_rune_a.png              magic    (116, 153, 63) -> (116, 153, 63)  ok
+1 files, 0 failing

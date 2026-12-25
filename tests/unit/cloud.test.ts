@@ -6,15 +6,21 @@ import { SAVE_CODEC, parseWorldSave } from '../../src/app/saveCodec';
 import { cloudArea } from '../../src/areas/cloud';
 import { buildCauldron, buyPlots, collectBrew, collectWater, startBrew, upgradeSpring } from '../../src/areas/cloud/logic/actions/buildings';
 import { fertilizePlots, harvestFlowers, plantFlowers, waterPlots } from '../../src/areas/cloud/logic/actions/plants';
-import { CB, CLOUD_AREA_ID, FLOWERS, FLOWER_LIST, SPRING_LEVELS } from '../../src/areas/cloud/logic/config/content';
+import { CB, CLOUD_AREA_ID, FLOWERS, FLOWER_LIST, PLOTS_PER_TIER, SPRING_LEVELS, TIER_COUNT } from '../../src/areas/cloud/logic/config/content';
+import { viewableTiers } from '../../src/areas/cloud/scene/cloudView';
+import { WORLD_LEVELS } from '../../src/core/config/progression';
+import { emptyPlot } from '../../src/systems/plants/plot';
 import { cauldronReady, msToNextWater, nextExpansion, nextSpringLevel, plotViews, springStock } from '../../src/areas/cloud/logic/derived';
 import { cloudOf, withCloud } from '../../src/areas/cloud/logic/save/lens';
 import { simulateCloud } from '../../src/areas/cloud/logic/simulate';
-import { cloudStateSchema } from '../../src/areas/cloud/logic/state';
+import { CLOUD_MIGRATIONS, cloudStateSchema } from '../../src/areas/cloud/logic/state';
 import { cloudSuggestions } from '../../src/areas/cloud/logic/suggest';
 import { cloudSummaryLines } from '../../src/areas/cloud/logic/summary';
 import { cloudEventsToWorld } from '../../src/areas/cloud/logic/worldEvents';
 import { rewindCloud } from '../../src/areas/cloud/logic/rewind';
+import { actingTier, emptyIn, unfertilizedIn } from '../../src/areas/cloud/ui/cloudTierVm';
+import { buyShopItem } from '../../src/areas/cloud/logic/actions/shop';
+import { cloudShopVm } from '../../src/areas/cloud/ui/cloudShopVm';
 import { aquariumArea } from '../../src/areas/aquarium';
 import { breedFish } from '../../src/areas/aquarium/logic/actions/breed';
 import { useFishPotion } from '../../src/areas/aquarium/logic/actions/care';
@@ -65,12 +71,13 @@ describe('opening the cloud', () => {
     expect(opened.state.inventory.items.item_pure_water).toBe(CB.start.water);
   });
 
-  it('a save with the cloud survives the codec, and a corrupt slice is refused', () => {
+  it('a save with the cloud survives the codec, and a corrupt slice is recreated', () => {
     const w = ok(plantFlowers(cloudWorld({ item_pure_water: 3 }), { flowerId: 'flower_cloud_daisy', plots: [0] }, ctxAt(T0)));
     const parsed = parseWorldSave(JSON.stringify(w));
     expect(parsed.ok && parsed.save).toEqual(w);
     const bad = { ...w, areas: { ...w.areas, sobi_cloud: { ...cloudOf(w), plots: [] } } };
-    expect(parseWorldSave(JSON.stringify(bad)).ok).toBe(false);
+    const fixed = parseWorldSave(JSON.stringify(bad)); // recreated and reported, not played as it is (A3)
+    expect(fixed.ok && fixed.repairedAreas).toEqual(['sobi_cloud']);
     expect(cloudStateSchema.safeParse({ ...cloudOf(w), spring: { level: 9, since: 0 } }).success).toBe(false);
   });
 });
@@ -187,6 +194,64 @@ describe('flowers', () => {
     expect(cloudOf(r).plots).toHaveLength(next.plots);
     expect(r.wallet.coins).toBe(100_000 - next.price);
     expect(err(buyPlots(cloudWorld({}, 0), ctxAt(T0)))).toBe('INSUFFICIENT_GOLD');
+  });
+});
+
+describe('cloud tiers (decision 023)', () => {
+  /** `w` with `plots` owned plots and the world level `level`. */
+  const at = (w: WorldSave, plots: number, level: number): WorldSave => {
+    const xp = WORLD_LEVELS.xp[level - 1]!;
+    const g = cloudOf(w);
+    const grown = withCloud(w, { ...g, plots: Array.from({ length: plots }, (_, i) => g.plots[i] ?? emptyPlot()) });
+    return { ...grown, progression: { ...grown.progression, areas: { ...grown.progression.areas, world: { xp } } } };
+  };
+
+  it('content: ten tiers of fifteen plots, each later tier dearer and later', () => {
+    expect(PLOTS_PER_TIER).toBe(15);
+    expect(TIER_COUNT).toBe(10);
+    const tiers = CB.plotExpansions.filter((e) => e.plots > PLOTS_PER_TIER);
+    expect(tiers.map((e) => e.plots)).toEqual([30, 45, 60, 75, 90, 105, 120, 135, 150]);
+    tiers.forEach((e, i) => {
+      expect(e.level).toBeDefined();
+      if (i > 0) expect(e.price).toBeGreaterThan(tiers[i - 1]!.price);
+      if (i > 0) expect(e.level!).toBeGreaterThanOrEqual(tiers[i - 1]!.level!);
+    });
+  });
+
+  it('the first tier grows in steps, then a whole tier opens at once and needs its world level', () => {
+    const w = cloudWorld();
+    expect(nextExpansion(cloudOf(w))).toMatchObject({ plots: 9, tier: null, level: 1 });
+    const full = at(w, 15, 1);
+    const next = nextExpansion(cloudOf(full))!;
+    expect(next).toMatchObject({ plots: 30, tier: 1 });
+    expect(err(buyPlots(full, ctxAt(T0)))).toBe('LEVEL_TOO_LOW');
+    const r = buyPlots(at(w, 15, next.level), ctxAt(T0));
+    expect(r.ok).toBe(true);
+    const opened = (r as { state: WorldSave }).state;
+    expect(cloudOf(opened).plots).toHaveLength(30);
+    expect(opened.wallet.coins).toBe(100_000 - next.price);
+    expect((r as { events: unknown[] }).events).toContainEqual(expect.objectContaining({ type: 'CLOUD_PLOTS_BOUGHT', plots: 30, tier: 1 }));
+    expect(nextExpansion(cloudOf(at(w, 150, 20)))).toBeNull();
+  });
+
+  it('the scene may look at every owned tier and the next closed one', () => {
+    expect(viewableTiers(6, TIER_COUNT)).toBe(1);
+    expect(viewableTiers(15, TIER_COUNT)).toBe(2);
+    expect(viewableTiers(30, TIER_COUNT)).toBe(3);
+    expect(viewableTiers(150, TIER_COUNT)).toBe(10);
+  });
+
+  it('save v1 → v2: a half-open second tier (18 plots) is completed for free, crops kept', () => {
+    const w = cloudWorld();
+    const g = cloudOf(w);
+    const plots = Array.from({ length: 18 }, (_, i) => (i === 0 ? { ...emptyPlot(), cropId: FLOWER_LIST[0]!.id } : emptyPlot()));
+    const v1 = { ...g, version: 1, plots };
+    // v1 → v2 (decision 023) and then v2 → v3 (decision 056: tierLevels), as the codec chains them.
+    const migrated = cloudStateSchema.parse({ ...CLOUD_MIGRATIONS[2]!({ ...CLOUD_MIGRATIONS[1]!(v1), version: 2 }), version: 3 });
+    expect(migrated.version).toBe(3);
+    expect(migrated.plots).toHaveLength(30);
+    expect(migrated.plots[0]!.cropId).toBe(FLOWER_LIST[0]!.id);
+    expect(CLOUD_MIGRATIONS[1]!({ ...g, version: 1, plots: plots.slice(0, 12) }).plots).toHaveLength(12);
   });
 });
 
@@ -412,5 +477,41 @@ describe('flowers and breeding', () => {
     expect(items(r.state).item_flower_rainbow_rose ?? 0).toBe(0);
     expect(r.events.some((e) => e.type === 'AQUARIUM_EGGS_LAID' && 'boostItem' in e)).toBe(true);
     expect(err(breedFish(w, { fishAId: 'm', fishBId: 'f', boostItem: 'item_flower_cloud_daisy' }, ctxAt(T0)))).toBe('INVALID_REQUEST');
+  });
+});
+
+describe('cloud bulk buttons act on the tier on screen (decision 028)', () => {
+  it('sow and fertilise only the viewed tier; before the scene draws, the highest owned tier', () => {
+    const w0 = cloudWorld({ item_fertilizer: 40 });
+    const g = cloudOf(w0);
+    const w = withCloud(w0, { ...g, plots: Array.from({ length: 30 }, (_, i) => g.plots[i] ?? emptyPlot()) });
+    expect(actingTier(w, -1)).toBe(1);
+    expect(actingTier(w, 0)).toBe(0);
+    expect(emptyIn(w, 0)).toHaveLength(PLOTS_PER_TIER);
+    const sown = plantFlowers(w, { flowerId: 'flower_cloud_daisy', plots: emptyIn(w, 1) }, { now: T0, rng: mulberry32(1) });
+    expect(sown.ok).toBe(true);
+    const s = (sown as { state: WorldSave }).state;
+    expect(emptyIn(s, 0)).toHaveLength(PLOTS_PER_TIER);
+    expect(emptyIn(s, 1)).toHaveLength(0);
+    expect(unfertilizedIn(s, 1)).toHaveLength(PLOTS_PER_TIER);
+    expect(unfertilizedIn(s, 0)).toHaveLength(0);
+  });
+});
+
+describe('the Cloud shop (decision 029)', () => {
+  it('sells seeds, pure water and fertiliser at its prices; cards explain each line', () => {
+    const w = cloudWorld({}, 1_000);
+    const r = buyShopItem(w, { itemId: 'item_pure_water', count: 5 }, { now: T0, rng: mulberry32(1) });
+    expect(r.ok).toBe(true);
+    const s = (r as { state: WorldSave }).state;
+    expect(s.inventory.items.item_pure_water).toBe((w.inventory.items.item_pure_water ?? 0) + 5);
+    expect(s.wallet.coins).toBe(1_000 - 5 * CB.shop.find((l) => l.itemId === 'item_pure_water')!.price);
+    expect(buyShopItem(w, { itemId: 'item_seed_wheat', count: 1 }, { now: T0, rng: mulberry32(1) })).toEqual({ ok: false, error: 'INVALID_REQUEST' });
+    const lines = cloudShopVm(w, T0);
+    expect(lines.map((l) => l.itemId)).toEqual(CB.shop.map((l) => l.itemId));
+    expect(lines.find((l) => l.itemId === 'item_pure_water')!.line).toBe('Tưới cho hoa lớn đủ nhanh');
+    expect(lines.find((l) => l.itemId === 'item_pure_water')!.kind).toBe('water');
+    expect(lines.find((l) => l.itemId === 'item_fertilizer')!.kind).toBe('fertilizer');
+    expect(lines.filter((l) => l.kind === 'seed').length).toBeGreaterThan(0);
   });
 });

@@ -1,0 +1,15 @@
+{
+ "before": "c0c6322f601b1c12a9e0379c65dd44af8533810a7e3f3423b55671138054107f",
+ "source": "ea8a9d5c275904243c9c33146b62773ff3be0b9fa85fce2e448e9522e648f243",
+ "extra": 4,
+ "changes": {},
+ "values": {
+  "chest_r5_a": 0.07853,
+  "chest_r5_b": 0.08028,
+  "chest_r5_c": 0.06505,
+  "chest_r5_hidden": 0.10123,
+  "chest_r5_vault": 0.06753,
+  "map_ruins_workshop": 0.36487,
+  "exit_r5_n": 0.19655
+ }
+}

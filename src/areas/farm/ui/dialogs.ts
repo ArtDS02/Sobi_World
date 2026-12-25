@@ -12,13 +12,16 @@ import type { BoundAction } from '../store';
 import { productPurchase, troughFill, troughSpace, troughUpgrade, type ActionVm } from './actionsVm';
 import type { OrderCardVm } from './ordersVm';
 import { actionButton } from './components/actionButton';
-import { openConfirmDialog, openDialog } from '../../../ui/components/dialog';
+import { openConfirmDialog, openDialog, useCozyFrame } from '../../../ui/components/dialog';
+import { breakdown, breakdownRow, totalPill } from '../../../ui/components/breakdown';
+import { art } from '../../../ui/components/icon';
+import { progressBar, upgradeCard } from '../../../ui/components/popupParts';
 import { el } from '../../../ui/dom';
 
 export type Act = (run: BoundAction) => Promise<boolean>;
 
 /** Rare breeds always warn (§10.2: mandatory confirmation for SUPERMAN and MYTHICAL). */
-const RARE = new Set<Pig['breed']>(['PIG_SUPERMAN', 'PIG_MYTHICAL']);
+const RARE = new Set<Pig['breed']>(['PIG_HERO', 'PIG_MYTHICAL']);
 
 /** `bonus`: the farm's decoration bonus, so the shown price is the one paid (PG-3). */
 export function openSellDialog(
@@ -31,15 +34,19 @@ export function openSellDialog(
 ) {
   const quote = sellQuote(pig, { now, dayOffsetMs: localOffsetMs(now), decorBonus: bonus });
   const d = openDialog(host, t(vi.sell.title, { name: pig.name }), undefined, 'gold');
+  useCozyFrame(d.body);
+  const mult = (factor: number) => t(vi.sell.mult, { mult: formatDec(factor) });
   d.body.append(
-    el('p', { text: t(vi.sell.base, { gold: formatInt(BREEDS[pig.breed].sellGold) }) }),
-    el('p', { text: t(vi.sell.quality, { quality: vi.quality[quote.quality], mult: formatDec(quote.qualityFactor) }) }),
+    breakdown(
+      breakdownRow('gold', vi.sell.base, formatInt(BREEDS[pig.breed].sellGold)),
+      breakdownRow('happiness', t(vi.sell.quality, { quality: vi.quality[quote.quality] }), mult(quote.qualityFactor)),
+      breakdownRow('growth', t(vi.sell.weight, { kg: formatInt(quote.weightKg) }), mult(quote.weightFactor)),
+      quote.healthFactor < 1 ? breakdownRow('health', vi.sell.health, mult(quote.healthFactor), 'bad') : null,
+      quote.traitFactor !== 1 ? breakdownRow('breed', vi.sell.trait, mult(quote.traitFactor)) : null,
+      breakdownRow('shop', vi.sell.market, mult(quote.marketFactor)),
+    ),
     quote.bondLift ? el('p', { class: 'c-dialog__hint', text: vi.bond.qualityLift }) : '',
-    el('p', { text: t(vi.sell.weight, { kg: formatInt(quote.weightKg), mult: formatDec(quote.weightFactor) }) }),
-    quote.healthFactor < 1 ? el('p', { class: 'c-dialog__warn', text: t(vi.sell.health, { mult: formatDec(quote.healthFactor) }) }) : '',
-    quote.traitFactor !== 1 ? el('p', { text: t(vi.sell.trait, { mult: formatDec(quote.traitFactor) }) }) : '',
-    el('p', { text: t(vi.sell.market, { mult: formatDec(quote.marketFactor) }) }),
-    el('p', { class: 'c-dialog__strong', text: t(vi.sell.final, { gold: formatInt(quote.price) }) }),
+    totalPill(vi.sell.final, formatInt(quote.price), vi.sell.finalUnit),
     RARE.has(pig.breed) ? el('p', { class: 'c-dialog__warn', text: vi.sell.warning }) : '',
   );
   d.footer.append(
@@ -48,7 +55,8 @@ export function openSellDialog(
 }
 
 export function openRenameDialog(host: HTMLElement, pig: Pig, act: Act) {
-  const d = openDialog(host, vi.action.rename);
+  const d = openDialog(host, vi.action.rename, undefined, 'happiness');
+  useCozyFrame(d.body);
   const input = el('input', {
     class: 'c-input',
     attrs: { type: 'text', value: pig.name, maxlength: '32', 'aria-label': vi.action.rename },
@@ -80,21 +88,18 @@ export function openTroughDialog(
   units = troughSpace(save),
 ) {
   const d = openDialog(host, vi.trough.title, undefined, 'trough');
+  useCozyFrame(d.body, { closeOnly: true });
   const space = troughSpace(save);
   const up = troughUpgrade(save, now);
   const input = el('input', {
     class: 'c-input',
     attrs: { type: 'number', min: '1', max: String(Math.max(1, space)), value: String(units) },
   });
-  const info = el('div', { class: 'c-dialog__info' });
+  const info = el('div', { class: 'c-trough' });
   const slot = el('div');
   const refresh = () => {
     const vm = troughFill(save, Math.floor(Number(input.value)), now);
-    info.replaceChildren(
-      el('p', { text: vm.current }),
-      el('p', { text: vm.fromInventory }),
-      el('p', { text: vm.toBuy }),
-    );
+    info.replaceChildren(el('div', { class: 'c-note' }, el('p', { text: vm.fromInventory }), el('p', { text: vm.toBuy })));
     slot.replaceChildren(actionButton(vm.confirm, () => void act(vm.confirm.run).then(d.close)));
   };
   const preset = (label: string, n: number) =>
@@ -111,9 +116,11 @@ export function openTroughDialog(
     });
   const fromStock = Math.min(save.inventory.FOOD_BASIC, space);
   input.addEventListener('input', refresh);
+  const filled = (save.trough.food / Math.max(1, save.trough.capacity)) * 100;
   d.body.append(
+    el('p', { class: 'c-dialog__ask', text: up.level }),
+    progressBar(filled, t(vi.trough.current, save.trough), filled < 25 ? 'low' : undefined),
     el('p', { class: 'c-dialog__hint', text: vi.trough.hint }),
-    el('p', { text: up.level }),
     el(
       'div',
       { class: 'c-dialog__presets' },
@@ -123,11 +130,11 @@ export function openTroughDialog(
     input,
     info,
   );
-  d.footer.append(slot);
-  if (up.upgrade) {
+  if (up.upgrade && up.info) {
     const upgrade = up.upgrade;
-    d.footer.append(actionButton(upgrade, () => void act(upgrade.run).then(d.close)));
-  }
+    d.body.append(upgradeCard(up.info, actionButton(upgrade, () => void act(upgrade.run).then(d.close), 'c-button--ghost')));
+  } else d.body.append(el('p', { class: 'c-dialog__hint', text: vi.trough.maxLevel }));
+  d.footer.append(slot);
   refresh();
 }
 
@@ -141,6 +148,7 @@ export function openBuyItemDialog(
 ) {
   const first = productPurchase(save, productId, 1, now);
   const d = openDialog(host, first.name, undefined, 'shop');
+  useCozyFrame(d.body);
   const input = el('input', {
     class: 'c-input',
     attrs: {
@@ -151,7 +159,7 @@ export function openBuyItemDialog(
       'aria-label': vi.shop.quantity,
     },
   });
-  const total = el('p', { class: 'c-dialog__strong' });
+  const total = el('p', { class: 'c-total' });
   const slot = el('div');
   const refresh = () => {
     const vm = productPurchase(save, productId, Math.floor(Number(input.value)), now);
@@ -159,10 +167,22 @@ export function openBuyItemDialog(
     slot.replaceChildren(actionButton(vm.confirm, () => void act(vm.confirm.run).then(d.close)));
   };
   input.addEventListener('input', refresh);
+  // Decision 057 (B2): "Max" fills in the most the coins pay for (at least 1, so the button below says why it is off).
+  const max = el('button', {
+    class: 'c-button c-button--ghost',
+    text: vi.areaHud.qtyMax,
+    attrs: { type: 'button' },
+    on: {
+      click: () => {
+        input.value = String(Math.max(1, first.affordable));
+        refresh();
+      },
+    },
+  });
   d.body.append(
-    el('p', { text: first.desc }),
+    el('p', { class: 'c-note', text: first.desc }),
     el('label', { class: 'c-dialog__hint', text: vi.shop.quantity }),
-    input,
+    el('div', { class: 'c-dialog__row' }, input, max),
     total,
   );
   d.footer.append(slot);
@@ -179,15 +199,18 @@ export function openImportDialog(host: HTMLElement, onConfirm: () => Promise<voi
 /** §8.14: pick which fitting pig is sold into the order. */
 export function openOrderDialog(host: HTMLElement, card: OrderCardVm, act: Act) {
   const d = openDialog(host, vi.order.pickPig, undefined, 'orders');
+  useCozyFrame(d.body);
   d.body.append(
-    el('p', { class: 'c-dialog__strong', text: card.want }),
-    el('p', { text: card.reward }),
+    el('div', { class: 'c-note' }, el('p', { class: 'c-dialog__strong', text: card.want }), el('p', { text: card.reward })),
     el(
       'div',
       { class: 'c-dialog__choices' },
-      ...card.choices.map((c) =>
-        actionButton(c, () => void act(c.run).then(d.close), 'c-button--ghost c-dialog__choice'),
-      ),
+      ...card.choices.map((c) => {
+        const row = actionButton(c, () => void act(c.run).then(d.close), 'c-choice');
+        const picture = art(c.artId, 'c-choice__art');
+        if (picture) row.querySelector('button')?.prepend(picture);
+        return row;
+      }),
     ),
   );
 }
@@ -198,10 +221,11 @@ export function openOrderDialog(host: HTMLElement, card: OrderCardVm, act: Act) 
  * No → just closes.
  */
 export function openAdoptDialog(host: HTMLElement, save: FarmGame, baby: NurseryPig, act: Act) {
-  const d = openDialog(host, vi.nursery.askTitle, vi.nursery.no);
+  const d = openDialog(host, vi.nursery.askTitle, vi.nursery.no, 'breed');
+  useCozyFrame(d.body);
   const free = Math.max(0, freeSlots(save));
   d.body.append(
-    el('p', { text: t(vi.nursery.askBody, { name: baby.name, free, max: pigCapacity(save) }) }),
+    el('p', { class: 'c-note', text: t(vi.nursery.askBody, { name: baby.name, free, max: pigCapacity(save) }) }),
     free > 0 ? '' : el('p', { class: 'c-dialog__warn', text: vi.nursery.full }),
   );
   const run: BoundAction = (s, c) => adoptPig(s, { nurseryId: baby.id }, c);

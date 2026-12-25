@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 700
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2420,
+  "y": 174
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2420,
+  "y": 289
+ },
+ {
+  "name": "cover_t1_a",
+  "x": 2220,
+  "y": 960
+ },
+ {
+  "name": "gate_t1_water · đóng",
+  "x": 1300,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "gate_t1_water · mở",
+  "x": 1300,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "exit_t1_w · đóng",
+  "x": 20,
+  "y": 680,
+  "opened": false
+ },
+ {
+  "name": "exit_t1_w · mở",
+  "x": 20,
+  "y": 680,
+  "opened": true
+ },
+ {
+  "name": "exit_t1_e · đóng",
+  "x": 2540,
+  "y": 400,
+  "opened": false
+ },
+ {
+  "name": "exit_t1_e · mở",
+  "x": 2540,
+  "y": 400,
+  "opened": true
+ },
+ {
+  "name": "exit_t1_s · đóng",
+  "x": 560,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_t1_s · mở",
+  "x": 560,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "npc_t1_guide",
+  "x": 1100,
+  "y": 980
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 220,
+  "y": 860,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 220,
+  "y": 860,
+  "opened": true
+ },
+ {
+  "name": "chest_t1_a · đóng",
+  "x": 220,
+  "y": 500,
+  "opened": false
+ },
+ {
+  "name": "chest_t1_a · mở",
+  "x": 220,
+  "y": 500,
+  "opened": true
+ },
+ {
+  "name": "chest_t1_b · đóng",
+  "x": 1020,
+  "y": 860,
+  "opened": false
+ },
+ {
+  "name": "chest_t1_b · mở",
+  "x": 1020,
+  "y": 860,
+  "opened": true
+ },
+ {
+  "name": "chest_t1_c · đóng",
+  "x": 2340,
+  "y": 580,
+  "opened": false
+ },
+ {
+  "name": "chest_t1_c · mở",
+  "x": 2340,
+  "y": 580,
+  "opened": true
+ },
+ {
+  "name": "chest_t1_hidden · đóng",
+  "x": 2220,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "chest_t1_hidden · mở",
+  "x": 2220,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "chest_t1_pocket · đóng",
+  "x": 1260,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_t1_pocket · mở",
+  "x": 1260,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "Mảng mai nứt",
+  "x": 1320,
+  "y": 440
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1620,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1220,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1460,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1300,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1540,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1300,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1940,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2300,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 420,
+  "y": 420
+ }
+]

@@ -1,0 +1,58 @@
+{
+  "note": "Forest assets: how each file pattern is shaded, which ground shadow it casts and what it blocks. First match wins; a placed asset with no match is an error. Tone limits live in styles/forest.json.",
+  "shading": {
+    "shade_rgb": [128, 110, 146],
+    "sun_rgb": [58, 44, 18],
+    "kinds": {
+      "beast": { "side": 130, "rim": 125, "foot": 70, "sun": 95, "foot_reach": 0.3 },
+      "friend": { "side": 80, "rim": 80, "foot": 30, "sun": 55, "foot_reach": 0.3 },
+      "tree": { "side": 205, "rim": 215, "foot": 120, "sun": 150, "foot_reach": 0.16, "under_crown": 190 },
+      "young": { "side": 130, "rim": 150, "foot": 100, "sun": 110, "foot_reach": 0.3 },
+      "crown": { "side": 105, "rim": 0, "foot": 120, "sun": 70, "foot_reach": 0.3 },
+      "marker": { "side": 150, "rim": 120, "foot": 80, "sun": 235, "foot_reach": 0.22 },
+      "stone": { "side": 125, "rim": 135, "foot": 135, "sun": 100, "foot_reach": 0.3 },
+      "plant": { "side": 100, "rim": 100, "foot": 115, "sun": 80, "foot_reach": 0.3 }
+    }
+  },
+  "blocks": {
+    "trunk": { "up": 9, "rx": 0.34, "min_rx": 10, "ry": 10 },
+    "bush": { "up": 8, "rx": 0.62, "min_rx": 0, "ry": 9 },
+    "rock": { "up": 11, "rx": 0.82, "min_rx": 0, "ry": 13 }
+  },
+  "assets": [
+    { "match": "quai/*treant*", "monster_shadow": { "type": "ellipse", "offset": [20, -66], "width": 0.36, "ry": 70, "strength": 140, "blur": 18 } },
+    { "match": "quai/*", "monster_shadow": { "type": "pool", "low": 0.86, "drop": 4, "strength": 170 } },
+
+    { "match": "kiem-game/ruong*", "pickup": true, "shade": null, "shadow": { "group": "none" } },
+    { "match": "kiem-game/*treant*", "shade": "beast", "shadow": { "group": "tree", "roots": 0.27, "pool": [0.46, 0.52, 84] } },
+    { "match": "kiem-game/*enemy*", "shade": "beast", "shadow": { "group": "actor" } },
+    { "match": "kiem-game/*", "shade": "friend", "shadow": { "group": "actor" } },
+
+    { "match": "cay_lon_a_than.png", "shade": "tree", "shadow": { "group": "tree", "roots": 0.36, "pool": [0.66, 0.74, 140] }, "block": "trunk" },
+    { "match": "cay_lon_b_than.png", "shade": "tree", "shadow": { "group": "tree", "roots": 0.3, "pool": [0.66, 0.74, 140] }, "block": "trunk" },
+    { "match": "cay_lon_*_tan.png", "crown": true, "shade": "crown", "shadow": { "group": "crown" } },
+    { "match": "cay_nho_*.png", "shade": "young", "shadow": { "group": "sapling", "roots": 0.15, "pool": [0.66, 0.74, 140] }, "block": "trunk" },
+
+    { "match": "bui_*.png", "shade": "plant", "shadow": { "group": "mound" }, "block": "bush" },
+    { "match": "lau_say_*.png", "shade": "plant", "shadow": { "group": "mound" } },
+    { "match": "la_sen_*.png", "shade": null, "shadow": { "group": "mound" } },
+    { "match": "hoa_thap_*.png", "shade": null, "shadow": { "group": "mound" } },
+    { "match": "soi_*.png", "shade": null, "shadow": { "group": "mound" } },
+    { "match": "goi_y_*.png", "shade": null, "shadow": { "group": "mound" } },
+    { "match": "phu_khu_an.png", "shade": null, "shadow": { "group": "mound" } },
+
+    { "match": "da_*.png", "shade": "stone", "shadow": { "group": "mound" }, "block": "rock" },
+    { "match": "bo_dat_*.png", "shade": null, "shadow": { "group": "mound" }, "block": "rock" },
+
+    { "match": "adv_map_forest_landmark_*.png", "parts": { "size": [397, 472], "boxes": [[18, 62, 92, 228], [88, 4, 174, 166], [146, 72, 252, 206], [232, 8, 320, 164], [312, 80, 390, 238], [76, 188, 136, 304], [254, 188, 314, 308], [144, 216, 248, 366], [6, 254, 82, 400], [318, 258, 392, 398], [68, 334, 170, 472], [244, 326, 340, 470]] }, "shade": "marker", "shadow": { "group": "stones", "contact": 190, "cast": 120 }, "block": "rock" },
+
+    { "match": "cong_*.png", "shade": "stone", "shadow": { "group": "arch" }, "block": "rock" },
+    { "match": "kho_vach_sau.png", "shade": "stone", "shadow": { "group": "wall", "offset": [26, 40] } },
+    { "match": "kho_vach_trai.png", "shade": "stone", "shadow": { "group": "wall", "offset": [48, 20] } },
+    { "match": "kho_vach_phai.png", "shade": "stone", "shadow": { "group": "wall", "offset": [36, 22] } },
+    { "match": "phong_an_*.png", "switchable_shadow": true, "shade": "stone", "shadow": { "group": "seal", "posts": 90 } },
+
+    { "match": "cau_lan_*.png", "shade": null, "shadow": { "group": "rail" } },
+    { "match": "cau_*.png", "shade": null, "shadow": { "group": "none" } }
+  ]
+}

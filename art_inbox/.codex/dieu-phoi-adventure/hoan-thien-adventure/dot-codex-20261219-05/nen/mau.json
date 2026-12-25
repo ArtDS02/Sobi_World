@@ -1,0 +1,78 @@
+{
+ "I/nen_turtle_thuong": {
+  "tep": "art_inbox\\.codex\\sobi-monsters\\nen\\chon\\nen_turtle_thuong.png",
+  "sha": "a00d516f46b0e18d0d7659d3eb6ea7c9bc0a9099024a6537fcd959ac7ac93b95",
+  "nguon": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/nen/goc/nen_turtle_thuong-1.png",
+   "sha256": "8698957670974c04ee234ddd35c09c5706c9e16fa8c83b4b41d6185e279f08d5"
+  },
+  "cat": [
+   36,
+   41,
+   1636,
+   941
+  ],
+  "kiem": {
+   "cb_pig_knight_idle": {
+    "vi_tri": [
+     427,
+     492
+    ],
+    "co": [
+     116,
+     125
+    ],
+    "nhan_vat": [
+     54.59296522275617,
+     80.16768019140665
+    ],
+    "nen": [
+     8.28832319591033,
+     52.40454590768617
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_old_treant_idle_1": {
+    "vi_tri": [
+     807,
+     307
+    ],
+    "co": [
+     430,
+     311
+    ],
+    "nhan_vat": [
+     40.70912080502671,
+     101.76175242297691
+    ],
+    "nen": [
+     12.908654901347553,
+     46.41588527302813
+    ],
+    "dat": true,
+    "goc_dat": true
+   },
+   "adv_enemy_forest_wolf_idle_1": {
+    "vi_tri": [
+     1299,
+     483
+    ],
+    "co": [
+     149,
+     120
+    ],
+    "nhan_vat": [
+     23.836503992264507,
+     87.13712018579446
+    ],
+    "nen": [
+     7.992990328715936,
+     51.68473001741823
+    ],
+    "dat": true,
+    "goc_dat": true
+   }
+  }
+ }
+}

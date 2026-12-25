@@ -1,0 +1,17 @@
+{
+ "note": "Đỉnh Núi",
+ "region": "nui",
+ "landmark": {
+  "scale": 1.35
+ },
+ "cover": [
+  "nui/mai_da_thong_b"
+ ],
+ "put": {
+  "nui/gai_da_a": "36,6 6,20 44,22*.9",
+  "nui/gai_da_b": "33,22 2,8",
+  "nui/ong_dong_a": "40,6*.8",
+  "nui/tinh_the_quang_a": "10,22 24,24 42,18",
+  "nui/thong_kho_b": "18,6*.8 40,24*.8"
+ }
+}

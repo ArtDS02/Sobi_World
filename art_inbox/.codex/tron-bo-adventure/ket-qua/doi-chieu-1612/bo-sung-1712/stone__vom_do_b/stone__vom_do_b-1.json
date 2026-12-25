@@ -1,0 +1,14 @@
+{
+  "prompt": "Create one collapsed doorway arch remnant from a drowned city after ebb tide. Distinct variant B: a single thick left square pier, narrowing toward a visibly CURVED clockwise hook of four huge wedge stones extending RIGHT, ruptured before the apex with jagged broken end. The rest, including right post, is missing. A modest pile of two fallen voussoirs leaning directly against its foot, blocking passage, all joined. Salt-eroded worn edges, very sparse tiny muted barnacles at foot. A tall, slightly leaning asymmetric silhouette, about 80 percent as wide as tall. Match the wet dark basalt stone of the first image's walls. One step darker than the last reference. Dominant muted smoky graphite with a hint of violet (#514f55), deep sides (#36343c), soft taupe tops (#807971), just a few warm chips (#a49584). Restrained low contrast in dim light, no white, no pale surfaces.\nFirst image is area palette reference only. Second shows painting technique. Last image shows a DIFFERENT variant in the same set; do not copy or mirror. Three quarter overhead view like the last reference, front-facing and broad upper surfaces visible. Original 2D hand-painted cozy game world map prop. Clean broad tactile brush marks, local thin edges, warm grazing light from upper LEFT, cool shadows to lower right. Deepest shadows inside the object near the feet. Fully isolated, large centered, clear margins all sides. Real transparent alpha background INCLUDING EVERY gap between elements, no shadow on the ground. No floating scraps, ground, grass, base plate, haze, people, effects, labels, text, logo or watermark. No thick outline, vector art, pixel art, glossy 3D or photorealism.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/thanh_chim/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/thanh_chim/stone__vom_do_a.png"
+  ],
+  "transparent_background": true,
+  "change": "Hạ mức sáng và giới hạn vùng bắt sáng của đá theo tường tối trong tranh khóa.",
+  "id": "stone__vom_do_b",
+  "attempt": 1,
+  "luot_cu": 3,
+  "bo_sung": 1
+}

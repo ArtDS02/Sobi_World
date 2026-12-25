@@ -13,11 +13,14 @@ import {
   type PopupShell,
 } from '../../../ui/components/popup';
 import { createToaster } from '../../../ui/components/toast';
+import { createFarmDock } from './farmDock';
 import { renderHud } from './components/hud';
+import { farmSideMenu } from './farmSideMenu';
+import { plazaHud } from './plazaHud';
 import { openBreedDialog } from './breedDialog';
 import { openPedigreeDialog } from './heredityViews';
 import type { FarmGoto } from '../logic/summary';
-import type { AppOptions, FarmPick, MountedApp, Place } from './appTypes';
+import { AREA_PLACE, type AppOptions, type FarmPick, type MountedApp, type Place } from './appTypes';
 import { setIconSource } from '../../../ui/components/icon';
 import { el, patch } from '../../../ui/dom';
 import { goalsDot } from '../../../ui/goals/goalsVm';
@@ -27,6 +30,7 @@ import { localDay } from '../../../ui/localDay';
 import { openRenameDialog, openSellDialog, openTroughDialog } from './dialogs';
 import { renderFarmHint } from './screens/farmScreen';
 import type { ShopTab } from './screens/shopScreen';
+import { bagViewHandler, defaultInventoryView, PLACE_BAG_TAB, type InventoryView } from './screens/inventoryVm';
 import { settingsHandlers } from './settingsHandlers';
 import { panelHandlers } from './panelHandlers';
 import { renderPanel, type PanelCtx } from './panels';
@@ -41,6 +45,8 @@ interface UiState {
   shopTab: ShopTab;
   /** The orders panel: the plaza's board or the farm's pig orders. */
   ordersTab: OrdersTab;
+  /** The bag's Area tab, category chip, search and sort (decision 038). */
+  inventory: InventoryView;
 }
 
 export type { AppOptions, FarmCanvas, FarmPick, FarmPickAction, MountedApp } from './appTypes';
@@ -53,16 +59,16 @@ export function mountApp(
 ): MountedApp {
   document.title = vi.app.title;
   setIconSource(opts.assets ? (id) => opts.assets?.url(id) ?? null : null);
-  const ui: UiState = { place: 'area', panel: null, selectedPigId: null, shopTab: 'pigs', ordersTab: 'board' };
+  const ui: UiState = { place: 'area', panel: null, selectedPigId: null, shopTab: 'pigs', ordersTab: 'board', inventory: defaultInventoryView() };
   const topbar = el('header', { class: 'topbar' });
-  const banner = el('div', { class: 'app__banner' });
-  const saveBanner = el('div', { class: 'app__banner' });
+  const [banner, saveBanner] = [el('div', { class: 'app__banner' }), el('div', { class: 'app__banner' })];
   // Fixed host for the Phaser canvas: never passed to patch(), so it is never replaced.
   const stage = el('div', { class: 'app__stage' });
   const hint = el('div', { class: 'app__hint-host' });
   const coach = el('div', { class: 'app__coach-host' });
   const appEl = el('div', { class: 'app' });
-  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, hint, coach);
+  const dock = createFarmDock();
+  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, dock.host, hint, coach);
   // Status screens (loading / recovery) only; the game itself is the canvas plus popups.
   const main = el('main', { class: 'app__main' });
   const popupHost = el('div', { class: 'app__popup' });
@@ -121,7 +127,7 @@ export function mountApp(
     const save = store.getSnapshot().save;
     if (save) openTroughDialog(dialogs, save, now(), act, units);
   };
-  const { shop, inventory } = panelHandlers({
+  const { shop, inventory: bagHandlers } = panelHandlers({
     store,
     dialogs,
     now,
@@ -133,6 +139,7 @@ export function mountApp(
       rerender();
     },
   });
+  const inventory = { ...bagHandlers, view: bagViewHandler(ui, rerender, popupHost) };
   const settings = settingsHandlers({
     store,
     now,
@@ -151,10 +158,7 @@ export function mountApp(
         ui.selectedPigId = to.id;
         go('pig');
       } else if (to.target === 'trough') openTrough();
-      else if (to.target === 'garden') opts.goPlace?.('sobi_garden');
-      else if (to.target === 'aquarium') opts.goPlace?.('sobi_aquarium');
-      else if (to.target === 'cloud') opts.goPlace?.('sobi_cloud');
-      else if (to.target === 'adventure') opts.goPlace?.('sobi_adventure');
+      else if (to.target in AREA_PLACE) opts.goPlace?.(AREA_PLACE[to.target as keyof typeof AREA_PLACE]);
       else go(to.target === 'well' ? 'well' : 'orders');
     },
     dialogHost: dialogs,
@@ -166,6 +170,7 @@ export function mountApp(
     hasBackups: !!opts.hasBackups,
   });
   const go = (id: PanelId | null) => {
+    if (id === 'inventory' && ui.panel !== 'inventory') ui.inventory = defaultInventoryView(PLACE_BAG_TAB[ui.place]);
     ui.panel = id;
     if (id !== 'pig') ui.selectedPigId = null;
     if (id === 'settings') session.loadBackups();
@@ -174,10 +179,12 @@ export function mountApp(
   const offHotkeys = bindHotkeys({
     input: opts.input,
     panel: () => ui.panel,
-    dialogOpen: () => dialogs.childElementCount > 0,
+    // Any dialog counts, the shell's and the ones an Area opens in its own layer (cloud, garden, aquarium…).
+    dialogOpen: () => dialogs.childElementCount > 0 || document.querySelector('.c-dialog') !== null,
     go,
+    dock: () => ui.place === 'area' && dock.toggle.toggle(),
   });
-  const offSettings = [opts.keySettings, opts.characterChoice, opts.displayChoice].map((c) => c?.subscribe(() => ui.panel === 'settings' && rerender()));
+  const offSettings = [opts.keySettings, opts.displayChoice].map((c) => c?.subscribe(() => ui.panel === 'settings' && rerender()));
 
   // The guide: the "next step" chip and the Area's NPC (absent in DOM tests of the farm alone).
   const guide = opts.world && createGuideLayer({
@@ -189,15 +196,13 @@ export function mountApp(
     place: () => ui.place,
     dialogs,
     covered: () => ui.panel !== null || dialogs.childElementCount > 0 || !!opts.overlayModal?.(),
+    ...(opts.guideCompact ? { compact: opts.guideCompact } : {}),
     go: (to) => {
       if (to.target === 'panel') go(to.id as PanelId);
       else if (to.target === 'pig' && to.id) { ui.selectedPigId = to.id; go('pig'); }
       else if (to.target === 'trough') openTrough();
       else if (to.target === 'well') go('well');
-      else if (to.target === 'garden') opts.goPlace?.('sobi_garden');
-      else if (to.target === 'aquarium') opts.goPlace?.('sobi_aquarium');
-      else if (to.target === 'cloud') opts.goPlace?.('sobi_cloud');
-      else if (to.target === 'adventure') opts.goPlace?.('sobi_adventure');
+      else if (to.target in AREA_PLACE) opts.goPlace?.(AREA_PLACE[to.target as keyof typeof AREA_PLACE]);
     },
   });
   if (guide) worldEl.append(guide.host);
@@ -224,17 +229,15 @@ export function mountApp(
   function render(snap: FarmSnapshot) {
     const ready = snap.status === 'ready' && !!snap.save;
     appEl.classList.toggle('is-ready', ready);
-    appEl.classList.toggle('is-plaza', ui.place === 'plaza');
-    appEl.classList.toggle('is-garden', ui.place === 'garden');
-    appEl.classList.toggle('is-aquarium', ui.place === 'aquarium');
-    appEl.classList.toggle('is-cloud', ui.place === 'cloud');
-    appEl.classList.toggle('is-adventure', ui.place === 'adventure');
+    for (const p of ['plaza', 'garden', 'aquarium', 'cloud', 'adventure'] as const) appEl.classList.toggle(`is-${p}`, ui.place === p);
     appEl.classList.toggle('is-reduced-motion', !!snap.save?.settings.reduceMotion);
     farm?.setSelected(ui.selectedPigId);
     patch(banner, snap.readOnly ? renderMultiTabBanner() : null);
     patch(saveBanner, session.banners(snap));
     if (snap.status !== 'ready' || !snap.save) {
       patch(topbar, null);
+      dock.hide();
+      side.render(null);
       patch(hint, null);
       patch(coach, null);
       renderPopup(null);
@@ -254,9 +257,14 @@ export function mountApp(
       ui.place === 'garden' || ui.place === 'aquarium' || ui.place === 'cloud' || ui.place === 'adventure' ? null : renderHud(save, {
         place: ui.place, now: now(), gems: opts.gems?.() ?? null, go, leave: opts.leave, openTrough: () => openTrough(),
         selectPig: (pigId) => { ui.selectedPigId = pigId; go('pig'); },
+        act: handlers.act,
         goalsDot: opts.world && opts.world.save() ? goalsDot(opts.world.save()!, opts.world.goals, localDay(now())) : 0,
+        plaza: ui.place === 'plaza' ? plazaHud(opts, toast) : undefined,
+        dock: { control: dock.toggle, forceOpen: session.coachNeedsDock(snap) },
       }),
     );
+    if (ui.place !== 'area') dock.hide();
+    side.render(ui.place === 'area' ? save : null);
     patch(coach, ui.place === 'area' ? session.coach(snap) : null);
     patch(main, null);
     farm?.setVisible(true); // after main is emptied, so the canvas measures its final host
@@ -265,6 +273,7 @@ export function mountApp(
     guide?.sync();
   }
 
+  const side = farmSideMenu(worldEl, { now, openSlots: () => ((ui.shopTab = 'slots'), go('shop')), openShop: () => go('shop'), openBag: () => go('inventory') });
   const offState = store.subscribe(render);
   rerender();
   return {
@@ -281,6 +290,7 @@ export function mountApp(
       offState();
       for (const off of offSettings) off?.();
       offHotkeys();
+      dock.toggle.dispose();
       farm?.destroy();
     },
   };

@@ -1,0 +1,6 @@
+Quyết định của tôi:
+1) Dung lượng: chọn C WebP 90. Giữ PNG gốc trong art_inbox. Trước khi thay, chụp trận thật so viền và chi tiết với bản PNG trên ít nhất 5 loài; lỗi thấy rõ thì báo, không thay. Không push, không viết lại lịch sử Git.
+2) Chân Núi: trước khi dùng lượt, thử nắn lưới ở hai cổ hẹp trong luật lệch tranh–lưới (ô đi được trông như đá dưới 50%), giữ mép atlas. Nếu vẫn dưới 4,5 ô thì cấp thêm 1 lượt theo đề xuất M5.
+3) Mở luôn Bãi Vỏ Sò và Vịnh Đắm Tàu theo cách U9 (chấm lại trước, tối đa 3 lượt mỗi ca), không chờ Chân Núi. Mở lô khi ≥ 2/3 ca đạt.
+4) 48 bộ trận chưa có quái trong enemies.json: giữ nguyên, không thêm gameplay.
+Xác nhận phạm vi: Đổi định dạng cả 81 bộ, giữ PNG gốc và không thêm gameplay.

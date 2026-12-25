@@ -1,0 +1,25 @@
+{
+  "id": "wood__gian_giao_a",
+  "luot": 1,
+  "luot_cu": 3,
+  "bo_sung": 1,
+  "chon": 1,
+  "diem": 8,
+  "loi": "",
+  "da_loai": [],
+  "dung_sai": [],
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        131,
+        169,
+        100
+      ],
+      "file": "kiem/1/so.json"
+    }
+  ],
+  "sha256": "83dfa73479d29d543c8d506a8a9322e1b87bd7d823dce2640770ab2c9dd08e24",
+  "chu_duyet": false,
+  "nhan_xet": "Giàn gỗ thấp ngang, thang trước bên phải, dây cuộn và búa. Các khe nan, giằng và thang trong. Chân trước lệch chiều sâu, lấy hàng chân thang dưới cùng làm mốc. Khác mẫu b cao, mái vải."
+}

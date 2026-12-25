@@ -1,0 +1,46 @@
+objects of map_coast_cove (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_c3_grotto        closed   vat/obj-chest_c3_grotto-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_c3_grotto        open     vat/obj-chest_c3_grotto-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_c3_cliff         closed   vat/obj-chest_c3_cliff-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_c3_cliff         open     vat/obj-chest_c3_cliff-open.png        80x66    wood__chung__ruong_go_mo x1
+chest   chest_c3_boss          closed   vat/obj-chest_c3_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_c3_boss          open     vat/obj-chest_c3_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+chest   chest_c3_shore         closed   vat/obj-chest_c3_shore-closed.png      78x62    wood__chung__ruong_bac x1
+chest   chest_c3_shore         open     vat/obj-chest_c3_shore-open.png        78x64    wood__chung__ruong_bac_mo x1
+spring  spring_c3              default  vat/obj-spring_c3-default.png          88x72    magic__chung__suoi_hoi_bien x1
+npc     npc_c3_shrine          default  vat/obj-npc_c3_shrine-default.png      62x62    character__chung__traveler x1
+lore    lore_c3                default  vat/obj-lore_c3-default.png            70x66    stone__chung__bia_bien x1
+portal  map_coast_cove         off      vat/obj-map_coast_cove-off.png        144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_coast_cove         on       vat/obj-map_coast_cove-on.png         144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n9_west           locked   vat/obj-exit_n9_west-locked.png       108x198   wood__chung__loi_bien_duong_khoa_doc x1
+exit    exit_n9_west           open     vat/obj-exit_n9_west-open.png         108x196   wood__chung__loi_bien_duong_mo_doc x1
+exit    exit_n9_north          locked   vat/obj-exit_n9_north-locked.png      136x82    wood__chung__loi_bien_duong_khoa_ngang x1
+exit    exit_n9_north          open     vat/obj-exit_n9_north-open.png        135x82    wood__chung__loi_bien_duong_mo_ngang x1
+prop    prop_adv_lm_c3@42,21   default  vat/v069.png                          208x166   scene piece moc (retouched game art)
+18 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_coast_cove\contact-sheet.png
+g_c3_boss        closed=True  open=True  ok
+g_c3_a           closed=True  open=True  ok
+g_c3_b           closed=True  open=True  ok
+g_c3_c           closed=True  open=True  ok
+g_c3_d           closed=True  open=True  ok
+g_c3_e           closed=True  open=True  ok
+g_c3_f           closed=True  open=True  ok
+g_c3_g           closed=True  open=True  ok
+g_c3_h           closed=True  open=True  ok
+g_c3_i           closed=True  open=True  ok
+exit_n9_west     closed=True  open=True  ok
+exit_n9_north    closed=True  open=True  ok
+npc_c3_shrine    closed=True  open=True  ok
+chest_c3_grotto  closed=True  open=True  ok
+chest_c3_cliff   closed=True  open=True  ok
+chest_c3_boss    closed=True  open=True  ok
+chest_c3_shore   closed=True  open=True  ok
+spring_c3        closed=True  open=True  ok
+lore_c3          closed=True  open=True  ok
+cover_c3_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_coast_beach closed=True  open=True  ok
+spawn_from_coast_reef closed=True  open=True  ok
+walk check: 23 places, 0 failing

@@ -1,8 +1,12 @@
 // Admin guide inside the dashboard (DECISIONS AD-1): one section per module with purpose, steps, a
-// real workflow and pitfalls. Pages link here with "❔ Hướng dẫn" (#/guide/<section>).
+// real workflow and pitfalls. Each page's "❔ Hướng dẫn" opens its section in a popup (openGuide), so the work on the page stays
+// where it is; the whole guide is also a page (#/guide/<section>).
 import { esc } from './labels';
+import { openModal } from './modal';
+import { optionHtml } from './richSelect';
+import { WORLD_SECTIONS } from './guideWorld';
 
-interface Section {
+export interface GuideSection {
   id: string;
   icon: string;
   title: string;
@@ -12,32 +16,39 @@ interface Section {
   notes: string[];
 }
 
-const SECTIONS: Section[] = [
+const BASE_SECTIONS: GuideSection[] = [
   {
-    id: 'overview', icon: '🏡', title: 'Tổng quan Dashboard',
-    purpose: 'Công cụ dev (npm run admin, cổng 5175) sửa đúng các file game đọc: bảng heo, manifest asset, sản phẩm, luật phối giống, layout, ngày/đêm và save người chơi. Không có trong bản cài đặt gửi người chơi.',
-    steps: ['Chạy npm run admin, mở http://localhost:5175/admin.html.', 'Chân thanh bên trái phải là “● Đang nối data game” — nếu “○ Chỉ đọc” thì mọi nút lưu bị khoá.', 'Mỗi trang có nút 💾 Lưu riêng; dashboard kiểm lỗi trước, API kiểm lại lần nữa rồi mới ghi file.', 'Dữ liệu game (heo, asset, shop, luật…): game dev (npm run dev / dev:desktop) tự tải lại. Save người chơi: game đang mở tự tải lại save vừa lưu.', 'Bản cài đặt (SobiFarm.exe) chỉ có dữ liệu game mới sau khi build lại installer — xem 🎮 Desktop Game.'],
-    example: ['Thẻ “Vấn đề cần xử lý” → bấm → trang Kiểm tra dữ liệu → mở heo bị lỗi → sửa → 💾 Lưu vào game.'],
-    notes: ['Mọi file được ghi là file nguồn trong git: xem lại bằng git diff trước khi commit.', 'Sau khi lưu file config (.ts), trang tự tải lại — đó là bình thường.'],
+    id: 'overview', icon: '🏠', title: 'Tổng quan Dashboard',
+    purpose: 'Công cụ dev (npm run admin, cổng 5175) sửa đúng các file game đọc: nội dung của cả 5 khu (Nội dung game), giống heo, manifest asset, cửa hàng, luật phối giống, bố cục, ngày/đêm — và save của người chơi. Không có trong bản cài đặt gửi người chơi.',
+    steps: ['Chạy npm run admin, mở http://localhost:5175/admin.html.', 'Chân thanh bên trái phải là “● Đang nối dữ liệu game” — nếu “Chỉ đọc” thì mọi nút lưu bị khoá.', 'Mỗi trang có nút 💾 Lưu riêng; dashboard kiểm lỗi trước, API kiểm lại bằng luật của game rồi mới ghi file.', 'Lưu xong dữ liệu game, trang tự tải lại để đọc dữ liệu mới (nếu còn bản nháp khác chưa lưu, trình duyệt hỏi trước). Bản nháp của trang Nội dung game được giữ lại qua lần tải lại.', 'Admin không tự tải lại khi ai đó sửa code (tránh mất bản nháp): sửa code admin thì bấm F5.'],
+    example: ['Thẻ khu Garden → “13 cây trồng” → mở thẳng file cây trồng trong Nội dung game.'],
+    notes: ['Mọi file được ghi là file nguồn trong git: xem lại bằng git diff trước khi commit.', 'Chấm vàng cạnh mục menu = trang đó còn thay đổi chưa lưu.'],
+  },
+  {
+    id: 'checks', icon: '🔎', title: 'Kiểm tra dữ liệu, so sánh cân bằng, phím tắt',
+    purpose: 'Trang Kiểm tra dữ liệu quét mọi file Nội dung game: tham chiếu hỏng (id trỏ tới hàng không tồn tại), ảnh chưa có trong manifest, hàng thiếu tên tiếng Anh, và ô “Dùng ở đâu” cho một id. Trang So sánh cân bằng đặt số liệu của một danh sách cạnh nhau, tô vàng ô lệch từ 2 độ lệch chuẩn.',
+    steps: ['Mở 🔎 Kiểm tra dữ liệu: huy hiệu đỏ ở thanh bên là số tham chiếu hỏng.', 'Trước khi xoá hoặc đổi id: gõ id vào “Dùng ở đâu”; hộp thoại Lưu cũng cảnh báo khi hàng bị xoá vẫn còn chỗ dùng.', 'Lưu một file: hộp thoại liệt kê thay đổi (tên thay vì id), bản cũ tự được sao lưu (🕘 Sao lưu, giữ 20 bản mới nhất).', '⬇ Xuất / ⬆ Nhập: tải bản nháp của file về hoặc nạp file JSON (game kiểm trước khi thành bản nháp).', 'Phím tắt: Ctrl+K tìm nhanh, Ctrl+S lưu trang, Esc đóng, ? xem bảng phím tắt. Thanh bên: bấm tên nhóm để thu gọn, ▤ chỉ biểu tượng.', 'Header hiện “N trang chưa lưu” và 💾 Lưu tất cả khi nhiều trang còn bản nháp.'],
+    example: ['Xoá vật phẩm item_manure: Dùng ở đâu cho thấy 2 chỗ dùng (đơn hàng, Garden) → sửa hai chỗ đó trước.'],
+    notes: ['Ảnh chờ phase art không phải lỗi: xem docs/ASSET_TODO.md.', 'Sao lưu nằm trong .admin-backups/ (không vào git, không vào bản game).'],
   },
   {
     id: 'users', icon: '👤', title: 'Người chơi (save)',
-    purpose: 'Game chơi đơn, offline: mỗi “người chơi” là một save. Xem và sửa vàng, kho đồ, heo, tiến trình, trạng thái game theo từng nhóm — không sửa JSON tuỳ ý.',
-    steps: ['Thử thế giới động (GĐ12): Người chơi → mở save → Trạng thái game → “Thế giới sống (bật thử)”: xem lịch 14 ngày (thời tiết, lễ hội, Thương nhân), ép thời tiết / lễ hội / Thương nhân mọi ngày, cộng Vé Lễ Hội → 💾 Lưu. Trả công tắc về “Theo lịch” khi thử xong.', 'Thử thế giới sống: Người chơi → mở save → Trạng thái game → ⏩ Tua thời gian (+1 giờ / +1 ngày / +7 ngày) → 💾 Lưu → mở game: game bù đúng khoảng đó và hiện màn hình “Trong lúc bạn vắng mặt”.', 'Mục Người chơi liệt kê save trong %APPDATA%\\SobiWorld*\\saves* (và thư mục Sobi Farm cũ %APPDATA%\\Un In Homemade*, game đã chép sang SobiWorld ở lần chạy đầu): “Bản dev” = save của CẢ npm run dev (trình duyệt) VÀ npm run dev:desktop; “Bản cài đặt” = save của bản cài. File .json từ máy khác: “📂 Mở file save”.', 'Mở một save → chọn tab Hồ sơ / Tiền tệ / Kho đồ / Heo / Tiến trình / Trang trí & thành tích / Trạng thái game.', 'Sửa trong tab, bấm “Áp dụng” (kiểm bằng chính schema save của game). Tặng / đổi giống heo: bấm thẻ ảnh heo (tìm, lọc độ hiếm / chủ đề, sắp xếp).', 'Bấm 💾 Lưu vào save — game đang mở tự tải lại save mới trong vài giây; khởi động lại vẫn giữ.'],
-    example: ['Tặng 10.000 vàng: Tiền tệ → đặt Vàng = số mới → Áp dụng → Lưu. Lịch sử giao dịch có dòng “Điều chỉnh của quản trị”.', 'Tặng heo vừa tạo từ asset mới: Asset nguồn → Nhập → Tạo heo → 💾 Lưu vào game → Người chơi → Heo → ＋ Tặng heo → bấm thẻ heo đó.', 'Kiểm heo ốm: tab Heo, cột Tình trạng; sửa → bỏ “Đang ốm”.'],
-    notes: ['Không cần đóng game: game không bao giờ ghi đè save do dashboard vừa lưu (nó tải lại bản mới). Nếu game tự lưu sau khi bạn mở, dashboard áp lại thay đổi của bạn lên bản mới nhất.', 'Thao tác trong game đúng lúc dashboard lưu có thể mất (thay đổi của dashboard thắng).', 'Mỗi lần lưu, bản cũ vào backups/ (khôi phục được trong game).', 'Reset / Xoá save phải gõ xác nhận; “Xoá” chỉ chuyển save vào backups, không xoá vĩnh viễn.', 'Chỉ đọc (game tự sinh): lịch sử giao dịch, lịch sử phối giống, giờ hộp quà kế tiếp.'],
+    purpose: 'Game chơi đơn, offline: mỗi “người chơi” là một save thế giới (5 khu). Xem và sửa tiền (Sobi Coin, Ngọc, Vé Lễ Hội), túi đồ, KN và khu đã mở, bộ sưu tập, thành tựu, dữ liệu từng khu, thế giới sống và thời gian.',
+    steps: ['Mục Người chơi liệt kê save trong %APPDATA%\\SobiWorld*\\saves*: “Bản dev” = save của npm run dev và npm run dev:desktop; “Bản cài đặt” = bản cài. File .json từ máy khác: “📂 Mở file save”.', 'Mở một save → chọn tab. Mỗi thay đổi áp ngay vào bản nháp (ô số: gõ rồi Enter hoặc bấm ra ngoài; công tắc: ngay lập tức) — không còn bước “Áp dụng”.', 'Hộp vàng phía trên liệt kê điều game sẽ từ chối (kiểm bằng đúng schema save của game và của từng khu) và khoá nút Lưu cho tới khi sửa hết.', 'Bấm 💾 Lưu vào save — game đang mở tự tải lại save mới trong vài giây; bản cũ vào backups/.', 'Tab từng khu (Garden, Aquarium, Cloud, Adventure, và “Dữ liệu Nông trại”) hiện mọi trường game lưu cho khu đó: danh sách dài chọn dòng bên trái, sửa bên phải.', 'Tab Thế giới & thời gian: lịch 14 ngày + công tắc thử (thời tiết / lễ hội / Thương nhân), ⏩ Tua thời gian cho mọi khu, Bảng đơn & mục tiêu ngày.'],
+    example: ['Tặng 10.000 Sobi Coin: tab Ví → “+10.000” (hoặc gõ số mới rồi Enter) → Lưu. Lịch sử có dòng “Điều chỉnh của quản trị”.', 'Tặng heo: tab Sobi Farm → ＋ Tặng heo → bấm thẻ ảnh giống heo.', 'Mở khu Cloud sớm để thử: tab Tiến trình & khu → bật Sobi Cloud (dữ liệu khởi đầu được tạo) → Lưu.', 'Thử một ngày vắng nhà: tab Thế giới & thời gian → +1 ngày → Lưu → mở game.'],
+    notes: ['Không cần đóng game: nếu game tự lưu sau khi bạn mở, dashboard áp lại thay đổi của bạn lên bản mới nhất (thay đổi của dashboard thắng).', 'Mở save khác khi còn thay đổi chưa lưu: dashboard hỏi trước.', 'Reset / Xoá save phải gõ xác nhận; “Xoá” chỉ chuyển save vào backups, không xoá vĩnh viễn.', 'Tab Nâng cao: sửa JSON cả save (kiểm như khi game mở) và tải bản nháp về.'],
   },
   {
-    id: 'numbers', icon: '🔢', title: 'Số liệu (thời gian, sức khỏe, giá trị, cân bằng)',
-    purpose: 'Mọi con số của thế giới sống (GĐ2): bước mô phỏng, trần bù offline 30 ngày, bệnh / nguy kịch / chết, ân hạn, bảo vệ người mới, hệ số giá (chất lượng, cân nặng, chợ), đói / sạch / năng lượng, phân, máng ăn.',
-    steps: ['Mở Số liệu, chọn nhóm cần chỉnh (mỗi nhóm là một file content/).', 'Sửa ô số, bấm 💾 Lưu <tên file>. Server chỉ chấp nhận thay đổi là số và kiểm bằng schema của game trước khi ghi.', 'Thời gian tính bằng mili-giây (ms) hoặc giây như ghi trên nhãn; 3.600.000 ms = 1 giờ.', 'Chạy lại game (hoặc F5 ở npm run dev) để thấy.'],
-    example: ['Muốn heo nguy kịch sau 24 giờ thay vì 48: shared/health.json → “Bệnh bao lâu thì nguy kịch” = 86400000.', 'Muốn máng cấp 2 chứa 100: farm/balance.json → TROUGH_LEVELS[1].capacity = 100.'],
-    notes: ['Không thêm / bớt phần tử hay đổi chữ ở đây — chỉ con số.', 'Đổi số không đổi save đang có: heo đang bệnh giữ giờ bệnh cũ, thang giá mới áp ngay khi xuất chuồng.', 'Để thử nhanh một ngày vắng nhà dùng Người chơi → Trạng thái game → ⏩ Tua thời gian.'],
+    id: 'content', icon: '📚', title: 'Nội dung game (mọi file content/)',
+    purpose: 'Mọi nội dung và con số của 5 khu: vật phẩm, công thức, cây, cá, hoa, quái, kỹ năng, vùng, lễ hội, thời tiết, cân bằng… Form dựng từ chính schema của game: sửa số, chữ, công tắc, chọn từ danh sách, thêm / nhân bản / xoá / đổi thứ tự dòng, bật trường tuỳ chọn.',
+    steps: ['Mở Nội dung game, chọn file (tìm theo tên). File có trang riêng (giống heo, cửa hàng Farm, phối giống heo, bố cục, ngày/đêm, mùa) dẫn sang trang đó.', 'Danh sách dài (vật phẩm, cá…): tìm và chọn dòng bên trái, sửa bên phải. ⧉ nhân bản dòng làm mẫu cho dòng mới (đổi mã id cho dòng mới).', 'Vật phẩm, trang trí, thành tựu: ô “Tên hiển thị” sửa tên / mô tả tiếng Việt và tiếng Anh trong bảng chuỗi của game.', 'Ô đỏ / hộp vàng = game sẽ từ chối. Bấm 💾 Lưu file: server kiểm bằng schema, không cho xoá id đã phát hành, sinh lại danh sách id, rồi nạp lại toàn bộ dữ liệu game; lỗi thì không ghi gì.'],
+    example: ['Thêm vật phẩm: Vật phẩm → chọn một vật phẩm giống loại → ⧉ → đổi id (vd. item_honey), giá, tên Việt/Anh → Lưu.', 'Heo nguy kịch sau 24 giờ: Sức khỏe → “Bệnh bao lâu thì nguy kịch” = 86400000 (gợi ý “≈ 1 ngày” hiện ngay dưới ô).'],
+    notes: ['Id đã phát hành không xoá được (save người chơi còn giữ): đặt enabled/active = false nếu file có trường đó.', 'Đổi số không đổi save đang có: giá trị mới áp từ lần game tính tiếp.', 'Chữ tiếng Anh của file content nằm ở content/i18n/en.json (npm run content:i18n liệt kê chữ còn thiếu).'],
   },
   {
     id: 'language', icon: '🌐', title: 'Ngôn ngữ (Việt / Anh)',
     purpose: 'Game có hai ngôn ngữ chọn trong Cài đặt (GĐ13). Chữ giao diện nằm ở src/i18n/vi.ts và src/i18n/en/; chữ trong file content (tên giống heo, NPC, kỹ năng, cá, hoa…) vẫn viết tiếng Việt trong content/*.json và bản tiếng Anh nằm ở content/i18n/en.json, khoá theo đường dẫn của chữ.',
-    steps: ['Thêm một mục mới có chữ (giống heo, cá, kỹ năng…) ở các trang Admin khác như thường.', 'Chạy npm run content:i18n: liệt kê mọi chữ trong content/ chưa có bản tiếng Anh (kèm khoá và chữ Việt).', 'Thêm bản dịch vào content/i18n/en.json theo đúng khoá đó, giữ nguyên các {tham_số}.', 'npm run check phải xanh: bài test “i18n” báo thiếu, thừa hoặc sai tham số.'],
+    steps: ['Thêm một mục mới có chữ (giống heo, cá, kỹ năng…) ở Nội dung game hoặc trang riêng như thường.', 'Chạy npm run content:i18n: liệt kê mọi chữ trong content/ chưa có bản tiếng Anh (kèm khoá và chữ Việt).', 'Thêm bản dịch vào content/i18n/en.json theo đúng khoá đó, giữ nguyên các {tham_số}.', 'npm run check phải xanh: bài test “i18n” báo thiếu, thừa hoặc sai tham số.'],
     example: ['Thêm heo PIG_NEW: sau khi lưu, npm run content:i18n in dòng “farm/species.json  species/PIG_NEW/nameVi  Heo Mới”; thêm “species/PIG_NEW/nameVi”: “New Pig” vào nhóm farm/species.json của en.json.'],
     notes: ['Đổi chữ Việt của một mục có sẵn không cần đổi gì ở en.json (khoá theo id, không theo chữ).', 'Mục chưa có bản dịch hiện chữ Việt khi chơi tiếng Anh; test chặn việc quên.', 'Ngôn ngữ, cỡ chữ, chế độ màu và rung màn hình là cài đặt theo máy (settings.json), không nằm trong save nên Admin không sửa.'],
   },
@@ -50,7 +61,7 @@ const SECTIONS: Section[] = [
   },
   {
     id: 'asset-source', icon: '📥', title: 'Asset nguồn',
-    purpose: 'Ảnh gốc trong asset/animals/asset/ và ảnh tải lên từ máy. Đưa ảnh vào game để tạo heo.',
+    purpose: 'Ảnh gốc trong asset/animals/sobi_farm/asset/ và ảnh tải lên từ máy. Đưa ảnh vào game để tạo heo.',
     steps: ['Lọc “Chưa dùng” để thấy ảnh mới.', '📥 Nhập vào game… (hoặc ⬆ Tải ảnh lên) → kiểm art id + tên hiển thị.', 'Bấm Nhập: ảnh được chép vào public/assets/pigs/base/ VÀ đăng ký dòng manifest cùng lúc.', 'Ảnh có trạng thái “Đã nhập → …”; nút “🐷 Tạo heo từ ảnh này” mở form tạo heo với ảnh đã chọn sẵn.'],
     example: ['Upload pig_pilot.png (512×512) → art id pig_pilot, tên “Heo Phi Công” → Tải lên → form Tạo heo mở sẵn → Lưu vào game.'],
     notes: ['Asset chỉ dùng được khi có đủ file + dòng manifest (type/collection species, status production). Trước bản sửa AD-1, nhập chỉ chép file nên không chọn được khi tạo heo — dùng Thư viện asset → “Đăng ký” cho ảnh cũ.', 'Ảnh phải là PNG vuông, chuẩn 512×512 nền trong, heo nhìn sang phải. Không ghi đè ảnh đang có.'],
@@ -111,17 +122,53 @@ const SECTIONS: Section[] = [
   },
 ];
 
+/** Every section: the World pages (Map Builder, battle tools) right after the overview of the dashboard. */
+const SECTIONS: GuideSection[] = [...BASE_SECTIONS.slice(0, 1), ...WORLD_SECTIONS, ...BASE_SECTIONS.slice(1)];
+
+const list = (items: string[], ordered = false) =>
+  `<${ordered ? 'ol' : 'ul'}>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</${ordered ? 'ol' : 'ul'}>`;
+
+const sectionBody = (s: GuideSection) => `<h4>🎯 Dùng để làm gì</h4><p>${esc(s.purpose)}</p>
+  <h4>🧭 Các bước</h4>${list(s.steps, true)}
+  <h4>💡 Ví dụ</h4>${list(s.example)}
+  <h4>⚠️ Lưu ý</h4>${list(s.notes)}`;
+
+/** The guide of a page in a popup (the page and its unsaved work stay as they are); another section can be picked inside. */
+export function openGuide(sectionId: string) {
+  let current = SECTIONS.find((s) => s.id === sectionId) ?? SECTIONS[0]!;
+  openModal({
+    title: '❔ Hướng dẫn',
+    submit: 'Đã hiểu',
+    wide: true,
+    body: `<div class="guide-pop">
+      <label class="field"><span>Mục</span><select data-guide-pick data-rich>${SECTIONS.map((s) => optionHtml(s.id, s.title, s.id === current.id, { icon: s.icon })).join('')}</select></label>
+      <div class="guide-pop__body" data-guide-body></div>
+      <p class="muted"><a href="#/guide/${esc(current.id)}" data-guide-full>Mở toàn bộ hướng dẫn (trang riêng)</a></p>
+    </div>`,
+    onOpen: (form) => {
+      const body = form.querySelector<HTMLElement>('[data-guide-body]')!;
+      const paint = () => {
+        body.innerHTML = `<h3>${current.icon} ${esc(current.title)}</h3>${sectionBody(current)}`;
+        form.querySelector<HTMLAnchorElement>('[data-guide-full]')!.href = `#/guide/${current.id}`;
+      };
+      form.querySelector<HTMLSelectElement>('[data-guide-pick]')!.addEventListener('change', (e) => {
+        current = SECTIONS.find((s) => s.id === (e.target as HTMLSelectElement).value) ?? current;
+        paint();
+        body.scrollTop = 0;
+      });
+      form.querySelector('[data-guide-full]')!.addEventListener('click', () => form.querySelector<HTMLButtonElement>('[data-mclose]')?.click());
+      paint();
+    },
+    onSubmit: () => undefined,
+  });
+}
+
 export function renderGuide(root: HTMLElement, section: string | null) {
-  const list = (items: string[], ordered = false) =>
-    `<${ordered ? 'ol' : 'ul'}>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</${ordered ? 'ol' : 'ul'}>`;
   root.innerHTML = `<div class="guide">
     <nav class="guide__toc panel">${SECTIONS.map((s) => `<a href="#/guide/${s.id}" class="${s.id === section ? 'is-active' : ''}">${s.icon} ${esc(s.title)}</a>`).join('')}</nav>
     <div class="guide__body">${SECTIONS.map((s) => `<section class="panel guide__section${s.id === section ? ' is-active' : ''}" id="guide-${s.id}">
       <h2>${s.icon} ${esc(s.title)}</h2>
-      <h4>🎯 Mục đích</h4><p>${esc(s.purpose)}</p>
-      <h4>🧭 Cách sử dụng</h4>${list(s.steps, true)}
-      <h4>💡 Ví dụ</h4>${list(s.example)}
-      <h4>⚠️ Lưu ý</h4>${list(s.notes)}
+      ${sectionBody(s)}
     </section>`).join('')}</div></div>`;
   if (section) root.querySelector(`#guide-${CSS.escape(section)}`)?.scrollIntoView({ block: 'start' });
 }

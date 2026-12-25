@@ -1,0 +1,638 @@
+[
+  {
+    "file": "insomnia_bat_corr_idle_1.png",
+    "hanh_dong": "idle",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_idle_2.png",
+    "hanh_dong": "idle",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_idle_3.png",
+    "hanh_dong": "idle",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_idle_4.png",
+    "hanh_dong": "idle",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      257,
+      276
+    ],
+    "diem_phat": [
+      313,
+      275
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      297,
+      276
+    ],
+    "diem_phat": [
+      359,
+      256
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      366,
+      276
+    ],
+    "diem_phat": [
+      477,
+      247
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      304,
+      276
+    ],
+    "diem_phat": [
+      362,
+      242
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_guard_1.png",
+    "hanh_dong": "guard",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_guard_2.png",
+    "hanh_dong": "guard",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_guard_3.png",
+    "hanh_dong": "guard",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      263,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_guard_4.png",
+    "hanh_dong": "guard",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_cast_1.png",
+    "hanh_dong": "cast",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ],
+    "diem_phat": [
+      339,
+      273
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_cast_2.png",
+    "hanh_dong": "cast",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ],
+    "diem_phat": [
+      340,
+      231
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_cast_3.png",
+    "hanh_dong": "cast",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ],
+    "diem_phat": [
+      350,
+      240
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_cast_4.png",
+    "hanh_dong": "cast",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ],
+    "diem_phat": [
+      342,
+      260
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      291,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      266,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      278,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      288,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      205,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      275,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ],
+    "diem_phat": [
+      351,
+      302
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ],
+    "diem_phat": [
+      332,
+      212
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      310,
+      276
+    ],
+    "diem_phat": [
+      388,
+      232
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      288,
+      276
+    ],
+    "diem_phat": [
+      347,
+      275
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      358
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      427
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      448
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      474
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      288,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      288,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      276
+    ],
+    "diem_phat": [
+      325,
+      275
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ],
+    "diem_phat": [
+      326,
+      229
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      290,
+      276
+    ],
+    "diem_phat": [
+      350,
+      240
+    ]
+  },
+  {
+    "file": "insomnia_bat_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      287,
+      276
+    ],
+    "diem_phat": [
+      327,
+      290
+    ]
+  }
+]

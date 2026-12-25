@@ -1,0 +1,77 @@
+{
+ "ca": {
+  "B/map_mountain_foot": {
+   "id": "B/map_mountain_foot",
+   "nguon": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+   "mau": "đất đá ≤1%",
+   "cp3": null,
+   "so_lat": 510,
+   "co_mau_be_rong": 44,
+   "loi_hai_phep": [
+    {
+     "at": [
+      56.875,
+      32.875,
+      97.97
+     ],
+     "px": [
+      1485.859375,
+      859.3159722222223
+     ],
+     "mau": 4.079694976076555,
+     "lab": 4.454694976076555,
+     "nguong": 4.5
+    }
+   ],
+   "M4": "truot",
+   "con": 1,
+   "cam": [
+    69,
+    905093
+   ]
+  },
+  "B/map_coast_beach": {
+   "id": "B/map_coast_beach",
+   "nguon": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+   "mau": "cát · kết luận chủ CP3",
+   "cp3": null,
+   "so_lat": 597,
+   "co_mau_be_rong": 0,
+   "loi_hai_phep": [],
+   "M4": "chua_kiem",
+   "con": 0
+  },
+  "B/map_coast_cove": {
+   "id": "B/map_coast_cove",
+   "nguon": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+   "mau": "cát · kết luận chủ CP3",
+   "cp3": null,
+   "so_lat": 339,
+   "co_mau_be_rong": 1,
+   "loi_hai_phep": [
+    {
+     "at": [
+      1.25,
+      10.5,
+      90
+     ],
+     "px": [
+      32.65625,
+      274.4583333333333
+     ],
+     "mau": 3.407819976076555,
+     "lab": 3.4338616427432216,
+     "nguong": 4
+    }
+   ],
+   "M4": "truot",
+   "con": 0
+  }
+ },
+ "M5": {
+  "da_xac_nhan": 0,
+  "toi_da": 1,
+  "can": 2,
+  "co_phieu": false
+ }
+}

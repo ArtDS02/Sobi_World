@@ -1,0 +1,33 @@
+{
+ "name": "Quần Đảo Neo Xích",
+ "focus": "dây neo",
+ "landmark": {
+  "nameVi": "Tảng núi trôi neo xích",
+  "x": 30,
+  "y": 16,
+  "w": 4,
+  "h": 4,
+  "map": "map_storm_isles"
+ },
+ "water": "biển mây hướng đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 14,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

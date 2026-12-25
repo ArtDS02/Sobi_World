@@ -1,0 +1,3 @@
+ground  median=87 p90=141 saturation=92
+bark__cay_lon_c_than.png           bark     (60, 81, 66) -> (60, 81, 66)  ok
+1 files, 0 failing

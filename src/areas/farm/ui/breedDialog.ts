@@ -9,7 +9,7 @@ import { boostOptions, boostPicker } from '../../../ui/components/boostPicker';
 import { breedPigs } from '../logic/actions/breedPigs';
 import { breedingVm, type ChildChanceVm, type PigCardVm } from './breedVm';
 import { actionButton } from './components/actionButton';
-import { openDialog } from '../../../ui/components/dialog';
+import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
 import { art } from '../../../ui/components/icon';
 import { rarityBadge } from '../../../ui/components/rarityBadge';
 import type { Act } from './dialogs';
@@ -72,23 +72,23 @@ export function openBreedDialog(
   askBreeder?: () => void,
 ) {
   const d = openDialog(host, vi.breed.title, undefined, 'breed');
-  if (askBreeder) {
-    d.footer.append(
-      el('button', {
-        class: 'c-button c-button--ghost',
+  const vm = breedingVm(save, pig, now);
+  // With nobody to pair there is nothing to cancel, so only the corner ✕ stays (standard §6).
+  useCozyFrame(d.body, { size: 'm', closeOnly: vm.partners.length === 0 });
+  d.body.classList.add('c-breed');
+  const asked = askBreeder
+    ? el('button', {
+        class: 'c-button c-breed__ask',
         text: vi.heredity.asked,
         attrs: { type: 'button' },
         on: { click: () => { d.close(); askBreeder(); } },
-      }),
-    );
-  }
-  d.body.parentElement?.classList.add('c-dialog__panel--wide');
-  d.body.classList.add('c-breed');
-  const vm = breedingVm(save, pig, now);
+      })
+    : null;
   if (vm.partners.length === 0) {
     d.body.append(
       el('div', { class: 'c-breed__pair is-solo' }, breedCard(vm.self, 'self')),
       el('p', { text: t(vi.breed.noPartners, { name: pig.name }) }),
+      ...(asked ? [asked] : []),
     );
     return;
   }
@@ -97,6 +97,7 @@ export function openBreedDialog(
   const pair = el('div', { class: 'c-breed__pair' }, breedCard(vm.self, 'self'), heart, partnerSlot);
   const grid = el('div', { class: 'c-breed__partners', attrs: { role: 'listbox' } });
   const result = el('div', { class: 'c-breed__result' });
+  const flowers = el('div');
   const slot = el('div');
   const boosts = boostOptions(save.inventory);
   let boost: string | undefined;
@@ -144,13 +145,13 @@ export function openBreedDialog(
     );
     const run: ActionVm['run'] = (st, c) => breedPigs(st, { pigAId: pig.id, pigBId: p.pigId, ...(boost ? { boostItem: boost as ItemId } : {}) }, c);
     const confirm = { ...p.confirm, run };
-    slot.replaceChildren(
+    flowers.replaceChildren(
       boostPicker(boosts, boost, (next) => {
         boost = next;
         select(current);
       }) ?? '',
-      actionButton(confirm, () => void act(run).then(d.close)),
     );
+    slot.replaceChildren(actionButton(confirm, () => void act(run).then(d.close)));
   };
   vm.partners.forEach((p, i) =>
     grid.append(
@@ -165,6 +166,7 @@ export function openBreedDialog(
         el('span', { class: 'c-breed__pick-name', text: p.card.name }),
         el('span', { class: 'c-breed__pick-breed', text: p.card.breedName }),
         el('span', { class: 'c-breed__pick-hearts', text: '♥'.repeat(p.hearts) }),
+        p.suggest ? el('span', { class: 'c-breed__pick-suggest', text: p.suggest }) : null,
       ),
     ),
   );
@@ -173,6 +175,8 @@ export function openBreedDialog(
     el('p', { class: 'c-breed__heading', text: t(vi.breed.partners, { n: vm.partners.length }) }),
     grid,
     result,
+    flowers,
+    ...(asked ? [asked] : []),
   );
   d.footer.append(slot);
   select(0);

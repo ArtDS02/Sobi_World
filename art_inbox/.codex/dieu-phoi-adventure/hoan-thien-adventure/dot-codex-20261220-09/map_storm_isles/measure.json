@@ -1,0 +1,45 @@
+{
+ "distances": {
+  "g_s2_a": 0.0,
+  "g_s2_b": 0.0,
+  "g_s2_c": 0.0,
+  "g_s2_d": 0.0,
+  "g_s2_e": 0.0,
+  "g_s2_f": 0.0,
+  "g_s2_g": 0.0,
+  "g_s2_h": 0.0,
+  "g_s2_i": 0.0,
+  "g_s2_j": 0.0,
+  "g_s2_k": 0.0,
+  "g_s2_l": 0.0,
+  "g_s2_m": 0.0,
+  "g_s2_elite": 0.0
+ },
+ "diff": {
+  "chest_s2_a": 0.07735,
+  "chest_s2_b": 0.06206,
+  "chest_s2_c": 0.0812,
+  "chest_s2_hidden": 0.08258,
+  "chest_s2_pocket": 0.06736,
+  "gate_s2_chain": 0.13953,
+  "map_storm_isles": 0.13026,
+  "exit_s2_n": 0.09827,
+  "exit_s2_w": 0.1122,
+  "exit_s2_s": 0.08159
+ },
+ "points": 36,
+ "moves": [
+  {
+   "n": 807,
+   "moved": 11,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 851,
+   "moved": 14,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

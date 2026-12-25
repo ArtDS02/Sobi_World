@@ -1,0 +1,19 @@
+{
+  "id": "foliage__co_gio_b",
+  "attempt": 1,
+  "group": "D/dinh_giong/vat-4",
+  "prompt": "Image 1 is our mountain terrain COLOR reference only. References 2 and 3 show the soft painterly detail, volumetric shading, unified camera angle ONLY. Paint ONE NEW original 2D game map prop, isolated with true transparency on all sides. One upright tussock of silver wind grass. Two distinct tiers of ribbon-like leaves curling out at their tips, centered around four tall feathery seed plumes swept to the right by wind. Compact at the foot. Taller than wide. No flowers. Charcoal silver leaves with only tiny light edges, median luminance around 108/255.\nStrictly neutral silver-grey palette like high mountain granite under overcast skies. Almost a greyscale painting, HSV saturation target 4%, tiny hint of blue grey only, no strong color. Keep most of the body medium grey around RGB 114,116,120 and upper planes near 155,157,160. A few subtly warmer glints from upper left, deep charcoal grey occlusion and a trace of cool violet-grey at lower right. Broad hand-painted strokes, thin dark local edges, clear simple silhouette, irregular organic shapes, gently rounded edges. View from above at a three-quarter angle, clearly see the front and top surfaces. Original design only. No scenery, no ground, no soil, no platform, no pedestal, no shadow beneath or beside the prop, no sky, no fog, no glow, no loose objects, no lightning, no characters, no text, no icons or logos. No glossy 3D or heavy outlines. Entire object inside canvas surrounded by transparent padding, including all enclosed gaps.",
+  "change": "không",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/bui_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/lau_say_a.png"
+  ],
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "f6ea8db497b91cfcb4f4dff0b9b081e3df88042bd6bc3a66e8bd32e360f4d341",
+    "a3940eb953cfefbe6014bbe65342d2bf92d668e4f5e7579b849bfee946a1b6de"
+  ],
+  "transparent_background": true,
+  "tool": "image_gen.imagegen"
+}

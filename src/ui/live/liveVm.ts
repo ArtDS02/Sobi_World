@@ -122,7 +122,7 @@ export const festivalName = (id: string): string => FESTIVALS[id]?.nameVi ?? id;
 
 export interface MerchantOfferVm {
   id: string;
-  lines: { name: string; have: number; need: number; enough: boolean }[];
+  lines: { itemId: string; name: string; have: number; need: number; enough: boolean }[];
   reward: string;
   bonus: string | null;
   done: boolean;
@@ -167,7 +167,7 @@ export function merchantVm(world: WorldSave, now: number, dayOffsetMs: number, d
       const reason = done ? 'ALREADY_CLAIMED' : dry(world, now, dayOffsetMs, deliver(i));
       return {
         id: o.id,
-        lines: o.lines.map((l) => ({ name: itemName(l.itemId), have: world.inventory.items[l.itemId] ?? 0, need: l.qty, enough: !short.some((s) => s.itemId === l.itemId) })),
+        lines: o.lines.map((l) => ({ itemId: l.itemId, name: itemName(l.itemId), have: world.inventory.items[l.itemId] ?? 0, need: l.qty, enough: !short.some((s) => s.itemId === l.itemId) })),
         reward: t(MERCHANT_RULES.offers.tokens > 0 ? vi.merchant.reward : vi.merchant.rewardNoToken, { coins: formatInt(o.coins), xp: o.xp, tokens: MERCHANT_RULES.offers.tokens }),
         bonus: o.bonus ? t(vi.merchant.bonus, { item: itemName(o.bonus.itemId as ItemId), qty: o.bonus.qty }) : null,
         done,

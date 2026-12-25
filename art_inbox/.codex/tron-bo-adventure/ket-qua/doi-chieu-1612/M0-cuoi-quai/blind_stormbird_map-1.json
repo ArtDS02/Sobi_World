@@ -1,0 +1,13 @@
+{
+  "prompt": "One full-body original enemy idle sprite for a cozy hand-painted RPG overworld. Reference 1 gives exact character, proportions, color and corruption. Reference 2 only for light and habitat. Last two references for brushwork and camera only. A colossal storm bird in a stationary low glide, body parallel to ground, two swept-back spread wings, two dangling taloned feet. A thick low thundercloud completely covers the eyes like a blindfold with visible narrow magenta slits beneath, amber hooked beak closed. Two swept wings with fine branching ochre markings following shafts of feathers, wavy feather crest, ribbonlike tail. Near shoulder crystal cluster and clear magenta chest core. Nearly neutral mid gray feathers like the terrain, HSV saturation under 9%, very slight blue-gray with small muted gold accents only, no lightning. Face screen RIGHT. True elevated 40 degree overhead three quarter view of head and wide back. Far feet higher than near. Alert fierce narrowed luminous magenta eyes, idle still. Broad softly painted shapes, subtle darker outlines, diffuse light from upper left. Jagged matte dark rough crystals with a few connected magenta fissures growing asymmetrically. Preserve visible eyes and core even at thumbnail size. No glow except eyes, fissures and core. No particles, aura, shadow, ground, props, text, watermark, frame or scenery. Transparent RGBA background crisp contour. Large canvas 1600 on the long side, creature fills 85 percent. Clear air beyond every tip.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/06/blind_stormbird/kiem/nhan-dang/blind_stormbird_corr_p1_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png"
+  ],
+  "change": "không",
+  "id": "blind_stormbird",
+  "attempt": 1
+}

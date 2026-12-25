@@ -1,0 +1,157 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 980,
+  "y": 140
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2340,
+  "y": 1340
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2340,
+  "y": 1455
+ },
+ {
+  "name": "cover_l5_a",
+  "x": 1880,
+  "y": 720
+ },
+ {
+  "name": "exit_l5_n · đóng",
+  "x": 960,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_l5_n · mở",
+  "x": 960,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 820,
+  "y": 260,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 820,
+  "y": 260,
+  "opened": true
+ },
+ {
+  "name": "chest_l5_a · đóng",
+  "x": 820,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "chest_l5_a · mở",
+  "x": 820,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "chest_l5_b · đóng",
+  "x": 1340,
+  "y": 380,
+  "opened": false
+ },
+ {
+  "name": "chest_l5_b · mở",
+  "x": 1340,
+  "y": 380,
+  "opened": true
+ },
+ {
+  "name": "chest_l5_c · đóng",
+  "x": 1060,
+  "y": 1060,
+  "opened": false
+ },
+ {
+  "name": "chest_l5_c · mở",
+  "x": 1060,
+  "y": 1060,
+  "opened": true
+ },
+ {
+  "name": "chest_l5_hidden · đóng",
+  "x": 2420,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "chest_l5_hidden · mở",
+  "x": 2420,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "chest_l5_boss · đóng",
+  "x": 2500,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "chest_l5_boss · mở",
+  "x": 2500,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "Chân tháp đèn",
+  "x": 2340,
+  "y": 1400
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 2220,
+  "y": 1260
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 2460,
+  "y": 1260
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1980,
+  "y": 1420
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1420,
+  "y": 1140
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2300,
+  "y": 700
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1620,
+  "y": 460
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 980,
+  "y": 620
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 2460,
+  "y": 940
+ }
+]

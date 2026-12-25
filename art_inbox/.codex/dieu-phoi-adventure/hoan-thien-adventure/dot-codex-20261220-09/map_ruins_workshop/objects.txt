@@ -1,0 +1,55 @@
+objects of map_ruins_workshop (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_r5_a             closed   vat/obj-chest_r5_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_r5_a             open     vat/obj-chest_r5_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_r5_b             closed   vat/obj-chest_r5_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_r5_b             open     vat/obj-chest_r5_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_r5_c             closed   vat/obj-chest_r5_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_r5_c             open     vat/obj-chest_r5_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_r5_hidden        closed   vat/obj-chest_r5_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_r5_hidden        open     vat/obj-chest_r5_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_r5_vault         closed   vat/obj-chest_r5_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_r5_vault         open     vat/obj-chest_r5_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_r5_a              default  vat/obj-herb_r5_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_r5_b               default  vat/obj-ore_r5_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_r5              default  vat/obj-spring_r5-default.png          97x86    magic__xuong_tuong__suoi_hoi_xuong_tuong x1
+lore    lore_r5_mold           default  vat/obj-lore_r5_mold-default.png       76x87    stone__xuong_tuong__bia_xuong_tuong x1
+lore    lore_r5_last           default  vat/obj-lore_r5_last-default.png       76x87    stone__xuong_tuong__bia_xuong_tuong x1
+portal  map_ruins_workshop     off      vat/obj-map_ruins_workshop-off.png    144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_ruins_workshop     on       vat/obj-map_ruins_workshop-on.png     144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_r5_n              locked   vat/obj-exit_r5_n-locked.png          208x98    stone__xuong_tuong__loi_xuong_tuong_khoa_ngang x1
+exit    exit_r5_n              open     vat/obj-exit_r5_n-open.png            208x98    stone__xuong_tuong__loi_xuong_tuong_mo_ngang x1
+19 pictures, 0 missing
+contact sheet 1680x1750 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_ruins_workshop\contact-sheet.png
+g_r5_a           closed=True  open=True  ok
+g_r5_b           closed=True  open=True  ok
+g_r5_c           closed=True  open=True  ok
+g_r5_d           closed=True  open=True  ok
+g_r5_e           closed=True  open=True  ok
+g_r5_f           closed=True  open=True  ok
+g_r5_g           closed=True  open=True  ok
+g_r5_h           closed=True  open=True  ok
+g_r5_i           closed=True  open=True  ok
+g_r5_j           closed=True  open=True  ok
+g_r5_k           closed=True  open=True  ok
+g_r5_l           closed=True  open=True  ok
+g_r5_elite       closed=True  open=True  ok
+g_r5_boss        closed=True  open=True  ok
+g_r5_night       closed=True  open=True  ok
+g_r5_mut         closed=True  open=True  ok
+exit_r5_n        closed=True  open=True  ok
+chest_r5_a       closed=True  open=True  ok
+chest_r5_b       closed=True  open=True  ok
+chest_r5_c       closed=True  open=True  ok
+chest_r5_hidden  closed=True  open=True  ok
+chest_r5_vault   closed=True  open=True  ok
+spring_r5        closed=True  open=True  ok
+herb_r5_a        closed=True  open=True  ok
+ore_r5_b         closed=True  open=True  ok
+lore_r5_mold     closed=True  open=True  ok
+lore_r5_last     closed=True  open=True  ok
+cover_r5_a       closed=True  open=True  ok
+cover_r5_b       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_ruins_hall closed=True  open=True  ok
+walk check: 31 places, 0 failing

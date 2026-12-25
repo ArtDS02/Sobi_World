@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+stone__da_lat_vo_a.png             stone    (144, 160, 59) -> (138, 154, 59)  ok
+1 files, 0 failing

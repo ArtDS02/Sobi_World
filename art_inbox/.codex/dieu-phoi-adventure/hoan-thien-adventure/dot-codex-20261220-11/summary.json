@@ -1,0 +1,378 @@
+[
+  {
+    "map": "map_forest_edge",
+    "counts": {
+      "floor": 8,
+      "cut": 11,
+      "link": 5,
+      "occupied": 2,
+      "deck": 1,
+      "pin": 2
+    },
+    "states": 2,
+    "checks": 27
+  },
+  {
+    "map": "map_forest_heart",
+    "counts": {
+      "floor": 4,
+      "pin": 4,
+      "atlas": 1
+    },
+    "states": 2,
+    "checks": 27
+  },
+  {
+    "map": "map_mountain_foot",
+    "counts": {
+      "floor": 12,
+      "link": 3,
+      "cut": 3,
+      "atlas": 8
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_mountain_mine",
+    "counts": {
+      "deck": 3
+    },
+    "states": 4
+  },
+  {
+    "map": "map_mountain_peak",
+    "counts": {
+      "link": 9,
+      "cut": 2,
+      "occupied": 1,
+      "pin": 3,
+      "deck": 1
+    },
+    "states": 2,
+    "checks": 23
+  },
+  {
+    "map": "map_ruins_gate",
+    "counts": {
+      "floor": 10,
+      "occupied": 1,
+      "cut": 2,
+      "pin": 4
+    },
+    "states": 2,
+    "checks": 29
+  },
+  {
+    "map": "map_ruins_hall",
+    "counts": {
+      "cut": 2
+    },
+    "states": 4,
+    "checks": 31
+  },
+  {
+    "map": "map_ruins_sanctum",
+    "counts": {
+      "floor": 35,
+      "occupied": 2
+    },
+    "states": 2
+  },
+  {
+    "map": "map_forest_hollow",
+    "counts": {
+      "link": 47,
+      "cut": 63,
+      "occupied": 4,
+      "pin": 4
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_forest_falls",
+    "counts": {
+      "floor": 9,
+      "link": 9,
+      "cut": 10,
+      "pin": 2
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_forest_marsh",
+    "counts": {
+      "floor": 3,
+      "cut": 2,
+      "link": 1
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_mountain_pass",
+    "counts": {
+      "floor": 82,
+      "link": 17,
+      "cut": 33,
+      "deck": 5,
+      "occupied": 4,
+      "pin": 3
+    },
+    "states": 2,
+    "checks": 36
+  },
+  {
+    "map": "map_ruins_crypt",
+    "counts": {
+      "cut": 78,
+      "link": 25
+    },
+    "states": 2,
+    "checks": 35
+  },
+  {
+    "map": "map_coast_beach",
+    "counts": {
+      "floor": 6,
+      "pin": 6,
+      "cut": 4,
+      "link": 1
+    },
+    "states": 2,
+    "checks": 29
+  },
+  {
+    "map": "map_coast_reef",
+    "counts": {
+      "link": 3,
+      "deck": 6,
+      "cut": 1,
+      "floor": 2,
+      "pin": 1
+    },
+    "states": 2,
+    "checks": 31
+  },
+  {
+    "map": "map_coast_cove",
+    "counts": {
+      "pin": 3,
+      "floor": 1,
+      "link": 3,
+      "cut": 2
+    },
+    "states": 1,
+    "checks": 25
+  },
+  {
+    "map": "map_coast_sunken",
+    "counts": {
+      "floor": 90,
+      "link": 43,
+      "cut": 54,
+      "pin": 5,
+      "occupied": 5
+    },
+    "states": 1,
+    "checks": 31
+  },
+  {
+    "map": "map_coast_whirl",
+    "counts": {
+      "deck": 1
+    },
+    "states": 1
+  },
+  {
+    "map": "map_ruins_workshop",
+    "counts": {
+      "floor": 13,
+      "cut": 7
+    },
+    "states": 1,
+    "checks": 31
+  },
+  {
+    "map": "map_darklamp_clock",
+    "counts": {
+      "atlas": 2,
+      "floor": 20,
+      "link": 3,
+      "occupied": 3,
+      "deck": 3,
+      "cut": 4
+    },
+    "states": 2,
+    "checks": 36
+  },
+  {
+    "map": "map_darklamp_fountain",
+    "counts": {
+      "floor": 14,
+      "link": 4,
+      "occupied": 1,
+      "cut": 1,
+      "atlas": 1
+    },
+    "states": 2,
+    "checks": 32
+  },
+  {
+    "map": "map_darklamp_citadel",
+    "counts": {
+      "floor": 5,
+      "link": 3
+    },
+    "states": 1,
+    "checks": 20
+  },
+  {
+    "map": "map_darklamp_library",
+    "counts": {
+      "link": 2,
+      "cut": 5
+    },
+    "states": 2,
+    "checks": 33
+  },
+  {
+    "map": "map_darklamp_lighthouse",
+    "counts": {
+      "floor": 2,
+      "deck": 1,
+      "pin": 1
+    },
+    "states": 1,
+    "checks": 29
+  },
+  {
+    "map": "map_sleepless_gate",
+    "counts": {
+      "floor": 4,
+      "cut": 8,
+      "occupied": 1
+    },
+    "states": 2,
+    "checks": 32
+  },
+  {
+    "map": "map_sleepless_loom",
+    "counts": {
+      "floor": 1,
+      "deck": 2
+    },
+    "states": 2
+  },
+  {
+    "map": "map_sleepless_hill",
+    "counts": {
+      "floor": 3,
+      "cut": 1,
+      "pin": 1,
+      "link": 1
+    },
+    "states": 1,
+    "checks": 18
+  },
+  {
+    "map": "map_sleepless_village",
+    "counts": {
+      "cut": 1
+    },
+    "states": 2,
+    "checks": 36
+  },
+  {
+    "map": "map_storm_landing",
+    "counts": {
+      "cut": 6,
+      "occupied": 1
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_storm_isles",
+    "counts": {
+      "floor": 1,
+      "link": 2,
+      "cut": 2
+    },
+    "states": 2,
+    "checks": 33
+  },
+  {
+    "map": "map_storm_eyrie",
+    "counts": {
+      "floor": 57,
+      "occupied": 3,
+      "cut": 4,
+      "link": 2,
+      "atlas": 1
+    },
+    "states": 1,
+    "checks": 18
+  },
+  {
+    "map": "map_storm_nest",
+    "counts": {
+      "link": 3
+    },
+    "states": 2,
+    "checks": 34
+  },
+  {
+    "map": "map_storm_rods",
+    "counts": {
+      "floor": 23,
+      "cut": 3,
+      "link": 4
+    },
+    "states": 1,
+    "checks": 29
+  },
+  {
+    "map": "map_turtle_shore",
+    "counts": {
+      "floor": 36,
+      "cut": 1,
+      "link": 2,
+      "atlas": 1
+    },
+    "states": 2,
+    "checks": 32
+  },
+  {
+    "map": "map_turtle_ridge",
+    "counts": {
+      "floor": 1,
+      "atlas": 1
+    },
+    "states": 2,
+    "checks": 33
+  },
+  {
+    "map": "map_turtle_crown",
+    "counts": {
+      "link": 6,
+      "floor": 63,
+      "occupied": 2,
+      "cut": 2
+    },
+    "states": 1,
+    "checks": 20
+  },
+  {
+    "map": "map_turtle_fossil",
+    "counts": {
+      "floor": 14,
+      "occupied": 1,
+      "link": 2
+    },
+    "states": 2,
+    "checks": 33
+  }
+]

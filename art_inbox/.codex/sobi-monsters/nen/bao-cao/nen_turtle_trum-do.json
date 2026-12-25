@@ -1,0 +1,119 @@
+{
+ "goc": {
+  "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/nen/goc/nen_turtle_trum-1.png",
+  "sha256": "6c72093d36c74db0c4c0b046430ee8751e0b7f743569020dcf35dc1d13aa8ff1"
+ },
+ "co": [
+  1672,
+  941
+ ],
+ "cat": null,
+ "nen": {
+  "heo": [
+   120.99,
+   8.86,
+   48.99,
+   2.84
+  ],
+  "quai": [
+   121.64,
+   10.17,
+   48.3,
+   2.77
+  ],
+  "sau_trum": [
+   129.35,
+   20.84,
+   51.72,
+   2.97
+  ],
+  "truoc": [
+   58.27,
+   21.8,
+   59.35,
+   1.46
+  ],
+  "tren": [
+   63.43,
+   24.99,
+   91.9,
+   2.6
+  ]
+ },
+ "mau": {
+  "cb_pig_knight_idle": {
+   "sprite": [
+    152.23337653274848,
+    54.592965222756156,
+    80.16768019140665
+   ],
+   "back": [
+    122.480111653873,
+    6.867022254521829,
+    48.006479912271956
+   ],
+   "pos": [
+    427,
+    492
+   ],
+   "size": [
+    116,
+    125
+   ]
+  },
+  "old_treant_corr_p1_idle": {
+   "sprite": [
+    87.24830225953822,
+    36.44910404043963,
+    121.31019261637239
+   ],
+   "back": [
+    126.49089393752315,
+    13.151786236984984,
+    48.56675206815656
+   ],
+   "pos": [
+    807,
+    292
+   ],
+   "size": [
+    430,
+    326
+   ]
+  },
+  "forest_wolf_corr_idle": {
+   "sprite": [
+    91.62394877675841,
+    24.02013450152564,
+    87.88837920489297
+   ],
+   "back": [
+    121.24445718654434,
+    6.22960493827698,
+    50.415615443425075
+   ],
+   "pos": [
+    1299,
+    483
+   ],
+   "size": [
+    150,
+    120
+   ]
+  }
+ },
+ "nguon": [
+  {
+   "path": "public/assets/props/combat/cb_pig_knight_idle.png",
+   "sha256": "e6bc19f81ad146a80de6e5634232677a552983b1d287d552245113ae9bf842b3"
+  },
+  {
+   "path": "art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat-b3-lan-2/old_treant_corr_p1_idle.png",
+   "sha256": "e3478d87d071278f76c8336c7c185cf544f8c234f0173bd12bd0b4273878c01d"
+  },
+  {
+   "path": "art_inbox/.codex/sobi-monsters/ket-qua/00/forest_wolf/cat-b3-lan-2/forest_wolf_corr_idle.png",
+   "sha256": "76c498d48477516dd32ab681597e80596bdd171735d2434f6b426f8b03484b54"
+  }
+ ]
+}

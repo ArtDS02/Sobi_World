@@ -9,17 +9,20 @@ import { RECIPES, recipesOf } from '../../../core/config/recipes';
 import { TECHS, recipeLocked, techBonus } from '../../../core/config/tech';
 import { sped } from '../../../core/production/production';
 import { WORLD_LEVELS } from '../../../core/config/progression';
-import { levelProgress, worldXp } from '../../../core/progression/levels';
+import { levelProgress, worldLevel, worldXp } from '../../../core/progression/levels';
 import { affordableBatches, batchesDone, batchesReady, nextBatchAt, jobEndsAt, type Recipe } from '../../../core/production/production';
 import type { WorldSave } from '../../../core/save/world';
 import { mulberry32 } from '../../../core/rng';
 import type { ActionContext, ActionResultOf } from '../../../core/types';
+import type { CostVm } from '../../../ui/components/popupParts';
+import { itemPicture } from '../../../ui/components/popupParts';
 import { formatDuration, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { msToRipe, plotStage } from '../../../systems/plants/plot';
-import { CAULDRON, CB, FLOWER_LIST, FLOWERS, PLOT_RULES, WATER_ITEM, springLevel } from '../logic/config/content';
-import { msToNextWater, nextExpansion, nextSpringLevel, plotViews, springStock } from '../logic/derived';
+import { CAULDRON, CB, FLOWER_LIST, FLOWERS, PLOT_RULES, WATER_ITEM } from '../logic/config/content';
+import { nextExpansion, plotViews, seedUnlocked, springStock, type Expansion } from '../logic/derived';
 import { cloudOf } from '../logic/save/lens';
+import { emptyIn, unfertilizedIn } from './cloudTierVm';
 
 export type CloudRun = (world: WorldSave, ctx: ActionContext) => ActionResultOf<WorldSave>;
 
@@ -41,6 +44,8 @@ const nameOfItem = (id: string) => vi.shop[id as ItemId] ?? id;
 export interface HudVm {
   coins: string;
   level: string;
+  /** The world level as a number (the star of the level pill). */
+  levelNumber: number;
   xp: string;
   /** 0..100 */
   xpProgress: number;
@@ -54,6 +59,7 @@ export function hudVm(world: WorldSave, now: number): HudVm {
   return {
     coins: gold(world.wallet.coins),
     level: t(vi.cloud.level, { level }),
+    levelNumber: level,
     xp: next === null ? vi.cloud.xpMax : t(vi.cloud.xp, { current: gold(xp), next: gold(next) }),
     xpProgress: percent,
     water: `${world.inventory.items[WATER_ITEM] ?? 0} + ${springStock(g, now)}`,
@@ -65,20 +71,30 @@ export interface SeedVm {
   name: string;
   art: string;
   line: string;
+  /** One seed's price ("12"). */
+  price: string;
+  /** Seeds in the bag. */
+  owned: number;
   growsIn: string;
   kind: string;
   selected: boolean;
+  /** Only bred, never found and none in the bag (decision 035): it cannot be sown yet. */
+  locked: boolean;
 }
 
 export function paletteVm(world: WorldSave, selected: string): SeedVm[] {
   return FLOWER_LIST.map((f) => ({
     flowerId: f.id,
     name: f.nameVi,
-    art: itemArtId(f.seedItem),
+    // The flower it grows (owner's layout mock-up): a picture reads faster than six look-alike seed packets.
+    art: itemArtId(f.produceItem),
     line: t(vi.cloud.seedLine, { price: gold(ITEMS[f.seedItem as ItemId].priceGold), count: world.inventory.items[f.seedItem] ?? 0 }),
+    price: gold(ITEMS[f.seedItem as ItemId].priceGold),
+    owned: world.inventory.items[f.seedItem] ?? 0,
     growsIn: t(vi.cloud.growsIn, { time: formatDuration(f.growMs) }),
     kind: vi.cloud.kind[f.kind],
     selected: f.id === selected,
+    locked: !seedUnlocked(cloudOf(world), f.id) && (world.inventory.items[f.seedItem] ?? 0) === 0,
   }));
 }
 
@@ -87,21 +103,29 @@ export interface BulkVm {
   water: ButtonVm;
   harvest: ButtonVm;
   plantAll: ButtonVm;
+  fertilizeAll: ButtonVm;
   expand: ButtonVm;
 }
 
 const reasonOf = (error: ErrorCode, fallback: string): string =>
   error === 'NOTHING_TO_DO' ? fallback : error === 'INSUFFICIENT_GOLD' ? vi.cloud.noGold : error === 'INSUFFICIENT_ITEM' ? vi.cloud.noWater : vi.error[error];
 
-export function bulkVm(world: WorldSave, now: number, selected: string, run: { collect: CloudRun; water: CloudRun; harvest: CloudRun; plantAll: CloudRun }): BulkVm {
+/** The buttons under the beds. Sowing and fertilising act on the tier on screen (decision 028); the rest on the whole cloud. */
+export function bulkVm(
+  world: WorldSave,
+  now: number,
+  selected: string,
+  tier: number,
+  run: { collect: CloudRun; water: CloudRun; harvest: CloudRun; plantAll: CloudRun; fertilizeAll: CloudRun },
+): BulkVm {
   const g = cloudOf(world);
   const views = plotViews(g, now);
   const growing = views.filter((v) => v.stage === 'growing').length;
   const waterE = probe(world, run.water, now);
   const collectE = probe(world, run.collect, now);
   const harvestE = probe(world, run.harvest, now);
-  const empty = views.filter((v) => v.stage === 'empty').length;
-  const plantE = empty === 0 ? 'NOTHING_TO_DO' : probe(world, run.plantAll, now);
+  const plantE = emptyIn(world, tier).length === 0 ? 'NOTHING_TO_DO' : probe(world, run.plantAll, now);
+  const fertE = unfertilizedIn(world, tier).length === 0 ? 'NOTHING_TO_DO' : probe(world, run.fertilizeAll, now);
   const next = nextExpansion(g);
   return {
     collect: { label: t(vi.cloud.collectWater, { count: springStock(g, now) }), reason: collectE ? (collectE === 'NOTHING_TO_COLLECT' ? vi.cloud.noWaterYet : vi.error[collectE]) : null },
@@ -111,10 +135,19 @@ export function bulkVm(world: WorldSave, now: number, selected: string, run: { c
       label: `${vi.cloud.plantAll}${FLOWERS[selected] ? ` (${FLOWERS[selected]!.nameVi})` : ''}`,
       reason: plantE ? reasonOf(plantE, vi.cloud.noEmpty) : null,
     },
-    expand: next
-      ? { label: t(vi.cloud.expand, { gold: gold(next.price) }), reason: world.wallet.coins < next.price ? vi.cloud.noGold : null }
-      : { label: vi.cloud.expandMax, reason: vi.cloud.expandMax },
+    fertilizeAll: {
+      label: vi.cloud.fertilizeAll,
+      reason: fertE ? (fertE === 'INSUFFICIENT_ITEM' ? vi.cloud.noFertilizer : reasonOf(fertE, vi.cloud.noFertilizable)) : null,
+    },
+    expand: next ? expandVm(world, next) : { label: vi.cloud.expandMax, reason: vi.cloud.expandMax },
   };
+}
+
+/** The "open more plots" button: a whole tier past the first one, gated by the world level (decision 023). */
+export function expandVm(world: WorldSave, next: Expansion): ButtonVm {
+  const label = next.tier !== null ? t(vi.cloud.expandTier, { n: next.tier + 1, gold: gold(next.price) }) : t(vi.cloud.expand, { gold: gold(next.price) });
+  const reason = worldLevel(world, WORLD_LEVELS) < next.level ? t(vi.cloud.needLevel, { level: next.level }) : world.wallet.coins < next.price ? vi.cloud.noGold : null;
+  return { label, reason };
 }
 
 export interface PlotCardVm {
@@ -125,6 +158,10 @@ export interface PlotCardVm {
   flowerName: string | null;
   /** Lines under the title: progress, time to bloom, water, fertiliser. */
   lines: string[];
+  /** Picture of what grows there (manifest id). */
+  art: string | null;
+  /** 0..100 while growing (its words are the first line), else null. */
+  percent: number | null;
   water: ButtonVm | null;
   fertilize: ButtonVm | null;
   harvest: ButtonVm | null;
@@ -159,6 +196,8 @@ export function plotCardVm(world: WorldSave, index: number, now: number, dayOffs
     stageText: vi.cloud.stage[stage],
     flowerName: flower?.nameVi ?? null,
     lines,
+    art: flower ? itemArtId(flower.produceItem) : null,
+    percent: growing ? Math.round(view.share * 100) : null,
     water: growing ? { label: vi.cloud.giveWater, reason: waterE ? reasonOf(waterE, vi.cloud.wetState) : null } : null,
     fertilize: growing
       ? { label: t(vi.cloud.giveFertilizer, { count: fertilizers }), reason: plot.fertilized ? vi.cloud.fertilizedState : fertilizers === 0 ? vi.cloud.noFertilizer : null }
@@ -167,55 +206,14 @@ export function plotCardVm(world: WorldSave, index: number, now: number, dayOffs
   };
 }
 
-export interface SpringVm {
-  level: number;
-  stock: string;
-  levelText: string;
-  /** "Next drop in …" or "full". */
-  flow: string;
-  collect: ButtonVm;
-  /** The next level's button, null at the top. */
-  next: (ButtonVm & { level: number }) | null;
-}
-
-/** " + 3 Ngọc trai" for the materials a level takes (empty when none). */
-const materialsText = (materials: Readonly<Record<string, number | undefined>>): string => {
-  const parts = Object.entries(materials).filter(([, n]) => (n ?? 0) > 0).map(([id, n]) => `${n} ${nameOfItem(id)}`);
-  return parts.length === 0 ? '' : ` + ${parts.join(', ')}`;
-};
-
-const missingMaterial = (world: WorldSave, materials: Readonly<Record<string, number | undefined>>): string | null => {
-  const lack = Object.entries(materials).find(([id, n]) => (world.inventory.items[id] ?? 0) < (n ?? 0));
-  return lack ? t(vi.cloud.noMaterial, { name: nameOfItem(lack[0]) }) : null;
-};
-
-export function springVm(world: WorldSave, now: number): SpringVm {
-  const g = cloudOf(world);
-  const level = springLevel(g.spring.level);
-  const stock = springStock(g, now);
-  const next = nextSpringLevel(g);
-  const nextRow = next ? springLevel(next.level) : null;
-  return {
-    level: g.spring.level,
-    stock: t(vi.cloud.springStock, { count: stock, capacity: level.capacity }),
-    levelText: t(vi.cloud.springLevel, { level: g.spring.level, interval: formatDuration(level.intervalMs) }),
-    flow: stock >= level.capacity ? vi.cloud.springFull : t(vi.cloud.springNext, { time: formatDuration(msToNextWater(g, now)) }),
-    collect: stock > 0 ? { label: t(vi.cloud.collectWater, { count: stock }), reason: null } : { label: t(vi.cloud.collectWater, { count: 0 }), reason: vi.cloud.noWaterYet },
-    next:
-      next && nextRow
-        ? {
-            level: next.level,
-            label: t(vi.cloud.springUp, { level: next.level, interval: formatDuration(nextRow.intervalMs), capacity: nextRow.capacity, gold: gold(next.price) }) + materialsText(next.materials),
-            reason: world.wallet.coins < next.price ? vi.cloud.noGold : missingMaterial(world, next.materials),
-          }
-        : null,
-  };
-}
+export { springVm, type SpringVm } from './cloudSpringVm';
 
 export interface RecipeVm {
   recipe: Recipe;
   name: string;
-  inputs: { name: string; have: number; need: number }[];
+  inputs: CostVm[];
+  /** Picture of what a batch gives (manifest id). */
+  art: string;
   outputs: string;
   duration: string;
   /** Most batches the bag allows (capped at the cauldron's limit). */
@@ -231,7 +229,7 @@ export interface CauldronVm {
   buildReason: string | null;
   recipes: RecipeVm[];
   /** The running or waiting job, null when idle. */
-  job: null | { name: string; done: number; total: number; ready: number; nextIn: string | null; endsIn: string | null };
+  job: null | { art: string; name: string; done: number; total: number; ready: number; nextIn: string | null; endsIn: string | null };
 }
 
 export function cauldronVm(world: WorldSave, now: number): CauldronVm {
@@ -247,7 +245,8 @@ export function cauldronVm(world: WorldSave, now: number): CauldronVm {
     recipes: recipesOf(CAULDRON).map((recipe) => ({
       recipe,
       name: recipe.name,
-      inputs: Object.entries(recipe.inputs).map(([id, need]) => ({ name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need })),
+      inputs: Object.entries(recipe.inputs).map(([id, need]) => ({ art: itemPicture(id), name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need })),
+      art: itemPicture(Object.keys(recipe.outputs)[0]!),
       outputs: Object.entries(recipe.outputs).map(([id, n]) => `${n} ${nameOfItem(id)}`).join(', '),
       duration: t(vi.cloud.perBatch, { time: formatDuration(sped(recipe, techBonus(world, 'productionSpeed'))) }),
       maxBatches: Math.min(CB.cauldron.maxBatches + techBonus(world, 'maxBatches'), affordableBatches(recipe, world.inventory.items)),
@@ -256,6 +255,7 @@ export function cauldronVm(world: WorldSave, now: number): CauldronVm {
     job:
       j && jr
         ? {
+            art: itemPicture(Object.keys(jr.outputs)[0]!),
             name: jr.name,
             done: batchesDone(j, jr, now),
             total: j.batches,

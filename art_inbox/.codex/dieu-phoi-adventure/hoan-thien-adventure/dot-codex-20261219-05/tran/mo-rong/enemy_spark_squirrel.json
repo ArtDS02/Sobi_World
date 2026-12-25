@@ -1,0 +1,424 @@
+{
+  "art": "enemy_spark_squirrel",
+  "realKey": "adv_enemy_spark_squirrel_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_spark_squirrel_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_attack_1",
+      "pt": {
+        "x": 79.3359375,
+        "y": 492.890625
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_attack_2",
+      "pt": {
+        "x": 317.9921875,
+        "y": 456.1953125
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_attack_3",
+      "pt": {
+        "x": 550.9296875,
+        "y": 467.6328125
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_attack_4",
+      "pt": {
+        "x": 829.6171875,
+        "y": 479.0703125
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_cast_1",
+      "pt": {
+        "x": 72.6640625,
+        "y": 943.3125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_cast_2",
+      "pt": {
+        "x": 322.28125,
+        "y": 970.953125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_cast_3",
+      "pt": {
+        "x": 559.984375,
+        "y": 954.2734375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_cast_4",
+      "pt": {
+        "x": 823.8984375,
+        "y": 978.578125
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ultimate_1",
+      "pt": {
+        "x": 72.1875,
+        "y": 2010
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ultimate_2",
+      "pt": {
+        "x": 333.2421875,
+        "y": 1900.390625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ultimate_3",
+      "pt": {
+        "x": 531.390625,
+        "y": 1952.3359375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ultimate_4",
+      "pt": {
+        "x": 826.7578125,
+        "y": 1989.03125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_sacrifice_1",
+      "pt": {
+        "x": 105.546875,
+        "y": 2839.0859375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_sacrifice_2",
+      "pt": {
+        "x": 373.2734375,
+        "y": 2771.4140625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_sacrifice_3",
+      "pt": {
+        "x": 561.890625,
+        "y": 2783.328125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_spark_squirrel_sacrifice_4",
+      "pt": {
+        "x": 839.1484375,
+        "y": 2844.328125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000003262720852283955,
+  "fps": 17.152654588339765,
+  "ms": [
+    36.19999999925494,
+    41.69999999925494,
+    33.600000001490116,
+    30.699999999254942,
+    32.19999999925494,
+    31.90000000037253,
+    33.70000000111759,
+    29.699999999254942,
+    33.90000000037253,
+    37.09999999962747,
+    40.09999999962747,
+    39.30000000074506,
+    35.29999999888241
+  ]
+}

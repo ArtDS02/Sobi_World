@@ -1,0 +1,63 @@
+objects of map_darklamp_library (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_l4_a             closed   vat/obj-chest_l4_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_l4_a             open     vat/obj-chest_l4_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_l4_b             closed   vat/obj-chest_l4_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_l4_b             open     vat/obj-chest_l4_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_l4_c             closed   vat/obj-chest_l4_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_l4_c             open     vat/obj-chest_l4_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_l4_hidden        closed   vat/obj-chest_l4_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_l4_hidden        open     vat/obj-chest_l4_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_l4_vault         closed   vat/obj-chest_l4_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_l4_vault         open     vat/obj-chest_l4_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_l4_a              default  vat/obj-herb_l4_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_l4_b               default  vat/obj-ore_l4_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_l4_read           closed   vat/obj-gate_l4_read-closed.png        99x275   magic__chung__cong_anh_sang_doan_doc x10
+gate    gate_l4_read           open     vat/obj-gate_l4_read-open.png          88x191   magic__chung__cong_anh_sang_mo_doc x10
+puzzle  puzzle_l4_a            off      vat/obj-puzzle_l4_a-off.png            64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_l4_a            on       vat/obj-puzzle_l4_a-on.png             63x45    magic__chung__phien_sang_bat x1
+puzzle  puzzle_l4_b            off      vat/obj-puzzle_l4_b-off.png            64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_l4_b            on       vat/obj-puzzle_l4_b-on.png             63x45    magic__chung__phien_sang_bat x1
+spring  spring_l4              default  vat/obj-spring_l4-default.png         102x92    magic__thanh_den_tat__suoi_hoi_thanh_den_tat x1
+lore    lore_l4_shelf          default  vat/obj-lore_l4_shelf-default.png      74x84    stone__thanh_den_tat__bia_thanh_den_tat x1
+lore    lore_l4_room           default  vat/obj-lore_l4_room-default.png       74x84    stone__thanh_den_tat__bia_thanh_den_tat x1
+portal  map_darklamp_library   off      vat/obj-map_darklamp_library-off.png  144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_darklamp_library   on       vat/obj-map_darklamp_library-on.png   144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_l4_w              locked   vat/obj-exit_l4_w-locked.png          116x73    stone__thanh_den_tat__loi_thanh_den_tat_khoa_doc x1
+exit    exit_l4_w              open     vat/obj-exit_l4_w-open.png            116x69    stone__thanh_den_tat__loi_thanh_den_tat_mo_doc x1
+25 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_darklamp_library\contact-sheet.png
+g_l4_a           closed=True  open=True  ok
+g_l4_b           closed=True  open=True  ok
+g_l4_c           closed=True  open=True  ok
+g_l4_d           closed=True  open=True  ok
+g_l4_e           closed=True  open=True  ok
+g_l4_f           closed=True  open=True  ok
+g_l4_g           closed=True  open=True  ok
+g_l4_h           closed=True  open=True  ok
+g_l4_i           closed=True  open=True  ok
+g_l4_j           closed=True  open=True  ok
+g_l4_k           closed=True  open=True  ok
+g_l4_l           closed=True  open=True  ok
+g_l4_elite       closed=True  open=True  ok
+g_l4_boss        closed=True  open=True  ok
+g_l4_night       closed=True  open=True  ok
+g_l4_mut         closed=True  open=True  ok
+gate_l4_read     closed=False open=True  ok
+exit_l4_w        closed=True  open=True  ok
+chest_l4_a       closed=True  open=True  ok
+chest_l4_b       closed=True  open=True  ok
+chest_l4_c       closed=True  open=True  ok
+chest_l4_hidden  closed=True  open=True  ok
+chest_l4_vault   closed=False open=True  ok
+spring_l4        closed=True  open=True  ok
+puzzle_l4_a      closed=True  open=True  ok
+puzzle_l4_b      closed=True  open=True  ok
+herb_l4_a        closed=True  open=True  ok
+ore_l4_b         closed=True  open=True  ok
+lore_l4_shelf    closed=True  open=True  ok
+lore_l4_room     closed=False open=True  ok
+cover_l4_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_darklamp_clock closed=True  open=True  ok
+walk check: 33 places, 0 failing

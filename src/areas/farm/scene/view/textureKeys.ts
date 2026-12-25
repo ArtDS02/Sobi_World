@@ -45,6 +45,19 @@ export interface LoadList {
 const FARM_SECTIONS = new Set(['environment', 'props', 'buildings', 'fx', 'ui']);
 /** Files rendered by the farm; shadows, flips and audio are not drawn in R05A. */
 const SKIPPED_FILES = new Set(['shadow', 'flip', 'anchors']);
+/**
+ * Art only a battle draws (key poses, battle VFX, status badges, the puppet parts of rigged fighters): the battle scene loads it when
+ * it needs it (a puppet draws its picture until its parts arrive). The rig parts alone were ~800 files / ~160 MB of the farm preload.
+ * The painted Adventure areas (map v3 backgrounds) are as big: the Adventure scene loads an area's own when it enters that area.
+ */
+const BATTLE_ONLY = [
+  'assets/props/combat/',
+  'assets/props/rig/',
+  'assets/fx/battle/',
+  'assets/ui/status/',
+  'assets/environment/adventure_v3/',
+];
+const battleOnly = (url: string) => BATTLE_ONLY.some((dir) => url.startsWith(dir));
 
 /** Files of a species art row the farm draws: idle, optional sleep and wake frames (PS-1). */
 export const PIG_FRAMES = ['asset', 'sleep', 'wake'] as const;
@@ -97,11 +110,12 @@ export function farmLoadList(
   const framesOf = new Map(assets.manifest.fx.map((r) => [r.id, r.frames]));
   for (const entry of assets.entries()) {
     if (!FARM_SECTIONS.has(entry.section)) continue;
+    if (entry.id === 'bg_loading_world') continue; // decoded by the DOM loading screen
     for (const file of Object.keys(entry.files)) {
       if (SKIPPED_FILES.has(file)) continue;
       if (isSeasonFile(file) && (!season || file !== seasonFile(season))) continue;
       const url = assets.url(entry.id, file);
-      if (!url) continue;
+      if (!url || battleOnly(url)) continue;
       const frames = file === 'asset' ? framesOf.get(entry.id) : undefined;
       const key = textureKey(entry.id, file);
       if (frames) {

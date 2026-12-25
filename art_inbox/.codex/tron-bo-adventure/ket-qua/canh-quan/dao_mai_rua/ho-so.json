@@ -1,0 +1,774 @@
+[
+  {
+    "file": "bark__vat_moc_cay_co_mai_than.png",
+    "lop": 2,
+    "co_o": [
+      2.9375,
+      3.25
+    ],
+    "chan": [
+      125,
+      268
+    ],
+    "o_chiem": [
+      2.94,
+      1.62
+    ],
+    "nhom_cao": "cay_lon",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": "foliage__vat_moc_cay_co_mai_tan.png",
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "foliage__vat_moc_cay_co_mai_tan.png",
+    "lop": 3,
+    "co_o": [
+      6.0,
+      2.425
+    ],
+    "chan": [
+      248,
+      202
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cay_lon",
+    "bong": "dai",
+    "lay": true,
+    "ghep_voi": "bark__vat_moc_cay_co_mai_than.png",
+    "lech_ghep": [
+      0,
+      -177
+    ]
+  },
+  {
+    "file": "stone__vat_moc_cot_nghieng.png",
+    "lop": 2,
+    "co_o": [
+      3.0,
+      4.35
+    ],
+    "chan": [
+      59,
+      356
+    ],
+    "o_chiem": [
+      3.0,
+      2.17
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_dau_rua.png",
+    "lop": 2,
+    "co_o": [
+      7.0,
+      3.675
+    ],
+    "chan": [
+      288,
+      302
+    ],
+    "o_chiem": [
+      7.0,
+      1.84
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_hoa_thach.png",
+    "lop": 2,
+    "co_o": [
+      9.525,
+      4.0
+    ],
+    "chan": [
+      389,
+      328
+    ],
+    "o_chiem": [
+      9.53,
+      2.0
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_mai_nut.png",
+    "lop": 2,
+    "co_o": [
+      4.0,
+      3.6
+    ],
+    "chan": [
+      168,
+      296
+    ],
+    "o_chiem": [
+      4.0,
+      1.8
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "bark__re_da_troi_a.png",
+    "lop": 2,
+    "co_o": [
+      3.0,
+      1.1125
+    ],
+    "chan": [
+      128,
+      97
+    ],
+    "o_chiem": [
+      2,
+      0.55
+    ],
+    "nhom_cao": "thap",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "bark__re_da_troi_b.png",
+    "lop": 2,
+    "co_o": [
+      2.85,
+      1.025
+    ],
+    "chan": [
+      120,
+      90
+    ],
+    "o_chiem": [
+      2,
+      0.6
+    ],
+    "nhom_cao": "thap",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "foliage__co_da_a.png",
+    "lop": 2,
+    "co_o": [
+      1.475,
+      0.7375
+    ],
+    "chan": [
+      64,
+      67
+    ],
+    "o_chiem": [
+      0.7,
+      0.45
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "foliage__co_da_b.png",
+    "lop": 2,
+    "co_o": [
+      1.1125,
+      1.425
+    ],
+    "chan": [
+      38,
+      122
+    ],
+    "o_chiem": [
+      0.7,
+      0.45
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sapling__bach_lun_a.png",
+    "lop": 2,
+    "co_o": [
+      4.775,
+      4.0
+    ],
+    "chan": [
+      130,
+      328
+    ],
+    "o_chiem": [
+      0.8,
+      0.6
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sapling__bach_lun_b.png",
+    "lop": 2,
+    "co_o": [
+      3.0125,
+      4.5
+    ],
+    "chan": [
+      128,
+      368
+    ],
+    "o_chiem": [
+      0.8,
+      0.6
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cot_da_phien_a.png",
+    "lop": 2,
+    "co_o": [
+      2.975,
+      2.7
+    ],
+    "chan": [
+      116,
+      224
+    ],
+    "o_chiem": [
+      1,
+      0.9
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cot_da_phien_b.png",
+    "lop": 2,
+    "co_o": [
+      1.3875,
+      2.775
+    ],
+    "chan": [
+      52,
+      230
+    ],
+    "o_chiem": [
+      1,
+      0.8
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__da_vay_mai_a.png",
+    "lop": 2,
+    "co_o": [
+      2.4625,
+      2.0
+    ],
+    "chan": [
+      100,
+      168
+    ],
+    "o_chiem": [
+      1.7,
+      1
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__da_vay_mai_b.png",
+    "lop": 2,
+    "co_o": [
+      1.95,
+      2.4
+    ],
+    "chan": [
+      84,
+      200
+    ],
+    "o_chiem": [
+      1.3,
+      0.9
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vay_hoa_thach_a.png",
+    "lop": 1,
+    "co_o": [
+      2.0,
+      0.85
+    ],
+    "chan": [
+      87,
+      76
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vay_hoa_thach_b.png",
+    "lop": 1,
+    "co_o": [
+      2.2,
+      0.6375
+    ],
+    "chan": [
+      96,
+      59
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cau_mai_a_lan_can_sau.png",
+    "lop": 2,
+    "co_o": [
+      5.9,
+      1.0125
+    ],
+    "chan": [
+      244,
+      89
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "stone__cau_mai_a_mat.png",
+    "lech_ghep": [
+      0,
+      -380
+    ]
+  },
+  {
+    "file": "stone__cau_mai_a_lan_can_truoc.png",
+    "lop": 3,
+    "co_o": [
+      5.9,
+      1.0125
+    ],
+    "chan": [
+      244,
+      89
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "stone__cau_mai_a_mat.png",
+    "lech_ghep": [
+      0,
+      4
+    ]
+  },
+  {
+    "file": "stone__cau_mai_a_mat.png",
+    "lop": 1,
+    "co_o": [
+      6.0,
+      5.0
+    ],
+    "chan": [
+      248,
+      408
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "sat_dat",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cau_mai_b_lan_can_sau.png",
+    "lop": 2,
+    "co_o": [
+      5.9,
+      1.25
+    ],
+    "chan": [
+      244,
+      108
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "stone__cau_mai_b_mat.png",
+    "lech_ghep": [
+      0,
+      -380
+    ]
+  },
+  {
+    "file": "stone__cau_mai_b_lan_can_truoc.png",
+    "lop": 3,
+    "co_o": [
+      5.9,
+      0.9375
+    ],
+    "chan": [
+      244,
+      83
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "stone__cau_mai_b_mat.png",
+    "lech_ghep": [
+      0,
+      4
+    ]
+  },
+  {
+    "file": "stone__cau_mai_b_mat.png",
+    "lop": 1,
+    "co_o": [
+      6.0,
+      5.0
+    ],
+    "chan": [
+      248,
+      408
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "sat_dat",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "accent__goi_y_loi_an_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      2.0,
+      2.0
+    ],
+    "chan": [
+      88,
+      168
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "trung",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "magic__suoi_hoi_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      2.0,
+      1.8
+    ],
+    "chan": [
+      88,
+      152
+    ],
+    "o_chiem": [
+      1.9,
+      1.05
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__bia_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      1.0,
+      1.6
+    ],
+    "chan": [
+      48,
+      136
+    ],
+    "o_chiem": [
+      0.86,
+      0.55
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_khoa_doc.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0.7,
+      4.5
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_doc"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_khoa_ngang.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      4.5,
+      0.7
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_ngang"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_mo_doc.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_doc"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_mo_ngang.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_ngang"
+  },
+  {
+    "file": "stone__phu_dao_mai_rua.png",
+    "lop": 4,
+    "co_o": [
+      8.0,
+      6.0
+    ],
+    "chan": [
+      328,
+      488
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  }
+]

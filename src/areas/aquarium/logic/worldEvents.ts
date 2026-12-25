@@ -19,14 +19,19 @@ export function aquariumWorldEvents(e: AquariumEvent): WorldEvent[] {
       return [{ type: 'creature.petted', area, creatureId: e.fishId, hearts: e.hearts }];
     case 'AQUARIUM_FISH_TREATED':
       return removed(MEDICINE_ITEM, 1);
+    case 'AQUARIUM_FISH_TREATED_ALL':
+      return removed(MEDICINE_ITEM, e.fishIds.length);
     case 'AQUARIUM_FISH_POTION':
       return removed(e.itemId, 1);
     case 'AQUARIUM_WATER_CHANGED':
       return [{ type: 'tank.cleaned', area }];
     case 'AQUARIUM_CAST': {
       if (!e.itemId || e.quantity === 0) return [];
-      const caught: WorldEvent[] = e.speciesId ? [{ type: 'fish.caught', area, speciesId: e.speciesId, itemId: e.itemId }] : [];
-      return [...added(e.itemId, e.quantity), ...caught];
+      const caught: WorldEvent[] = e.speciesId
+        ? [{ type: 'fish.caught', area, speciesId: e.speciesId, itemId: e.itemId, ...(e.shadow ? { shadow: e.shadow } : {}), ...(e.depth !== undefined ? { depth: e.depth } : {}) }]
+        : [];
+      const bonus = Object.entries(e.bonusItems ?? {}).flatMap(([id, n]) => added(id, n));
+      return [...added(e.itemId, e.quantity), ...bonus, ...coins(e.bonusCoins ?? 0), ...caught];
     }
     case 'AQUARIUM_RELEASED': {
       const species = FISH[e.speciesId];
@@ -42,6 +47,8 @@ export function aquariumWorldEvents(e: AquariumEvent): WorldEvent[] {
       const materials = Object.entries(TANK_LEVELS[e.level - 1]?.materials ?? {}).flatMap(([id, n]) => removed(id, n ?? 0));
       return [...coins(-e.gold), ...materials];
     }
+    case 'AQUARIUM_SHOP_BOUGHT':
+      return [...coins(-e.gold), ...added(e.itemId, e.count)];
     case 'AQUARIUM_EGGS_LAID':
       return [...removed(FEED_ITEM, AB.breeding.feed), ...(e.boostItem ? removed(e.boostItem, 1) : [])];
     case 'AQUARIUM_EGG_HATCHED':

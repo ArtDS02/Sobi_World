@@ -1,0 +1,489 @@
+{
+ "note": "Adventure · khối và bóng theo vật liệu. Chân cảnh đặt trên ô chặn đã khoanh trong walk.areas.",
+ "drawn_left": ["*__chung__ruong_an*", "*__chung__ruong_bac*", "*__chung__ruong_go*", "*__chung__ruong_gia_nguy_trang*"],
+ "creatures": {
+  "note": "flying: species that float or fly (small pale shadow, picture lifted). feet: hand-placed feet where the outline misleads, [x, y of the lowest point, half width] as shares of the unmirrored picture's visible box. lying: species that rest on a sole, coils or roots instead of feet, [left, right, top] of that sole as shares of the box; the shade follows its lower outline.",
+  "flying": ["blind_stormbird", "brine_wraith", "cairn_spirit", "cliff_hawk", "cloud_puffer", "drift_jelly", "floating_mantis", "glass_moth", "insomnia_bat", "kite_ray", "rune_wisp", "salt_gull", "sleepless_moth", "tide_wraith"],
+  "lying": {
+   "abyss_kraken": [0.05, 0.98, 0.82],
+   "coral_eel": [0.04, 0.82, 0.84],
+   "fossil_snail": [0.01, 0.82, 0.7],
+   "lantern_snail": [0.0, 0.76, 0.68],
+   "old_treant": [0.04, 0.96, 0.8]
+  },
+  "feet": {
+   "ancient_guardian": [[0.164, 0.949, 0.089], [0.418, 0.998, 0.111], [0.72, 0.832, 0.125]],
+   "bell_tortoise": [[0.128, 0.805, 0.083], [0.45, 0.998, 0.098], [0.766, 0.9, 0.088]],
+   "chain_censer": [[0.208, 0.882, 0.057], [0.494, 0.998, 0.071], [0.681, 0.841, 0.062]],
+   "chimera_tempest": [[0.204, 0.945, 0.063], [0.396, 0.89, 0.06], [0.626, 0.996, 0.074], [0.857, 0.953, 0.069]],
+   "chimera_wreckmaw": [[0.076, 0.833, 0.012], [0.19, 0.968, 0.013], [0.488, 0.996, 0.044], [0.61, 0.877, 0.01], [0.871, 0.925, 0.015]],
+   "gale_sparrow": [[0.311, 0.99, 0.1], [0.72, 0.955, 0.1]],
+   "lamp_post_stork": [[0.31, 0.985, 0.085], [0.582, 0.89, 0.08]],
+   "mimic_coast": [[0.045, 0.878, 0.026], [0.356, 0.997, 0.031], [0.951, 0.925, 0.027]],
+   "mimic_forest": [[0.127, 0.8, 0.089], [0.377, 0.996, 0.087], [0.824, 0.955, 0.027]],
+   "mimic_mountain": [[0.099, 0.834, 0.084], [0.418, 0.997, 0.076], [0.75, 0.831, 0.094]],
+   "mossling": [[0.19, 0.972, 0.1], [0.789, 0.997, 0.128]],
+   "nightmare_stag": [[0.035, 0.744, 0.035], [0.441, 0.996, 0.047], [0.69, 0.922, 0.051], [0.27, 0.69, 0.025]],
+   "reef_crab": [[0.014, 0.718, 0.013], [0.109, 0.869, 0.014], [0.288, 0.977, 0.034], [0.62, 0.819, 0.013], [0.954, 0.998, 0.013]],
+   "rod_crane": [[0.268, 0.997, 0.121], [0.641, 0.885, 0.109]],
+   "shadow_priest": [[0.138, 0.773, 0.055], [0.719, 0.996, 0.096], [0.846, 0.745, 0.05]],
+   "snow_goat": [[0.097, 0.775, 0.05], [0.257, 0.683, 0.046], [0.504, 0.996, 0.06], [0.701, 0.871, 0.063]],
+   "storm_yak": [[0.16, 0.958, 0.063], [0.337, 0.885, 0.057], [0.543, 0.996, 0.066], [0.775, 0.958, 0.072]],
+   "thorn_sprout": [[0.236, 0.997, 0.08], [0.645, 0.95, 0.09]]
+  }
+ },
+ "shading": {
+  "shade_rgb": [
+   128,
+   110,
+   146
+  ],
+  "sun_rgb": [
+   58,
+   44,
+   18
+  ],
+  "kinds": {
+   "beast": {
+    "side": 130,
+    "rim": 125,
+    "foot": 70,
+    "sun": 95,
+    "foot_reach": 0.3
+   },
+   "friend": {
+    "side": 80,
+    "rim": 80,
+    "foot": 30,
+    "sun": 55,
+    "foot_reach": 0.3
+   },
+   "tree": {
+    "side": 205,
+    "rim": 215,
+    "foot": 120,
+    "sun": 150,
+    "foot_reach": 0.16,
+    "under_crown": 190
+   },
+   "young": {
+    "side": 130,
+    "rim": 150,
+    "foot": 100,
+    "sun": 110,
+    "foot_reach": 0.3
+   },
+   "crown": {
+    "side": 105,
+    "rim": 0,
+    "foot": 120,
+    "sun": 70,
+    "foot_reach": 0.3
+   },
+   "marker": {
+    "side": 205,
+    "rim": 150,
+    "foot": 95,
+    "sun": 245,
+    "foot_reach": 0.22
+   },
+   "stone": {
+    "side": 125,
+    "rim": 135,
+    "foot": 135,
+    "sun": 100,
+    "foot_reach": 0.3
+   },
+   "plant": {
+    "side": 100,
+    "rim": 100,
+    "foot": 115,
+    "sun": 80,
+    "foot_reach": 0.3
+   }
+  }
+ },
+ "blocks": {
+  "trunk": {
+   "up": 9,
+   "rx": 0.34,
+   "min_rx": 10,
+   "ry": 10,
+   "pin_min_rx": 10
+  },
+  "bush": {
+   "up": 8,
+   "rx": 0.62,
+   "min_rx": 0,
+   "ry": 9
+  },
+  "rock": {
+   "up": 11,
+   "rx": 0.82,
+   "min_rx": 0,
+   "ry": 13,
+   "pin_min_rx": 10
+  },
+  "standing_stone": {
+   "up": 6,
+   "rx": 0.82,
+   "min_rx": 9,
+   "ry": 8,
+   "per_body": true,
+   "pin_min_rx": 9
+  }
+ },
+ "assets": [
+  {
+   "match": "quai/*treant*",
+   "monster_shadow": {
+    "type": "ellipse",
+    "offset": [
+     20,
+     -66
+    ],
+    "width": 0.36,
+    "ry": 70,
+    "strength": 140,
+    "blur": 18
+   }
+  },
+  {
+   "match": "quai/*",
+   "monster_shadow": {
+    "type": "pool",
+    "low": 0.86,
+    "drop": 4,
+    "strength": 170
+   }
+  },
+  {
+   "match": "character__*",
+   "shade": "friend",
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__phu*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__tan_lien_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__mai_da_thong_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__vom_sap_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__mai_vai_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__cum_co_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__nha_che_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__sap_bat*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__mai_bat_sach*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__tan_phu_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__co_rap_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__duong_xi_phu_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__da_phu*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__la_kho*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__vet_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__vay_rong*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__hoa_van_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__vong_phong_an*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__la_ban_san*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__cat_xoay_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__bot_xoay_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__long_chim*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__la_sung*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__to_giot*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__chi_bac_*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__ken_to*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__den_ngu*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__ke_chim*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__ray_gay*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__*_tan",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__*_tan.png",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__co_tan_*",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__vat_moc*",
+   "shade": "marker",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "bark__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "sapling__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "stone__*",
+   "shade": "stone",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "foliage__*",
+   "shade": "plant",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "wood__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "accent__*",
+   "shade": "plant",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "magic__*",
+   "shade": "marker",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+ground  median=28 p90=152 saturation=88
+quai/chimera_hollow_pack_map.png   creature (41, 74, 71) -> (27, 50, 76)  ok
+1 files, 0 failing

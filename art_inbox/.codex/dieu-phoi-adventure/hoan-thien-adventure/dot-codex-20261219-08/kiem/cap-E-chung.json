@@ -1,0 +1,278 @@
+{
+ "E/chung/wood__loi_rung_duong_khoa_doc": {
+  "ghep": "E/chung/wood__loi_rung_duong_mo_doc",
+  "khung": [
+   376,
+   324
+  ],
+  "chan": [
+   188,
+   316
+  ],
+  "bien_1": [
+   8,
+   8,
+   367,
+   315
+  ],
+  "bien_2": [
+   8,
+   10,
+   367,
+   315
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_mo_ngang": {
+  "ghep": "E/chung/stone__loi_nui_duong_khoa_ngang",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   146,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   146,
+   367,
+   307
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_mo_doc": {
+  "ghep": "E/chung/stone__loi_nui_duong_khoa_doc",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   9,
+   367,
+   307
+  ],
+  "bien_2": [
+   22,
+   8,
+   352,
+   307
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_mo_ngang": {
+  "ghep": "E/chung/wood__loi_nui_ham_khoa_ngang",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   74,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   76,
+   367,
+   307
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_mo_doc": {
+  "ghep": "E/chung/wood__loi_nui_ham_khoa_doc",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   8,
+   367,
+   307
+  ],
+  "bien_2": [
+   9,
+   8,
+   366,
+   307
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_mo_ngang": {
+  "ghep": "E/chung/wood__loi_bien_duong_khoa_ngang",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   123,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   123,
+   367,
+   307
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_mo_doc": {
+  "ghep": "E/chung/wood__loi_bien_duong_khoa_doc",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   99,
+   8,
+   276,
+   307
+  ],
+  "bien_2": [
+   98,
+   8,
+   276,
+   307
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_mo_ngang": {
+  "ghep": "E/chung/wood__loi_bien_ben_khoa_ngang",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   171,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   168,
+   367,
+   307
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_mo_doc": {
+  "ghep": "E/chung/wood__loi_bien_ben_khoa_doc",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   74,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   71,
+   367,
+   307
+  ]
+ },
+ "E/chung/magic__lo_lua_tat": {
+  "ghep": "E/chung/magic__lo_lua_chay",
+  "khung": [
+   112,
+   144
+  ],
+  "chan": [
+   56,
+   136
+  ],
+  "bien_1": [
+   8,
+   41,
+   103,
+   135
+  ],
+  "bien_2": [
+   8,
+   41,
+   103,
+   135
+  ]
+ },
+ "E/chung/magic__cot_thu_loi_tat": {
+  "ghep": "E/chung/magic__cot_thu_loi_sang",
+  "khung": [
+   96,
+   256
+  ],
+  "chan": [
+   48,
+   248
+  ],
+  "bien_1": [
+   8,
+   48,
+   87,
+   247
+  ],
+  "bien_2": [
+   8,
+   127,
+   87,
+   247
+  ]
+ },
+ "E/chung/stone__phien_sang_tat": {
+  "ghep": "E/chung/magic__phien_sang_bat",
+  "khung": [
+   136,
+   96
+  ],
+  "chan": [
+   68,
+   48
+  ],
+  "bien_1": [
+   8,
+   14,
+   127,
+   81
+  ],
+  "bien_2": [
+   8,
+   14,
+   127,
+   81
+  ]
+ }
+}

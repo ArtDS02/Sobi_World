@@ -71,6 +71,8 @@ export function toastText(
       return t(vi.event.adopted, { name: nameOf(event.pigId) });
     case 'PIG_TREATED':
       return t(vi.event.treated, { name: nameOf(event.pigId) });
+    case 'PIG_TREATED_ALL':
+      return t(event.left > 0 ? vi.event.treatedAllShort : vi.event.treatedAll, { count: event.pigIds.length, left: event.left });
     case 'PIG_POTION_USED':
       return t(event.cured ? vi.event.potionCured : vi.event.potionMood, { name: nameOf(event.pigId), potion: vi.shop[event.itemId] });
     case 'ITEM_BOUGHT':
@@ -92,6 +94,8 @@ export function toastText(
       return t(vi.event.giftOpened, { gold: formatInt(event.gold), xp: formatInt(event.xp) });
     case 'RELIEF_CLAIMED':
       return t(vi.event.reliefClaimed, { what: rewardText(event) });
+    case 'SHOW_ENTERED':
+      return t(event.place > 0 ? vi.show.placed : vi.show.participated, { name: event.name, place: event.place, coins: formatInt(event.coins), tokens: event.tokens });
     case 'DECOR_ARRANGED':
       return t(vi.decor.arranged[event.op], { name: vi.decor[event.decorId as DecorId] });
     case 'DECOR_BOUGHT':

@@ -1,0 +1,15 @@
+{
+ "before": "168ca8d6751fec7f60538631245f89091f203f4a5898c6cf0ec449afeaa6203a",
+ "source": "feb7f9d00ecd16ac4fe5a20d04e084f48a2a0fb43b392754bc508861fcdadf14",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_c3_grotto": 0.11105,
+  "chest_c3_cliff": 0.08431,
+  "chest_c3_boss": 0.08546,
+  "chest_c3_shore": 0.0639,
+  "map_coast_cove": 0.37916,
+  "exit_n9_west": 0.22058,
+  "exit_n9_north": 0.13096
+ }
+}

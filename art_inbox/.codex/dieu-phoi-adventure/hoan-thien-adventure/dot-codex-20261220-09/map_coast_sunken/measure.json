@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_c4_a": 0.0,
+  "g_c4_b": 0.0,
+  "g_c4_c": 0.0,
+  "g_c4_d": 0.0,
+  "g_c4_e": 0.0,
+  "g_c4_f": 0.0,
+  "g_c4_g": 0.0,
+  "g_c4_h": 0.0,
+  "g_c4_i": 0.0,
+  "g_c4_j": 0.0,
+  "g_c4_k": 0.0,
+  "g_c4_l": 0.0,
+  "g_c4_elite": 0.0,
+  "g_c4_boss": 0.0,
+  "g_c4_mimic": 0.0,
+  "g_c4_mut": 0.0
+ },
+ "diff": {
+  "chest_c4_a": 0.06896,
+  "chest_c4_b": 0.07081,
+  "chest_c4_c": 0.05633,
+  "chest_c4_hidden": 0.09462,
+  "chest_c4_vault": 0.05398,
+  "map_coast_sunken": 0.26548,
+  "exit_c4_w": 0.06472
+ },
+ "points": 29,
+ "moves": [
+  {
+   "n": 1097,
+   "moved": 107,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1097,
+   "moved": 107,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

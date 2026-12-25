@@ -1,0 +1,19 @@
+{
+  "prompt": "Paint one original overworld enemy sprite for our 2D game. Reference 1 is the uploaded master of this exact original animal: keep species, anatomy, signature shapes, color families and corruption locations, but simplify and mute it for a small overworld icon. Image 2 is the pale neutral storm-cloud map for tonal reference only. The final two uploaded creatures are examples for matching brushwork, camera and simplification, do not incorporate their anatomy or markings.\nOne storm chimera, a single integrated four-legged animal with exactly TWO distinct heads. Primary head at front right is the storm yak with a broad bovine muzzle and a pair of enormous circular stone horns with amber cracks. The SECOND head is a long-necked crane rising above the shoulders with a sleek forked gold crest, its slender copper beak pointing right, distinctly separated from the horn tips by a gap of air. Both heads look RIGHT with magenta glaring eyes. Shaggy smoky violet-gray fur, pale tuft on a single long tail, four large cloven hooves all planted firmly on a common plane, far hooves higher up. A pair of broad swept-back manta-ray fins like dark slate-blue wing membranes with slim gold stripes lies over the flanks, far wing partly hidden. The near shoulder bears a rough expanding angular cluster of black stone with branching bright connected magenta veins forming a concentrated pink core, another smaller outcrop on the near fin. Match the master's asymmetrical corruption marks. Crouched sentinel idle, no jumping, no running, no extra animals or severed parts.\nTrue three-quarter overhead view looking down about 40 degrees. Show the crown of head and broad back at the same time. Face RIGHT with alert, angry expression, eyes large enough to read even at 44 pixels. Restrict the main body palette to near-achromatic warm grays, graphite and charcoal (HSV saturation around 5 percent), with an almost imperceptible cool tint. Only the small signature details carry local accent color. No rim light. Sharp magenta eyes and a few thick connected pink fissures are the only lights. No aura, haze, detached particles or electricity outside the silhouette. Hand-painted soft volume in broad grouped shapes, fine darker local outlines, diffuse upper left light. Original design, no text, logo, frame or watermark. No scenery, background color, pedestal, surface or cast shadow whatsoever. Genuine transparent RGBA background. Keep entire subject intact with clean transparent space around every extremity. Large landscape canvas at least 1600 pixels wide, creature fills 87 percent of its width.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_tempest/cat/chimera_tempest_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "chimera_tempest",
+  "attempt": 1,
+  "hashes": [
+    "bfe4b172e10f79ce28540d02f8d70be45c50e8a9d81c2d19596405fb64c43858",
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "6c41cb56a5a6a902e4f00889a0dee2a70aaf6a95bb667560f86e50502e639e0f",
+    "0d09b547a7dd69e7a0457d5f89fd1f5afe3da54f4a0f1cd2a3ebb7b8c52d6d75"
+  ]
+}

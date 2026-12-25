@@ -1,0 +1,3 @@
+ground  median=87 p90=141 saturation=92
+foliage__cay_lon_c_tan.png         foliage  (75, 113, 43) -> (75, 113, 43)  ok
+1 files, 0 failing

@@ -1,0 +1,348 @@
+{
+  "art": "enemy_ancient_guardian_p2",
+  "realKey": "adv_enemy_ancient_guardian_p2_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_ancient_guardian_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_attack_1",
+      "pt": {
+        "x": 83.1484375,
+        "y": 631.84375
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_attack_2",
+      "pt": {
+        "x": 301.3125,
+        "y": 682.8359375
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_attack_3",
+      "pt": {
+        "x": 547.83203125,
+        "y": 698.80078125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_attack_4",
+      "pt": {
+        "x": 817.94140625,
+        "y": 690.4609375
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_cast_1",
+      "pt": {
+        "x": 73.85546875,
+        "y": 1141.12109375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_cast_2",
+      "pt": {
+        "x": 324.42578125,
+        "y": 1169.71484375
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_cast_3",
+      "pt": {
+        "x": 564.75,
+        "y": 1181.15234375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_cast_4",
+      "pt": {
+        "x": 825.8046875,
+        "y": 1229.28515625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ultimate_1",
+      "pt": {
+        "x": 164.640625,
+        "y": 1981.16796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ultimate_2",
+      "pt": {
+        "x": 403.05859375,
+        "y": 1906.82421875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ultimate_3",
+      "pt": {
+        "x": 582.3828125,
+        "y": 2063.61328125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ultimate_4",
+      "pt": {
+        "x": 846.05859375,
+        "y": 2063.375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ancient_guardian_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000002719218383385172,
+  "fps": 15.585693358040192,
+  "ms": [
+    58.79999999888241,
+    38.90000000037253,
+    27.800000000745058,
+    27.199999999254942,
+    28.5,
+    40.59999999962747,
+    34.80000000074506,
+    37.09999999962747,
+    37.69999999925494,
+    41.30000000074506,
+    31,
+    32.59999999962747,
+    32.5
+  ]
+}

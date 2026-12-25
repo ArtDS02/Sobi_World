@@ -11,11 +11,39 @@ export const PLAZA_VIEW = {
   edgeWidth: 6,
   /** Pixels with alpha above this count as a hit on a door. */
   hitAlpha: 20,
-  /** Data key marking a door image for pointer picking. */
+  /** Data key marking a door image (or its name plank) for pointer picking. */
   doorData: 'plazaDoor',
+  /** Data key keeping a door's drawn scale (the hover swells from it). */
+  baseScaleData: 'plazaBaseScale',
+  /** Hover over a door: it swells this much from its foot. */
+  hover: { swell: 1.04, ms: 140 },
+  /** Ground contact for the base-less painted entrances and scenery. */
+  contact: {
+    tint: 0x586d39,
+    reach: {
+      prop_portal_gate: 0.31,
+      prop_garden_gate: 0.37,
+      prop_sea_dock: 0.25,
+      prop_sky_tree: 0.25,
+      prop_farm_yard: 0.38,
+      prop_plaza_sign: 0.1,
+      prop_main_house: 0.24,
+      prop_fountain: 0.19,
+      prop_order_board: 0.16,
+      prop_plaza_lamp: 0.13,
+      prop_plaza_bench: 0.39,
+      prop_plaza_planter: 0.33,
+      prop_plaza_rock: 0.3,
+      prop_plaza_tree_round: 0.11,
+      prop_plaza_tree_pine: 0.1,
+      prop_plaza_bush: 0.14,
+      prop_plaza_flowerbed: 0.2,
+      prop_animal_sheep: 0.08,
+    } as Partial<Record<string, number>>,
+  },
   closedTint: 0xaeb2bf,
-  /** A click on a door walks until within this share of its reach. */
-  clickArriveShare: 0.45,
+  /** A fallback art of another shape is drawn this much smaller than the placement's width (the square old signboard vs the wide plank). */
+  fallbackScale: { prop_signboard: 0.72 } as Record<string, number>,
   /** The padlock on a closed door: size, and where on the art (share of its height from the top). */
   lock: { size: 72, at: 0.35 },
   /** Door name under its art (same plate as the farm's object labels). */

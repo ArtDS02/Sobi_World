@@ -1,0 +1,36 @@
+{
+ "name": "Hành Lang Rune",
+ "focus": "nhịp cột hành lang",
+ "landmark": {
+  "id": "prop_adv_lm_r2",
+  "nameVi": "Bức tường cổ",
+  "art": "prop_adv_ruins_wall",
+  "w": 4,
+  "h": 2,
+  "scale": 1,
+  "prop": "prop_adv_lm_r2",
+  "x": 50,
+  "y": 8
+ },
+ "water": "khô",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 12,
+  "chests": 4,
+  "nodes": 0,
+  "gates": 2,
+  "exits": 4,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

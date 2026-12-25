@@ -1,0 +1,38 @@
+
+
+thorn_sprout_pure_calm_idle.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_thorn_sprout.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: thorn sprout. Element accent: toxic yellow-green.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: a green bulb creature with spiky leaves and stubby legs.
+One full-body CALM IDLE sprite: relaxed, gentle, centered; one creature, no grid, generous margins. Flat uniform #C8C8C8 with no paper texture or vignette. Attached image 1 is identity and markings only. Aim for at least 1024 px along the long edge.
+
+
+thorn_sprout_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/thorn_sprout/goc/thorn_sprout_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: thorn sprout. Element accent: toxic yellow-green.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: the bulb is swollen and split down one side showing a glowing seed core; leaves became long barbed blades; thorny vine whips for arms; lopsided snarling mouth.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+Input image 1 is the purified identity of this same individual. Preserve readable anatomy and landmarks. Output only one full-body creature, generous margins, one even neutral gray backdrop.
+
+
+thorn_sprout_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/thorn_sprout/goc/thorn_sprout_pure_calm_idle.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: thorn sprout. Element accent: toxic yellow-green.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: the bulb is swollen and split down one side showing a glowing seed core; leaves became long barbed blades; thorny vine whips for arms; lopsided snarling mouth.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+Input image 1 is the purified identity of this same individual. Preserve readable anatomy and landmarks. Output only one full-body creature, generous margins, one even neutral gray backdrop.
+Normal-rank corruption only: use a single compact group of black stone on the same flank as the seed split and just 2–3 short magenta fissures radiating from that group. The other flank, forehead, vine arms and leaf blades carry no other black shards or magenta fissures. Keep the physical shape mutations and hostile face.

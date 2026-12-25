@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+magic__den_duong_a_tat.png         magic    (87, 129, 46) -> (87, 129, 46)  ok
+1 files, 0 failing

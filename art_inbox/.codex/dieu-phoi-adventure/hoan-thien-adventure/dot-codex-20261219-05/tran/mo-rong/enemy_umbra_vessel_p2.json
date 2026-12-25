@@ -1,0 +1,316 @@
+{
+  "art": "enemy_umbra_vessel_p2",
+  "realKey": "adv_enemy_umbra_vessel_p2_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_umbra_vessel_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_attack_1",
+      "pt": {
+        "x": 91.01171875,
+        "y": 737.640625
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_attack_2",
+      "pt": {
+        "x": 311.3203125,
+        "y": 704.7578125
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_attack_3",
+      "pt": {
+        "x": 572.375,
+        "y": 727.6328125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_attack_4",
+      "pt": {
+        "x": 833.66796875,
+        "y": 741.9296875
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_cast_1",
+      "pt": {
+        "x": 92.203125,
+        "y": 1249.77734375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_cast_2",
+      "pt": {
+        "x": 333.71875,
+        "y": 1214.98828125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_cast_3",
+      "pt": {
+        "x": 586.91015625,
+        "y": 1242.15234375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_cast_4",
+      "pt": {
+        "x": 844.390625,
+        "y": 1250.25390625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_ultimate_1",
+      "pt": {
+        "x": 83.86328125,
+        "y": 2056.2265625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_ultimate_2",
+      "pt": {
+        "x": 342.53515625,
+        "y": 1992.84375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_ultimate_3",
+      "pt": {
+        "x": 597.15625,
+        "y": 2045.02734375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_umbra_vessel_p2_ultimate_4",
+      "pt": {
+        "x": 847.96484375,
+        "y": 2050.26953125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000002277858313880944,
+  "fps": 14.16440038142186,
+  "ms": [
+    60,
+    42.20000000111759,
+    46.19999999925494,
+    42.40000000037253,
+    40.69999999925494,
+    45.40000000037253,
+    40.20000000111759,
+    52.5,
+    40.399999998509884,
+    37.30000000074506,
+    32.69999999925494,
+    34.600000001490116,
+    44.79999999888241
+  ]
+}

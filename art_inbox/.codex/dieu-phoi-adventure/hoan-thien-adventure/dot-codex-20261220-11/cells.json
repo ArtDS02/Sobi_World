@@ -1,0 +1,7975 @@
+[
+  {
+    "id": 0,
+    "map": "map_forest_edge",
+    "x": 35,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 1,
+    "map": "map_forest_edge",
+    "x": 36,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 2,
+    "map": "map_forest_edge",
+    "x": 13,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 3,
+    "map": "map_forest_edge",
+    "x": 18,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 4,
+    "map": "map_forest_edge",
+    "x": 24,
+    "y": 7,
+    "decision": "occupied"
+  },
+  {
+    "id": 5,
+    "map": "map_forest_edge",
+    "x": 13,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 6,
+    "map": "map_forest_edge",
+    "x": 18,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 7,
+    "map": "map_forest_edge",
+    "x": 19,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 8,
+    "map": "map_forest_edge",
+    "x": 24,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 9,
+    "map": "map_forest_edge",
+    "x": 47,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 10,
+    "map": "map_forest_edge",
+    "x": 0,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 11,
+    "map": "map_forest_edge",
+    "x": 24,
+    "y": 15,
+    "decision": "deck"
+  },
+  {
+    "id": 12,
+    "map": "map_forest_edge",
+    "x": 51,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 13,
+    "map": "map_forest_edge",
+    "x": 0,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 14,
+    "map": "map_forest_edge",
+    "x": 25,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 15,
+    "map": "map_forest_edge",
+    "x": 26,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 16,
+    "map": "map_forest_edge",
+    "x": 27,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 17,
+    "map": "map_forest_edge",
+    "x": 0,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 18,
+    "map": "map_forest_edge",
+    "x": 0,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 19,
+    "map": "map_forest_edge",
+    "x": 0,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 20,
+    "map": "map_forest_edge",
+    "x": 25,
+    "y": 19,
+    "decision": "cut"
+  },
+  {
+    "id": 21,
+    "map": "map_forest_edge",
+    "x": 30,
+    "y": 20,
+    "decision": "cut"
+  },
+  {
+    "id": 22,
+    "map": "map_forest_edge",
+    "x": 27,
+    "y": 21,
+    "decision": "pin"
+  },
+  {
+    "id": 23,
+    "map": "map_forest_edge",
+    "x": 27,
+    "y": 22,
+    "decision": "link"
+  },
+  {
+    "id": 24,
+    "map": "map_forest_edge",
+    "x": 35,
+    "y": 26,
+    "decision": "pin"
+  },
+  {
+    "id": 25,
+    "map": "map_forest_edge",
+    "x": 29,
+    "y": 27,
+    "decision": "occupied"
+  },
+  {
+    "id": 26,
+    "map": "map_forest_edge",
+    "x": 20,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 27,
+    "map": "map_forest_edge",
+    "x": 17,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 28,
+    "map": "map_forest_edge",
+    "x": 36,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 29,
+    "map": "map_forest_heart",
+    "x": 15,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 30,
+    "map": "map_forest_heart",
+    "x": 16,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 31,
+    "map": "map_forest_heart",
+    "x": 17,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 32,
+    "map": "map_forest_heart",
+    "x": 0,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 33,
+    "map": "map_forest_heart",
+    "x": 47,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 34,
+    "map": "map_forest_heart",
+    "x": 0,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 35,
+    "map": "map_forest_heart",
+    "x": 47,
+    "y": 14,
+    "decision": "pin"
+  },
+  {
+    "id": 36,
+    "map": "map_forest_heart",
+    "x": 0,
+    "y": 15,
+    "decision": "pin"
+  },
+  {
+    "id": 37,
+    "map": "map_forest_heart",
+    "x": 34,
+    "y": 26,
+    "decision": "atlas"
+  },
+  {
+    "id": 38,
+    "map": "map_mountain_foot",
+    "x": 36,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 39,
+    "map": "map_mountain_foot",
+    "x": 37,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 40,
+    "map": "map_mountain_foot",
+    "x": 6,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 41,
+    "map": "map_mountain_foot",
+    "x": 7,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 42,
+    "map": "map_mountain_foot",
+    "x": 7,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 43,
+    "map": "map_mountain_foot",
+    "x": 21,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 44,
+    "map": "map_mountain_foot",
+    "x": 21,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 45,
+    "map": "map_mountain_foot",
+    "x": 2,
+    "y": 8,
+    "decision": "link"
+  },
+  {
+    "id": 46,
+    "map": "map_mountain_foot",
+    "x": 39,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 47,
+    "map": "map_mountain_foot",
+    "x": 1,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 48,
+    "map": "map_mountain_foot",
+    "x": 2,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 49,
+    "map": "map_mountain_foot",
+    "x": 39,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 50,
+    "map": "map_mountain_foot",
+    "x": 1,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 51,
+    "map": "map_mountain_foot",
+    "x": 2,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 52,
+    "map": "map_mountain_foot",
+    "x": 0,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 53,
+    "map": "map_mountain_foot",
+    "x": 0,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 54,
+    "map": "map_mountain_foot",
+    "x": 24,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 55,
+    "map": "map_mountain_foot",
+    "x": 25,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 56,
+    "map": "map_mountain_foot",
+    "x": 36,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 57,
+    "map": "map_mountain_foot",
+    "x": 37,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 58,
+    "map": "map_mountain_foot",
+    "x": 38,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 59,
+    "map": "map_mountain_foot",
+    "x": 39,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 60,
+    "map": "map_mountain_foot",
+    "x": 40,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 61,
+    "map": "map_mountain_foot",
+    "x": 41,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 62,
+    "map": "map_mountain_foot",
+    "x": 51,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 63,
+    "map": "map_mountain_foot",
+    "x": 52,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 64,
+    "map": "map_mountain_mine",
+    "x": 40,
+    "y": 6,
+    "decision": "deck"
+  },
+  {
+    "id": 65,
+    "map": "map_mountain_mine",
+    "x": 44,
+    "y": 6,
+    "decision": "deck"
+  },
+  {
+    "id": 66,
+    "map": "map_mountain_mine",
+    "x": 38,
+    "y": 20,
+    "decision": "deck"
+  },
+  {
+    "id": 67,
+    "map": "map_mountain_peak",
+    "x": 14,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 68,
+    "map": "map_mountain_peak",
+    "x": 21,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 69,
+    "map": "map_mountain_peak",
+    "x": 22,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 70,
+    "map": "map_mountain_peak",
+    "x": 20,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 71,
+    "map": "map_mountain_peak",
+    "x": 21,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 72,
+    "map": "map_mountain_peak",
+    "x": 22,
+    "y": 13,
+    "decision": "occupied"
+  },
+  {
+    "id": 73,
+    "map": "map_mountain_peak",
+    "x": 23,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 74,
+    "map": "map_mountain_peak",
+    "x": 24,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 75,
+    "map": "map_mountain_peak",
+    "x": 45,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 76,
+    "map": "map_mountain_peak",
+    "x": 46,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 77,
+    "map": "map_mountain_peak",
+    "x": 47,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 78,
+    "map": "map_mountain_peak",
+    "x": 21,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 79,
+    "map": "map_mountain_peak",
+    "x": 22,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 80,
+    "map": "map_mountain_peak",
+    "x": 46,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 81,
+    "map": "map_mountain_peak",
+    "x": 47,
+    "y": 14,
+    "decision": "pin"
+  },
+  {
+    "id": 82,
+    "map": "map_mountain_peak",
+    "x": 13,
+    "y": 15,
+    "decision": "deck"
+  },
+  {
+    "id": 83,
+    "map": "map_ruins_gate",
+    "x": 32,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 84,
+    "map": "map_ruins_gate",
+    "x": 33,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 85,
+    "map": "map_ruins_gate",
+    "x": 1,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 86,
+    "map": "map_ruins_gate",
+    "x": 40,
+    "y": 1,
+    "decision": "occupied"
+  },
+  {
+    "id": 87,
+    "map": "map_ruins_gate",
+    "x": 41,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 88,
+    "map": "map_ruins_gate",
+    "x": 45,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 89,
+    "map": "map_ruins_gate",
+    "x": 47,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 90,
+    "map": "map_ruins_gate",
+    "x": 38,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 91,
+    "map": "map_ruins_gate",
+    "x": 42,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 92,
+    "map": "map_ruins_gate",
+    "x": 3,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 93,
+    "map": "map_ruins_gate",
+    "x": 59,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 94,
+    "map": "map_ruins_gate",
+    "x": 0,
+    "y": 32,
+    "decision": "pin"
+  },
+  {
+    "id": 95,
+    "map": "map_ruins_gate",
+    "x": 0,
+    "y": 33,
+    "decision": "pin"
+  },
+  {
+    "id": 96,
+    "map": "map_ruins_gate",
+    "x": 35,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 97,
+    "map": "map_ruins_gate",
+    "x": 26,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 98,
+    "map": "map_ruins_gate",
+    "x": 26,
+    "y": 35,
+    "decision": "pin"
+  },
+  {
+    "id": 99,
+    "map": "map_ruins_gate",
+    "x": 27,
+    "y": 35,
+    "decision": "pin"
+  },
+  {
+    "id": 100,
+    "map": "map_ruins_hall",
+    "x": 22,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 101,
+    "map": "map_ruins_hall",
+    "x": 22,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 102,
+    "map": "map_ruins_sanctum",
+    "x": 3,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 103,
+    "map": "map_ruins_sanctum",
+    "x": 5,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 104,
+    "map": "map_ruins_sanctum",
+    "x": 3,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 105,
+    "map": "map_ruins_sanctum",
+    "x": 8,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 106,
+    "map": "map_ruins_sanctum",
+    "x": 13,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 107,
+    "map": "map_ruins_sanctum",
+    "x": 9,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 108,
+    "map": "map_ruins_sanctum",
+    "x": 23,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 109,
+    "map": "map_ruins_sanctum",
+    "x": 24,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 110,
+    "map": "map_ruins_sanctum",
+    "x": 25,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 111,
+    "map": "map_ruins_sanctum",
+    "x": 26,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 112,
+    "map": "map_ruins_sanctum",
+    "x": 26,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 113,
+    "map": "map_ruins_sanctum",
+    "x": 5,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 114,
+    "map": "map_ruins_sanctum",
+    "x": 3,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 115,
+    "map": "map_ruins_sanctum",
+    "x": 5,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 116,
+    "map": "map_ruins_sanctum",
+    "x": 19,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 117,
+    "map": "map_ruins_sanctum",
+    "x": 29,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 118,
+    "map": "map_ruins_sanctum",
+    "x": 35,
+    "y": 13,
+    "decision": "occupied"
+  },
+  {
+    "id": 119,
+    "map": "map_ruins_sanctum",
+    "x": 40,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 120,
+    "map": "map_ruins_sanctum",
+    "x": 42,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 121,
+    "map": "map_ruins_sanctum",
+    "x": 35,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 122,
+    "map": "map_ruins_sanctum",
+    "x": 36,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 123,
+    "map": "map_ruins_sanctum",
+    "x": 21,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 124,
+    "map": "map_ruins_sanctum",
+    "x": 21,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 125,
+    "map": "map_ruins_sanctum",
+    "x": 11,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 126,
+    "map": "map_ruins_sanctum",
+    "x": 12,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 127,
+    "map": "map_ruins_sanctum",
+    "x": 13,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 128,
+    "map": "map_ruins_sanctum",
+    "x": 22,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 129,
+    "map": "map_ruins_sanctum",
+    "x": 24,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 130,
+    "map": "map_ruins_sanctum",
+    "x": 25,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 131,
+    "map": "map_ruins_sanctum",
+    "x": 4,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 132,
+    "map": "map_ruins_sanctum",
+    "x": 4,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 133,
+    "map": "map_ruins_sanctum",
+    "x": 5,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 134,
+    "map": "map_ruins_sanctum",
+    "x": 6,
+    "y": 22,
+    "decision": "occupied"
+  },
+  {
+    "id": 135,
+    "map": "map_ruins_sanctum",
+    "x": 8,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 136,
+    "map": "map_ruins_sanctum",
+    "x": 8,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 137,
+    "map": "map_ruins_sanctum",
+    "x": 22,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 138,
+    "map": "map_ruins_sanctum",
+    "x": 8,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 139,
+    "map": "map_forest_hollow",
+    "x": 32,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 140,
+    "map": "map_forest_hollow",
+    "x": 24,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 141,
+    "map": "map_forest_hollow",
+    "x": 36,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 142,
+    "map": "map_forest_hollow",
+    "x": 37,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 143,
+    "map": "map_forest_hollow",
+    "x": 38,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 144,
+    "map": "map_forest_hollow",
+    "x": 40,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 145,
+    "map": "map_forest_hollow",
+    "x": 41,
+    "y": 5,
+    "decision": "occupied"
+  },
+  {
+    "id": 146,
+    "map": "map_forest_hollow",
+    "x": 42,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 147,
+    "map": "map_forest_hollow",
+    "x": 24,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 148,
+    "map": "map_forest_hollow",
+    "x": 38,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 149,
+    "map": "map_forest_hollow",
+    "x": 39,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 150,
+    "map": "map_forest_hollow",
+    "x": 40,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 151,
+    "map": "map_forest_hollow",
+    "x": 41,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 152,
+    "map": "map_forest_hollow",
+    "x": 23,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 153,
+    "map": "map_forest_hollow",
+    "x": 33,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 154,
+    "map": "map_forest_hollow",
+    "x": 34,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 155,
+    "map": "map_forest_hollow",
+    "x": 36,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 156,
+    "map": "map_forest_hollow",
+    "x": 37,
+    "y": 7,
+    "decision": "pin"
+  },
+  {
+    "id": 157,
+    "map": "map_forest_hollow",
+    "x": 38,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 158,
+    "map": "map_forest_hollow",
+    "x": 39,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 159,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 160,
+    "map": "map_forest_hollow",
+    "x": 36,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 161,
+    "map": "map_forest_hollow",
+    "x": 35,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 162,
+    "map": "map_forest_hollow",
+    "x": 37,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 163,
+    "map": "map_forest_hollow",
+    "x": 38,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 164,
+    "map": "map_forest_hollow",
+    "x": 39,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 165,
+    "map": "map_forest_hollow",
+    "x": 55,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 166,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 167,
+    "map": "map_forest_hollow",
+    "x": 57,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 168,
+    "map": "map_forest_hollow",
+    "x": 34,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 169,
+    "map": "map_forest_hollow",
+    "x": 37,
+    "y": 10,
+    "decision": "link"
+  },
+  {
+    "id": 170,
+    "map": "map_forest_hollow",
+    "x": 43,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 171,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 172,
+    "map": "map_forest_hollow",
+    "x": 45,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 173,
+    "map": "map_forest_hollow",
+    "x": 33,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 174,
+    "map": "map_forest_hollow",
+    "x": 37,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 175,
+    "map": "map_forest_hollow",
+    "x": 46,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 176,
+    "map": "map_forest_hollow",
+    "x": 11,
+    "y": 12,
+    "decision": "pin"
+  },
+  {
+    "id": 177,
+    "map": "map_forest_hollow",
+    "x": 12,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 178,
+    "map": "map_forest_hollow",
+    "x": 13,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 179,
+    "map": "map_forest_hollow",
+    "x": 14,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 180,
+    "map": "map_forest_hollow",
+    "x": 15,
+    "y": 12,
+    "decision": "occupied"
+  },
+  {
+    "id": 181,
+    "map": "map_forest_hollow",
+    "x": 33,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 182,
+    "map": "map_forest_hollow",
+    "x": 34,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 183,
+    "map": "map_forest_hollow",
+    "x": 15,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 184,
+    "map": "map_forest_hollow",
+    "x": 16,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 185,
+    "map": "map_forest_hollow",
+    "x": 17,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 186,
+    "map": "map_forest_hollow",
+    "x": 32,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 187,
+    "map": "map_forest_hollow",
+    "x": 61,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 188,
+    "map": "map_forest_hollow",
+    "x": 62,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 189,
+    "map": "map_forest_hollow",
+    "x": 63,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 190,
+    "map": "map_forest_hollow",
+    "x": 30,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 191,
+    "map": "map_forest_hollow",
+    "x": 60,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 192,
+    "map": "map_forest_hollow",
+    "x": 61,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 193,
+    "map": "map_forest_hollow",
+    "x": 28,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 194,
+    "map": "map_forest_hollow",
+    "x": 30,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 195,
+    "map": "map_forest_hollow",
+    "x": 31,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 196,
+    "map": "map_forest_hollow",
+    "x": 32,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 197,
+    "map": "map_forest_hollow",
+    "x": 57,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 198,
+    "map": "map_forest_hollow",
+    "x": 15,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 199,
+    "map": "map_forest_hollow",
+    "x": 16,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 200,
+    "map": "map_forest_hollow",
+    "x": 17,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 201,
+    "map": "map_forest_hollow",
+    "x": 29,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 202,
+    "map": "map_forest_hollow",
+    "x": 30,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 203,
+    "map": "map_forest_hollow",
+    "x": 55,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 204,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 205,
+    "map": "map_forest_hollow",
+    "x": 16,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 206,
+    "map": "map_forest_hollow",
+    "x": 17,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 207,
+    "map": "map_forest_hollow",
+    "x": 22,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 208,
+    "map": "map_forest_hollow",
+    "x": 23,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 209,
+    "map": "map_forest_hollow",
+    "x": 28,
+    "y": 17,
+    "decision": "link"
+  },
+  {
+    "id": 210,
+    "map": "map_forest_hollow",
+    "x": 55,
+    "y": 17,
+    "decision": "link"
+  },
+  {
+    "id": 211,
+    "map": "map_forest_hollow",
+    "x": 25,
+    "y": 18,
+    "decision": "cut"
+  },
+  {
+    "id": 212,
+    "map": "map_forest_hollow",
+    "x": 55,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 213,
+    "map": "map_forest_hollow",
+    "x": 20,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 214,
+    "map": "map_forest_hollow",
+    "x": 21,
+    "y": 22,
+    "decision": "link"
+  },
+  {
+    "id": 215,
+    "map": "map_forest_hollow",
+    "x": 51,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 216,
+    "map": "map_forest_hollow",
+    "x": 52,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 217,
+    "map": "map_forest_hollow",
+    "x": 22,
+    "y": 23,
+    "decision": "link"
+  },
+  {
+    "id": 218,
+    "map": "map_forest_hollow",
+    "x": 26,
+    "y": 23,
+    "decision": "cut"
+  },
+  {
+    "id": 219,
+    "map": "map_forest_hollow",
+    "x": 53,
+    "y": 23,
+    "decision": "cut"
+  },
+  {
+    "id": 220,
+    "map": "map_forest_hollow",
+    "x": 20,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 221,
+    "map": "map_forest_hollow",
+    "x": 48,
+    "y": 24,
+    "decision": "pin"
+  },
+  {
+    "id": 222,
+    "map": "map_forest_hollow",
+    "x": 49,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 223,
+    "map": "map_forest_hollow",
+    "x": 50,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 224,
+    "map": "map_forest_hollow",
+    "x": 17,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 225,
+    "map": "map_forest_hollow",
+    "x": 19,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 226,
+    "map": "map_forest_hollow",
+    "x": 20,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 227,
+    "map": "map_forest_hollow",
+    "x": 25,
+    "y": 25,
+    "decision": "link"
+  },
+  {
+    "id": 228,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 229,
+    "map": "map_forest_hollow",
+    "x": 18,
+    "y": 27,
+    "decision": "link"
+  },
+  {
+    "id": 230,
+    "map": "map_forest_hollow",
+    "x": 43,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 231,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 232,
+    "map": "map_forest_hollow",
+    "x": 45,
+    "y": 27,
+    "decision": "link"
+  },
+  {
+    "id": 233,
+    "map": "map_forest_hollow",
+    "x": 46,
+    "y": 27,
+    "decision": "link"
+  },
+  {
+    "id": 234,
+    "map": "map_forest_hollow",
+    "x": 16,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 235,
+    "map": "map_forest_hollow",
+    "x": 18,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 236,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 237,
+    "map": "map_forest_hollow",
+    "x": 46,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 238,
+    "map": "map_forest_hollow",
+    "x": 47,
+    "y": 28,
+    "decision": "occupied"
+  },
+  {
+    "id": 239,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 240,
+    "map": "map_forest_hollow",
+    "x": 57,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 241,
+    "map": "map_forest_hollow",
+    "x": 18,
+    "y": 29,
+    "decision": "link"
+  },
+  {
+    "id": 242,
+    "map": "map_forest_hollow",
+    "x": 19,
+    "y": 29,
+    "decision": "link"
+  },
+  {
+    "id": 243,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 244,
+    "map": "map_forest_hollow",
+    "x": 54,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 245,
+    "map": "map_forest_hollow",
+    "x": 55,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 246,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 29,
+    "decision": "link"
+  },
+  {
+    "id": 247,
+    "map": "map_forest_hollow",
+    "x": 57,
+    "y": 29,
+    "decision": "occupied"
+  },
+  {
+    "id": 248,
+    "map": "map_forest_hollow",
+    "x": 19,
+    "y": 30,
+    "decision": "link"
+  },
+  {
+    "id": 249,
+    "map": "map_forest_hollow",
+    "x": 20,
+    "y": 30,
+    "decision": "link"
+  },
+  {
+    "id": 250,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 30,
+    "decision": "link"
+  },
+  {
+    "id": 251,
+    "map": "map_forest_hollow",
+    "x": 56,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 252,
+    "map": "map_forest_hollow",
+    "x": 57,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 253,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 254,
+    "map": "map_forest_hollow",
+    "x": 45,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 255,
+    "map": "map_forest_hollow",
+    "x": 44,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 256,
+    "map": "map_forest_hollow",
+    "x": 45,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 257,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 258,
+    "map": "map_forest_falls",
+    "x": 63,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 259,
+    "map": "map_forest_falls",
+    "x": 64,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 260,
+    "map": "map_forest_falls",
+    "x": 10,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 261,
+    "map": "map_forest_falls",
+    "x": 37,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 262,
+    "map": "map_forest_falls",
+    "x": 38,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 263,
+    "map": "map_forest_falls",
+    "x": 10,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 264,
+    "map": "map_forest_falls",
+    "x": 48,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 265,
+    "map": "map_forest_falls",
+    "x": 49,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 266,
+    "map": "map_forest_falls",
+    "x": 48,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 267,
+    "map": "map_forest_falls",
+    "x": 36,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 268,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 269,
+    "map": "map_forest_falls",
+    "x": 19,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 270,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 271,
+    "map": "map_forest_falls",
+    "x": 19,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 272,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 273,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 274,
+    "map": "map_forest_falls",
+    "x": 36,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 275,
+    "map": "map_forest_falls",
+    "x": 37,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 276,
+    "map": "map_forest_falls",
+    "x": 38,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 277,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 278,
+    "map": "map_forest_falls",
+    "x": 40,
+    "y": 25,
+    "decision": "link"
+  },
+  {
+    "id": 279,
+    "map": "map_forest_falls",
+    "x": 39,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 280,
+    "map": "map_forest_falls",
+    "x": 40,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 281,
+    "map": "map_forest_falls",
+    "x": 40,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 282,
+    "map": "map_forest_falls",
+    "x": 48,
+    "y": 30,
+    "decision": "link"
+  },
+  {
+    "id": 283,
+    "map": "map_forest_falls",
+    "x": 51,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 284,
+    "map": "map_forest_falls",
+    "x": 52,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 285,
+    "map": "map_forest_falls",
+    "x": 24,
+    "y": 39,
+    "decision": "pin"
+  },
+  {
+    "id": 286,
+    "map": "map_forest_falls",
+    "x": 25,
+    "y": 39,
+    "decision": "pin"
+  },
+  {
+    "id": 287,
+    "map": "map_forest_marsh",
+    "x": 78,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 288,
+    "map": "map_forest_marsh",
+    "x": 53,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 289,
+    "map": "map_forest_marsh",
+    "x": 0,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 290,
+    "map": "map_forest_marsh",
+    "x": 52,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 291,
+    "map": "map_forest_marsh",
+    "x": 44,
+    "y": 37,
+    "decision": "cut"
+  },
+  {
+    "id": 292,
+    "map": "map_forest_marsh",
+    "x": 41,
+    "y": 38,
+    "decision": "link"
+  },
+  {
+    "id": 293,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 294,
+    "map": "map_mountain_pass",
+    "x": 51,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 295,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 296,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 297,
+    "map": "map_mountain_pass",
+    "x": 5,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 298,
+    "map": "map_mountain_pass",
+    "x": 6,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 299,
+    "map": "map_mountain_pass",
+    "x": 10,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 300,
+    "map": "map_mountain_pass",
+    "x": 11,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 301,
+    "map": "map_mountain_pass",
+    "x": 14,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 302,
+    "map": "map_mountain_pass",
+    "x": 15,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 303,
+    "map": "map_mountain_pass",
+    "x": 16,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 304,
+    "map": "map_mountain_pass",
+    "x": 17,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 305,
+    "map": "map_mountain_pass",
+    "x": 18,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 306,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 307,
+    "map": "map_mountain_pass",
+    "x": 51,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 308,
+    "map": "map_mountain_pass",
+    "x": 52,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 309,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 310,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 311,
+    "map": "map_mountain_pass",
+    "x": 4,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 312,
+    "map": "map_mountain_pass",
+    "x": 5,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 313,
+    "map": "map_mountain_pass",
+    "x": 6,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 314,
+    "map": "map_mountain_pass",
+    "x": 7,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 315,
+    "map": "map_mountain_pass",
+    "x": 14,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 316,
+    "map": "map_mountain_pass",
+    "x": 17,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 317,
+    "map": "map_mountain_pass",
+    "x": 18,
+    "y": 2,
+    "decision": "link"
+  },
+  {
+    "id": 318,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 319,
+    "map": "map_mountain_pass",
+    "x": 51,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 320,
+    "map": "map_mountain_pass",
+    "x": 52,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 321,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 322,
+    "map": "map_mountain_pass",
+    "x": 14,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 323,
+    "map": "map_mountain_pass",
+    "x": 49,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 324,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 325,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 326,
+    "map": "map_mountain_pass",
+    "x": 16,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 327,
+    "map": "map_mountain_pass",
+    "x": 49,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 328,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 329,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 330,
+    "map": "map_mountain_pass",
+    "x": 15,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 331,
+    "map": "map_mountain_pass",
+    "x": 16,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 332,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 333,
+    "map": "map_mountain_pass",
+    "x": 50,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 334,
+    "map": "map_mountain_pass",
+    "x": 51,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 335,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 336,
+    "map": "map_mountain_pass",
+    "x": 48,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 337,
+    "map": "map_mountain_pass",
+    "x": 15,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 338,
+    "map": "map_mountain_pass",
+    "x": 16,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 339,
+    "map": "map_mountain_pass",
+    "x": 17,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 340,
+    "map": "map_mountain_pass",
+    "x": 18,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 341,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 342,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 8,
+    "decision": "link"
+  },
+  {
+    "id": 343,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 8,
+    "decision": "link"
+  },
+  {
+    "id": 344,
+    "map": "map_mountain_pass",
+    "x": 22,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 345,
+    "map": "map_mountain_pass",
+    "x": 23,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 346,
+    "map": "map_mountain_pass",
+    "x": 44,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 347,
+    "map": "map_mountain_pass",
+    "x": 45,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 348,
+    "map": "map_mountain_pass",
+    "x": 12,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 349,
+    "map": "map_mountain_pass",
+    "x": 13,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 350,
+    "map": "map_mountain_pass",
+    "x": 14,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 351,
+    "map": "map_mountain_pass",
+    "x": 18,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 352,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 353,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 354,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 355,
+    "map": "map_mountain_pass",
+    "x": 44,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 356,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 357,
+    "map": "map_mountain_pass",
+    "x": 44,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 358,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 359,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 360,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 361,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 362,
+    "map": "map_mountain_pass",
+    "x": 31,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 363,
+    "map": "map_mountain_pass",
+    "x": 32,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 364,
+    "map": "map_mountain_pass",
+    "x": 64,
+    "y": 12,
+    "decision": "deck"
+  },
+  {
+    "id": 365,
+    "map": "map_mountain_pass",
+    "x": 31,
+    "y": 13,
+    "decision": "deck"
+  },
+  {
+    "id": 366,
+    "map": "map_mountain_pass",
+    "x": 32,
+    "y": 13,
+    "decision": "deck"
+  },
+  {
+    "id": 367,
+    "map": "map_mountain_pass",
+    "x": 33,
+    "y": 13,
+    "decision": "deck"
+  },
+  {
+    "id": 368,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 369,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 370,
+    "map": "map_mountain_pass",
+    "x": 1,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 371,
+    "map": "map_mountain_pass",
+    "x": 2,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 372,
+    "map": "map_mountain_pass",
+    "x": 9,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 373,
+    "map": "map_mountain_pass",
+    "x": 8,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 374,
+    "map": "map_mountain_pass",
+    "x": 9,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 375,
+    "map": "map_mountain_pass",
+    "x": 42,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 376,
+    "map": "map_mountain_pass",
+    "x": 49,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 377,
+    "map": "map_mountain_pass",
+    "x": 25,
+    "y": 21,
+    "decision": "cut"
+  },
+  {
+    "id": 378,
+    "map": "map_mountain_pass",
+    "x": 31,
+    "y": 21,
+    "decision": "deck"
+  },
+  {
+    "id": 379,
+    "map": "map_mountain_pass",
+    "x": 49,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 380,
+    "map": "map_mountain_pass",
+    "x": 52,
+    "y": 21,
+    "decision": "link"
+  },
+  {
+    "id": 381,
+    "map": "map_mountain_pass",
+    "x": 52,
+    "y": 22,
+    "decision": "link"
+  },
+  {
+    "id": 382,
+    "map": "map_mountain_pass",
+    "x": 53,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 383,
+    "map": "map_mountain_pass",
+    "x": 59,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 384,
+    "map": "map_mountain_pass",
+    "x": 60,
+    "y": 24,
+    "decision": "link"
+  },
+  {
+    "id": 385,
+    "map": "map_mountain_pass",
+    "x": 61,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 386,
+    "map": "map_mountain_pass",
+    "x": 62,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 387,
+    "map": "map_mountain_pass",
+    "x": 63,
+    "y": 24,
+    "decision": "link"
+  },
+  {
+    "id": 388,
+    "map": "map_mountain_pass",
+    "x": 64,
+    "y": 24,
+    "decision": "link"
+  },
+  {
+    "id": 389,
+    "map": "map_mountain_pass",
+    "x": 65,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 390,
+    "map": "map_mountain_pass",
+    "x": 66,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 391,
+    "map": "map_mountain_pass",
+    "x": 60,
+    "y": 25,
+    "decision": "floor"
+  },
+  {
+    "id": 392,
+    "map": "map_mountain_pass",
+    "x": 25,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 393,
+    "map": "map_mountain_pass",
+    "x": 30,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 394,
+    "map": "map_mountain_pass",
+    "x": 31,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 395,
+    "map": "map_mountain_pass",
+    "x": 41,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 396,
+    "map": "map_mountain_pass",
+    "x": 42,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 397,
+    "map": "map_mountain_pass",
+    "x": 43,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 398,
+    "map": "map_mountain_pass",
+    "x": 44,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 399,
+    "map": "map_mountain_pass",
+    "x": 42,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 400,
+    "map": "map_mountain_pass",
+    "x": 43,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 401,
+    "map": "map_mountain_pass",
+    "x": 45,
+    "y": 29,
+    "decision": "link"
+  },
+  {
+    "id": 402,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 403,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 404,
+    "map": "map_mountain_pass",
+    "x": 27,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 405,
+    "map": "map_mountain_pass",
+    "x": 28,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 406,
+    "map": "map_mountain_pass",
+    "x": 46,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 407,
+    "map": "map_mountain_pass",
+    "x": 47,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 408,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 409,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 410,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 411,
+    "map": "map_mountain_pass",
+    "x": 27,
+    "y": 31,
+    "decision": "floor"
+  },
+  {
+    "id": 412,
+    "map": "map_mountain_pass",
+    "x": 28,
+    "y": 31,
+    "decision": "floor"
+  },
+  {
+    "id": 413,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 414,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 415,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 416,
+    "map": "map_mountain_pass",
+    "x": 57,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 417,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 418,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 419,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 420,
+    "map": "map_mountain_pass",
+    "x": 25,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 421,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 422,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 423,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 424,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 35,
+    "decision": "occupied"
+  },
+  {
+    "id": 425,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 35,
+    "decision": "occupied"
+  },
+  {
+    "id": 426,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 427,
+    "map": "map_mountain_pass",
+    "x": 17,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 428,
+    "map": "map_mountain_pass",
+    "x": 18,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 429,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 36,
+    "decision": "occupied"
+  },
+  {
+    "id": 430,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 36,
+    "decision": "occupied"
+  },
+  {
+    "id": 431,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 36,
+    "decision": "cut"
+  },
+  {
+    "id": 432,
+    "map": "map_mountain_pass",
+    "x": 19,
+    "y": 37,
+    "decision": "cut"
+  },
+  {
+    "id": 433,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 37,
+    "decision": "pin"
+  },
+  {
+    "id": 434,
+    "map": "map_mountain_pass",
+    "x": 21,
+    "y": 37,
+    "decision": "link"
+  },
+  {
+    "id": 435,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 38,
+    "decision": "pin"
+  },
+  {
+    "id": 436,
+    "map": "map_mountain_pass",
+    "x": 20,
+    "y": 39,
+    "decision": "pin"
+  },
+  {
+    "id": 437,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 2,
+    "decision": "cut"
+  },
+  {
+    "id": 438,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 2,
+    "decision": "cut"
+  },
+  {
+    "id": 439,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 2,
+    "decision": "cut"
+  },
+  {
+    "id": 440,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 2,
+    "decision": "cut"
+  },
+  {
+    "id": 441,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 3,
+    "decision": "link"
+  },
+  {
+    "id": 442,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 3,
+    "decision": "cut"
+  },
+  {
+    "id": 443,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 3,
+    "decision": "cut"
+  },
+  {
+    "id": 444,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 3,
+    "decision": "link"
+  },
+  {
+    "id": 445,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 3,
+    "decision": "cut"
+  },
+  {
+    "id": 446,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 447,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 448,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 449,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 450,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 451,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 452,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 453,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 454,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 455,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 456,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 457,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 458,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 459,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 460,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 461,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 462,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 463,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 464,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 465,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 466,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 467,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 468,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 469,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 470,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 471,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 472,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 473,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 474,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 475,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 476,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 477,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 478,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 479,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 480,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 481,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 482,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 483,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 484,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 485,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 486,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 487,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 488,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 489,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 490,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 491,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 492,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 493,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 494,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 10,
+    "decision": "link"
+  },
+  {
+    "id": 495,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 10,
+    "decision": "link"
+  },
+  {
+    "id": 496,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 497,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 498,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 499,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 500,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 501,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 502,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 503,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 504,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 505,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 506,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 507,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 508,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 509,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 510,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 511,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 512,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 513,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 514,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 515,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 516,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 12,
+    "decision": "link"
+  },
+  {
+    "id": 517,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 518,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 519,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 520,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 521,
+    "map": "map_ruins_crypt",
+    "x": 16,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 522,
+    "map": "map_ruins_crypt",
+    "x": 17,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 523,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 524,
+    "map": "map_ruins_crypt",
+    "x": 19,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 525,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 526,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 527,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 528,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 529,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 530,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 531,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 532,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 533,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 534,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 535,
+    "map": "map_ruins_crypt",
+    "x": 7,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 536,
+    "map": "map_ruins_crypt",
+    "x": 8,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 537,
+    "map": "map_ruins_crypt",
+    "x": 9,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 538,
+    "map": "map_ruins_crypt",
+    "x": 10,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 539,
+    "map": "map_ruins_crypt",
+    "x": 18,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 540,
+    "map": "map_coast_beach",
+    "x": 16,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 541,
+    "map": "map_coast_beach",
+    "x": 70,
+    "y": 9,
+    "decision": "pin"
+  },
+  {
+    "id": 542,
+    "map": "map_coast_beach",
+    "x": 71,
+    "y": 9,
+    "decision": "pin"
+  },
+  {
+    "id": 543,
+    "map": "map_coast_beach",
+    "x": 71,
+    "y": 10,
+    "decision": "pin"
+  },
+  {
+    "id": 544,
+    "map": "map_coast_beach",
+    "x": 0,
+    "y": 14,
+    "decision": "pin"
+  },
+  {
+    "id": 545,
+    "map": "map_coast_beach",
+    "x": 66,
+    "y": 18,
+    "decision": "cut"
+  },
+  {
+    "id": 546,
+    "map": "map_coast_beach",
+    "x": 67,
+    "y": 18,
+    "decision": "cut"
+  },
+  {
+    "id": 547,
+    "map": "map_coast_beach",
+    "x": 71,
+    "y": 30,
+    "decision": "pin"
+  },
+  {
+    "id": 548,
+    "map": "map_coast_beach",
+    "x": 71,
+    "y": 31,
+    "decision": "pin"
+  },
+  {
+    "id": 549,
+    "map": "map_coast_beach",
+    "x": 60,
+    "y": 35,
+    "decision": "link"
+  },
+  {
+    "id": 550,
+    "map": "map_coast_beach",
+    "x": 65,
+    "y": 35,
+    "decision": "floor"
+  },
+  {
+    "id": 551,
+    "map": "map_coast_beach",
+    "x": 1,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 552,
+    "map": "map_coast_beach",
+    "x": 5,
+    "y": 36,
+    "decision": "cut"
+  },
+  {
+    "id": 553,
+    "map": "map_coast_beach",
+    "x": 66,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 554,
+    "map": "map_coast_beach",
+    "x": 68,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 555,
+    "map": "map_coast_beach",
+    "x": 69,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 556,
+    "map": "map_coast_beach",
+    "x": 70,
+    "y": 36,
+    "decision": "cut"
+  },
+  {
+    "id": 557,
+    "map": "map_coast_reef",
+    "x": 41,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 558,
+    "map": "map_coast_reef",
+    "x": 41,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 559,
+    "map": "map_coast_reef",
+    "x": 32,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 560,
+    "map": "map_coast_reef",
+    "x": 16,
+    "y": 15,
+    "decision": "deck"
+  },
+  {
+    "id": 561,
+    "map": "map_coast_reef",
+    "x": 40,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 562,
+    "map": "map_coast_reef",
+    "x": 0,
+    "y": 20,
+    "decision": "deck"
+  },
+  {
+    "id": 563,
+    "map": "map_coast_reef",
+    "x": 0,
+    "y": 21,
+    "decision": "deck"
+  },
+  {
+    "id": 564,
+    "map": "map_coast_reef",
+    "x": 51,
+    "y": 24,
+    "decision": "deck"
+  },
+  {
+    "id": 565,
+    "map": "map_coast_reef",
+    "x": 16,
+    "y": 25,
+    "decision": "deck"
+  },
+  {
+    "id": 566,
+    "map": "map_coast_reef",
+    "x": 38,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 567,
+    "map": "map_coast_reef",
+    "x": 37,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 568,
+    "map": "map_coast_reef",
+    "x": 36,
+    "y": 39,
+    "decision": "deck"
+  },
+  {
+    "id": 569,
+    "map": "map_coast_reef",
+    "x": 37,
+    "y": 39,
+    "decision": "pin"
+  },
+  {
+    "id": 570,
+    "map": "map_coast_cove",
+    "x": 36,
+    "y": 0,
+    "decision": "pin"
+  },
+  {
+    "id": 571,
+    "map": "map_coast_cove",
+    "x": 37,
+    "y": 0,
+    "decision": "pin"
+  },
+  {
+    "id": 572,
+    "map": "map_coast_cove",
+    "x": 0,
+    "y": 10,
+    "decision": "pin"
+  },
+  {
+    "id": 573,
+    "map": "map_coast_cove",
+    "x": 22,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 574,
+    "map": "map_coast_cove",
+    "x": 23,
+    "y": 32,
+    "decision": "link"
+  },
+  {
+    "id": 575,
+    "map": "map_coast_cove",
+    "x": 24,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 576,
+    "map": "map_coast_cove",
+    "x": 22,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 577,
+    "map": "map_coast_cove",
+    "x": 23,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 578,
+    "map": "map_coast_cove",
+    "x": 24,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 579,
+    "map": "map_darklamp_clock",
+    "x": 42,
+    "y": 0,
+    "decision": "atlas"
+  },
+  {
+    "id": 580,
+    "map": "map_darklamp_clock",
+    "x": 31,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 581,
+    "map": "map_darklamp_clock",
+    "x": 32,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 582,
+    "map": "map_darklamp_clock",
+    "x": 42,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 583,
+    "map": "map_darklamp_clock",
+    "x": 54,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 584,
+    "map": "map_darklamp_clock",
+    "x": 55,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 585,
+    "map": "map_darklamp_clock",
+    "x": 20,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 586,
+    "map": "map_darklamp_clock",
+    "x": 21,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 587,
+    "map": "map_darklamp_clock",
+    "x": 29,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 588,
+    "map": "map_darklamp_clock",
+    "x": 32,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 589,
+    "map": "map_darklamp_clock",
+    "x": 55,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 590,
+    "map": "map_darklamp_clock",
+    "x": 21,
+    "y": 3,
+    "decision": "occupied"
+  },
+  {
+    "id": 591,
+    "map": "map_darklamp_clock",
+    "x": 55,
+    "y": 3,
+    "decision": "occupied"
+  },
+  {
+    "id": 592,
+    "map": "map_darklamp_clock",
+    "x": 21,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 593,
+    "map": "map_darklamp_clock",
+    "x": 59,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 594,
+    "map": "map_darklamp_clock",
+    "x": 60,
+    "y": 10,
+    "decision": "occupied"
+  },
+  {
+    "id": 595,
+    "map": "map_darklamp_clock",
+    "x": 61,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 596,
+    "map": "map_darklamp_clock",
+    "x": 1,
+    "y": 14,
+    "decision": "deck"
+  },
+  {
+    "id": 597,
+    "map": "map_darklamp_clock",
+    "x": 62,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 598,
+    "map": "map_darklamp_clock",
+    "x": 35,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 599,
+    "map": "map_darklamp_clock",
+    "x": 25,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 600,
+    "map": "map_darklamp_clock",
+    "x": 25,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 601,
+    "map": "map_darklamp_clock",
+    "x": 26,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 602,
+    "map": "map_darklamp_clock",
+    "x": 25,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 603,
+    "map": "map_darklamp_clock",
+    "x": 26,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 604,
+    "map": "map_darklamp_clock",
+    "x": 2,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 605,
+    "map": "map_darklamp_clock",
+    "x": 3,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 606,
+    "map": "map_darklamp_clock",
+    "x": 2,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 607,
+    "map": "map_darklamp_clock",
+    "x": 3,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 608,
+    "map": "map_darklamp_clock",
+    "x": 4,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 609,
+    "map": "map_darklamp_clock",
+    "x": 18,
+    "y": 33,
+    "decision": "deck"
+  },
+  {
+    "id": 610,
+    "map": "map_darklamp_clock",
+    "x": 46,
+    "y": 33,
+    "decision": "deck"
+  },
+  {
+    "id": 611,
+    "map": "map_darklamp_clock",
+    "x": 17,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 612,
+    "map": "map_darklamp_clock",
+    "x": 18,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 613,
+    "map": "map_darklamp_clock",
+    "x": 14,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 614,
+    "map": "map_darklamp_fountain",
+    "x": 25,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 615,
+    "map": "map_darklamp_fountain",
+    "x": 26,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 616,
+    "map": "map_darklamp_fountain",
+    "x": 55,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 617,
+    "map": "map_darklamp_fountain",
+    "x": 56,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 618,
+    "map": "map_darklamp_fountain",
+    "x": 56,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 619,
+    "map": "map_darklamp_fountain",
+    "x": 29,
+    "y": 31,
+    "decision": "floor"
+  },
+  {
+    "id": 620,
+    "map": "map_darklamp_fountain",
+    "x": 31,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 621,
+    "map": "map_darklamp_fountain",
+    "x": 32,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 622,
+    "map": "map_darklamp_fountain",
+    "x": 59,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 623,
+    "map": "map_darklamp_fountain",
+    "x": 28,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 624,
+    "map": "map_darklamp_fountain",
+    "x": 29,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 625,
+    "map": "map_darklamp_fountain",
+    "x": 30,
+    "y": 33,
+    "decision": "occupied"
+  },
+  {
+    "id": 626,
+    "map": "map_darklamp_fountain",
+    "x": 31,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 627,
+    "map": "map_darklamp_fountain",
+    "x": 35,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 628,
+    "map": "map_darklamp_fountain",
+    "x": 36,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 629,
+    "map": "map_darklamp_fountain",
+    "x": 28,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 630,
+    "map": "map_darklamp_fountain",
+    "x": 29,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 631,
+    "map": "map_darklamp_fountain",
+    "x": 30,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 632,
+    "map": "map_darklamp_fountain",
+    "x": 35,
+    "y": 34,
+    "decision": "link"
+  },
+  {
+    "id": 633,
+    "map": "map_darklamp_fountain",
+    "x": 36,
+    "y": 34,
+    "decision": "link"
+  },
+  {
+    "id": 634,
+    "map": "map_darklamp_fountain",
+    "x": 42,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 635,
+    "map": "map_darklamp_citadel",
+    "x": 20,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 636,
+    "map": "map_darklamp_citadel",
+    "x": 21,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 637,
+    "map": "map_darklamp_citadel",
+    "x": 21,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 638,
+    "map": "map_darklamp_citadel",
+    "x": 30,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 639,
+    "map": "map_darklamp_citadel",
+    "x": 30,
+    "y": 10,
+    "decision": "link"
+  },
+  {
+    "id": 640,
+    "map": "map_darklamp_citadel",
+    "x": 32,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 641,
+    "map": "map_darklamp_citadel",
+    "x": 31,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 642,
+    "map": "map_darklamp_citadel",
+    "x": 32,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 643,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 8,
+    "decision": "link"
+  },
+  {
+    "id": 644,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 9,
+    "decision": "link"
+  },
+  {
+    "id": 645,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 646,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 23,
+    "decision": "cut"
+  },
+  {
+    "id": 647,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 24,
+    "decision": "cut"
+  },
+  {
+    "id": 648,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 649,
+    "map": "map_darklamp_library",
+    "x": 62,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 650,
+    "map": "map_darklamp_lighthouse",
+    "x": 44,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 651,
+    "map": "map_darklamp_lighthouse",
+    "x": 43,
+    "y": 19,
+    "decision": "deck"
+  },
+  {
+    "id": 652,
+    "map": "map_darklamp_lighthouse",
+    "x": 61,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 653,
+    "map": "map_darklamp_lighthouse",
+    "x": 22,
+    "y": 29,
+    "decision": "pin"
+  },
+  {
+    "id": 654,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 655,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 3,
+    "decision": "link"
+  },
+  {
+    "id": 656,
+    "map": "map_coast_sunken",
+    "x": 68,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 657,
+    "map": "map_coast_sunken",
+    "x": 69,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 658,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 659,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 660,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 661,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 662,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 4,
+    "decision": "link"
+  },
+  {
+    "id": 663,
+    "map": "map_coast_sunken",
+    "x": 63,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 664,
+    "map": "map_coast_sunken",
+    "x": 64,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 665,
+    "map": "map_coast_sunken",
+    "x": 66,
+    "y": 4,
+    "decision": "cut"
+  },
+  {
+    "id": 666,
+    "map": "map_coast_sunken",
+    "x": 67,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 667,
+    "map": "map_coast_sunken",
+    "x": 68,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 668,
+    "map": "map_coast_sunken",
+    "x": 69,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 669,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 670,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 5,
+    "decision": "cut"
+  },
+  {
+    "id": 671,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 672,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 5,
+    "decision": "pin"
+  },
+  {
+    "id": 673,
+    "map": "map_coast_sunken",
+    "x": 47,
+    "y": 5,
+    "decision": "link"
+  },
+  {
+    "id": 674,
+    "map": "map_coast_sunken",
+    "x": 63,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 675,
+    "map": "map_coast_sunken",
+    "x": 42,
+    "y": 6,
+    "decision": "cut"
+  },
+  {
+    "id": 676,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 677,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 678,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 6,
+    "decision": "link"
+  },
+  {
+    "id": 679,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 680,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 681,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 682,
+    "map": "map_coast_sunken",
+    "x": 42,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 683,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 7,
+    "decision": "occupied"
+  },
+  {
+    "id": 684,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 7,
+    "decision": "link"
+  },
+  {
+    "id": 685,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 7,
+    "decision": "cut"
+  },
+  {
+    "id": 686,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 687,
+    "map": "map_coast_sunken",
+    "x": 47,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 688,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 689,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 7,
+    "decision": "occupied"
+  },
+  {
+    "id": 690,
+    "map": "map_coast_sunken",
+    "x": 23,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 691,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 692,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 8,
+    "decision": "cut"
+  },
+  {
+    "id": 693,
+    "map": "map_coast_sunken",
+    "x": 13,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 694,
+    "map": "map_coast_sunken",
+    "x": 14,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 695,
+    "map": "map_coast_sunken",
+    "x": 40,
+    "y": 11,
+    "decision": "link"
+  },
+  {
+    "id": 696,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 697,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 698,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 699,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 700,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 701,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 702,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 703,
+    "map": "map_coast_sunken",
+    "x": 47,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 704,
+    "map": "map_coast_sunken",
+    "x": 68,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 705,
+    "map": "map_coast_sunken",
+    "x": 0,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 706,
+    "map": "map_coast_sunken",
+    "x": 1,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 707,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 708,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 709,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 710,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 13,
+    "decision": "link"
+  },
+  {
+    "id": 711,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 13,
+    "decision": "pin"
+  },
+  {
+    "id": 712,
+    "map": "map_coast_sunken",
+    "x": 47,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 713,
+    "map": "map_coast_sunken",
+    "x": 0,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 714,
+    "map": "map_coast_sunken",
+    "x": 1,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 715,
+    "map": "map_coast_sunken",
+    "x": 2,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 716,
+    "map": "map_coast_sunken",
+    "x": 3,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 717,
+    "map": "map_coast_sunken",
+    "x": 7,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 718,
+    "map": "map_coast_sunken",
+    "x": 8,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 719,
+    "map": "map_coast_sunken",
+    "x": 9,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 720,
+    "map": "map_coast_sunken",
+    "x": 10,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 721,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 722,
+    "map": "map_coast_sunken",
+    "x": 39,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 723,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 724,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 14,
+    "decision": "link"
+  },
+  {
+    "id": 725,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 726,
+    "map": "map_coast_sunken",
+    "x": 0,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 727,
+    "map": "map_coast_sunken",
+    "x": 1,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 728,
+    "map": "map_coast_sunken",
+    "x": 2,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 729,
+    "map": "map_coast_sunken",
+    "x": 3,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 730,
+    "map": "map_coast_sunken",
+    "x": 7,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 731,
+    "map": "map_coast_sunken",
+    "x": 8,
+    "y": 15,
+    "decision": "occupied"
+  },
+  {
+    "id": 732,
+    "map": "map_coast_sunken",
+    "x": 9,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 733,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 734,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 735,
+    "map": "map_coast_sunken",
+    "x": 39,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 736,
+    "map": "map_coast_sunken",
+    "x": 42,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 737,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 738,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 739,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 740,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 741,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 15,
+    "decision": "cut"
+  },
+  {
+    "id": 742,
+    "map": "map_coast_sunken",
+    "x": 0,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 743,
+    "map": "map_coast_sunken",
+    "x": 2,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 744,
+    "map": "map_coast_sunken",
+    "x": 9,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 745,
+    "map": "map_coast_sunken",
+    "x": 10,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 746,
+    "map": "map_coast_sunken",
+    "x": 11,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 747,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 748,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 749,
+    "map": "map_coast_sunken",
+    "x": 42,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 750,
+    "map": "map_coast_sunken",
+    "x": 43,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 751,
+    "map": "map_coast_sunken",
+    "x": 44,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 752,
+    "map": "map_coast_sunken",
+    "x": 45,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 753,
+    "map": "map_coast_sunken",
+    "x": 46,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 754,
+    "map": "map_coast_sunken",
+    "x": 47,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 755,
+    "map": "map_coast_sunken",
+    "x": 48,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 756,
+    "map": "map_coast_sunken",
+    "x": 49,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 757,
+    "map": "map_coast_sunken",
+    "x": 69,
+    "y": 16,
+    "decision": "link"
+  },
+  {
+    "id": 758,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 759,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 760,
+    "map": "map_coast_sunken",
+    "x": 22,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 761,
+    "map": "map_coast_sunken",
+    "x": 23,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 762,
+    "map": "map_coast_sunken",
+    "x": 25,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 763,
+    "map": "map_coast_sunken",
+    "x": 26,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 764,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 765,
+    "map": "map_coast_sunken",
+    "x": 29,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 766,
+    "map": "map_coast_sunken",
+    "x": 33,
+    "y": 19,
+    "decision": "cut"
+  },
+  {
+    "id": 767,
+    "map": "map_coast_sunken",
+    "x": 34,
+    "y": 19,
+    "decision": "cut"
+  },
+  {
+    "id": 768,
+    "map": "map_coast_sunken",
+    "x": 36,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 769,
+    "map": "map_coast_sunken",
+    "x": 25,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 770,
+    "map": "map_coast_sunken",
+    "x": 26,
+    "y": 20,
+    "decision": "pin"
+  },
+  {
+    "id": 771,
+    "map": "map_coast_sunken",
+    "x": 27,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 772,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 773,
+    "map": "map_coast_sunken",
+    "x": 29,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 774,
+    "map": "map_coast_sunken",
+    "x": 34,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 775,
+    "map": "map_coast_sunken",
+    "x": 35,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 776,
+    "map": "map_coast_sunken",
+    "x": 26,
+    "y": 21,
+    "decision": "link"
+  },
+  {
+    "id": 777,
+    "map": "map_coast_sunken",
+    "x": 27,
+    "y": 21,
+    "decision": "link"
+  },
+  {
+    "id": 778,
+    "map": "map_coast_sunken",
+    "x": 29,
+    "y": 21,
+    "decision": "cut"
+  },
+  {
+    "id": 779,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 780,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 781,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 782,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 783,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 784,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 25,
+    "decision": "cut"
+  },
+  {
+    "id": 785,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 25,
+    "decision": "floor"
+  },
+  {
+    "id": 786,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 787,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 26,
+    "decision": "cut"
+  },
+  {
+    "id": 788,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 26,
+    "decision": "pin"
+  },
+  {
+    "id": 789,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 26,
+    "decision": "link"
+  },
+  {
+    "id": 790,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 791,
+    "map": "map_coast_sunken",
+    "x": 59,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 792,
+    "map": "map_coast_sunken",
+    "x": 60,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 793,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 794,
+    "map": "map_coast_sunken",
+    "x": 30,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 795,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 796,
+    "map": "map_coast_sunken",
+    "x": 39,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 797,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 27,
+    "decision": "floor"
+  },
+  {
+    "id": 798,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 27,
+    "decision": "link"
+  },
+  {
+    "id": 799,
+    "map": "map_coast_sunken",
+    "x": 27,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 800,
+    "map": "map_coast_sunken",
+    "x": 28,
+    "y": 28,
+    "decision": "occupied"
+  },
+  {
+    "id": 801,
+    "map": "map_coast_sunken",
+    "x": 36,
+    "y": 28,
+    "decision": "floor"
+  },
+  {
+    "id": 802,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 28,
+    "decision": "link"
+  },
+  {
+    "id": 803,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 804,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 805,
+    "map": "map_coast_sunken",
+    "x": 68,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 806,
+    "map": "map_coast_sunken",
+    "x": 69,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 807,
+    "map": "map_coast_sunken",
+    "x": 33,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 808,
+    "map": "map_coast_sunken",
+    "x": 34,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 809,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 810,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 811,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 29,
+    "decision": "floor"
+  },
+  {
+    "id": 812,
+    "map": "map_coast_sunken",
+    "x": 67,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 813,
+    "map": "map_coast_sunken",
+    "x": 68,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 814,
+    "map": "map_coast_sunken",
+    "x": 69,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 815,
+    "map": "map_coast_sunken",
+    "x": 36,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 816,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 817,
+    "map": "map_coast_sunken",
+    "x": 38,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 818,
+    "map": "map_coast_sunken",
+    "x": 39,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 819,
+    "map": "map_coast_sunken",
+    "x": 40,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 820,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 821,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 30,
+    "decision": "floor"
+  },
+  {
+    "id": 822,
+    "map": "map_coast_sunken",
+    "x": 36,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 823,
+    "map": "map_coast_sunken",
+    "x": 37,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 824,
+    "map": "map_coast_sunken",
+    "x": 39,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 825,
+    "map": "map_coast_sunken",
+    "x": 40,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 826,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 31,
+    "decision": "floor"
+  },
+  {
+    "id": 827,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 828,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 829,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 830,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 831,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 832,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 833,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 834,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 835,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 35,
+    "decision": "floor"
+  },
+  {
+    "id": 836,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 35,
+    "decision": "floor"
+  },
+  {
+    "id": 837,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 838,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 35,
+    "decision": "pin"
+  },
+  {
+    "id": 839,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 35,
+    "decision": "link"
+  },
+  {
+    "id": 840,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 36,
+    "decision": "link"
+  },
+  {
+    "id": 841,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 36,
+    "decision": "occupied"
+  },
+  {
+    "id": 842,
+    "map": "map_coast_sunken",
+    "x": 55,
+    "y": 36,
+    "decision": "cut"
+  },
+  {
+    "id": 843,
+    "map": "map_coast_sunken",
+    "x": 56,
+    "y": 36,
+    "decision": "link"
+  },
+  {
+    "id": 844,
+    "map": "map_coast_sunken",
+    "x": 57,
+    "y": 36,
+    "decision": "link"
+  },
+  {
+    "id": 845,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 846,
+    "map": "map_coast_sunken",
+    "x": 59,
+    "y": 36,
+    "decision": "floor"
+  },
+  {
+    "id": 847,
+    "map": "map_coast_sunken",
+    "x": 53,
+    "y": 37,
+    "decision": "link"
+  },
+  {
+    "id": 848,
+    "map": "map_coast_sunken",
+    "x": 54,
+    "y": 37,
+    "decision": "cut"
+  },
+  {
+    "id": 849,
+    "map": "map_coast_sunken",
+    "x": 58,
+    "y": 37,
+    "decision": "link"
+  },
+  {
+    "id": 850,
+    "map": "map_coast_sunken",
+    "x": 59,
+    "y": 37,
+    "decision": "link"
+  },
+  {
+    "id": 851,
+    "map": "map_coast_whirl",
+    "x": 37,
+    "y": 11,
+    "decision": "deck"
+  },
+  {
+    "id": 852,
+    "map": "map_ruins_workshop",
+    "x": 55,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 853,
+    "map": "map_ruins_workshop",
+    "x": 23,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 854,
+    "map": "map_ruins_workshop",
+    "x": 41,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 855,
+    "map": "map_ruins_workshop",
+    "x": 39,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 856,
+    "map": "map_ruins_workshop",
+    "x": 40,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 857,
+    "map": "map_ruins_workshop",
+    "x": 41,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 858,
+    "map": "map_ruins_workshop",
+    "x": 42,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 859,
+    "map": "map_ruins_workshop",
+    "x": 39,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 860,
+    "map": "map_ruins_workshop",
+    "x": 8,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 861,
+    "map": "map_ruins_workshop",
+    "x": 8,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 862,
+    "map": "map_ruins_workshop",
+    "x": 17,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 863,
+    "map": "map_ruins_workshop",
+    "x": 8,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 864,
+    "map": "map_ruins_workshop",
+    "x": 22,
+    "y": 25,
+    "decision": "floor"
+  },
+  {
+    "id": 865,
+    "map": "map_ruins_workshop",
+    "x": 67,
+    "y": 29,
+    "decision": "cut"
+  },
+  {
+    "id": 866,
+    "map": "map_ruins_workshop",
+    "x": 41,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 867,
+    "map": "map_ruins_workshop",
+    "x": 42,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 868,
+    "map": "map_ruins_workshop",
+    "x": 43,
+    "y": 34,
+    "decision": "cut"
+  },
+  {
+    "id": 869,
+    "map": "map_ruins_workshop",
+    "x": 42,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 870,
+    "map": "map_ruins_workshop",
+    "x": 43,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 871,
+    "map": "map_ruins_workshop",
+    "x": 59,
+    "y": 35,
+    "decision": "cut"
+  },
+  {
+    "id": 872,
+    "map": "map_sleepless_gate",
+    "x": 15,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 873,
+    "map": "map_sleepless_gate",
+    "x": 17,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 874,
+    "map": "map_sleepless_gate",
+    "x": 20,
+    "y": 9,
+    "decision": "cut"
+  },
+  {
+    "id": 875,
+    "map": "map_sleepless_gate",
+    "x": 19,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 876,
+    "map": "map_sleepless_gate",
+    "x": 22,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 877,
+    "map": "map_sleepless_gate",
+    "x": 23,
+    "y": 10,
+    "decision": "cut"
+  },
+  {
+    "id": 878,
+    "map": "map_sleepless_gate",
+    "x": 22,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 879,
+    "map": "map_sleepless_gate",
+    "x": 23,
+    "y": 11,
+    "decision": "cut"
+  },
+  {
+    "id": 880,
+    "map": "map_sleepless_gate",
+    "x": 18,
+    "y": 12,
+    "decision": "cut"
+  },
+  {
+    "id": 881,
+    "map": "map_sleepless_gate",
+    "x": 52,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 882,
+    "map": "map_sleepless_gate",
+    "x": 53,
+    "y": 12,
+    "decision": "occupied"
+  },
+  {
+    "id": 883,
+    "map": "map_sleepless_gate",
+    "x": 18,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 884,
+    "map": "map_sleepless_gate",
+    "x": 27,
+    "y": 14,
+    "decision": "cut"
+  },
+  {
+    "id": 885,
+    "map": "map_sleepless_loom",
+    "x": 24,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 886,
+    "map": "map_sleepless_loom",
+    "x": 30,
+    "y": 18,
+    "decision": "deck"
+  },
+  {
+    "id": 887,
+    "map": "map_sleepless_loom",
+    "x": 34,
+    "y": 18,
+    "decision": "deck"
+  },
+  {
+    "id": 888,
+    "map": "map_sleepless_hill",
+    "x": 14,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 889,
+    "map": "map_sleepless_hill",
+    "x": 31,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 890,
+    "map": "map_sleepless_hill",
+    "x": 31,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 891,
+    "map": "map_sleepless_hill",
+    "x": 13,
+    "y": 19,
+    "decision": "cut"
+  },
+  {
+    "id": 892,
+    "map": "map_sleepless_hill",
+    "x": 13,
+    "y": 20,
+    "decision": "pin"
+  },
+  {
+    "id": 893,
+    "map": "map_sleepless_hill",
+    "x": 13,
+    "y": 21,
+    "decision": "link"
+  },
+  {
+    "id": 894,
+    "map": "map_sleepless_village",
+    "x": 22,
+    "y": 13,
+    "decision": "cut"
+  },
+  {
+    "id": 895,
+    "map": "map_storm_landing",
+    "x": 40,
+    "y": 27,
+    "decision": "cut"
+  },
+  {
+    "id": 896,
+    "map": "map_storm_landing",
+    "x": 40,
+    "y": 28,
+    "decision": "cut"
+  },
+  {
+    "id": 897,
+    "map": "map_storm_landing",
+    "x": 59,
+    "y": 30,
+    "decision": "cut"
+  },
+  {
+    "id": 898,
+    "map": "map_storm_landing",
+    "x": 58,
+    "y": 31,
+    "decision": "occupied"
+  },
+  {
+    "id": 899,
+    "map": "map_storm_landing",
+    "x": 59,
+    "y": 31,
+    "decision": "cut"
+  },
+  {
+    "id": 900,
+    "map": "map_storm_landing",
+    "x": 57,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 901,
+    "map": "map_storm_landing",
+    "x": 58,
+    "y": 32,
+    "decision": "cut"
+  },
+  {
+    "id": 902,
+    "map": "map_storm_isles",
+    "x": 21,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 903,
+    "map": "map_storm_isles",
+    "x": 62,
+    "y": 18,
+    "decision": "link"
+  },
+  {
+    "id": 904,
+    "map": "map_storm_isles",
+    "x": 62,
+    "y": 19,
+    "decision": "link"
+  },
+  {
+    "id": 905,
+    "map": "map_storm_isles",
+    "x": 38,
+    "y": 21,
+    "decision": "cut"
+  },
+  {
+    "id": 906,
+    "map": "map_storm_isles",
+    "x": 37,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 907,
+    "map": "map_storm_eyrie",
+    "x": 19,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 908,
+    "map": "map_storm_eyrie",
+    "x": 20,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 909,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 910,
+    "map": "map_storm_eyrie",
+    "x": 5,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 911,
+    "map": "map_storm_eyrie",
+    "x": 6,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 912,
+    "map": "map_storm_eyrie",
+    "x": 7,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 913,
+    "map": "map_storm_eyrie",
+    "x": 8,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 914,
+    "map": "map_storm_eyrie",
+    "x": 12,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 915,
+    "map": "map_storm_eyrie",
+    "x": 13,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 916,
+    "map": "map_storm_eyrie",
+    "x": 18,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 917,
+    "map": "map_storm_eyrie",
+    "x": 19,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 918,
+    "map": "map_storm_eyrie",
+    "x": 20,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 919,
+    "map": "map_storm_eyrie",
+    "x": 2,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 920,
+    "map": "map_storm_eyrie",
+    "x": 3,
+    "y": 3,
+    "decision": "occupied"
+  },
+  {
+    "id": 921,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 922,
+    "map": "map_storm_eyrie",
+    "x": 5,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 923,
+    "map": "map_storm_eyrie",
+    "x": 6,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 924,
+    "map": "map_storm_eyrie",
+    "x": 7,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 925,
+    "map": "map_storm_eyrie",
+    "x": 8,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 926,
+    "map": "map_storm_eyrie",
+    "x": 9,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 927,
+    "map": "map_storm_eyrie",
+    "x": 10,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 928,
+    "map": "map_storm_eyrie",
+    "x": 20,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 929,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 930,
+    "map": "map_storm_eyrie",
+    "x": 5,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 931,
+    "map": "map_storm_eyrie",
+    "x": 6,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 932,
+    "map": "map_storm_eyrie",
+    "x": 3,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 933,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 934,
+    "map": "map_storm_eyrie",
+    "x": 5,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 935,
+    "map": "map_storm_eyrie",
+    "x": 18,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 936,
+    "map": "map_storm_eyrie",
+    "x": 19,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 937,
+    "map": "map_storm_eyrie",
+    "x": 18,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 938,
+    "map": "map_storm_eyrie",
+    "x": 19,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 939,
+    "map": "map_storm_eyrie",
+    "x": 16,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 940,
+    "map": "map_storm_eyrie",
+    "x": 17,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 941,
+    "map": "map_storm_eyrie",
+    "x": 18,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 942,
+    "map": "map_storm_eyrie",
+    "x": 23,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 943,
+    "map": "map_storm_eyrie",
+    "x": 23,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 944,
+    "map": "map_storm_eyrie",
+    "x": 16,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 945,
+    "map": "map_storm_eyrie",
+    "x": 15,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 946,
+    "map": "map_storm_eyrie",
+    "x": 40,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 947,
+    "map": "map_storm_eyrie",
+    "x": 41,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 948,
+    "map": "map_storm_eyrie",
+    "x": 42,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 949,
+    "map": "map_storm_eyrie",
+    "x": 13,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 950,
+    "map": "map_storm_eyrie",
+    "x": 14,
+    "y": 16,
+    "decision": "cut"
+  },
+  {
+    "id": 951,
+    "map": "map_storm_eyrie",
+    "x": 42,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 952,
+    "map": "map_storm_eyrie",
+    "x": 43,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 953,
+    "map": "map_storm_eyrie",
+    "x": 11,
+    "y": 17,
+    "decision": "floor"
+  },
+  {
+    "id": 954,
+    "map": "map_storm_eyrie",
+    "x": 12,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 955,
+    "map": "map_storm_eyrie",
+    "x": 2,
+    "y": 18,
+    "decision": "cut"
+  },
+  {
+    "id": 956,
+    "map": "map_storm_eyrie",
+    "x": 1,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 957,
+    "map": "map_storm_eyrie",
+    "x": 2,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 958,
+    "map": "map_storm_eyrie",
+    "x": 1,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 959,
+    "map": "map_storm_eyrie",
+    "x": 2,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 960,
+    "map": "map_storm_eyrie",
+    "x": 38,
+    "y": 20,
+    "decision": "occupied"
+  },
+  {
+    "id": 961,
+    "map": "map_storm_eyrie",
+    "x": 39,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 962,
+    "map": "map_storm_eyrie",
+    "x": 46,
+    "y": 20,
+    "decision": "link"
+  },
+  {
+    "id": 963,
+    "map": "map_storm_eyrie",
+    "x": 47,
+    "y": 20,
+    "decision": "atlas"
+  },
+  {
+    "id": 964,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 21,
+    "decision": "occupied"
+  },
+  {
+    "id": 965,
+    "map": "map_storm_eyrie",
+    "x": 4,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 966,
+    "map": "map_storm_eyrie",
+    "x": 5,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 967,
+    "map": "map_storm_eyrie",
+    "x": 7,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 968,
+    "map": "map_storm_eyrie",
+    "x": 28,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 969,
+    "map": "map_storm_eyrie",
+    "x": 29,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 970,
+    "map": "map_storm_eyrie",
+    "x": 15,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 971,
+    "map": "map_storm_eyrie",
+    "x": 16,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 972,
+    "map": "map_storm_eyrie",
+    "x": 28,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 973,
+    "map": "map_storm_eyrie",
+    "x": 29,
+    "y": 23,
+    "decision": "link"
+  },
+  {
+    "id": 974,
+    "map": "map_storm_nest",
+    "x": 70,
+    "y": 15,
+    "decision": "link"
+  },
+  {
+    "id": 975,
+    "map": "map_storm_nest",
+    "x": 51,
+    "y": 27,
+    "decision": "link"
+  },
+  {
+    "id": 976,
+    "map": "map_storm_nest",
+    "x": 21,
+    "y": 37,
+    "decision": "link"
+  },
+  {
+    "id": 977,
+    "map": "map_storm_rods",
+    "x": 48,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 978,
+    "map": "map_storm_rods",
+    "x": 43,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 979,
+    "map": "map_storm_rods",
+    "x": 44,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 980,
+    "map": "map_storm_rods",
+    "x": 45,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 981,
+    "map": "map_storm_rods",
+    "x": 50,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 982,
+    "map": "map_storm_rods",
+    "x": 51,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 983,
+    "map": "map_storm_rods",
+    "x": 52,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 984,
+    "map": "map_storm_rods",
+    "x": 50,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 985,
+    "map": "map_storm_rods",
+    "x": 51,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 986,
+    "map": "map_storm_rods",
+    "x": 52,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 987,
+    "map": "map_storm_rods",
+    "x": 23,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 988,
+    "map": "map_storm_rods",
+    "x": 27,
+    "y": 17,
+    "decision": "cut"
+  },
+  {
+    "id": 989,
+    "map": "map_storm_rods",
+    "x": 8,
+    "y": 24,
+    "decision": "link"
+  },
+  {
+    "id": 990,
+    "map": "map_storm_rods",
+    "x": 9,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 991,
+    "map": "map_storm_rods",
+    "x": 23,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 992,
+    "map": "map_storm_rods",
+    "x": 64,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 993,
+    "map": "map_storm_rods",
+    "x": 66,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 994,
+    "map": "map_storm_rods",
+    "x": 67,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 995,
+    "map": "map_storm_rods",
+    "x": 23,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 996,
+    "map": "map_storm_rods",
+    "x": 49,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 997,
+    "map": "map_storm_rods",
+    "x": 32,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 998,
+    "map": "map_storm_rods",
+    "x": 40,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 999,
+    "map": "map_storm_rods",
+    "x": 26,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 1000,
+    "map": "map_storm_rods",
+    "x": 32,
+    "y": 37,
+    "decision": "floor"
+  },
+  {
+    "id": 1001,
+    "map": "map_storm_rods",
+    "x": 39,
+    "y": 37,
+    "decision": "floor"
+  },
+  {
+    "id": 1002,
+    "map": "map_storm_rods",
+    "x": 40,
+    "y": 37,
+    "decision": "cut"
+  },
+  {
+    "id": 1003,
+    "map": "map_storm_rods",
+    "x": 32,
+    "y": 38,
+    "decision": "link"
+  },
+  {
+    "id": 1004,
+    "map": "map_storm_rods",
+    "x": 33,
+    "y": 38,
+    "decision": "link"
+  },
+  {
+    "id": 1005,
+    "map": "map_storm_rods",
+    "x": 39,
+    "y": 38,
+    "decision": "link"
+  },
+  {
+    "id": 1006,
+    "map": "map_storm_rods",
+    "x": 40,
+    "y": 38,
+    "decision": "cut"
+  },
+  {
+    "id": 1007,
+    "map": "map_turtle_shore",
+    "x": 25,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1008,
+    "map": "map_turtle_shore",
+    "x": 26,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1009,
+    "map": "map_turtle_shore",
+    "x": 27,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1010,
+    "map": "map_turtle_shore",
+    "x": 28,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1011,
+    "map": "map_turtle_shore",
+    "x": 29,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1012,
+    "map": "map_turtle_shore",
+    "x": 25,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1013,
+    "map": "map_turtle_shore",
+    "x": 30,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 1014,
+    "map": "map_turtle_shore",
+    "x": 31,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1015,
+    "map": "map_turtle_shore",
+    "x": 59,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1016,
+    "map": "map_turtle_shore",
+    "x": 62,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1017,
+    "map": "map_turtle_shore",
+    "x": 63,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1018,
+    "map": "map_turtle_shore",
+    "x": 13,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 1019,
+    "map": "map_turtle_shore",
+    "x": 51,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 1020,
+    "map": "map_turtle_shore",
+    "x": 59,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 1021,
+    "map": "map_turtle_shore",
+    "x": 39,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1022,
+    "map": "map_turtle_shore",
+    "x": 48,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1023,
+    "map": "map_turtle_shore",
+    "x": 49,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1024,
+    "map": "map_turtle_shore",
+    "x": 50,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1025,
+    "map": "map_turtle_shore",
+    "x": 59,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1026,
+    "map": "map_turtle_shore",
+    "x": 49,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1027,
+    "map": "map_turtle_shore",
+    "x": 59,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1028,
+    "map": "map_turtle_shore",
+    "x": 60,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1029,
+    "map": "map_turtle_shore",
+    "x": 38,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 1030,
+    "map": "map_turtle_shore",
+    "x": 60,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 1031,
+    "map": "map_turtle_shore",
+    "x": 0,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 1032,
+    "map": "map_turtle_shore",
+    "x": 1,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 1033,
+    "map": "map_turtle_shore",
+    "x": 30,
+    "y": 19,
+    "decision": "floor"
+  },
+  {
+    "id": 1034,
+    "map": "map_turtle_shore",
+    "x": 29,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 1035,
+    "map": "map_turtle_shore",
+    "x": 30,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 1036,
+    "map": "map_turtle_shore",
+    "x": 36,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1037,
+    "map": "map_turtle_shore",
+    "x": 36,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1038,
+    "map": "map_turtle_shore",
+    "x": 34,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1039,
+    "map": "map_turtle_shore",
+    "x": 48,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1040,
+    "map": "map_turtle_shore",
+    "x": 57,
+    "y": 25,
+    "decision": "floor"
+  },
+  {
+    "id": 1041,
+    "map": "map_turtle_shore",
+    "x": 56,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 1042,
+    "map": "map_turtle_shore",
+    "x": 57,
+    "y": 26,
+    "decision": "floor"
+  },
+  {
+    "id": 1043,
+    "map": "map_turtle_shore",
+    "x": 15,
+    "y": 33,
+    "decision": "cut"
+  },
+  {
+    "id": 1044,
+    "map": "map_turtle_shore",
+    "x": 36,
+    "y": 33,
+    "decision": "link"
+  },
+  {
+    "id": 1045,
+    "map": "map_turtle_shore",
+    "x": 16,
+    "y": 34,
+    "decision": "link"
+  },
+  {
+    "id": 1046,
+    "map": "map_turtle_shore",
+    "x": 16,
+    "y": 35,
+    "decision": "atlas"
+  },
+  {
+    "id": 1047,
+    "map": "map_turtle_ridge",
+    "x": 0,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1048,
+    "map": "map_turtle_ridge",
+    "x": 63,
+    "y": 22,
+    "decision": "atlas"
+  },
+  {
+    "id": 1049,
+    "map": "map_turtle_crown",
+    "x": 43,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 1050,
+    "map": "map_turtle_crown",
+    "x": 44,
+    "y": 1,
+    "decision": "link"
+  },
+  {
+    "id": 1051,
+    "map": "map_turtle_crown",
+    "x": 29,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 1052,
+    "map": "map_turtle_crown",
+    "x": 33,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 1053,
+    "map": "map_turtle_crown",
+    "x": 41,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 1054,
+    "map": "map_turtle_crown",
+    "x": 42,
+    "y": 2,
+    "decision": "floor"
+  },
+  {
+    "id": 1055,
+    "map": "map_turtle_crown",
+    "x": 43,
+    "y": 2,
+    "decision": "link"
+  },
+  {
+    "id": 1056,
+    "map": "map_turtle_crown",
+    "x": 44,
+    "y": 2,
+    "decision": "link"
+  },
+  {
+    "id": 1057,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 3,
+    "decision": "floor"
+  },
+  {
+    "id": 1058,
+    "map": "map_turtle_crown",
+    "x": 42,
+    "y": 4,
+    "decision": "floor"
+  },
+  {
+    "id": 1059,
+    "map": "map_turtle_crown",
+    "x": 13,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 1060,
+    "map": "map_turtle_crown",
+    "x": 14,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 1061,
+    "map": "map_turtle_crown",
+    "x": 16,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 1062,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 1063,
+    "map": "map_turtle_crown",
+    "x": 36,
+    "y": 5,
+    "decision": "floor"
+  },
+  {
+    "id": 1064,
+    "map": "map_turtle_crown",
+    "x": 13,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 1065,
+    "map": "map_turtle_crown",
+    "x": 14,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 1066,
+    "map": "map_turtle_crown",
+    "x": 16,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 1067,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 1068,
+    "map": "map_turtle_crown",
+    "x": 18,
+    "y": 6,
+    "decision": "floor"
+  },
+  {
+    "id": 1069,
+    "map": "map_turtle_crown",
+    "x": 13,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1070,
+    "map": "map_turtle_crown",
+    "x": 14,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1071,
+    "map": "map_turtle_crown",
+    "x": 16,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1072,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1073,
+    "map": "map_turtle_crown",
+    "x": 18,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1074,
+    "map": "map_turtle_crown",
+    "x": 12,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 1075,
+    "map": "map_turtle_crown",
+    "x": 13,
+    "y": 8,
+    "decision": "occupied"
+  },
+  {
+    "id": 1076,
+    "map": "map_turtle_crown",
+    "x": 14,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 1077,
+    "map": "map_turtle_crown",
+    "x": 16,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 1078,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 8,
+    "decision": "floor"
+  },
+  {
+    "id": 1079,
+    "map": "map_turtle_crown",
+    "x": 12,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1080,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1081,
+    "map": "map_turtle_crown",
+    "x": 46,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1082,
+    "map": "map_turtle_crown",
+    "x": 47,
+    "y": 9,
+    "decision": "floor"
+  },
+  {
+    "id": 1083,
+    "map": "map_turtle_crown",
+    "x": 13,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1084,
+    "map": "map_turtle_crown",
+    "x": 33,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1085,
+    "map": "map_turtle_crown",
+    "x": 46,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1086,
+    "map": "map_turtle_crown",
+    "x": 47,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1087,
+    "map": "map_turtle_crown",
+    "x": 34,
+    "y": 11,
+    "decision": "floor"
+  },
+  {
+    "id": 1088,
+    "map": "map_turtle_crown",
+    "x": 35,
+    "y": 12,
+    "decision": "floor"
+  },
+  {
+    "id": 1089,
+    "map": "map_turtle_crown",
+    "x": 35,
+    "y": 13,
+    "decision": "floor"
+  },
+  {
+    "id": 1090,
+    "map": "map_turtle_crown",
+    "x": 35,
+    "y": 14,
+    "decision": "floor"
+  },
+  {
+    "id": 1091,
+    "map": "map_turtle_crown",
+    "x": 34,
+    "y": 15,
+    "decision": "floor"
+  },
+  {
+    "id": 1092,
+    "map": "map_turtle_crown",
+    "x": 34,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1093,
+    "map": "map_turtle_crown",
+    "x": 35,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1094,
+    "map": "map_turtle_crown",
+    "x": 36,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1095,
+    "map": "map_turtle_crown",
+    "x": 0,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 1096,
+    "map": "map_turtle_crown",
+    "x": 1,
+    "y": 18,
+    "decision": "floor"
+  },
+  {
+    "id": 1097,
+    "map": "map_turtle_crown",
+    "x": 30,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 1098,
+    "map": "map_turtle_crown",
+    "x": 15,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1099,
+    "map": "map_turtle_crown",
+    "x": 16,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1100,
+    "map": "map_turtle_crown",
+    "x": 17,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1101,
+    "map": "map_turtle_crown",
+    "x": 28,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1102,
+    "map": "map_turtle_crown",
+    "x": 29,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1103,
+    "map": "map_turtle_crown",
+    "x": 30,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1104,
+    "map": "map_turtle_crown",
+    "x": 31,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1105,
+    "map": "map_turtle_crown",
+    "x": 18,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1106,
+    "map": "map_turtle_crown",
+    "x": 19,
+    "y": 22,
+    "decision": "occupied"
+  },
+  {
+    "id": 1107,
+    "map": "map_turtle_crown",
+    "x": 20,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1108,
+    "map": "map_turtle_crown",
+    "x": 24,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1109,
+    "map": "map_turtle_crown",
+    "x": 25,
+    "y": 22,
+    "decision": "link"
+  },
+  {
+    "id": 1110,
+    "map": "map_turtle_crown",
+    "x": 26,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 1111,
+    "map": "map_turtle_crown",
+    "x": 27,
+    "y": 22,
+    "decision": "cut"
+  },
+  {
+    "id": 1112,
+    "map": "map_turtle_crown",
+    "x": 28,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1113,
+    "map": "map_turtle_crown",
+    "x": 29,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1114,
+    "map": "map_turtle_crown",
+    "x": 30,
+    "y": 22,
+    "decision": "floor"
+  },
+  {
+    "id": 1115,
+    "map": "map_turtle_crown",
+    "x": 19,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1116,
+    "map": "map_turtle_crown",
+    "x": 20,
+    "y": 23,
+    "decision": "link"
+  },
+  {
+    "id": 1117,
+    "map": "map_turtle_crown",
+    "x": 23,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1118,
+    "map": "map_turtle_crown",
+    "x": 24,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1119,
+    "map": "map_turtle_crown",
+    "x": 25,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1120,
+    "map": "map_turtle_crown",
+    "x": 28,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1121,
+    "map": "map_turtle_crown",
+    "x": 29,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1122,
+    "map": "map_turtle_fossil",
+    "x": 16,
+    "y": 0,
+    "decision": "floor"
+  },
+  {
+    "id": 1123,
+    "map": "map_turtle_fossil",
+    "x": 16,
+    "y": 1,
+    "decision": "floor"
+  },
+  {
+    "id": 1124,
+    "map": "map_turtle_fossil",
+    "x": 15,
+    "y": 7,
+    "decision": "floor"
+  },
+  {
+    "id": 1125,
+    "map": "map_turtle_fossil",
+    "x": 45,
+    "y": 10,
+    "decision": "floor"
+  },
+  {
+    "id": 1126,
+    "map": "map_turtle_fossil",
+    "x": 21,
+    "y": 16,
+    "decision": "floor"
+  },
+  {
+    "id": 1127,
+    "map": "map_turtle_fossil",
+    "x": 51,
+    "y": 16,
+    "decision": "occupied"
+  },
+  {
+    "id": 1128,
+    "map": "map_turtle_fossil",
+    "x": 55,
+    "y": 20,
+    "decision": "floor"
+  },
+  {
+    "id": 1129,
+    "map": "map_turtle_fossil",
+    "x": 55,
+    "y": 21,
+    "decision": "floor"
+  },
+  {
+    "id": 1130,
+    "map": "map_turtle_fossil",
+    "x": 52,
+    "y": 23,
+    "decision": "floor"
+  },
+  {
+    "id": 1131,
+    "map": "map_turtle_fossil",
+    "x": 51,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 1132,
+    "map": "map_turtle_fossil",
+    "x": 52,
+    "y": 24,
+    "decision": "floor"
+  },
+  {
+    "id": 1133,
+    "map": "map_turtle_fossil",
+    "x": 42,
+    "y": 32,
+    "decision": "floor"
+  },
+  {
+    "id": 1134,
+    "map": "map_turtle_fossil",
+    "x": 42,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 1135,
+    "map": "map_turtle_fossil",
+    "x": 54,
+    "y": 33,
+    "decision": "floor"
+  },
+  {
+    "id": 1136,
+    "map": "map_turtle_fossil",
+    "x": 41,
+    "y": 34,
+    "decision": "floor"
+  },
+  {
+    "id": 1137,
+    "map": "map_turtle_fossil",
+    "x": 42,
+    "y": 34,
+    "decision": "link"
+  },
+  {
+    "id": 1138,
+    "map": "map_turtle_fossil",
+    "x": 32,
+    "y": 38,
+    "decision": "link"
+  }
+]

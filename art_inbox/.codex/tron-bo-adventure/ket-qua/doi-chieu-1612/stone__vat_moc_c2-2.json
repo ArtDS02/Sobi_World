@@ -1,0 +1,20 @@
+{
+  "id": "stone__vat_moc_c2",
+  "attempt": 2,
+  "prompt": "Use case: stylized-concept. Image 1 is coastal color context only. Remaining images provide warm lighting and soft brushwork examples. Paint one freestanding eroded coastal stone ARCH landmark, two chunky naturally buttressed uprights and a thick domed vaulted TURTLE CARAPACE lintel with clear broad uneven hexagonal scutes. A few barnacles encrust the feet. Fossilized turtle shell motif, no living creature or face. Centered, upright, frontal 3/4 from above. A low narrow transparent gap under the arch with no base, equal ground line both feet. No ornaments. Entire landmark nearly square, 15% taller than wide. Medium DARK slate-plum (#524756) with patches of muted sea-green patina (#425557) across most of the surface, very sparse soft sand-colored highlights (#968171) on the upper left. Median brightness 73/255.\nHand-painted fantasy world map object, 3/4 overhead with the front facing the viewer and the upper plane visible. A few broad rounded groups of brush strokes with thin darker local edges. Low-key lighting with warm soft upper left ridges, violet cool shadows lower right and deeply shaded underside. Muted colors. True transparent PNG. One complete isolated subject only, clear margins on every side. Absolutely no ground, surrounding debris, shadow cast underneath, aura, fog, thick outlines, lettering, emblem, frame or watermark. No photorealism, shiny 3D, vector graphics or pixel art.\nDarken the arch by approximately twenty percent, particularly the midtones. Most surfaces in the shadow of the vaulted shell should be deep muted purple slate.",
+  "refs": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_cot_trai.png"
+  ],
+  "hashes": [
+    "8DA1BF63E6AFFE3654237506DC0485D6C3FEB9110BC23167E4E94002E4122928",
+    "1F96CDAF36DF2ECF9069C47FEF2F254A292C9A7E87C8880C02C5E21719609488",
+    "40CD608FBB4F5650CFDA70E361AEC54E49E355BD027C2FB93CC100FD6C3495FF",
+    "F95654B62E681A65B1BB0F82707C068583C15B8B3B887A961522E6490B150BD6"
+  ],
+  "change": "Darken the arch by approximately twenty percent, particularly the midtones. Most surfaces in the shadow of the vaulted shell should be deep muted purple slate.",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}

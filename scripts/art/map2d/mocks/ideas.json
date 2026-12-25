@@ -1,0 +1,451 @@
+{
+ "zones": {
+  "zone_forest": {
+   "ten": "Rừng Thì Thầm",
+   "tong": "xanh lá trầm, đất hồng nâu, nắng vàng lọt tán. Dùng đúng cây, bụi, đá, cầu trong mẫu Bìa Rừng",
+   "chan": "hai gốc cây già hai bên, rễ và dây gai đan kín ở giữa, y như mẫu Bìa Rừng",
+   "che": "tán rừng cùng loại cây xung quanh, mép lởm chởm",
+   "lap": "cây lớn, cây nhỏ, bụi, đá rêu, gốc đổ"
+  },
+  "zone_mountain": {
+   "ten": "Núi Đá Vọng",
+   "tong": "đá nâu tím, đất hồng cam, dung nham đỏ rực là nguồn sáng ấm từ dưới lên. Cây ít: thông lùn, cỏ khô, bụi gai chịu nóng",
+   "chan": "đá tảng đổ chồng, gỗ chống mỏ gãy và xích sắt chằng kín lối",
+   "che": "mái đá nhô và thông lùn mọc trên đó, liền với vách quanh nó",
+   "lap": "tảng đá, đá vụn, trụ đá, thông lùn, xà gỗ gãy"
+  },
+  "zone_ruins": {
+   "ten": "Tàn Tích Cổ",
+   "tong": "đá hồng xám, sa thạch phai, rune xanh lam nhạt. Dây leo khô, rêu mỏng",
+   "chan": "hai trụ đá khắc hoa văn, tấm đá phong ấn nứt ở giữa có rune sáng yếu, xích đồng chằng ngang",
+   "che": "mái vòm đá sập một phần, dây leo phủ, liền với tường quanh nó",
+   "lap": "tường đổ, cột gãy, khối đá đục dở, gạch vụn, dây leo khô"
+  },
+  "zone_coast": {
+   "ten": "Bờ Biển Muối",
+   "tong": "cát vàng ấm, nước xanh ngọc, gỗ bạc màu muối. San hô đỏ, cỏ biển, cọ nghiêng",
+   "chan": "hai cọc bến già, lưới đánh cá rách, gỗ dạt và san hô mọc kín ở giữa",
+   "che": "cọ và bụi biển rậm, hoặc mái đá phủ hàu ở nơi không có cây",
+   "lap": "đá biển, san hô, gỗ dạt, cỏ cát, cọ, xác thuyền nhỏ"
+  },
+  "zone_darklamp": {
+   "ten": "Thành Đèn Tắt",
+   "tong": "gạch hồng nâu lúc chạng vạng, mái ngói tím than, kính đèn nguội. Chỉ lác đác vài đốm đèn còn ấm",
+   "chan": "cổng sắt uốn kín giữa hai trụ gạch có đèn tắt, ổ khóa hình mặt trăng",
+   "che": "mái ngói, mái bạt cũ của dãy nhà, liền với nhà quanh nó",
+   "lap": "nhà phố thấp, tường gạch, cột đèn tắt, thùng, xe đẩy, bồn cây khô"
+  },
+  "zone_sleepless": {
+   "ten": "Thung Lũng Không Ngủ",
+   "tong": "tím hoa cà, hồng tro, trăng nhạt. Cây thân cong tán rủ, nấm và hoa đêm, tơ bạc",
+   "chan": "hai thân cây cong ôm vào nhau, gai đen và tơ bạc đan kín ở giữa",
+   "che": "tán cây rủ tím sẫm, liền với rừng quanh nó",
+   "lap": "cây cong tán rủ, bụi hoa đêm, đá bạc, rễ xoắn"
+  },
+  "zone_storm": {
+   "ten": "Đỉnh Giông Trôi",
+   "tong": "đá granit xám, cỏ gió ngả vàng xanh, biển mây xám xanh có chớp xa. Đồng thau xỉn. Mọi cây nghiêng về đông theo gió",
+   "chan": "hai trụ đá có vòng đồng, xích đồng to căng nhiều tầng kín ở giữa, cờ gió rách",
+   "che": "thông gió ngả rạp cùng bụi cỏ cao, liền với thảm cỏ quanh nó",
+   "lap": "granit, thông gió, cỏ gió cao, tảng đá neo dây. Trên mây thì để nguyên mây"
+  },
+  "zone_turtle": {
+   "ten": "Đảo Mai Rùa",
+   "tong": "đất đỏ cam, mai đá vảy lục giác nâu xám, biển ngọc nông. Dương xỉ, rêu vàng, rễ cổ",
+   "chan": "hai mảnh mai đá dựng đứng, rễ cổ thụ đan kín ở giữa",
+   "che": "dương xỉ khổng lồ và cây tán thấp, liền với bụi quanh nó",
+   "lap": "mảnh mai đá, đá đỏ, dương xỉ lớn, bụi, rễ"
+  }
+ },
+ "maps": {
+  "map_forest_heart": {
+   "y": "Sào huyệt của Cổ Thụ. Rừng chết dần từ giữa ra: rễ xoắn như heo đang ngủ, vết nứt đen như mực bò theo rễ.",
+   "cho": [
+    "Giữa map: cây khô khổng lồ, rễ tỏa ra vòng tròn, đất quanh gốc nứt đen",
+    "Phía đông: sân trùm trống, rễ lớn cong thành vành, ánh tím ở khe nứt",
+    "Bốn túi phía nam: mỗi túi một nét khác nhau, ổ lá khô, đá bia vỡ, hoa cuối cùng còn sống, gốc rỗng",
+    "Phía tây, chỗ vào: còn xanh, có hoa; càng sang đông càng khô"
+   ]
+  },
+  "map_forest_hollow": {
+   "y": "Thung nấm phát sáng theo nhịp thở. Tối và ẩm hơn Bìa Rừng, sáng nhờ nấm.",
+   "cho": [
+    "Giữa map: cụm nấm khổng lồ là vật mốc, mũ rộng, phía dưới có ổ rêu êm như chỗ heo con ngủ",
+    "Dọc đường: nấm sáng xanh nhạt và cam, to dần khi tới gần vật mốc, như dấu chỉ đường",
+    "Hai lò lửa đá cổ ở hai khối hồng, đang tắt",
+    "Suối: đá rêu, nấm mọc ven bờ, một cầu gỗ gọn",
+    "Thềm tây bắc: bãi trùm phụ có vòng nấm sẫm"
+   ]
+  },
+  "map_forest_falls": {
+   "y": "Thác nước lớn giữa vách rêu, mát và ẩm. Sau làn nước có dấu khắc chín con thú.",
+   "cho": [
+    "Thác và vũng: đá trơn phủ rêu, sương mỏng, vài khối đá có hình khắc mòn",
+    "Thềm cao phía bắc: bãi cỏ có dương xỉ, bậc đất lên xuống hai bên",
+    "Đông bắc: khu ẩn là hốc sau dây leo ướt",
+    "Nam: gốc cây cổ là vật mốc, hốc gốc ấm",
+    "Đông: cây thưa dần, đất sáng, báo trước vùng đầm"
+   ]
+  },
+  "map_forest_marsh": {
+   "y": "Làng chài bỏ hoang giữa đầm. Chòi trên cọc, sương thấp, nước lặng.",
+   "cho": [
+    "Hồ giữa: đảo nhỏ có rương, cầu ván cũ nối từ bờ nam",
+    "Nam: chòi đổ nát trên cọc là vật mốc, thêm một hai khung chòi sập nhỏ quanh hồ",
+    "Lối đi: ván lót, cọc buộc thuyền, giỏ cá mục, thuyền úp",
+    "Bánh xe nước bằng gỗ ở khối hồng, đang đứng yên",
+    "Lau sậy dày thành cụm, lá sen, cây trụi lá ở nền xa"
+   ]
+  },
+  "map_mountain_foot": {
+   "y": "Trại thợ mỏ dưới chân núi, nơi khe dung nham đầu tiên hiện ra.",
+   "cho": [
+    "Giữa map: lán thợ mỏ là vật mốc, có xe goòng, cuốc, đèn dầu, đống quặng",
+    "Tây: trại nghỉ có lều vải, bếp lửa tàn, củi",
+    "Khe dung nham: mép đá cháy đen, cầu gỗ bọc sắt ngắn",
+    "Vách đông: hình khắc con cua lớn rèn búa",
+    "Bắc: gió mạnh dần, cờ dây báo đường lên đèo"
+   ]
+  },
+  "map_mountain_mine": {
+   "y": "Mỏ bỏ lại trong một đêm, sau khi thợ đào trúng chiếc đinh đồng cổ to bằng thân cây.",
+   "cho": [
+    "Giữa map: tháp nâng mỏ là vật mốc, dây tời, giỏ quặng",
+    "Dọc hầm: đường ray gãy khúc, xe goòng lật, cột chống, đèn treo tắt",
+    "Khe dung nham: hai cầu sắt gỗ rộng",
+    "Nam, gần bia: đầu chiếc đinh đồng khắc xoáy vàng nhô khỏi đất",
+    "Hốc ngập phía tây: cửa cống khô, vệt nước cũ"
+   ]
+  },
+  "map_mountain_peak": {
+   "y": "Miệng núi lửa của Rồng Dung Nham. Nóng, trống, khói mùi mực cháy.",
+   "cho": [
+    "Giữa map: hồ dung nham, mép đá obsidian, tia lửa",
+    "Bắc: sọ rồng cổ là vật mốc, nửa chôn trong tro",
+    "Đông: sân trùm rộng trống, vết cào cháy, vảy nứt tím đen rơi vãi",
+    "Lối ra đảo giữa hồ: phiến đá nối, có tường đá nứt chắn",
+    "Rìa map: gai đá đen dựng, không cây xanh"
+   ]
+  },
+  "map_mountain_pass": {
+   "y": "Đèo gió giữa hai sườn. Vừa có khe nước xanh vừa có khe nóng; gió luôn thổi về đông.",
+   "cho": [
+    "Tây bắc: tượng đại bàng đá là vật mốc, nhìn về đông",
+    "Dọc đèo: cọc dây cờ gió, đống đá xếp, thông lùn nghiêng",
+    "Khe giữa: cầu dây ván gọn, thẳng",
+    "Hai cột thu lôi đồng ở hai khối hồng, đang tắt",
+    "Lối tây sang Đỉnh Giông: đá xám dần, có mảnh đá lơ lửng nhỏ sát vách"
+   ]
+  },
+  "map_mountain_tunnels": {
+   "y": "Đường hầm cổ còn tiếng bánh răng rất khẽ. Kín, tối, có ánh lò từ hai túi nham thạch.",
+   "cho": [
+    "Đông: cửa đá phong ấn hé một nửa là vật mốc, bánh răng đồng lộ ra sau khe",
+    "Dọc hầm: cột chống bằng đá đẽo, bánh răng rời, ống đồng, tinh thể nhỏ",
+    "Trục bánh răng ở khối hồng",
+    "Giữa: lò rèn nguội, đe, máng nước khô",
+    "Rìa hầm: vách đá dày, bóng sâu nhưng không đen đặc"
+   ]
+  },
+  "map_ruins_gate": {
+   "y": "Sân trước của đền cổ. Rộng, sáng, tượng vỡ xếp hàng như vẫn canh cửa.",
+   "cho": [
+    "Bắc: tượng cổ lớn là vật mốc, bàn thờ rune phía trước",
+    "Hai hàng bệ tượng, bức còn bức mất, dẫn từ tây nam lên cổng bắc",
+    "Ngọn đèn cổ bằng đồng ở bia đá, heo cõng đèn khắc mòn",
+    "Sân: đá lát vỡ, cỏ khô mọc khe, cột đổ",
+    "Đông nam: khu ẩn dưới vòm sập"
+   ]
+  },
+  "map_ruins_hall": {
+   "y": "Hành lang dài nhịp cột đều. Chỉ bạc căng ngang trên cao đã sờn, đứt gần hết.",
+   "cho": [
+    "Trục đông tây: cột đứng cách đều hai bên lòng đường, cột gãy xen kẽ",
+    "Đông bắc: bức tường cổ khắc rune là vật mốc",
+    "Sợi chỉ bạc mảnh rủ từ đầu cột, không chắn đường",
+    "Các gian bắc và nam: kho đá, bệ đèn rune, bàn đá, kệ bia",
+    "Đá lát hoa văn ở giữa, vỡ dần về phía đông"
+   ]
+  },
+  "map_ruins_sanctum": {
+   "y": "Nơi giữ phong ấn ngàn năm. Mọi đường nét hướng về đại phong ấn; nứt đen đang lan.",
+   "cho": [
+    "Đông: đại phong ấn là vật mốc, vòng tròn rune đồng tâm trên sàn",
+    "Sân trùm trống, bốn trụ rune ở rìa, trụ gần phong ấn nứt đen",
+    "Tây: bậc thềm và lư hương đá",
+    "Vết nứt tím mảnh chạy từ phong ấn ra sàn, không cắt lối đi",
+    "Rìa tối dần, cột lớn làm khung"
+   ]
+  },
+  "map_ruins_crypt": {
+   "y": "Hầm mộ xếp đầy bia nhỏ, mỗi bia khắc một con heo. Trang nghiêm, không rùng rợn: không xương, không sọ.",
+   "cho": [
+    "Các ngách tây bắc: hàng bia nhỏ, nến tắt, hoa khô",
+    "Giữa: bức tường cổ có mạch rune là vật mốc",
+    "Hai phiến sáng lát sàn ở hai khối hồng, đang tối",
+    "Đường chéo xuống đông nam: bậc thấp, đèn rune thưa dần",
+    "Tây nam: khu ẩn dưới trần đá sập, liền với vách"
+   ]
+  },
+  "map_ruins_workshop": {
+   "y": "Xưởng đúc tượng bỏ dở giữa ca. Sạch hơn tàn tích khác, bụi đá vàng.",
+   "cho": [
+    "Đông nam: tượng khổng lồ chưa có mặt là vật mốc, giàn giáo quanh",
+    "Sân bắc: khuôn đúc lớn, bàn thợ còn cây búa",
+    "Các bệ giữa: khối đá thô, tượng đẽo nửa chừng, tượng gần xong, theo đúng thứ tự làm",
+    "Kênh xưởng: hai cầu đá phẳng, ròng rọc",
+    "Dụng cụ gom thành góc: đục, thùng vữa, dây, tời"
+   ]
+  },
+  "map_coast_beach": {
+   "y": "Bãi vỏ sò sáng và rộng, hải đăng cũ đã tắt.",
+   "cho": [
+    "Tây bắc: hải đăng cũ trên đồi cát là vật mốc, vỏ sò xếp dưới chân",
+    "Bãi giữa: vệt vỏ sò, rong khô, thuyền con úp, lưới phơi",
+    "Vũng nước nhỏ: đá, sao biển, cỏ biển",
+    "Đông: đá biển và cọ, miếu nhỏ của dân chài có sào câu và giỏ",
+    "Mép nước: bọt sóng, gỗ dạt thành cụm"
+   ]
+  },
+  "map_coast_reef": {
+   "y": "Bến gỗ bắc qua rạn san hô. San hô từng đỏ rực, gần vết nứt đã hóa đá đen.",
+   "cho": [
+    "Giữa: vòm đá hình mai là vật mốc",
+    "Các đảo nối bằng cầu ván thẳng, gọn, đủ rộng 2 đến 3 ô, cọc và dây thừng",
+    "San hô đỏ, cam ở tây; xám đen dần về đông",
+    "Bờ nam: bến có cột buộc, thùng, giỏ hàu",
+    "Con hàu lớn khép ở khối hồng"
+   ]
+  },
+  "map_coast_cove": {
+   "y": "Vịnh lưỡi liềm ôm xác tàu đắm. Nơi trùm nước ở.",
+   "cho": [
+    "Mũi cát giữa: xác tàu đắm là vật mốc, sườn gãy, chuông đồng khắc heo con treo nghiêng",
+    "Quanh tàu: thùng, neo, dây, ván vỡ, vẫn chừa sân trùm trống",
+    "Bắc: miếu nhỏ của dân chài, cờ vải",
+    "Tây: cọ và đá che hốc ẩn",
+    "Mép nước: vệt mực tím mảnh gần xác tàu"
+   ]
+  },
+  "map_coast_sunken": {
+   "y": "Thành cổ khi triều rút. Tường nhớ ranh giới các sân, nước đọng trong từng ao.",
+   "cho": [
+    "Đông: cổng thành chìm là vật mốc, hàu và rong bám",
+    "Sân nào cũng có khung tường thấp khác nhau, biển tên sân mòn",
+    "Ao trong: bậc đá xuống nước, san hô, cá nhỏ",
+    "Lối đi: đá lát loang rong, cột đổ, bình gốm vỡ",
+    "Triều: vạch nước cũ rõ trên tường"
+   ]
+  },
+  "map_coast_whirl": {
+   "y": "Hang tròn quanh vòng xoáy không bao giờ ra biển. Đối xứng, như một nghi lễ.",
+   "cho": [
+    "Giữa: vòng nước xoáy quanh đảo đá nhỏ, đường xoáy rõ, bọt trắng",
+    "Bắc: vòm đá xoáy ốc là vật mốc",
+    "Vành đi: vòng đá khắc sóng, vũng thủy triều, sao biển",
+    "Đông: xích neo to đứt, móc sắt trên đá",
+    "Nam: cầu đá nối ra đảo; đèn nước xanh nhạt trên vách"
+   ]
+  },
+  "map_darklamp_clock": {
+   "y": "Con phố dừng lúc chạng vạng cùng chiếc đồng hồ.",
+   "cho": [
+    "Giữa bắc: tháp đồng hồ tắt là vật mốc",
+    "Hai bên phố: mặt nhà thấp, cửa hiệu đóng, biển hiệu chỉ có hình, không chữ",
+    "Cột đèn tắt cách đều dọc đường, vài cột nghiêng",
+    "Kênh ngang: ba cầu gạch cùng kiểu, lan can sắt",
+    "Góc thợ lên dây: bàn dụng cụ, bánh răng, quả lắc"
+   ]
+  },
+  "map_darklamp_fountain": {
+   "y": "Quảng trường quanh đài phun nước cạn, đồng xu ước vẫn nằm dưới đáy.",
+   "cho": [
+    "Giữa: đài phun cạn là vật mốc, xu đồng trong lòng đài, lá khô",
+    "Vòng quanh: ghế đá, bồn cây khô, cột đèn tắt xếp tròn",
+    "Tây: chợ cũ, sạp có mái bạt sờn, giỏ, xe đẩy",
+    "Đông: phố bậc thang, cổng vòm nhà",
+    "Kênh tây bắc: cầu gạch, thuyền con buộc"
+   ]
+  },
+  "map_darklamp_citadel": {
+   "y": "Cổng thành khóa từ bên trong. Trang nghiêm, đối xứng, là sân của Kẻ Nuốt Đèn.",
+   "cho": [
+    "Đông bắc: tháp cổng thành lớn là vật mốc",
+    "Đại lộ giữa: gạch sáng, cột đèn lớn hai bên đều tắt",
+    "Hào: cầu đá rộng, xích cầu kéo",
+    "Sân trùm: trống, vỏ đèn vỡ và bấc cháy gom ở rìa",
+    "Tây: trạm gác, giá giáo, thùng dầu đèn"
+   ]
+  },
+  "map_darklamp_library": {
+   "y": "Thư viện nửa ngập. Tây là kệ sách còn thứ tự, đông là phòng đọc giữa nước.",
+   "cho": [
+    "Tây: dãy kệ sách dài theo ba vách ngang, thang trượt, chồng sách, bàn đọc",
+    "Đông: các đảo sàn đá nổi trên nước, sách và đèn chìm mờ dưới đáy",
+    "Đông bắc: cửa thư viện chạm khắc là vật mốc",
+    "Cầu ván đá nối đảo, cùng kiểu",
+    "Hai giá đọc sách có đèn ở hai khối hồng, đang tắt"
+   ]
+  },
+  "map_darklamp_lighthouse": {
+   "y": "Đường lên ngọn hải đăng ba tầng đá trên mũi biển.",
+   "cho": [
+    "Đông nam: chân tháp đèn là vật mốc, thấu kính lớn tắt",
+    "Đường gạch uốn từ bắc xuống, lan can đá, đèn nhỏ hai bên",
+    "Sân tròn: la bàn khảm đá, ụ dây thừng, thùng dầu",
+    "Bậc đá nối các tầng, vách ngói như vảy",
+    "Mép biển: bến nhỏ, thuyền cũ"
+   ]
+  },
+  "map_sleepless_gate": {
+   "y": "Cửa vào thung mơ, mọi thứ như đang thở chậm.",
+   "cho": [
+    "Đông: gốc cây mộng rỗng là vật mốc, ánh ấm rất nhẹ trong hốc",
+    "Suối tím: hai cầu gỗ cong, hoa đêm hai bờ",
+    "Tây: cỏ mềm như chăn, đá tròn như gối",
+    "Tơ bạc mảnh vắt giữa các cành",
+    "Nam: cây khép dần, gai đen báo lối khóa"
+   ]
+  },
+  "map_sleepless_loom": {
+   "y": "Khung dệt đêm đứt chỉ bên hồ.",
+   "cho": [
+    "Bắc hồ: khung dệt lớn là vật mốc, sợi tơ còn căng về phía hồ",
+    "Quanh hồ: cọc quấn chỉ, cuộn tơ, con thoi",
+    "Giữa hồ: cầu gỗ thẳng qua mặt nước như gương",
+    "Tây và đông: bụi hoa đêm, kén tơ nhỏ treo cành",
+    "Rìa: cây rủ tán như rèm"
+   ]
+  },
+  "map_sleepless_hill": {
+   "y": "Đồi của Bướm Đêm. Thời gian đứng lại; là sân trùm.",
+   "cho": [
+    "Bắc giữa: đá đồng hồ cát là vật mốc, cát tím đọng dưới chân",
+    "Lòng đồi: sân trùm trống, cát xoáy vân nhẹ",
+    "Rãnh hẹp: viền đá bạc, cỏ rủ",
+    "Đường vòng: đá tròn đánh dấu như vạch giờ",
+    "Rìa: phấn cánh bướm lấp lánh thưa trên lá"
+   ]
+  },
+  "map_sleepless_village": {
+   "y": "Làng ngủ trên cành, treo trên mặt hồ không gợn.",
+   "cho": [
+    "Bắc giữa: chòi ngủ treo lớn là vật mốc; thêm ba bốn chòi nhỏ treo ở cây rìa",
+    "Đèn ngủ tròn treo dây, ánh ấm yếu",
+    "Hồ: phẳng như gương, phản chiếu mờ; cầu ván giữa các đảo",
+    "Đảo: võng, chăn vải, gối cỏ, bàn trà nhỏ",
+    "Hai chuông gió đá ở hai khối hồng"
+   ]
+  },
+  "map_sleepless_shade": {
+   "y": "Rừng khép thành vòm, vòm khép thành mê cung. Tối nhất khu nhưng lối đi vẫn rõ.",
+   "cho": [
+    "Đông nam: vòm cành khép là vật mốc",
+    "Dọc lối: hàng cây cong chụm đầu, rễ làm vách",
+    "Nấm và hoa đêm sáng nhạt ở mỗi ngã rẽ",
+    "Khe dọc: hai cầu gỗ mộc",
+    "Gương nước nhỏ, đá phản bóng ở ngõ cụt"
+   ]
+  },
+  "map_storm_landing": {
+   "y": "Bến đầu tiên lên vùng đá trôi. Gió mạnh, cột đồng hút chớp.",
+   "cho": [
+    "Bắc giữa: cột thu lôi khổng lồ là vật mốc, chân cột mòn vì gõ",
+    "Đông, chỗ vào: bến có cọc neo, ròng rọc, thùng buộc dây",
+    "Hai cầu dây ván qua khe mây",
+    "Cờ gió, chong chóng gỗ nghiêng cùng hướng",
+    "Mép đảo: đá vụn lơ lửng, cỏ gió rủ"
+   ]
+  },
+  "map_storm_isles": {
+   "y": "Quần đảo buộc vào nhau bằng xích đồng.",
+   "cho": [
+    "Giữa: tảng núi trôi neo xích là vật mốc",
+    "Xích đồng to chạy giữa các đảo dưới mép cầu, bệ neo đá ở mỗi đầu",
+    "Cầu dây ván cùng kiểu, thẳng, đủ rộng",
+    "Mỗi đảo một nét: thông gió, vòng đá, ụ xích dự trữ, cọc đếm mắt xích",
+    "Rìa: dây leo gió, đá lơ lửng nhỏ"
+   ]
+  },
+  "map_storm_eyrie": {
+   "y": "Đài của Chim Bão mù. Tròn như một cái tai nghe gió.",
+   "cho": [
+    "Giữa: tượng chim đá gió là vật mốc",
+    "Tây: sân trùm trong vành đá, lông vũ và cỏ khô gom ở rìa",
+    "Đường xoắn: ống gió bằng đá có lỗ, chuông đồng nhỏ",
+    "Vách: vân đá bị gió bào ngang",
+    "Đông: thảm cỏ gió cao, đá phẳng ngồi nghỉ"
+   ]
+  },
+  "map_storm_nest": {
+   "y": "Tổ của đàn heo mây. Chỗ hiếm hoi êm giữa giông.",
+   "cho": [
+    "Giữa: tổ cỏ heo mây là vật mốc, lót lông mây trắng",
+    "Quanh tổ: hàng rào cọc thấp, máng ăn, chuông gọi đàn của người chăn",
+    "Cỏ dày mềm, hoa trắng, cụm bông mây đọng ở hõm",
+    "Hai cột thu lôi nhỏ ở hai khối hồng, đang tắt",
+    "Rìa đảo: cỏ rủ, đá tròn"
+   ]
+  },
+  "map_storm_rods": {
+   "y": "Bãi thử của sét. Tám cột đồng quanh bệ giữa như một con mắt.",
+   "cho": [
+    "Giữa: bệ cột thu lôi chủ là vật mốc",
+    "Tám cột đồng thành vòng ở phần đất chặn, dây đồng nối về bệ, không chắn lối",
+    "Đất: vệt cháy sét, thủy tinh sét nhỏ",
+    "Cánh đông, tây: chòi trú thấp, bao cát, sào cách điện",
+    "Cỏ quanh cột cháy sém, xa ra lại xanh"
+   ]
+  },
+  "map_turtle_shore": {
+   "y": "Mai rùa nứt ba mảng, biển ngọc chảy qua khe.",
+   "cho": [
+    "Giữa bắc: mảng mai nứt là vật mốc",
+    "Mặt đất lộ vân vảy lục giác ở chỗ trống",
+    "Hai lạch: hai cầu rễ và ván, đá ngọc, rong",
+    "Tây: chòi người dò khe, cọc dây đo",
+    "Rìa: dương xỉ, rêu vàng thành thảm"
+   ]
+  },
+  "map_turtle_ridge": {
+   "y": "Đi dọc sống lưng con rùa đá đang ngủ. Ai cũng nói khẽ.",
+   "cho": [
+    "Đông bắc: đầu rùa đá nhắm mắt là vật mốc, gối lên biển",
+    "Dọc sống: gờ vảy lớn nhô hai bên như xương sống",
+    "Vũng nhỏ hình sao: đá ngọc, hoa nước",
+    "Chồng đá cầu yên nhỏ do người đi qua xếp",
+    "Nam: dương xỉ dày, rễ thòng"
+   ]
+  },
+  "map_turtle_crown": {
+   "y": "Đỉnh mai, nơi cây cổ mọc xuyên đá. Sân của Cự Thạch.",
+   "cho": [
+    "Bắc: cây cổ trên mai là vật mốc, tán rộng, rễ xuyên đá",
+    "Rễ lớn tỏa về sân, dừng ở rìa sân trùm",
+    "Sân trùm: vảy đá lớn, nứt tím mảnh",
+    "Tây: cầu đất hẹp ra biển, đá mốc",
+    "Rìa: rêu vàng, dương xỉ, đá vỡ do rễ đẩy"
+   ]
+  },
+  "map_turtle_fossil": {
+   "y": "Hốc giữ bộ xương đá vảy của con rùa đầu tiên. Cổ kính, không rùng rợn.",
+   "cho": [
+    "Giữa: vòm xương đá vảy là vật mốc, rêu phủ",
+    "Lòng hốc: vân hóa thạch ốc, lá in trên đá",
+    "Hầm nhỏ đông nam: mảnh vảy xếp vòng, mỗi mảnh một mùa",
+    "Hai bệ đá ở hai khối hồng",
+    "Hành lang quanh: rễ thòng, đèn đá người xưa"
+   ]
+  },
+  "map_turtle_slide": {
+   "y": "Sườn mai vừa sụt trong một đêm. Mọi thứ nghiêng về biển.",
+   "cho": [
+    "Đông nam: cột mốc nghiêng là vật mốc",
+    "Tây: bốn bậc thềm sườn cũ, mép gãy còn mới, đá lăn",
+    "Cọc gỗ dây cảnh báo dọc mép sạt",
+    "Cầu ván tạm qua lạch, gia cố dây",
+    "Cây bật gốc, rễ trơ, hàng rào trôi nửa chừng"
+   ]
+  }
+ }
+}

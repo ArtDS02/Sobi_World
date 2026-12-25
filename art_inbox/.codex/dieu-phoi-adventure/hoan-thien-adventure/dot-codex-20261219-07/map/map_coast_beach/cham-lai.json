@@ -1,0 +1,68 @@
+[
+ {
+  "i": 7,
+  "tep": "../../dot-20261216-01/A1/map_coast_beach/goc/U82-1.png",
+  "sha": "870f57b9005359466075c2e3d041de760089c60076e4d17b15ff6144603c36e1",
+  "vung": [
+   846,
+   656
+  ],
+  "px": [
+   346,
+   114
+  ],
+  "huong": 0.818230479133035,
+  "bien_do": 20.625857012522477,
+  "dat_so": false,
+  "mau_fft": 3082,
+  "fft": 0.7362594490056111,
+  "rms": 3.5749468847622663,
+  "nhan_xet": "Màu cam và xanh có hình ký hiệu còn ở đoạn dốc bắc, trái màu cát ấm phần giữa. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_beach",
+  "B3a": "truot"
+ },
+ {
+  "i": 8,
+  "tep": "../../dot-20261216-01/A1/map_coast_beach/goc/U82-2.png",
+  "sha": "c8c6718d2b6a53a831b3fe3419bef74350ca2027928c6e59529c2cfe7350f7ba",
+  "vung": [
+   707,
+   394
+  ],
+  "px": [
+   1391,
+   100
+  ],
+  "huong": 0.8167957245292276,
+  "bien_do": 15.362254866980019,
+  "dat_so": false,
+  "mau_fft": 3068,
+  "fft": 0.7294453334065756,
+  "rms": 2.7806711151922556,
+  "nhan_xet": "Túi cát vuông bo phía bắc. Góc tây bắc còn dải màu cam và xanh, cát còn lại đọc rõ. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_beach",
+  "B3a": "truot"
+ },
+ {
+  "i": 9,
+  "tep": "../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png",
+  "sha": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+  "vung": [
+   877,
+   483
+  ],
+  "px": [
+   1398,
+   105
+  ],
+  "huong": 0.8167244915915801,
+  "bien_do": 17.030290553091746,
+  "dat_so": false,
+  "mau_fft": 3761,
+  "fft": 0.7330147299148017,
+  "rms": 2.882904325196936,
+  "nhan_xet": "Màu cát ấm phù hợp nhưng túi cát góc đông bắc vuông bo và sân rộng có vân xiên lặp cả vùng. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_beach",
+  "B3a": "truot"
+ }
+]

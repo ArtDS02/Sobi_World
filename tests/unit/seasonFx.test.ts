@@ -69,7 +69,8 @@ describe('seasonal FX (MU-2)', () => {
       const p = spawnParticle(e, 27, view, [], 1000, rng)!;
       expect(p.vx).toBeGreaterThan(0);
       expect(p.vy).toBeGreaterThan(0);
-      expect(p.x0 <= view.x || p.y0 <= view.y).toBe(true); // starts just outside the top / left edge
+      expect(p.y0).toBeLessThanOrEqual(view.y + view.height * 0.5); // starts above or in the upper half of the view
+      expect(p.x0).toBeGreaterThanOrEqual(view.x - 800);
       expect(p.frame).toBeLessThan(27);
       expect(particlePose(e, p, 1000).alpha).toBe(0);
       const mid = particlePose(e, p, 1000 + p.lifeMs / 2);

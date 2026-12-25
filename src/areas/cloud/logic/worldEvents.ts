@@ -19,7 +19,7 @@ export function cloudWorldEvents(e: CloudEvent): WorldEvent[] {
       return [...(flower ? removed(flower.seedItem, e.plots.length - e.bought) : []), ...coins(-e.gold)];
     }
     case 'CLOUD_WATERED':
-      return removed(WATER_ITEM, e.plots);
+      return [...removed(WATER_ITEM, e.plots - (e.free ?? 0)), ...coins(e.tip ?? 0)];
     case 'CLOUD_FERTILIZED':
       return removed(FERTILIZER_ITEM, e.plots.length);
     case 'CLOUD_HARVESTED': {
@@ -44,6 +44,12 @@ export function cloudWorldEvents(e: CloudEvent): WorldEvent[] {
       const made: WorldEvent[] = Object.entries(recipe.outputs).map(([itemId, n]) => ({ type: 'potion.brewed', area, itemId, quantity: n * e.batches }));
       return [...each(recipe.outputs, e.batches, added), ...made];
     }
+    case 'CLOUD_SHOP_BOUGHT':
+      return [...coins(-e.gold), ...added(e.itemId, e.count)];
+    case 'CLOUD_TIER_UPGRADED':
+      return [{ type: 'plot.tierUpgraded', area, group: e.group, tier: e.tier }, ...coins(-e.gold), ...Object.entries(e.items).flatMap(([id, n]) => removed(id, n))];
+    case 'CLOUD_SKIN_APPLIED':
+      return [{ type: 'plot.skinApplied', area, group: e.group, skinId: e.skinId }];
     case 'CLOUD_LEVEL_UP':
       return [{ type: 'area.levelUp', area, level: e.level }];
     default:

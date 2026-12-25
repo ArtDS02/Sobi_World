@@ -1,0 +1,17 @@
+{
+  "prompt": "EDIT IMAGE ONE. Keep EXACTLY the original pair of upright posts and their precise locations, sizes, outlines and colors unchanged, same knots, foot bands and ragged flags. Preserve every single pixel, the same canvas, framing and surrounding emptiness. Only add ONE thick twisted dark grey rope blocking the passage. Tie it horizontally from the middle of the left post to the middle of the right post with a broad slight downward sag. Keep rope clearly visible, width a third of one post. No other additions. Use the same brushwork and light from top left, muted silver-neutral grey wood and graphite rope of very low saturation. Background and gaps transparent, no shadow on the ground. No arch, ground, scene, text, logo, floating pieces or frame. The other images just indicate terrain palette and handling of wood.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/giong-chung/wood__loi_dinh_giong_duong_mo_ngang/goc/wood__loi_dinh_giong_duong_mo_ngang-1.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cau_lan_can_sau.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "wood__loi_dinh_giong_duong_khoa_ngang",
+  "attempt": 1,
+  "hashes": [
+    "cf192301c30c713712ae64abe03bc43e3568a72b442466a022272376061557c0",
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "e448f357a02f397f1c3340fbcec0eadc2ce8af7bc745376a2ca67682adab071f"
+  ]
+}

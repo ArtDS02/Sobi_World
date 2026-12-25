@@ -1,0 +1,33 @@
+{
+ "name": "Cổng Thành Lớn",
+ "focus": "bậc đá thành",
+ "landmark": {
+  "nameVi": "Tháp cổng thành lớn",
+  "x": 32,
+  "y": 4,
+  "w": 4,
+  "h": 4,
+  "map": "map_darklamp_citadel"
+ },
+ "water": "kênh sát cổng chảy xuống nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 9,
+  "chests": 3,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

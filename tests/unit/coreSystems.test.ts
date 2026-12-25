@@ -5,7 +5,7 @@ import { WORLD_DEVELOPMENT, WORLD_LEVELS } from '../../src/core/config/progressi
 import { changeCurrency, postTransaction, type TransactionRecord } from '../../src/core/economy/ledger';
 
 const none: TransactionRecord[] = [];
-import { addAllToBag, addToBag, countOf, takeFromBag, usedSlots } from '../../src/core/inventory/bag';
+import { addAllToBag, addToBag, countOf, takeFromBag } from '../../src/core/inventory/bag';
 import { isFood, itemDef } from '../../src/core/items/catalog';
 import { levelFromXp, levelProgress, nextLevelXp, unlockGaps, worldDevelopment, worldLevel, worldXp } from '../../src/core/progression/levels';
 import { SAVE } from '../../src/core/config/save';
@@ -15,7 +15,7 @@ import { buyItem } from '../../src/areas/farm/logic/actions/buyItem';
 import { inv, makeState } from './stateFactory';
 
 const ctx = (now = 1_000) => ({ now, rng: mulberry32(7) });
-const settings = { musicOn: true, sfxOn: true, reduceMotion: false, tutorialDone: false, lastExportAt: null };
+const settings = { musicOn: true, sfxOn: true, reduceMotion: false, effects: 'full' as const, tutorialDone: false, lastExportAt: null };
 
 describe('economy: one ledger for every currency', () => {
   it('posts a signed change with a transaction, newest first, capped', () => {
@@ -44,12 +44,12 @@ describe('economy: one ledger for every currency', () => {
 });
 
 describe('inventory: the shared bag', () => {
-  const rules = { slots: 2, stack: 10 };
+  const rules = { stack: 10 };
 
-  it('counts slots by stacks and refuses what does not fit', () => {
-    expect(usedSlots({ A: 10, B: 1, C: 0 }, rules)).toBe(2);
+  // Decision 057 (B2): the slot limit is gone for good, so nothing is ever refused for room.
+  it('adds any amount: there is no slot limit', () => {
     expect(addToBag({ A: 10 }, 'A', 10, rules)).toEqual({ ok: true, items: { A: 20 } });
-    expect(addToBag({ A: 20 }, 'A', 1, rules)).toEqual({ ok: false, error: 'INVENTORY_FULL' });
+    expect(addToBag({ A: 20 }, 'A', 1, rules)).toEqual({ ok: true, items: { A: 21 } });
     expect(addToBag({ A: 10 }, 'B', 5, rules)).toEqual({ ok: true, items: { A: 10, B: 5 } });
   });
 
@@ -64,16 +64,19 @@ describe('inventory: the shared bag', () => {
 
   it('adds a reward all or nothing', () => {
     expect(addAllToBag({ A: 1 }, { A: 2, B: 3 }, rules)).toEqual({ ok: true, items: { A: 3, B: 3 } });
-    expect(addAllToBag({ A: 10, B: 10 }, { A: 0, C: 1 }, rules)).toEqual({ ok: false, error: 'INVENTORY_FULL' });
+    expect(addAllToBag({ A: 10, B: 10 }, { A: 0, C: 1 }, rules)).toEqual({ ok: true, items: { A: 10, B: 10, C: 1 } });
+    expect(addAllToBag({ A: 1 }, { A: 2, B: -1 }, rules)).toEqual({ ok: false, error: 'INVALID_REQUEST' });
   });
 
-  it('the shipped bag is 40 slots of 99 (GAME_BALANCE §8)', () => {
-    expect(INVENTORY).toEqual({ slots: 40, stack: 99 });
+  it('the shipped bag has no slot limit (decision 038); without `slots` nothing is ever refused for room', () => {
+    expect(INVENTORY).toEqual({ stack: 99 });
+    expect(addToBag({ A: 1_000_000 }, 'B', 99_999, { stack: 10 })).toEqual({ ok: true, items: { A: 1_000_000, B: 99_999 } });
   });
 
-  it('a farm purchase that would overflow the bag is refused without spending', () => {
-    const full = { ...makeState(), inventory: inv({ FOOD_BASIC: INVENTORY.slots * INVENTORY.stack }) };
-    expect(buyItem(full, { itemId: 'FOOD_BASIC', quantity: 1 }, ctx())).toEqual({ ok: false, error: 'INVENTORY_FULL' });
+  it('a farm purchase goes in however much the bag already holds', () => {
+    const big = { ...makeState(), inventory: inv({ FOOD_BASIC: 40 * 99, item_manure: 5_000 }) };
+    const r = buyItem(big, { itemId: 'FOOD_BASIC', quantity: 1 }, ctx());
+    expect(r.ok && r.state.inventory.FOOD_BASIC).toBe(40 * 99 + 1);
   });
 });
 
@@ -103,7 +106,9 @@ describe('progression', () => {
   it('the world level table follows GAME_BALANCE §7: the step from level n is 100 x n^1.5', () => {
     const xp = WORLD_LEVELS.xp;
     expect(xp[0]).toBe(0);
-    xp.slice(1).forEach((x, i) => expect(x - xp[i]!).toBe(Math.round(100 * (i + 1) ** 1.5)));
+    // Levels 1..20 keep the GAME_BALANCE §7 curve; 21..100 follow decision 056 (4000 + 300 x (n - 21)).
+    xp.slice(1, 20).forEach((x, i) => expect(x - xp[i]!).toBe(Math.round(100 * (i + 1) ** 1.5)));
+    xp.slice(20).forEach((x, i) => expect(x - xp[19 + i]!).toBe(4000 + 300 * i));
     expect(WORLD_LEVELS.maxLevel).toBe(xp.length);
   });
 

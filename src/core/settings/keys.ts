@@ -10,6 +10,7 @@ export const CONTROLS = [
   'inventory',
   'codex',
   'menu',
+  'dock',
 ] as const;
 export type Control = (typeof CONTROLS)[number];
 
@@ -19,7 +20,7 @@ export type KeyBindings = Readonly<Record<Control, KeySlots>>;
 
 export const KEY_SLOTS = 2;
 
-/** Spec §4: WASD / arrows to move, E interact, I bag, C Codex, Esc menu. */
+/** Spec §4: WASD / arrows to move, E interact, I bag, C Codex, Esc menu, H fold or unfold the Area's dock. */
 export const DEFAULT_KEYS: KeyBindings = {
   moveUp: ['KeyW', 'ArrowUp'],
   moveDown: ['KeyS', 'ArrowDown'],
@@ -29,7 +30,11 @@ export const DEFAULT_KEYS: KeyBindings = {
   inventory: ['KeyI', null],
   codex: ['KeyC', null],
   menu: ['Escape', null],
+  dock: ['KeyH', null],
 };
+
+/** Keys tried, in order, for "dock" when an older settings file lets another control hold H. */
+export const DOCK_KEY_FALLBACKS: readonly string[] = ['KeyH', 'KeyJ', 'KeyK', 'KeyL'];
 
 /** Keys that cannot be given to a control: they belong to the browser or the OS shell. */
 export const RESERVED_KEYS: readonly string[] = ['F5', 'F11', 'F12', 'Tab', 'MetaLeft', 'MetaRight', 'ContextMenu'];

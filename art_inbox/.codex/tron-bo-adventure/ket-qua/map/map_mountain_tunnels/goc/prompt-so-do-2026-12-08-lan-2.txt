@@ -1,0 +1,31 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 72 × 40 tiles. Exact proportions 72:40, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,18.91,[92,84,100]],[18.91,24.03,[206,178,140]],[24.03,40,[92,84,100]]],"E":[[0,23,[92,84,100]],[23,28.06,[206,178,140]],[28.06,40,[92,84,100]]],"N":[[0,35.28,[92,84,100]],[35.28,40.38,[206,178,140]],[40.38,72,[92,84,100]]],"S":[[0,72,[92,84,100]]]}. 
+# Đường Hầm Cổ (`map_mountain_tunnels`)
+
+Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 45% · **map ngầm** (không nằm trên đại bản đồ mặt đất)
+
+Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, lối hẹp nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_forest_deep` (tunnel) | 0, 20 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_mountain_mine` (tunnel) | 36, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_ruins_hall` (tunnel) | 71, 24 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| cổng nguyên tố EARTH | 55, 26 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố METAL | 56, 14 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 10, 20 (14×11) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Cửa đá phong ấn | 51, 21 (3×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 60, 12 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 54, 18 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 21 | nền phẳng |
+| suối hồi | 51, 16 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 22, 9 | nền phẳng 1 ô quanh |
+| vật đố | 50, 19 | nền phẳng 1 ô quanh |
+
+
+Rendering: only muted charcoal-purple coarse bedrock and clearly separate subdued flat taupe or beige earth, both warm tones walkable in the exact footprints. Two small softly rusty orange lava spots in bottom middle. Avoid large visual cliff walls. Low localized slope texture and hand-painted soft light.. 72×40. Precisely follow the directly attached schematic in full. All dark slate-purple remains solid rough bedrock, even those valleys that might otherwise suggest space. Critical SW x4–22 and y26–35 is ALL solid slate bedrock except the EXACT two isolated original small ground patches. Little left oval seed around (3,28) and little bottom oval around (16,34) each remain surrounded by rough rock and not connected to anything. The thin SW arm around x18–22 y21–25 ends at its exact rounded tips and is NOT joined to these isolated ovals in the bottom-left. Paint no big visible floor in those coordinates. W y18.91–24.03, E y23.0–28.06, N x35.28–40.38, all flush solidly connected walkable mouths. Internal corridors follow the natural plan, the main neck around x32 y12–17 remains 4.8+ tiles wide. Only two quiet lava spots, keep them apart with charcoal dry rock.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. Do not draw props or storytelling objects. Use a restrained readable surface where shale never resembles dry flat medium-toned earth. No arch, reinforcement, gears, forge, catwalk, rails, glowing outline, stones bigger than half a tile, symbols or darkness across a mouth.

@@ -1,0 +1,111 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/dev/saveApi" without a file extension (vite.config.ts:2:28). Add the file extension
+  - import "../../electron/dataDir" without a file extension (scripts/dev/saveApi.ts:9:72). Add the file extension
+  - import "../../electron/saveFiles" without a file extension (scripts/dev/saveApi.ts:10:58). Add the file extension
+  - import "../../src/platform/desktop/bridge" without a file extension (scripts/dev/saveApi.ts:11:42). Add the file extension
+  - import "../../src/platform/web/devSaveApi" without a file extension (scripts/dev/saveApi.ts:12:63). Add the file extension
+  - import "./importExport" without a file extension (electron/saveFiles.ts:7:49). Add the file extension
+  - import "./saveWatcher" without a file extension (electron/saveFiles.ts:8:51). Add the file extension
+  - import "../src/platform/desktop/bridge" without a file extension (electron/saveFiles.ts:13:8). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+ RUN  v5.0.3 E:/AI_Project/Sobi_World/Sobi_World
+
+ ❯ tests/unit/forestDeepLayout.test.ts (5 tests | 2 failed) 25ms
+   ❯ Deep Forest layout (5)
+     × has no map problem, arrivals from the other areas included 17ms
+     × matches the painting: footings and the stream block, the painted ground is walked, two objects stand where the picture has them 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/forestDeepLayout.test.ts > Deep Forest layout > has no map problem, arrivals from the other areas included
+AssertionError: expected [ { code: 'onWall', …(4) }, …(3) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   {
++     "code": "onWall",
++     "subject": {
++       "id": "prop_adv_lm_f2@11,4",
++       "kind": "prop",
++     },
++     "text": "prop_adv_lm_f2@11,4 stands on a wall or water at 13,4",
++     "x": 13,
++     "y": 4,
++   },
++   {
++     "code": "onWall",
++     "subject": {
++       "id": "prop_adv_lm_f2@11,4",
++       "kind": "prop",
++     },
++     "text": "prop_adv_lm_f2@11,4 stands on a wall or water at 12,5",
++     "x": 12,
++     "y": 5,
++   },
++   {
++     "code": "onWall",
++     "subject": {
++       "id": "prop_adv_lm_f2@11,4",
++       "kind": "prop",
++     },
++     "text": "prop_adv_lm_f2@11,4 stands on a wall or water at 13,5",
++     "x": 13,
++     "y": 5,
++   },
++   {
++     "code": "onWall",
++     "subject": {
++       "id": "spring_f2",
++       "kind": "spring",
++     },
++     "text": "spring_f2 stands on a wall or water at 6,25",
++     "x": 6,
++     "y": 25,
++   },
++ ]
+
+ ❯ tests/unit/forestDeepLayout.test.ts:31:26
+     29| describe('Deep Forest layout', () => {
+     30|   it('has no map problem, arrivals from the other areas included', () …
+     31|     expect(mapIssues(m)).toEqual([]);
+       |                          ^
+     32|   });
+     33|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/forestDeepLayout.test.ts > Deep Forest layout > matches the painting: footings and the stream block, the painted ground is walked, two objects stand where the picture has them
+AssertionError: expected [ { id: 'spring_f2', x: 6, y: 25 } ] to deeply equal [ { id: 'spring_f2', x: 6, y: 26 } ]
+
+- Expected
++ Received
+
+  [
+    {
+      "id": "spring_f2",
+      "x": 6,
+-     "y": 26,
++     "y": 25,
+    },
+  ]
+
+ ❯ tests/unit/forestDeepLayout.test.ts:85:23
+     83|     expect(m.terrain.join('').split('').filter((c) => WALK_TILES.has(c…
+     84|     expect([m.cols, m.rows, m.terrain.length]).toEqual([64, 36, 36]);
+     85|     expect(m.springs).toEqual([{ id: 'spring_f2', x: 6, y: 26 }]);
+       |                       ^
+     86|     expect(m.props).toEqual([{ prop: 'prop_adv_lm_f2', x: 10, y: 3 }]);
+     87|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 3 passed (5)
+   Start at  17:09:00
+   Duration  1.81s (transform 58%, import 40%, tests 2%)
+

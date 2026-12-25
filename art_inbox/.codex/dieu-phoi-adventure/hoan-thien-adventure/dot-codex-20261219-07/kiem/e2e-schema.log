@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+(node:12316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e\adventure.spec.ts:18:1 › the adventure: it opens, the knight gives a pig, the party walks the forest and comes home (22.5s)
+  ok 2 tests\e2e\adventure.spec.ts:86:1 › technologies: the Menu has them, the field kitchen lets the party carry a ration into a run (12.1s)
+
+  2 passed (35.0s)

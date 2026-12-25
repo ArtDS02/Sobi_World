@@ -1,0 +1,68 @@
+
+Running 2 tests using 1 worker
+
+(node:2536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 tests\e2e\adventure.spec.ts:18:1 › the adventure: it opens, the knight gives a pig, the party walks the forest and comes home (54.6s)
+(node:19724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  2 tests\e2e\adventure.spec.ts:86:1 › technologies: the Menu has them, the field kitchen lets the party carry a ration into a run (50.5s)
+
+
+  1) tests\e2e\adventure.spec.ts:18:1 › the adventure: it opens, the knight gives a pig, the party walks the forest and comes home 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('.plazabar')
+    Expected: visible
+    Received: hidden
+    Timeout:  30000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('.plazabar') with timeout 30000ms
+      - waiting for locator('.plazabar')
+        43 × locator resolved to <div class="plazabar">…</div>
+           - unexpected value "hidden"
+
+
+      21 |     let app = await launch(dir);
+      22 |     let page = await app.firstWindow();
+    > 23 |     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
+         |                                             ^
+      24 |     await app.close();
+      25 |     const seeded = read(dir);
+      26 |     seeded.progression.areas.sobi_farm = { xp: 100_000 };
+        at E:\AI_Project\Sobi_World\tests\e2e\adventure.spec.ts:23:45
+
+    Error Context: art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261219-05\kiem\e2e-mo-rong\adventure-the-adventure-it-1af7b-s-the-forest-and-comes-home\error-context.md
+
+  2) tests\e2e\adventure.spec.ts:86:1 › technologies: the Menu has them, the field kitchen lets the party carry a ration into a run 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('.plazabar')
+    Expected: visible
+    Received: hidden
+    Timeout:  30000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('.plazabar') with timeout 30000ms
+      - waiting for locator('.plazabar')
+        44 × locator resolved to <div class="plazabar">…</div>
+           - unexpected value "hidden"
+
+
+      89 |     let app = await launch(dir);
+      90 |     let page = await app.firstWindow();
+    > 91 |     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
+         |                                             ^
+      92 |     await app.close();
+      93 |     const seeded = read(dir);
+      94 |     seeded.progression.areas.sobi_farm = { xp: 100_000 };
+        at E:\AI_Project\Sobi_World\tests\e2e\adventure.spec.ts:91:45
+
+    Error Context: art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261219-05\kiem\e2e-mo-rong\adventure-technologies-the-bd1e0-y-carry-a-ration-into-a-run\error-context.md
+
+  2 failed
+    tests\e2e\adventure.spec.ts:18:1 › the adventure: it opens, the knight gives a pig, the party walks the forest and comes home 
+    tests\e2e\adventure.spec.ts:86:1 › technologies: the Menu has them, the field kitchen lets the party carry a ration into a run 

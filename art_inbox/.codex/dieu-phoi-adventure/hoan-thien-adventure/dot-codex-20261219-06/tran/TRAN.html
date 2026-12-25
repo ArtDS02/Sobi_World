@@ -1,0 +1,302 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Trận thật · 1920 × 1080</title>
+<style>body{margin:24px;background:#192331;color:#efe7d0;font:16px/1.5 system-ui}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}a{color:#a3dcff}img{width:100%;display:block}h2{color:#ffcd87}small{color:#cbdfe9}nav{display:flex;gap:12px;flex-wrap:wrap;position:sticky;top:0;background:#192331;z-index:1;padding:8px}h2{scroll-margin-top:120px}</style>
+<h1>Sobi Adventure · Trận thật trong Electron</h1>
+<p>Bản dev 1920 × 1080, hiệu ứng đầy đủ. Nhấn ảnh để xem nguyên cỡ. Ảnh cũ dùng bộ rối ở cùng hạng. Bộ thử chọn nhóm cao nhất loài đứng đầu, tách một địch, tăng máu để tránh kết thúc sớm. Vào Sảnh và nhận heo bằng giao diện. Chọn lượt trong bản sao RAM của chuyến đi thử, gọi startBattle và act của game. Chụp cửa sổ sau khi game vẽ, không dựng khung hoặc ghép UI.</p>
+<p>FPS tính giữa hai lần vẽ đầu và cuối từ lúc ra lệnh đến lúc bắt được ô tung chiêu, bao gồm thời gian suy nghĩ, trước khi dừng hình. Đây là một kỹ năng mỗi pha. Cận chiến và phép đánh vào mục tiêu có thể che thân trong chốc lát. Điểm phát lấy từ khung sau lật và xoay. Với hiệu ứng gắn vào mục tiêu hoặc mặt đất, giữ nguyên vị trí trúng chiêu.</p><nav>
+<a href="#enemy_mossling">mossling</a>
+<a href="#enemy_thorn_sprout">thorn_sprout</a>
+<a href="#enemy_gale_sparrow">gale_sparrow</a>
+<a href="#enemy_ember_fox">ember_fox</a>
+<a href="#enemy_dew_frog">dew_frog</a>
+<a href="#enemy_forest_wolf">forest_wolf</a>
+<a href="#enemy_bramble_boar">bramble_boar</a>
+<a href="#enemy_wolf_alpha">wolf_alpha</a>
+<a href="#enemy_old_treant">old_treant</a>
+<a href="#enemy_old_treant_p2">old_treant_p2</a>
+<a href="#enemy_rock_beetle">rock_beetle</a>
+<a href="#enemy_cliff_hawk">cliff_hawk</a>
+<a href="#enemy_lava_newt">lava_newt</a>
+<a href="#enemy_snow_goat">snow_goat</a>
+<a href="#enemy_ore_golem">ore_golem</a>
+<a href="#enemy_thunder_ram">thunder_ram</a>
+<a href="#enemy_magma_drake">magma_drake</a>
+<a href="#enemy_magma_drake_p2">magma_drake_p2</a>
+<a href="#enemy_stone_sentinel">stone_sentinel</a>
+<a href="#enemy_rune_wisp">rune_wisp</a>
+<a href="#enemy_tide_wraith">tide_wraith</a>
+<a href="#enemy_ember_idol">ember_idol</a>
+<a href="#enemy_shadow_priest">shadow_priest</a>
+<a href="#enemy_ancient_guardian">ancient_guardian</a>
+<a href="#enemy_ancient_guardian_p2">ancient_guardian_p2</a>
+<a href="#enemy_reef_crab">reef_crab</a>
+<a href="#enemy_salt_gull">salt_gull</a>
+<a href="#enemy_coral_eel">coral_eel</a>
+<a href="#enemy_drift_jelly">drift_jelly</a>
+<a href="#enemy_brine_wraith">brine_wraith</a>
+<a href="#enemy_shell_knight">shell_knight</a>
+<a href="#enemy_abyss_kraken">abyss_kraken</a>
+<a href="#enemy_abyss_kraken_p2">abyss_kraken_p2</a>
+<a href="#enemy_mimic_forest">mimic_forest</a>
+<a href="#enemy_mimic_mountain">mimic_mountain</a>
+<a href="#enemy_mimic_ruins">mimic_ruins</a>
+<a href="#enemy_mimic_coast">mimic_coast</a>
+</nav>
+<h2 id="enemy_mossling">Rêu Con · enemy_mossling</h2>
+ <small>normal · skill_e_vine_lash · 137.53 FPS · hộp 190.390625 × 190.390625 · điểm phát (1210.77, 711.75) · <a href="game/enemy_mossling.json">Nhật ký</a></small><section>
+<a href="game/enemy_mossling-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_mossling-old.jpg" alt="Đối chiếu cũ enemy_mossling"></a>
+<a href="game/enemy_mossling-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_mossling-idle.jpg" alt="Nghỉ enemy_mossling"></a>
+<a href="game/enemy_mossling-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_mossling-cast.jpg" alt="Tung chiêu enemy_mossling"></a>
+<a href="game/enemy_mossling-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_mossling-hurt.jpg" alt="Nhận đòn enemy_mossling"></a>
+</section>
+<h2 id="enemy_thorn_sprout">Mầm Gai · enemy_thorn_sprout</h2>
+ <small>normal · skill_e_poison_spore · 144.03 FPS · hộp 170.234375 × 170.234375 · điểm phát (1213.23, 698.25) · <a href="game/enemy_thorn_sprout.json">Nhật ký</a></small><section>
+<a href="game/enemy_thorn_sprout-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_thorn_sprout-old.jpg" alt="Đối chiếu cũ enemy_thorn_sprout"></a>
+<a href="game/enemy_thorn_sprout-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_thorn_sprout-idle.jpg" alt="Nghỉ enemy_thorn_sprout"></a>
+<a href="game/enemy_thorn_sprout-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_thorn_sprout-cast.jpg" alt="Tung chiêu enemy_thorn_sprout"></a>
+<a href="game/enemy_thorn_sprout-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_thorn_sprout-hurt.jpg" alt="Nhận đòn enemy_thorn_sprout"></a>
+</section>
+<h2 id="enemy_gale_sparrow">Chim Sẻ Sấm · enemy_gale_sparrow</h2>
+ <small>normal · skill_e_spark_peck · 140.40 FPS · hộp 180.796875 × 180.796875 · điểm phát (1086.22, 672.44) · <a href="game/enemy_gale_sparrow.json">Nhật ký</a></small><section>
+<a href="game/enemy_gale_sparrow-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_gale_sparrow-old.jpg" alt="Đối chiếu cũ enemy_gale_sparrow"></a>
+<a href="game/enemy_gale_sparrow-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_gale_sparrow-idle.jpg" alt="Nghỉ enemy_gale_sparrow"></a>
+<a href="game/enemy_gale_sparrow-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_gale_sparrow-cast.jpg" alt="Tung chiêu enemy_gale_sparrow"></a>
+<a href="game/enemy_gale_sparrow-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_gale_sparrow-hurt.jpg" alt="Nhận đòn enemy_gale_sparrow"></a>
+</section>
+<h2 id="enemy_ember_fox">Cáo Lửa · enemy_ember_fox</h2>
+ <small>special · skill_e_ember_bite · 141.87 FPS · hộp 554.546875 × 554.546875 · điểm phát (867.42, 673.75) · <a href="game/enemy_ember_fox.json">Nhật ký</a></small><section>
+<a href="game/enemy_ember_fox-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_ember_fox-old.jpg" alt="Đối chiếu cũ enemy_ember_fox"></a>
+<a href="game/enemy_ember_fox-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_ember_fox-idle.jpg" alt="Nghỉ enemy_ember_fox"></a>
+<a href="game/enemy_ember_fox-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_ember_fox-cast.jpg" alt="Tung chiêu enemy_ember_fox"></a>
+<a href="game/enemy_ember_fox-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_ember_fox-hurt.jpg" alt="Nhận đòn enemy_ember_fox"></a>
+</section>
+<h2 id="enemy_dew_frog">Ếch Sương · enemy_dew_frog</h2>
+ <small>elite · skill_e_bubble · 144.02 FPS · hộp 268.3125 × 268.3125 · điểm phát (1208.70, 679.54) · <a href="game/enemy_dew_frog.json">Nhật ký</a></small><section>
+<a href="game/enemy_dew_frog-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_dew_frog-old.jpg" alt="Đối chiếu cũ enemy_dew_frog"></a>
+<a href="game/enemy_dew_frog-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_dew_frog-idle.jpg" alt="Nghỉ enemy_dew_frog"></a>
+<a href="game/enemy_dew_frog-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_dew_frog-cast.jpg" alt="Tung chiêu enemy_dew_frog"></a>
+<a href="game/enemy_dew_frog-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_dew_frog-hurt.jpg" alt="Nhận đòn enemy_dew_frog"></a>
+</section>
+<h2 id="enemy_forest_wolf">Sói Đêm · enemy_forest_wolf</h2>
+ <small>special · skill_e_shadow_bite · 132.89 FPS · hộp 570.71875 × 570.71875 · điểm phát (493.93, 736.19) · <a href="game/enemy_forest_wolf.json">Nhật ký</a></small><section>
+<a href="game/enemy_forest_wolf-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_forest_wolf-old.jpg" alt="Đối chiếu cũ enemy_forest_wolf"></a>
+<a href="game/enemy_forest_wolf-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_forest_wolf-idle.jpg" alt="Nghỉ enemy_forest_wolf"></a>
+<a href="game/enemy_forest_wolf-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_forest_wolf-cast.jpg" alt="Tung chiêu enemy_forest_wolf"></a>
+<a href="game/enemy_forest_wolf-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_forest_wolf-hurt.jpg" alt="Nhận đòn enemy_forest_wolf"></a>
+</section>
+<h2 id="enemy_bramble_boar">Heo Rừng Gai · enemy_bramble_boar</h2>
+ <small>elite · skill_e_tusk_charge · 140.75 FPS · hộp 257.75 × 257.75 · điểm phát (587.78, 721.04) · <a href="game/enemy_bramble_boar.json">Nhật ký</a></small><section>
+<a href="game/enemy_bramble_boar-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_bramble_boar-old.jpg" alt="Đối chiếu cũ enemy_bramble_boar"></a>
+<a href="game/enemy_bramble_boar-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_bramble_boar-idle.jpg" alt="Nghỉ enemy_bramble_boar"></a>
+<a href="game/enemy_bramble_boar-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_bramble_boar-cast.jpg" alt="Tung chiêu enemy_bramble_boar"></a>
+<a href="game/enemy_bramble_boar-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_bramble_boar-hurt.jpg" alt="Nhận đòn enemy_bramble_boar"></a>
+</section>
+<h2 id="enemy_wolf_alpha">Sói Đầu Đàn · enemy_wolf_alpha</h2>
+ <small>elite · skill_e_shadow_bite · 143.71 FPS · hộp 262.234375 × 262.234375 · điểm phát (615.09, 737.98) · <a href="game/enemy_wolf_alpha.json">Nhật ký</a></small><section>
+<a href="game/enemy_wolf_alpha-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_wolf_alpha-old.jpg" alt="Đối chiếu cũ enemy_wolf_alpha"></a>
+<a href="game/enemy_wolf_alpha-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_wolf_alpha-idle.jpg" alt="Nghỉ enemy_wolf_alpha"></a>
+<a href="game/enemy_wolf_alpha-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_wolf_alpha-cast.jpg" alt="Tung chiêu enemy_wolf_alpha"></a>
+<a href="game/enemy_wolf_alpha-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_wolf_alpha-hurt.jpg" alt="Nhận đòn enemy_wolf_alpha"></a>
+</section>
+<h2 id="enemy_old_treant">Cổ Thụ Giận Dữ · enemy_old_treant</h2>
+ <small>boss · skill_e_vine_lash · 142.02 FPS · hộp 382.390625 × 382.390625 · điểm phát (1063.46, 726.06) · <a href="game/enemy_old_treant.json">Nhật ký</a></small><section>
+<a href="game/enemy_old_treant-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_old_treant-old.jpg" alt="Đối chiếu cũ enemy_old_treant"></a>
+<a href="game/enemy_old_treant-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_old_treant-idle.jpg" alt="Nghỉ enemy_old_treant"></a>
+<a href="game/enemy_old_treant-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_old_treant-cast.jpg" alt="Tung chiêu enemy_old_treant"></a>
+<a href="game/enemy_old_treant-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_old_treant-hurt.jpg" alt="Nhận đòn enemy_old_treant"></a>
+</section>
+<h2 id="enemy_old_treant_p2">Cổ Thụ Giận Dữ · enemy_old_treant_p2</h2>
+ <small>boss · skill_e_vine_lash · 134.24 FPS · hộp 382.390625 × 382.390625 · điểm phát (1041.45, 693.89) · <a href="mep/enemy_old_treant_p2.json">Nhật ký</a></small><section>
+<a href="mep/enemy_old_treant_p2-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_old_treant_p2-old.jpg" alt="Đối chiếu cũ enemy_old_treant_p2"></a>
+<a href="mep/enemy_old_treant_p2-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_old_treant_p2-idle.jpg" alt="Nghỉ enemy_old_treant_p2"></a>
+<a href="mep/enemy_old_treant_p2-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_old_treant_p2-cast.jpg" alt="Tung chiêu enemy_old_treant_p2"></a>
+<a href="mep/enemy_old_treant_p2-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_old_treant_p2-hurt.jpg" alt="Nhận đòn enemy_old_treant_p2"></a>
+</section>
+<h2 id="enemy_rock_beetle">Bọ Giáp Thép · enemy_rock_beetle</h2>
+ <small>normal · skill_e_metal_claw · 141.94 FPS · hộp 199.671875 × 199.671875 · điểm phát (1089.68, 686.25) · <a href="game/enemy_rock_beetle.json">Nhật ký</a></small><section>
+<a href="game/enemy_rock_beetle-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_rock_beetle-old.jpg" alt="Đối chiếu cũ enemy_rock_beetle"></a>
+<a href="game/enemy_rock_beetle-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_rock_beetle-idle.jpg" alt="Nghỉ enemy_rock_beetle"></a>
+<a href="game/enemy_rock_beetle-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_rock_beetle-cast.jpg" alt="Tung chiêu enemy_rock_beetle"></a>
+<a href="game/enemy_rock_beetle-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_rock_beetle-hurt.jpg" alt="Nhận đòn enemy_rock_beetle"></a>
+</section>
+<h2 id="enemy_cliff_hawk">Ưng Vách Đá · enemy_cliff_hawk</h2>
+ <small>special · skill_e_dive · 140.82 FPS · hộp 525.75 × 525.75 · điểm phát (784.51, 274.65) · <a href="mep/enemy_cliff_hawk.json">Nhật ký</a></small><section>
+<a href="mep/enemy_cliff_hawk-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_cliff_hawk-old.jpg" alt="Đối chiếu cũ enemy_cliff_hawk"></a>
+<a href="mep/enemy_cliff_hawk-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_cliff_hawk-idle.jpg" alt="Nghỉ enemy_cliff_hawk"></a>
+<a href="mep/enemy_cliff_hawk-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_cliff_hawk-cast.jpg" alt="Tung chiêu enemy_cliff_hawk"></a>
+<a href="mep/enemy_cliff_hawk-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_cliff_hawk-hurt.jpg" alt="Nhận đòn enemy_cliff_hawk"></a>
+</section>
+<h2 id="enemy_lava_newt">Kỳ Nhông Dung Nham · enemy_lava_newt</h2>
+ <small>normal · skill_e_lava_spit · 144.00 FPS · hộp 213.4375 × 213.4375 · điểm phát (1207.22, 712.56) · <a href="game/enemy_lava_newt.json">Nhật ký</a></small><section>
+<a href="game/enemy_lava_newt-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_lava_newt-old.jpg" alt="Đối chiếu cũ enemy_lava_newt"></a>
+<a href="game/enemy_lava_newt-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_lava_newt-idle.jpg" alt="Nghỉ enemy_lava_newt"></a>
+<a href="game/enemy_lava_newt-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_lava_newt-cast.jpg" alt="Tung chiêu enemy_lava_newt"></a>
+<a href="game/enemy_lava_newt-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_lava_newt-hurt.jpg" alt="Nhận đòn enemy_lava_newt"></a>
+</section>
+<h2 id="enemy_snow_goat">Dê Tuyết · enemy_snow_goat</h2>
+ <small>normal · skill_e_frost_breath · 144.01 FPS · hộp 200.796875 × 200.796875 · điểm phát (1208.27, 691.67) · <a href="game/enemy_snow_goat.json">Nhật ký</a></small><section>
+<a href="game/enemy_snow_goat-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_snow_goat-old.jpg" alt="Đối chiếu cũ enemy_snow_goat"></a>
+<a href="game/enemy_snow_goat-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_snow_goat-idle.jpg" alt="Nghỉ enemy_snow_goat"></a>
+<a href="game/enemy_snow_goat-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_snow_goat-cast.jpg" alt="Tung chiêu enemy_snow_goat"></a>
+<a href="game/enemy_snow_goat-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_snow_goat-hurt.jpg" alt="Nhận đòn enemy_snow_goat"></a>
+</section>
+<h2 id="enemy_ore_golem">Người Đá Quặng · enemy_ore_golem</h2>
+ <small>elite · skill_e_rock_slam · 139.65 FPS · hộp 227.828125 × 227.828125 · điểm phát (1188.23, 696.10) · <a href="game/enemy_ore_golem.json">Nhật ký</a></small><section>
+<a href="game/enemy_ore_golem-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_ore_golem-old.jpg" alt="Đối chiếu cũ enemy_ore_golem"></a>
+<a href="game/enemy_ore_golem-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_ore_golem-idle.jpg" alt="Nghỉ enemy_ore_golem"></a>
+<a href="game/enemy_ore_golem-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_ore_golem-cast.jpg" alt="Tung chiêu enemy_ore_golem"></a>
+<a href="game/enemy_ore_golem-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_ore_golem-hurt.jpg" alt="Nhận đòn enemy_ore_golem"></a>
+</section>
+<h2 id="enemy_thunder_ram">Cừu Sừng Sấm · enemy_thunder_ram</h2>
+ <small>elite · skill_e_thunder_charge · 143.49 FPS · hộp 209.265625 × 209.265625 · điểm phát (1127.44, 686.10) · <a href="game/enemy_thunder_ram.json">Nhật ký</a></small><section>
+<a href="game/enemy_thunder_ram-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_thunder_ram-old.jpg" alt="Đối chiếu cũ enemy_thunder_ram"></a>
+<a href="game/enemy_thunder_ram-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_thunder_ram-idle.jpg" alt="Nghỉ enemy_thunder_ram"></a>
+<a href="game/enemy_thunder_ram-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_thunder_ram-cast.jpg" alt="Tung chiêu enemy_thunder_ram"></a>
+<a href="game/enemy_thunder_ram-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_thunder_ram-hurt.jpg" alt="Nhận đòn enemy_thunder_ram"></a>
+</section>
+<h2 id="enemy_magma_drake">Rồng Dung Nham · enemy_magma_drake</h2>
+ <small>boss · skill_e_ember_bite · 138.70 FPS · hộp 399.1875 × 399.1875 · điểm phát (829.70, 638.81) · <a href="mep/enemy_magma_drake.json">Nhật ký</a></small><section>
+<a href="mep/enemy_magma_drake-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_magma_drake-old.jpg" alt="Đối chiếu cũ enemy_magma_drake"></a>
+<a href="mep/enemy_magma_drake-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_magma_drake-idle.jpg" alt="Nghỉ enemy_magma_drake"></a>
+<a href="mep/enemy_magma_drake-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_magma_drake-cast.jpg" alt="Tung chiêu enemy_magma_drake"></a>
+<a href="mep/enemy_magma_drake-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_magma_drake-hurt.jpg" alt="Nhận đòn enemy_magma_drake"></a>
+</section>
+<h2 id="enemy_magma_drake_p2">Rồng Dung Nham · enemy_magma_drake_p2</h2>
+ <small>boss · skill_e_ember_bite · 141.36 FPS · hộp 399.1875 × 399.1875 · điểm phát (833.09, 578.90) · <a href="mep/enemy_magma_drake_p2.json">Nhật ký</a></small><section>
+<a href="mep/enemy_magma_drake_p2-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_magma_drake_p2-old.jpg" alt="Đối chiếu cũ enemy_magma_drake_p2"></a>
+<a href="mep/enemy_magma_drake_p2-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_magma_drake_p2-idle.jpg" alt="Nghỉ enemy_magma_drake_p2"></a>
+<a href="mep/enemy_magma_drake_p2-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_magma_drake_p2-cast.jpg" alt="Tung chiêu enemy_magma_drake_p2"></a>
+<a href="mep/enemy_magma_drake_p2-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_magma_drake_p2-hurt.jpg" alt="Nhận đòn enemy_magma_drake_p2"></a>
+</section>
+<h2 id="enemy_stone_sentinel">Lính Gác Đá · enemy_stone_sentinel</h2>
+ <small>elite · skill_e_rock_slam · 139.62 FPS · hộp 401.90625 × 401.90625 · điểm phát (1097.12, 677.54) · <a href="mep/enemy_stone_sentinel.json">Nhật ký</a></small><section>
+<a href="mep/enemy_stone_sentinel-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_stone_sentinel-old.jpg" alt="Đối chiếu cũ enemy_stone_sentinel"></a>
+<a href="mep/enemy_stone_sentinel-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_stone_sentinel-idle.jpg" alt="Nghỉ enemy_stone_sentinel"></a>
+<a href="mep/enemy_stone_sentinel-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_stone_sentinel-cast.jpg" alt="Tung chiêu enemy_stone_sentinel"></a>
+<a href="mep/enemy_stone_sentinel-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_stone_sentinel-hurt.jpg" alt="Nhận đòn enemy_stone_sentinel"></a>
+</section>
+<h2 id="enemy_rune_wisp">Hồn Rune · enemy_rune_wisp</h2>
+ <small>special · skill_e_rune_beam · 142.42 FPS · hộp 816 × 816 · điểm phát (1233.77, 279.71) · <a href="game/enemy_rune_wisp.json">Nhật ký</a></small><section>
+<a href="game/enemy_rune_wisp-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_rune_wisp-old.jpg" alt="Đối chiếu cũ enemy_rune_wisp"></a>
+<a href="game/enemy_rune_wisp-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_rune_wisp-idle.jpg" alt="Nghỉ enemy_rune_wisp"></a>
+<a href="game/enemy_rune_wisp-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_rune_wisp-cast.jpg" alt="Tung chiêu enemy_rune_wisp"></a>
+<a href="game/enemy_rune_wisp-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_rune_wisp-hurt.jpg" alt="Nhận đòn enemy_rune_wisp"></a>
+</section>
+<h2 id="enemy_tide_wraith">Hồn Ma Thủy Triều · enemy_tide_wraith</h2>
+ <small>special · skill_e_wraith_touch · 144.09 FPS · hộp 574.390625 × 574.390625 · điểm phát (1105.36, 321.98) · <a href="game/enemy_tide_wraith.json">Nhật ký</a></small><section>
+<a href="game/enemy_tide_wraith-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_tide_wraith-old.jpg" alt="Đối chiếu cũ enemy_tide_wraith"></a>
+<a href="game/enemy_tide_wraith-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_tide_wraith-idle.jpg" alt="Nghỉ enemy_tide_wraith"></a>
+<a href="game/enemy_tide_wraith-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_tide_wraith-cast.jpg" alt="Tung chiêu enemy_tide_wraith"></a>
+<a href="game/enemy_tide_wraith-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_tide_wraith-hurt.jpg" alt="Nhận đòn enemy_tide_wraith"></a>
+</section>
+<h2 id="enemy_ember_idol">Tượng Lửa · enemy_ember_idol</h2>
+ <small>normal · skill_e_idol_flame · 143.80 FPS · hộp 309.109375 × 309.109375 · điểm phát (1230.47, 693.80) · <a href="mep/enemy_ember_idol.json">Nhật ký</a></small><section>
+<a href="mep/enemy_ember_idol-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_ember_idol-old.jpg" alt="Đối chiếu cũ enemy_ember_idol"></a>
+<a href="mep/enemy_ember_idol-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_ember_idol-idle.jpg" alt="Nghỉ enemy_ember_idol"></a>
+<a href="mep/enemy_ember_idol-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_ember_idol-cast.jpg" alt="Tung chiêu enemy_ember_idol"></a>
+<a href="mep/enemy_ember_idol-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_ember_idol-hurt.jpg" alt="Nhận đòn enemy_ember_idol"></a>
+</section>
+<h2 id="enemy_shadow_priest">Thầy Tế Bóng Tối · enemy_shadow_priest</h2>
+ <small>elite · skill_e_curse · 134.14 FPS · hộp 252 × 252 · điểm phát (1200.27, 641.24) · <a href="te4/enemy_shadow_priest.json">Nhật ký</a></small><section>
+<a href="te4/enemy_shadow_priest-old.jpg">Đối chiếu cũ<img loading="lazy" src="te4/enemy_shadow_priest-old.jpg" alt="Đối chiếu cũ enemy_shadow_priest"></a>
+<a href="te4/enemy_shadow_priest-idle.jpg">Nghỉ<img loading="lazy" src="te4/enemy_shadow_priest-idle.jpg" alt="Nghỉ enemy_shadow_priest"></a>
+<a href="te4/enemy_shadow_priest-cast.jpg">Tung chiêu<img loading="lazy" src="te4/enemy_shadow_priest-cast.jpg" alt="Tung chiêu enemy_shadow_priest"></a>
+<a href="te4/enemy_shadow_priest-hurt.jpg">Nhận đòn<img loading="lazy" src="te4/enemy_shadow_priest-hurt.jpg" alt="Nhận đòn enemy_shadow_priest"></a>
+</section>
+<h2 id="enemy_ancient_guardian">Hộ Pháp Cổ Đại · enemy_ancient_guardian</h2>
+ <small>boss · skill_e_bronze_crush · 140.84 FPS · hộp 411.828125 × 411.828125 · điểm phát (1016.52, 718.96) · <a href="mep/enemy_ancient_guardian.json">Nhật ký</a></small><section>
+<a href="mep/enemy_ancient_guardian-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_ancient_guardian-old.jpg" alt="Đối chiếu cũ enemy_ancient_guardian"></a>
+<a href="mep/enemy_ancient_guardian-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_ancient_guardian-idle.jpg" alt="Nghỉ enemy_ancient_guardian"></a>
+<a href="mep/enemy_ancient_guardian-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_ancient_guardian-cast.jpg" alt="Tung chiêu enemy_ancient_guardian"></a>
+<a href="mep/enemy_ancient_guardian-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_ancient_guardian-hurt.jpg" alt="Nhận đòn enemy_ancient_guardian"></a>
+</section>
+<h2 id="enemy_ancient_guardian_p2">Hộ Pháp Cổ Đại · enemy_ancient_guardian_p2</h2>
+ <small>boss · skill_e_bronze_crush · 139.17 FPS · hộp 411.828125 × 411.828125 · điểm phát (1033.50, 579.77) · <a href="mep/enemy_ancient_guardian_p2.json">Nhật ký</a></small><section>
+<a href="mep/enemy_ancient_guardian_p2-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_ancient_guardian_p2-old.jpg" alt="Đối chiếu cũ enemy_ancient_guardian_p2"></a>
+<a href="mep/enemy_ancient_guardian_p2-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_ancient_guardian_p2-idle.jpg" alt="Nghỉ enemy_ancient_guardian_p2"></a>
+<a href="mep/enemy_ancient_guardian_p2-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_ancient_guardian_p2-cast.jpg" alt="Tung chiêu enemy_ancient_guardian_p2"></a>
+<a href="mep/enemy_ancient_guardian_p2-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_ancient_guardian_p2-hurt.jpg" alt="Nhận đòn enemy_ancient_guardian_p2"></a>
+</section>
+<h2 id="enemy_reef_crab">Cua Rạn · enemy_reef_crab</h2>
+ <small>normal · skill_e_bubble · 143.92 FPS · hộp 213.75 × 213.75 · điểm phát (1221.87, 712.55) · <a href="game/enemy_reef_crab.json">Nhật ký</a></small><section>
+<a href="game/enemy_reef_crab-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_reef_crab-old.jpg" alt="Đối chiếu cũ enemy_reef_crab"></a>
+<a href="game/enemy_reef_crab-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_reef_crab-idle.jpg" alt="Nghỉ enemy_reef_crab"></a>
+<a href="game/enemy_reef_crab-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_reef_crab-cast.jpg" alt="Tung chiêu enemy_reef_crab"></a>
+<a href="game/enemy_reef_crab-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_reef_crab-hurt.jpg" alt="Nhận đòn enemy_reef_crab"></a>
+</section>
+<h2 id="enemy_salt_gull">Mòng Biển Muối · enemy_salt_gull</h2>
+ <small>normal · skill_e_dive · 133.71 FPS · hộp 184 × 184 · điểm phát (713.04, 526.35) · <a href="mep/enemy_salt_gull.json">Nhật ký</a></small><section>
+<a href="mep/enemy_salt_gull-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_salt_gull-old.jpg" alt="Đối chiếu cũ enemy_salt_gull"></a>
+<a href="mep/enemy_salt_gull-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_salt_gull-idle.jpg" alt="Nghỉ enemy_salt_gull"></a>
+<a href="mep/enemy_salt_gull-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_salt_gull-cast.jpg" alt="Tung chiêu enemy_salt_gull"></a>
+<a href="mep/enemy_salt_gull-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_salt_gull-hurt.jpg" alt="Nhận đòn enemy_salt_gull"></a>
+</section>
+<h2 id="enemy_coral_eel">Lươn San Hô · enemy_coral_eel</h2>
+ <small>normal · skill_e_bubble · 143.03 FPS · hộp 227.515625 × 227.515625 · điểm phát (1190.94, 617.54) · <a href="game/enemy_coral_eel.json">Nhật ký</a></small><section>
+<a href="game/enemy_coral_eel-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_coral_eel-old.jpg" alt="Đối chiếu cũ enemy_coral_eel"></a>
+<a href="game/enemy_coral_eel-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_coral_eel-idle.jpg" alt="Nghỉ enemy_coral_eel"></a>
+<a href="game/enemy_coral_eel-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_coral_eel-cast.jpg" alt="Tung chiêu enemy_coral_eel"></a>
+<a href="game/enemy_coral_eel-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_coral_eel-hurt.jpg" alt="Nhận đòn enemy_coral_eel"></a>
+</section>
+<h2 id="enemy_drift_jelly">Sứa Trôi · enemy_drift_jelly</h2>
+ <small>special · skill_e_rune_beam · 143.34 FPS · hộp 603.828125 × 603.828125 · điểm phát (1112.84, 503.50) · <a href="game/enemy_drift_jelly.json">Nhật ký</a></small><section>
+<a href="game/enemy_drift_jelly-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_drift_jelly-old.jpg" alt="Đối chiếu cũ enemy_drift_jelly"></a>
+<a href="game/enemy_drift_jelly-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_drift_jelly-idle.jpg" alt="Nghỉ enemy_drift_jelly"></a>
+<a href="game/enemy_drift_jelly-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_drift_jelly-cast.jpg" alt="Tung chiêu enemy_drift_jelly"></a>
+<a href="game/enemy_drift_jelly-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_drift_jelly-hurt.jpg" alt="Nhận đòn enemy_drift_jelly"></a>
+</section>
+<h2 id="enemy_brine_wraith">Hồn Nước Mặn · enemy_brine_wraith</h2>
+ <small>normal · skill_e_wraith_touch · 142.69 FPS · hộp 215.515625 × 215.515625 · điểm phát (1188.07, 669.23) · <a href="game/enemy_brine_wraith.json">Nhật ký</a></small><section>
+<a href="game/enemy_brine_wraith-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_brine_wraith-old.jpg" alt="Đối chiếu cũ enemy_brine_wraith"></a>
+<a href="game/enemy_brine_wraith-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_brine_wraith-idle.jpg" alt="Nghỉ enemy_brine_wraith"></a>
+<a href="game/enemy_brine_wraith-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_brine_wraith-cast.jpg" alt="Tung chiêu enemy_brine_wraith"></a>
+<a href="game/enemy_brine_wraith-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_brine_wraith-hurt.jpg" alt="Nhận đòn enemy_brine_wraith"></a>
+</section>
+<h2 id="enemy_shell_knight">Hiệp Sĩ Vỏ Ốc · enemy_shell_knight</h2>
+ <small>elite · skill_e_metal_claw · 141.21 FPS · hộp 285.4375 × 285.4375 · điểm phát (1053.55, 737.24) · <a href="mep/enemy_shell_knight.json">Nhật ký</a></small><section>
+<a href="mep/enemy_shell_knight-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_shell_knight-old.jpg" alt="Đối chiếu cũ enemy_shell_knight"></a>
+<a href="mep/enemy_shell_knight-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_shell_knight-idle.jpg" alt="Nghỉ enemy_shell_knight"></a>
+<a href="mep/enemy_shell_knight-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_shell_knight-cast.jpg" alt="Tung chiêu enemy_shell_knight"></a>
+<a href="mep/enemy_shell_knight-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_shell_knight-hurt.jpg" alt="Nhận đòn enemy_shell_knight"></a>
+</section>
+<h2 id="enemy_abyss_kraken">Bạch Tuộc Vực Thẳm · enemy_abyss_kraken</h2>
+ <small>boss · skill_e_bubble · 141.45 FPS · hộp 376.796875 × 376.796875 · điểm phát (1184.83, 558.80) · <a href="game/enemy_abyss_kraken.json">Nhật ký</a></small><section>
+<a href="game/enemy_abyss_kraken-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_abyss_kraken-old.jpg" alt="Đối chiếu cũ enemy_abyss_kraken"></a>
+<a href="game/enemy_abyss_kraken-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_abyss_kraken-idle.jpg" alt="Nghỉ enemy_abyss_kraken"></a>
+<a href="game/enemy_abyss_kraken-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_abyss_kraken-cast.jpg" alt="Tung chiêu enemy_abyss_kraken"></a>
+<a href="game/enemy_abyss_kraken-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_abyss_kraken-hurt.jpg" alt="Nhận đòn enemy_abyss_kraken"></a>
+</section>
+<h2 id="enemy_abyss_kraken_p2">Bạch Tuộc Vực Thẳm · enemy_abyss_kraken_p2</h2>
+ <small>boss · skill_e_bubble · 139.90 FPS · hộp 376.796875 × 376.796875 · điểm phát (1199.01, 590.50) · <a href="game/enemy_abyss_kraken_p2.json">Nhật ký</a></small><section>
+<a href="game/enemy_abyss_kraken_p2-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_abyss_kraken_p2-old.jpg" alt="Đối chiếu cũ enemy_abyss_kraken_p2"></a>
+<a href="game/enemy_abyss_kraken_p2-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_abyss_kraken_p2-idle.jpg" alt="Nghỉ enemy_abyss_kraken_p2"></a>
+<a href="game/enemy_abyss_kraken_p2-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_abyss_kraken_p2-cast.jpg" alt="Tung chiêu enemy_abyss_kraken_p2"></a>
+<a href="game/enemy_abyss_kraken_p2-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_abyss_kraken_p2-hurt.jpg" alt="Nhận đòn enemy_abyss_kraken_p2"></a>
+</section>
+<h2 id="enemy_mimic_forest">Rương Giả (Rừng) · enemy_mimic_forest</h2>
+ <small>special · skill_e_tusk_charge · 142.91 FPS · hộp 544 × 544 · điểm phát (617.56, 585.03) · <a href="game/enemy_mimic_forest.json">Nhật ký</a></small><section>
+<a href="game/enemy_mimic_forest-old.jpg">Đối chiếu cũ<img loading="lazy" src="game/enemy_mimic_forest-old.jpg" alt="Đối chiếu cũ enemy_mimic_forest"></a>
+<a href="game/enemy_mimic_forest-idle.jpg">Nghỉ<img loading="lazy" src="game/enemy_mimic_forest-idle.jpg" alt="Nghỉ enemy_mimic_forest"></a>
+<a href="game/enemy_mimic_forest-cast.jpg">Tung chiêu<img loading="lazy" src="game/enemy_mimic_forest-cast.jpg" alt="Tung chiêu enemy_mimic_forest"></a>
+<a href="game/enemy_mimic_forest-hurt.jpg">Nhận đòn<img loading="lazy" src="game/enemy_mimic_forest-hurt.jpg" alt="Nhận đòn enemy_mimic_forest"></a>
+</section>
+<h2 id="enemy_mimic_mountain">Rương Giả (Núi) · enemy_mimic_mountain</h2>
+ <small>special · skill_e_rock_slam · 139.09 FPS · hộp 544.46875 × 544.46875 · điểm phát (1030.05, 614.04) · <a href="mep/enemy_mimic_mountain.json">Nhật ký</a></small><section>
+<a href="mep/enemy_mimic_mountain-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_mimic_mountain-old.jpg" alt="Đối chiếu cũ enemy_mimic_mountain"></a>
+<a href="mep/enemy_mimic_mountain-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_mimic_mountain-idle.jpg" alt="Nghỉ enemy_mimic_mountain"></a>
+<a href="mep/enemy_mimic_mountain-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_mimic_mountain-cast.jpg" alt="Tung chiêu enemy_mimic_mountain"></a>
+<a href="mep/enemy_mimic_mountain-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_mimic_mountain-hurt.jpg" alt="Nhận đòn enemy_mimic_mountain"></a>
+</section>
+<h2 id="enemy_mimic_ruins">Rương Giả (Tàn Tích) · enemy_mimic_ruins</h2>
+ <small>special · skill_e_rock_slam · 140.75 FPS · hộp 713.90625 × 713.90625 · điểm phát (1050.47, 643.10) · <a href="mep/enemy_mimic_ruins.json">Nhật ký</a></small><section>
+<a href="mep/enemy_mimic_ruins-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_mimic_ruins-old.jpg" alt="Đối chiếu cũ enemy_mimic_ruins"></a>
+<a href="mep/enemy_mimic_ruins-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_mimic_ruins-idle.jpg" alt="Nghỉ enemy_mimic_ruins"></a>
+<a href="mep/enemy_mimic_ruins-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_mimic_ruins-cast.jpg" alt="Tung chiêu enemy_mimic_ruins"></a>
+<a href="mep/enemy_mimic_ruins-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_mimic_ruins-hurt.jpg" alt="Nhận đòn enemy_mimic_ruins"></a>
+</section>
+<h2 id="enemy_mimic_coast">Rương Giả (Biển) · enemy_mimic_coast</h2>
+ <small>special · skill_e_bubble · 143.42 FPS · hộp 563.671875 × 563.671875 · điểm phát (1149.90, 539.99) · <a href="mep/enemy_mimic_coast.json">Nhật ký</a></small><section>
+<a href="mep/enemy_mimic_coast-old.jpg">Đối chiếu cũ<img loading="lazy" src="mep/enemy_mimic_coast-old.jpg" alt="Đối chiếu cũ enemy_mimic_coast"></a>
+<a href="mep/enemy_mimic_coast-idle.jpg">Nghỉ<img loading="lazy" src="mep/enemy_mimic_coast-idle.jpg" alt="Nghỉ enemy_mimic_coast"></a>
+<a href="mep/enemy_mimic_coast-cast.jpg">Tung chiêu<img loading="lazy" src="mep/enemy_mimic_coast-cast.jpg" alt="Tung chiêu enemy_mimic_coast"></a>
+<a href="mep/enemy_mimic_coast-hurt.jpg">Nhận đòn<img loading="lazy" src="mep/enemy_mimic_coast-hurt.jpg" alt="Nhận đòn enemy_mimic_coast"></a>
+</section></html>

@@ -1,0 +1,20 @@
+{
+ "note": "Quảng Trường Đồng Hồ",
+ "region": "thanh_den_tat",
+ "landmark": {
+  "scale": 1.05
+ },
+ "npcs": [
+  "thanh_den_tat/tho_dong_ho"
+ ],
+ "put": {
+  "thanh_den_tat/den_duong_b_tat": "22.2,10.2 23.7,14.2! 41,14*.95! 44.9,10.4 26.8,25! 39.2,29 15.7,33.8 6.3,33.6 58,33 60,24.6! 4.3,28!",
+  "thanh_den_tat/den_duong_a_tat": "9.9,4.2 8.7,10 36.1,6.6",
+  "thung_khong_ngu/cay_con_a": "24.6,35.6*1.9 37.4,35.6*1.9 61.6,35.8*1.8 1.4,32.4*1.4",
+  "thanh_den_tat/bui_hoa_tim": "25.4,3.6*1.2 48.4,10 15.4,8*.7 21.6,29*.6 18,34 8,34.4 56.6,8 57.4,3 54.4,16 60,16.4 18,16.4 3,16 49.6,7*.7",
+  "thanh_den_tat/ban_tho": "26.4,11.6",
+  "thanh_den_tat/xe_day_hang_a": "7.6,8.4*.8",
+  "thanh_den_tat/nha_che_a": "4.4,7*.6 61.6,8.4*.6",
+  "thanh_den_tat/nha_che_b": "18.6,4.6*.55 48,7*.6"
+ }
+}

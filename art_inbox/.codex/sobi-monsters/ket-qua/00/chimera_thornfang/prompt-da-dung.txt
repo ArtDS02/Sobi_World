@@ -1,0 +1,32 @@
+
+
+chimera_thornfang_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/goc/forest_wolf_corr_master.png
+art_inbox/.codex/monsters/ket-qua/00/bramble_boar/goc/bramble_boar_corr_master.png
+art_inbox/.codex/monsters/ket-qua/00/old_treant/goc/old_treant_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: chimera thornfang. Element accent: toxic yellow-green.
+CHIMERA mini-boss: about 2x the height of a party pig, a violent fusion of several creatures, parts joined by thick black stone seams and magenta veins, deliberately asymmetric, each source creature still recognisable.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: wolf body and head, one giant boar tusk and a boar shoulder hump, a dead-branch arm replacing one foreleg, bramble ridge.
+Fusion source creatures (attached): forest wolf, bramble boar, old treant.
+ONE single large image of this creature in a threatening idle stance, long side at least 1536 px.
+References are in this order: 1 wolf, 2 boar, 3 forked treant. Give the fusion only one head (the wolf's indigo head and dark muzzle), exactly four grounded limbs total (three wolf legs plus one visibly wooden forelimb replacing its near front leg), a single oversized ivory-ochre boar tusk, and a high ochre boar shoulder hump with a thorn ridge. Fuse at the boxed black-stone joints with a few vivid magenta veins. Show a single lowered, asymmetric animal, with the distinctive forked treant wood grain and hooked claw on the replacement foreleg. Favor a readable large silhouette and keep effects tight. Horizontal 3:2 canvas at least 1536 px wide with all details in frame.
+
+
+chimera_thornfang_corr_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/00/forest_wolf/goc/forest_wolf_corr_master-2.png
+art_inbox/.codex/monsters/ket-qua/00/bramble_boar/goc/bramble_boar_corr_master.png
+art_inbox/.codex/monsters/ket-qua/00/old_treant/goc/old_treant_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: chimera thornfang. Element accent: toxic yellow-green.
+CHIMERA mini-boss: about 2x the height of a party pig, a violent fusion of several creatures, parts joined by thick black stone seams and magenta veins, deliberately asymmetric, each source creature still recognisable.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: wolf body and head, one giant boar tusk and a boar shoulder hump, a dead-branch arm replacing one foreleg, bramble ridge.
+Fusion source creatures (attached): forest wolf, bramble boar, old treant.
+ONE single large image of this creature in a threatening idle stance, long side at least 1536 px.
+References are in this order: 1 wolf, 2 boar, 3 forked treant. Give the fusion only one head (the wolf's indigo head and dark muzzle), exactly four grounded limbs total (three wolf legs plus one visibly wooden forelimb replacing its near front leg), a single oversized ivory-ochre boar tusk, and a high ochre boar shoulder hump with a thorn ridge. Fuse at the boxed black-stone joints with a few vivid magenta veins. Show a single lowered, asymmetric animal, with the distinctive forked treant wood grain and hooked claw on the replacement foreleg. Favor a readable large silhouette and keep effects tight. Horizontal 3:2 canvas at least 1536 px wide with all details in frame.

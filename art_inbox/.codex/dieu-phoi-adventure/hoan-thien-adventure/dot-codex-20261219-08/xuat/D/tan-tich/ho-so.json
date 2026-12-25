@@ -1,0 +1,202 @@
+[
+ {
+  "file": "stone__bac_da_a.png",
+  "lop": 1,
+  "co_o": [
+   4.5,
+   2.0
+  ],
+  "chan": [
+   188,
+   88
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 2.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__bac_da_b.png",
+  "lop": 1,
+  "co_o": [
+   4.5,
+   2.0
+  ],
+  "chan": [
+   188,
+   88
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 2.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__vat_moc_r2.png",
+  "lop": 2,
+  "co_o": [
+   7.0,
+   4.875
+  ],
+  "chan": [
+   333,
+   382
+  ],
+  "o_chiem": [
+   4,
+   2
+  ],
+  "nhom_cao": 4.88,
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "magic__vat_moc_r3.png",
+  "lop": 2,
+  "co_o": [
+   7.0,
+   5.5
+  ],
+  "chan": [
+   357,
+   430
+  ],
+  "o_chiem": [
+   4,
+   3
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__vat_moc_n6.png",
+  "lop": 2,
+  "co_o": [
+   6.4375,
+   5.5
+  ],
+  "chan": [
+   311,
+   430
+  ],
+  "o_chiem": [
+   4,
+   3
+  ],
+  "nhom_cao": 5.5,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__phu_r2_a.png",
+  "lop": 4,
+  "co_o": [
+   12.0,
+   13.0
+  ],
+  "chan": [
+   488,
+   528
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 13.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__phu_r3_a.png",
+  "lop": 4,
+  "co_o": [
+   6.0,
+   5.0
+  ],
+  "chan": [
+   248,
+   208
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 5.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__phu_n6_a.png",
+  "lop": 4,
+  "co_o": [
+   13.0,
+   11.0
+  ],
+  "chan": [
+   528,
+   448
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 11.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ }
+]

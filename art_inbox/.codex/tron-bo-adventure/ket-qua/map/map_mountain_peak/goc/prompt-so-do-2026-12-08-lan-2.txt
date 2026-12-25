@@ -1,0 +1,38 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 48 × 27 tiles. Exact proportions 48:27, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,11.91,[92,84,100]],[11.91,22.19,[206,178,140]],[22.19,27,[92,84,100]]],"E":[[0,27,[92,84,100]]],"N":[[0,48,[92,84,100]]],"S":[[0,40.12,[92,84,100]],[40.12,45.09,[206,178,140]],[45.09,48,[92,84,100]]]}. 
+# Đỉnh Dung Nham (`map_mountain_peak`)
+
+Khu **Núi Đá Vọng** · 48 × 27 ô · tha hóa 50% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Đỉnh Dung Nham, hang ổ trùm Rồng Dung Nham: hồ dung nham giữa map có cầu, cao nguyên đá phía đông là sân trùm. Vật mốc: sọ rồng cổ.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá núi, sườn đá lởm chởm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá núi, sườn đá lởm chởm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép nam, cột 0–47:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở cột 40–43: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–26:** giáp **Đèo Gió** (`map_mountain_pass`). Lối nối ở hàng 17–20: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_mountain_mine` (trail) | 0, 13 (1×2) | đường đất chạm mép |
+| lối ra → `map_mountain_pass` (trail) | 0, 17 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_gate` (trail, khóa sau trùm) | 40, 26 (4×1) | đường đất chạm mép |
+| chỗ đặt cầu | 20–20, 12–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 24–24, 12–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 30–30, 13–15 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 13–14, 14–15 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 18–25, 14–20 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố EARTH | 21, 16 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 6, 0 (7×5) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Sọ rồng cổ | 27, 8 (3×2) | nền phẳng, chừa chỗ |
+| sân boss | quanh 41, 11 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 12 | nền phẳng |
+| suối hồi | 33, 22 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 26, 19 | nền phẳng 1 ô quanh |
+
+
+Rendering: Original dusty muted warm sandstone-lite soil with violet slate bedrock, sketch-dark warm-red lava only where drawn, matte khaki walkable stone plateau, ocher non-glowing ramps on east pool platform. Repeat every source shape without extra raised terraces. No land opening on north or east. Keep two WEST door routes in broad earth y11.9–22.2, and SOUTH door earth only x40.12–45.09. Interior path is especially flat from bottom-around lava and through north circumnavigation; chilly nearby bare rock slope keeps its purple color. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. Correct the whole north perimeter: exact entire northern pixel row 0 and roughly first tile shall be impassable purple slate, not a path or bright floor. The top-left dark loam finger and mid-left second brown finger are fully interior and separate exactly as plan. Eliminate the extra flat dark flesh-colored oval patch in the north middle x19–30,y0–5, that area is blocked gray violet. Keep broad walkable FOUR+ tile north path around central molten lake using level loam shoulders, no freestanding props at all. Lower mouth opens starting at x40.12 and ends x45.09.

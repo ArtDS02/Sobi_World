@@ -1,0 +1,833 @@
+{
+ "map_forest_edge": [
+  {
+   "index": 0,
+   "auc": 0.894,
+   "walk": 1146,
+   "blocked": 1158,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.933,
+   "walk": 636,
+   "blocked": 204,
+   "ok": true
+  },
+  {
+   "index": 23,
+   "auc": 0.832,
+   "walk": 639,
+   "blocked": 180,
+   "ok": true
+  }
+ ],
+ "map_forest_deep": [
+  {
+   "index": 0,
+   "auc": 0.893,
+   "walk": 1144,
+   "blocked": 1160,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.889,
+   "walk": 484,
+   "blocked": 356,
+   "ok": true
+  },
+  {
+   "index": 25,
+   "auc": 0.916,
+   "walk": 512,
+   "blocked": 346,
+   "ok": true
+  }
+ ],
+ "map_forest_heart": [
+  {
+   "index": 0,
+   "auc": 0.832,
+   "walk": 558,
+   "blocked": 738,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.812,
+   "walk": 438,
+   "blocked": 402,
+   "ok": true
+  }
+ ],
+ "map_mountain_foot": [
+  {
+   "index": 0,
+   "auc": 0.87,
+   "walk": 1033,
+   "blocked": 1271,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.837,
+   "walk": 423,
+   "blocked": 457,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.925,
+   "walk": 398,
+   "blocked": 460,
+   "ok": true
+  }
+ ],
+ "map_mountain_mine": [
+  {
+   "index": 0,
+   "auc": 0.875,
+   "walk": 652,
+   "blocked": 1652,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.888,
+   "walk": 341,
+   "blocked": 539,
+   "ok": true
+  },
+  {
+   "index": 26,
+   "auc": 0.884,
+   "walk": 338,
+   "blocked": 520,
+   "ok": true
+  }
+ ],
+ "map_mountain_peak": [
+  {
+   "index": 0,
+   "auc": 0.842,
+   "walk": 511,
+   "blocked": 785,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.773,
+   "walk": 451,
+   "blocked": 389,
+   "ok": true
+  },
+  {
+   "index": 22,
+   "auc": 0.817,
+   "walk": 427,
+   "blocked": 413,
+   "ok": true
+  }
+ ],
+ "map_ruins_gate": [
+  {
+   "index": 0,
+   "auc": 0.851,
+   "walk": 1376,
+   "blocked": 928,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.887,
+   "walk": 520,
+   "blocked": 360,
+   "ok": true
+  }
+ ],
+ "map_ruins_hall": [
+  {
+   "index": 0,
+   "auc": 0.839,
+   "walk": 906,
+   "blocked": 1398,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.768,
+   "walk": 432,
+   "blocked": 408,
+   "ok": true
+  }
+ ],
+ "map_ruins_sanctum": [
+  {
+   "index": 0,
+   "auc": 0.742,
+   "walk": 782,
+   "blocked": 514,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.713,
+   "walk": 576,
+   "blocked": 264,
+   "ok": true
+  }
+ ],
+ "map_forest_hollow": [
+  {
+   "index": 0,
+   "auc": 0.845,
+   "walk": 1047,
+   "blocked": 1257,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.877,
+   "walk": 498,
+   "blocked": 360,
+   "ok": true
+  },
+  {
+   "index": 28,
+   "auc": 0.725,
+   "walk": 475,
+   "blocked": 344,
+   "ok": true
+  }
+ ],
+ "map_forest_falls": [
+  {
+   "index": 0,
+   "auc": 0.909,
+   "walk": 1177,
+   "blocked": 1703,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.899,
+   "walk": 462,
+   "blocked": 378,
+   "ok": true
+  },
+  {
+   "index": 26,
+   "auc": 0.867,
+   "walk": 404,
+   "blocked": 454,
+   "ok": true
+  }
+ ],
+ "map_forest_marsh": [
+  {
+   "index": 0,
+   "auc": 0.921,
+   "walk": 1714,
+   "blocked": 1886,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.905,
+   "walk": 472,
+   "blocked": 368,
+   "ok": true
+  },
+  {
+   "index": 26,
+   "auc": 0.949,
+   "walk": 582,
+   "blocked": 276,
+   "ok": true
+  }
+ ],
+ "map_mountain_pass": [
+  {
+   "index": 0,
+   "auc": 0.771,
+   "walk": 1124,
+   "blocked": 1756,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.688,
+   "walk": 290,
+   "blocked": 568,
+   "ok": true
+  },
+  {
+   "index": 28,
+   "auc": 0.739,
+   "walk": 359,
+   "blocked": 499,
+   "ok": true
+  }
+ ],
+ "map_mountain_tunnels": [
+  {
+   "index": 0,
+   "auc": 0.894,
+   "walk": 715,
+   "blocked": 2165,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.807,
+   "walk": 245,
+   "blocked": 595,
+   "ok": true
+  }
+ ],
+ "map_ruins_crypt": [
+  {
+   "index": 0,
+   "auc": 0.91,
+   "walk": 1161,
+   "blocked": 1719,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.871,
+   "walk": 496,
+   "blocked": 344,
+   "ok": true
+  }
+ ],
+ "map_coast_beach": [
+  {
+   "index": 0,
+   "auc": 0.9,
+   "walk": 1637,
+   "blocked": 1243,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.945,
+   "walk": 625,
+   "blocked": 215,
+   "ok": true
+  }
+ ],
+ "map_coast_reef": [
+  {
+   "index": 0,
+   "auc": 0.725,
+   "walk": 843,
+   "blocked": 2037,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.708,
+   "walk": 429,
+   "blocked": 411,
+   "ok": true
+  },
+  {
+   "index": 24,
+   "auc": 0.687,
+   "walk": 234,
+   "blocked": 646,
+   "ok": true
+  }
+ ],
+ "map_coast_cove": [
+  {
+   "index": 0,
+   "auc": 0.886,
+   "walk": 856,
+   "blocked": 1448,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.885,
+   "walk": 536,
+   "blocked": 344,
+   "ok": true
+  }
+ ],
+ "map_darklamp_clock": [
+  {
+   "index": 0,
+   "auc": 0.918,
+   "walk": 1172,
+   "blocked": 1132,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.903,
+   "walk": 462,
+   "blocked": 378,
+   "ok": true
+  },
+  {
+   "index": 30,
+   "auc": 0.93,
+   "walk": 572,
+   "blocked": 268,
+   "ok": true
+  }
+ ],
+ "map_darklamp_fountain": [
+  {
+   "index": 0,
+   "auc": 0.93,
+   "walk": 1209,
+   "blocked": 1095,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.929,
+   "walk": 614,
+   "blocked": 244,
+   "ok": true
+  },
+  {
+   "index": 25,
+   "auc": 0.9,
+   "walk": 430,
+   "blocked": 450,
+   "ok": true
+  }
+ ],
+ "map_darklamp_citadel": [
+  {
+   "index": 0,
+   "auc": 0.92,
+   "walk": 562,
+   "blocked": 734,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.892,
+   "walk": 484,
+   "blocked": 396,
+   "ok": true
+  },
+  {
+   "index": 16,
+   "auc": 0.89,
+   "walk": 476,
+   "blocked": 382,
+   "ok": true
+  }
+ ],
+ "map_darklamp_library": [
+  {
+   "index": 0,
+   "auc": 0.929,
+   "walk": 1394,
+   "blocked": 1486,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.965,
+   "walk": 579,
+   "blocked": 261,
+   "ok": true
+  },
+  {
+   "index": 26,
+   "auc": 0.873,
+   "walk": 239,
+   "blocked": 641,
+   "ok": true
+  }
+ ],
+ "map_darklamp_lighthouse": [
+  {
+   "index": 0,
+   "auc": 0.973,
+   "walk": 733,
+   "blocked": 2147,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.984,
+   "walk": 292,
+   "blocked": 566,
+   "ok": true
+  }
+ ],
+ "map_coast_sunken": [
+  {
+   "index": 0,
+   "auc": 0.74,
+   "walk": 1057,
+   "blocked": 1823,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.794,
+   "walk": 482,
+   "blocked": 358,
+   "ok": true
+  }
+ ],
+ "map_coast_whirl": [
+  {
+   "index": 0,
+   "auc": 0.98,
+   "walk": 1166,
+   "blocked": 1714,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.972,
+   "walk": 415,
+   "blocked": 425,
+   "ok": true
+  },
+  {
+   "index": 21,
+   "auc": 0.977,
+   "walk": 521,
+   "blocked": 298,
+   "ok": true
+  }
+ ],
+ "map_ruins_workshop": [
+  {
+   "index": 0,
+   "auc": 0.964,
+   "walk": 1387,
+   "blocked": 1493,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.987,
+   "walk": 449,
+   "blocked": 409,
+   "ok": true
+  },
+  {
+   "index": 21,
+   "auc": 0.988,
+   "walk": 457,
+   "blocked": 362,
+   "ok": true
+  }
+ ],
+ "map_sleepless_gate": [
+  {
+   "index": 0,
+   "auc": 0.931,
+   "walk": 1068,
+   "blocked": 1236,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.909,
+   "walk": 433,
+   "blocked": 407,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.909,
+   "walk": 522,
+   "blocked": 336,
+   "ok": true
+  }
+ ],
+ "map_sleepless_loom": [
+  {
+   "index": 0,
+   "auc": 0.929,
+   "walk": 1060,
+   "blocked": 1244,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.944,
+   "walk": 548,
+   "blocked": 310,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.934,
+   "walk": 669,
+   "blocked": 150,
+   "ok": true
+  }
+ ],
+ "map_sleepless_hill": [
+  {
+   "index": 0,
+   "auc": 0.945,
+   "walk": 595,
+   "blocked": 701,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.921,
+   "walk": 463,
+   "blocked": 417,
+   "ok": true
+  }
+ ],
+ "map_sleepless_village": [
+  {
+   "index": 0,
+   "auc": 0.921,
+   "walk": 1287,
+   "blocked": 1593,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.879,
+   "walk": 535,
+   "blocked": 345,
+   "ok": true
+  },
+  {
+   "index": 30,
+   "auc": 0.887,
+   "walk": 613,
+   "blocked": 206,
+   "ok": true
+  }
+ ],
+ "map_sleepless_shade": [
+  {
+   "index": 0,
+   "auc": 0.955,
+   "walk": 1312,
+   "blocked": 1568,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.934,
+   "walk": 392,
+   "blocked": 466,
+   "ok": true
+  },
+  {
+   "index": 22,
+   "auc": 0.953,
+   "walk": 554,
+   "blocked": 265,
+   "ok": true
+  }
+ ],
+ "map_storm_landing": [
+  {
+   "index": 0,
+   "auc": 0.73,
+   "walk": 1009,
+   "blocked": 1295,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.853,
+   "walk": 587,
+   "blocked": 253,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.849,
+   "walk": 577,
+   "blocked": 242,
+   "ok": true
+  }
+ ],
+ "map_storm_isles": [
+  {
+   "index": 0,
+   "auc": 0.812,
+   "walk": 850,
+   "blocked": 1454,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.838,
+   "walk": 494,
+   "blocked": 364,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.793,
+   "walk": 388,
+   "blocked": 470,
+   "ok": true
+  }
+ ],
+ "map_storm_eyrie": [
+  {
+   "index": 0,
+   "auc": 0.781,
+   "walk": 534,
+   "blocked": 762,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.862,
+   "walk": 381,
+   "blocked": 499,
+   "ok": true
+  }
+ ],
+ "map_storm_nest": [
+  {
+   "index": 0,
+   "auc": 0.729,
+   "walk": 991,
+   "blocked": 1889,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.77,
+   "walk": 450,
+   "blocked": 430,
+   "ok": true
+  },
+  {
+   "index": 28,
+   "auc": 0.771,
+   "walk": 450,
+   "blocked": 430,
+   "ok": true
+  }
+ ],
+ "map_storm_rods": [
+  {
+   "index": 0,
+   "auc": 0.714,
+   "walk": 924,
+   "blocked": 1956,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.78,
+   "walk": 375,
+   "blocked": 483,
+   "ok": true
+  }
+ ],
+ "map_turtle_shore": [
+  {
+   "index": 0,
+   "auc": 0.83,
+   "walk": 900,
+   "blocked": 1404,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.816,
+   "walk": 538,
+   "blocked": 302,
+   "ok": true
+  },
+  {
+   "index": 27,
+   "auc": 0.835,
+   "walk": 413,
+   "blocked": 445,
+   "ok": true
+  }
+ ],
+ "map_turtle_ridge": [
+  {
+   "index": 0,
+   "auc": 0.927,
+   "walk": 1036,
+   "blocked": 1268,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.952,
+   "walk": 425,
+   "blocked": 455,
+   "ok": true
+  }
+ ],
+ "map_turtle_crown": [
+  {
+   "index": 0,
+   "auc": 0.845,
+   "walk": 553,
+   "blocked": 743,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.838,
+   "walk": 442,
+   "blocked": 438,
+   "ok": true
+  }
+ ],
+ "map_turtle_fossil": [
+  {
+   "index": 0,
+   "auc": 0.941,
+   "walk": 1074,
+   "blocked": 1806,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.954,
+   "walk": 321,
+   "blocked": 559,
+   "ok": true
+  }
+ ],
+ "map_turtle_slide": [
+  {
+   "index": 0,
+   "auc": 0.963,
+   "walk": 1124,
+   "blocked": 1756,
+   "ok": true
+  },
+  {
+   "index": 1,
+   "auc": 0.98,
+   "walk": 382,
+   "blocked": 476,
+   "ok": true
+  },
+  {
+   "index": 20,
+   "auc": 0.965,
+   "walk": 470,
+   "blocked": 349,
+   "ok": true
+  }
+ ]
+}

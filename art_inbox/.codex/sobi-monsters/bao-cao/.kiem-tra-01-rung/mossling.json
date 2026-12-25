@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.8369272500195145,
+  "normalizedMetric": 307.98922800718134,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "mossling_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        364,
+        480
+      ],
+      "metric": 346,
+      "factor": 0.89014,
+      "anchorY": 492,
+      "bounds": [
+        93,
+        65,
+        417,
+        492
+      ]
+    },
+    "attack": {
+      "source": "mossling_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        557,
+        424
+      ],
+      "metric": 365,
+      "factor": 0.84381,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        134,
+        490,
+        492
+      ]
+    },
+    "cast": {
+      "source": "mossling_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        412,
+        513
+      ],
+      "metric": 375,
+      "factor": 0.8213,
+      "anchorY": 492,
+      "bounds": [
+        86,
+        71,
+        424,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "mossling_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        399,
+        424
+      ],
+      "metric": 356,
+      "factor": 0.86514,
+      "anchorY": 492,
+      "bounds": [
+        72,
+        125,
+        417,
+        492
+      ]
+    },
+    "ko": {
+      "source": "mossling_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        531,
+        376
+      ],
+      "metric": 371,
+      "factor": 0.83016,
+      "anchorY": 492,
+      "bounds": [
+        34,
+        180,
+        475,
+        492
+      ]
+    },
+    "victory": {
+      "source": "mossling_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        430,
+        539
+      ],
+      "metric": 364,
+      "factor": 0.84612,
+      "anchorY": 492,
+      "bounds": [
+        68,
+        36,
+        432,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "mossling_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        461,
+        503
+      ],
+      "metric": 380,
+      "factor": 0.8105,
+      "anchorY": 492,
+      "bounds": [
+        70,
+        84,
+        444,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "mossling_corr_sleep.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        861,
+        889
+      ],
+      "metric": 863,
+      "factor": 0.35688,
+      "anchorY": 492,
+      "bounds": [
+        98,
+        175,
+        405,
+        492
+      ]
+    }
+  }
+}

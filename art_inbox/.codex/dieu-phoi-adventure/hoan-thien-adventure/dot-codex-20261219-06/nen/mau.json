@@ -1,0 +1,2858 @@
+[
+ {
+  "tep": "adv_enemy_forest_wolf_attack_1.png",
+  "k": "forest_wolf",
+  "sha": "73aa0177d9be50c795776dc8aade4df5883dd1d7bbed7d8c0359cd9ed3597568",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   173586,
+   169360,
+   173586,
+   38834
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_attack_2.png",
+  "k": "forest_wolf",
+  "sha": "5fd95d56dd8a3c0c3988af4d1adc3ad8940355d2f8342e5c3e3a7e166428e36c",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   172130,
+   169149,
+   172130,
+   39832
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_attack_3.png",
+  "k": "forest_wolf",
+  "sha": "4916e58a45be0bc5076a398c85f49c07a70863c70551fc84faa4c38088298625",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   177801,
+   174601,
+   177801,
+   40656
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_attack_4.png",
+  "k": "forest_wolf",
+  "sha": "e7f5453ede6d0019c1150c58ffe86a5e5ecb35b466fe85bb1ed860087224f183",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   181739,
+   178442,
+   181739,
+   41704
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_cast_1.png",
+  "k": "forest_wolf",
+  "sha": "9f48521e9f25f11c132b88ac185b554df9019c9557ff4719b2000e0f5db8ce12",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   167371,
+   163286,
+   167371,
+   37410
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_cast_2.png",
+  "k": "forest_wolf",
+  "sha": "56e73861bd65cb90f2b588b82ee86a6f2cff8b59278b4683722fec9cba2d7011",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   172379,
+   168430,
+   172379,
+   39390
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_cast_3.png",
+  "k": "forest_wolf",
+  "sha": "cea8d41a28fdd03e1bc24621c353d65a44d83024c22c10c7ab21daddc6d7b0a3",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   180055,
+   177069,
+   180055,
+   40556
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_cast_4.png",
+  "k": "forest_wolf",
+  "sha": "05715bb441d0b9c9caf0549571ec75fcf8c7f1f3e1e0d4ea75233e324a1f2a58",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   171885,
+   168428,
+   171885,
+   39046
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_dodge_1.png",
+  "k": "forest_wolf",
+  "sha": "08bfc54c71dcc46e87f10f9dba087f825263f5d79565c234bb111789d03da228",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   171895,
+   168970,
+   171895,
+   38694
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_dodge_2.png",
+  "k": "forest_wolf",
+  "sha": "d52f114fbe83db171a8253a16e66e478e3814bbe02ec71eea75000314d2a4c60",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   169011,
+   166241,
+   169011,
+   37432
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_dodge_3.png",
+  "k": "forest_wolf",
+  "sha": "7aa8e1031942d67d181383660b18cc70ef257ffd22df4571f04c1378fa07a8cb",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   175067,
+   172342,
+   175067,
+   39104
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_dodge_4.png",
+  "k": "forest_wolf",
+  "sha": "443c6db549f8374cf566d96ca8e6d858c184d26ce5e508fea458f3fe33acc513",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   177233,
+   173988,
+   177233,
+   40122
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_guard_1.png",
+  "k": "forest_wolf",
+  "sha": "478fea84f8e55b15a9b3f4794bfadef02d8baafb5ef1cde1a7c07093d873eedc",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   168810,
+   165020,
+   168810,
+   38020
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_guard_2.png",
+  "k": "forest_wolf",
+  "sha": "5c867c33a41885287785d236545412d8e65f74c0d252f9b1faccb5681a0abff3",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   168925,
+   164331,
+   168925,
+   36072
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_guard_3.png",
+  "k": "forest_wolf",
+  "sha": "4294f098e9360fc6deb9d683e1986473622518db04b0593a555612419109ee07",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   166845,
+   163047,
+   166845,
+   34624
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_guard_4.png",
+  "k": "forest_wolf",
+  "sha": "a302150a5a1746881454329fc673559744e80cbbfd8d8da79b0ba7601f5dd493",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   172652,
+   168963,
+   172652,
+   38302
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_hurt_1.png",
+  "k": "forest_wolf",
+  "sha": "bdb2c7688806d0316ad0b9ccf8c032c5c1522deb00c11f62d8a2eeb916695bd1",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   155774,
+   152489,
+   155774,
+   35762
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_hurt_2.png",
+  "k": "forest_wolf",
+  "sha": "a7fd79efc12ec587636fd09dd88e826770222a73f4520d1040b89948bc5ed2ed",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   140436,
+   136533,
+   140436,
+   30552
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_hurt_3.png",
+  "k": "forest_wolf",
+  "sha": "1ed5cddd9daea083bf05520d9e820ac11485aa3b9d604dd6f39632401cbe47b6",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   146229,
+   142788,
+   146229,
+   33552
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_hurt_4.png",
+  "k": "forest_wolf",
+  "sha": "99f5580a86d46e02f8b39010650d67f1ef95333e6af285eb3bcea067b3065c39",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   151964,
+   148603,
+   151964,
+   35364
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_1.png",
+  "k": "forest_wolf",
+  "sha": "a8d1e641d5665fb6f54d95b9b83df673fb579593026e34ba25dc4b2223f2a64c",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   169806,
+   165285,
+   169806,
+   37560
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_2.png",
+  "k": "forest_wolf",
+  "sha": "5ca2740bd7431310f5f2a02aba73015d08534611f22bad3be26492eb66e09b70",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   173577,
+   170467,
+   173577,
+   39526
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_3.png",
+  "k": "forest_wolf",
+  "sha": "f027763b69911f4afb7ebb3cefbb9116203e9a80ae10a521bea6efc0186a3293",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   169714,
+   166390,
+   169714,
+   38896
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_4.png",
+  "k": "forest_wolf",
+  "sha": "33d143036792d508197f808c152eac3e10a7ac8865eaedadd76cc3ec2a35322f",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   170872,
+   168056,
+   170872,
+   39268
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ko_1.png",
+  "k": "forest_wolf",
+  "sha": "ff6c9b7ddef9d9065cea82a94711c0c8d6db633d4d3397f964904312e14585f2",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   164951,
+   161104,
+   164951,
+   36862
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ko_2.png",
+  "k": "forest_wolf",
+  "sha": "94e68e8e5a4a9d04e2bc11aa47964a6a7ff94fc295c709ea94e895e8694b2f8a",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   154686,
+   150393,
+   154686,
+   32968
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ko_3.png",
+  "k": "forest_wolf",
+  "sha": "a1d1e86abdd39f468a1c1f1011b16e6f76bf99ce3fea14910c221d3147e606ca",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   143205,
+   139062,
+   143205,
+   29286
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ko_4.png",
+  "k": "forest_wolf",
+  "sha": "f71ad6cb4c8412403a1930e6c90dd0abeddc00508173c7d7921d79c6ba9041ab",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   133764,
+   129270,
+   133764,
+   26958
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_sacrifice_1.png",
+  "k": "forest_wolf",
+  "sha": "50c45532bee23a6da1dd3fa069f7bd16377ea90464607909621a9ba52946a16b",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   149580,
+   146199,
+   149580,
+   33426
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_sacrifice_2.png",
+  "k": "forest_wolf",
+  "sha": "520bacb9e53b0a11d747ba06247edd883521f8d5921d0c730ec86f08a6f17742",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   156573,
+   152880,
+   156573,
+   34328
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_sacrifice_3.png",
+  "k": "forest_wolf",
+  "sha": "d7c0fee65c3f512b50218e9fc6d3380918c8443bbb53612599b84cc3127f577d",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   170177,
+   166197,
+   170177,
+   38852
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_sacrifice_4.png",
+  "k": "forest_wolf",
+  "sha": "baeda91e2706d283f2b4cbfb00dc64a78c01bcedef8c597984dca569adb19d13",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   158601,
+   154592,
+   158601,
+   34612
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_stun_1.png",
+  "k": "forest_wolf",
+  "sha": "4297efaebd5a9a6f725639f9c4d5e6f149ddd2f134f3663e1034db0e0108f758",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   172302,
+   169055,
+   172302,
+   39560
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_stun_2.png",
+  "k": "forest_wolf",
+  "sha": "a0bb29fc427b2fd4dda6807d480ff5e6d584510f63165663f2b385264a28eb8e",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   167821,
+   164561,
+   167821,
+   38012
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_stun_3.png",
+  "k": "forest_wolf",
+  "sha": "9d292e4dd34f0a9378dc6fb6db72045ea223ec87b37828db5e7dee4116c3863a",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   168321,
+   165060,
+   168321,
+   39042
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_stun_4.png",
+  "k": "forest_wolf",
+  "sha": "06191da2bfc9897bd5b4a8de622db605f3bcc4a492fa1651f0e0f3567fe03407",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   171214,
+   168167,
+   171214,
+   39578
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ultimate_1.png",
+  "k": "forest_wolf",
+  "sha": "f30872288b437cfca8a303bf02fe4df77d278432e87c1b25c92c65f8d225038d",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   148800,
+   144303,
+   148800,
+   30686
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ultimate_2.png",
+  "k": "forest_wolf",
+  "sha": "a7b145fb72d1aa6398ccfc728df789c594e403c4903d8d5f4ed3b18743aa0767",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   159416,
+   155565,
+   159416,
+   35128
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ultimate_3.png",
+  "k": "forest_wolf",
+  "sha": "208e56f6719cf73142b76e7c9479d051a41995f13d3ad51443ea512a4110f6f1",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   155086,
+   150979,
+   155086,
+   34130
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_ultimate_4.png",
+  "k": "forest_wolf",
+  "sha": "6813d8371f6d16206e4e43754ef64adc12fb37921e3cb561cc3f7cbdc321deef",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   162982,
+   158863,
+   162982,
+   36548
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_victory_1.png",
+  "k": "forest_wolf",
+  "sha": "b9491bab908f0edfbfd78e98746581b87d8e883bcd6f15f7d5be8a54371a2752",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   151075,
+   147894,
+   151075,
+   34936
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_victory_2.png",
+  "k": "forest_wolf",
+  "sha": "b5d8460c1df5df8741def7144eae36976295c24aa4f57d8a17b75a2ee4c9f8a5",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   149680,
+   146960,
+   149680,
+   35190
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_victory_3.png",
+  "k": "forest_wolf",
+  "sha": "32c87623705dadde36930220d057276002e63e64ac6a1906943200756c9776fb",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   162022,
+   159136,
+   162022,
+   38532
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_victory_4.png",
+  "k": "forest_wolf",
+  "sha": "bd1465e147313d6bcc96cbf2eba7bcebec3b86f8d3ac161ebe55ecd0c48651c2",
+  "u": [
+   570.71875,
+   570.71875
+  ],
+  "side": 512,
+  "limit": 512,
+  "bytes": [
+   159103,
+   156346,
+   159103,
+   38164
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_attack_1.png",
+  "k": "mossling",
+  "sha": "1c67bd2e538b684b981f6d9a6f422c4af32f881cf8ad397a4c47a676381cd8ec",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   212991,
+   208631,
+   127399,
+   48842
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_attack_2.png",
+  "k": "mossling",
+  "sha": "a49f4cb8f06f16ea7bdf7665096de387a52def812910369402d4a140794dcdad",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   231465,
+   228489,
+   137732,
+   53564
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_attack_3.png",
+  "k": "mossling",
+  "sha": "f0b57fcbe8d961bdb4eb9ab3964faef0a066cbc767edf095d7efd2c7f87b90e7",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   237172,
+   234303,
+   141398,
+   55754
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_attack_4.png",
+  "k": "mossling",
+  "sha": "8ed6d115fed9716b89752e250a31b4ad33da022215a7b02643d6e60d0aab7da6",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   239630,
+   236729,
+   143280,
+   55792
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_cast_1.png",
+  "k": "mossling",
+  "sha": "b6cc43b6a5e749338f9244e868e4787fb56c3386c30688cdb086d27d9c64648c",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   205770,
+   201447,
+   123679,
+   49424
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_cast_2.png",
+  "k": "mossling",
+  "sha": "3cf1a5ccc7bfcbae262e7a050b487f9f3440822e8fa81773aeaf0b84de53ebdc",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   202483,
+   198507,
+   121355,
+   47544
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_cast_3.png",
+  "k": "mossling",
+  "sha": "e735be5ba1976c118da24dbf3a7e6761a65f4cf2cf22ba1d2fe44443c1d09576",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   232132,
+   228768,
+   139527,
+   54970
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_cast_4.png",
+  "k": "mossling",
+  "sha": "b6e78f02c9c73972954701e0ce524da74fb82054c345fdf1341a39d2ee3b3a09",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   214322,
+   210823,
+   129166,
+   50998
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_dodge_1.png",
+  "k": "mossling",
+  "sha": "c625d1e35341b11d542c6a5b38e680f40f590c1c4eb4275e8760d19b5bc8350d",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   228730,
+   224723,
+   135584,
+   53510
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_dodge_2.png",
+  "k": "mossling",
+  "sha": "fe80550d4ea9fc3423fe240a70b7f864b65b46dc9eac997e77910f0139b44aa8",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   227930,
+   224646,
+   135368,
+   54068
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_dodge_3.png",
+  "k": "mossling",
+  "sha": "ff02547e8b4122beaaeb86de961c0cf7e3cfdbad8e813b269a2e24937cc6824d",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   240187,
+   237050,
+   142869,
+   57268
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_dodge_4.png",
+  "k": "mossling",
+  "sha": "b64e0b18e36a067560b3fabbae006af7f74ab12c4eaacdc3fe2f7c95c5b924da",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   241727,
+   238450,
+   143698,
+   57098
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_guard_1.png",
+  "k": "mossling",
+  "sha": "2df7af197b6b3012b3e81d38782efb61efff128af6e9202e2a5c6f7b67080592",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   215985,
+   212397,
+   129932,
+   51536
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_guard_2.png",
+  "k": "mossling",
+  "sha": "bb84995a3879022677236083d367e2960539fa0b2cd45b3f44e1061a29c91104",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   200442,
+   196268,
+   120028,
+   47416
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_guard_3.png",
+  "k": "mossling",
+  "sha": "b087c4efcff97d0f6b5379a7bcd3a0f17da00c33294d00e8db4e5cf491b31341",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   189460,
+   185495,
+   113318,
+   43442
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_guard_4.png",
+  "k": "mossling",
+  "sha": "a9dadf51d46b08d71542930469d1598f5fca418026b21fba9f6d8284828cfb39",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   210084,
+   206488,
+   126542,
+   49846
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_hurt_1.png",
+  "k": "mossling",
+  "sha": "f77bea22494d353e0a725e2f30323418824fa3147615057f4f96e48ad94bdf38",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   209810,
+   206219,
+   125888,
+   50144
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_hurt_2.png",
+  "k": "mossling",
+  "sha": "78e904f6ac5b9d4fbba915403942d2fa9349a312c99f2b56a4298e993cf33ac0",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   189749,
+   186163,
+   113961,
+   46080
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_hurt_3.png",
+  "k": "mossling",
+  "sha": "6cbe09f785bf8767c2f8e966e5677c9d735afdceda704834e4659fb4ad20a648",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   206805,
+   203489,
+   124188,
+   50322
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_hurt_4.png",
+  "k": "mossling",
+  "sha": "48aa1d825833790c0024f1f5d2b1726d345021652e6c3321389bf4a4c80f146d",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   208424,
+   204908,
+   125034,
+   49472
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_1.png",
+  "k": "mossling",
+  "sha": "617603bfa0f55cbc3cabb6caea8a395ea84c65cf2e59b32ac45fd1eb52253c1f",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   225761,
+   221236,
+   136575,
+   52594
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_2.png",
+  "k": "mossling",
+  "sha": "230f05fc3d8d919d7e591ba971633b54d7a7b448b6536e97c7fdfdf0466d2636",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   229907,
+   227341,
+   137751,
+   54484
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_3.png",
+  "k": "mossling",
+  "sha": "2485c32885edd55432613609ec283c9869996beab7947dfd0fb592a61f6194ea",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   220468,
+   218079,
+   131962,
+   53020
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_4.png",
+  "k": "mossling",
+  "sha": "327290f848d34e4c9e59640da3906b8dfb0fc6acf6dde665c0a8ebe65e7a734e",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   221657,
+   219528,
+   132788,
+   52658
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ko_1.png",
+  "k": "mossling",
+  "sha": "0c26099f805dae257a8c655100e8e6733a1ed856c913b3c40d97ad7b6c3c9c16",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   212869,
+   209636,
+   127456,
+   51104
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ko_2.png",
+  "k": "mossling",
+  "sha": "af8d3741a305d75656e1db4f11895e74d958e8434c28e3bf33105e0e3305e977",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   204519,
+   200332,
+   122784,
+   48554
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ko_3.png",
+  "k": "mossling",
+  "sha": "15ae5992a2c7afabde2bb6c55c87089a7c7264090f90281731e3a26652796195",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   186553,
+   182675,
+   111727,
+   44216
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ko_4.png",
+  "k": "mossling",
+  "sha": "f0905c86e6a3400fb58a71bc531d3098f5dc038ab62f9dfbf5b0de2ecba36f35",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   162773,
+   159640,
+   97756,
+   39312
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_sacrifice_1.png",
+  "k": "mossling",
+  "sha": "7399c3b9c96473b5e50b0479bd3f29ea0ef0115cdd57b9400d82a0c4014f983b",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   219061,
+   215121,
+   130522,
+   51964
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_sacrifice_2.png",
+  "k": "mossling",
+  "sha": "6be02eb66b0084568ab25f1731ca9b900e7d73abec195e156f50b6e625f21fb4",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   210486,
+   206883,
+   124986,
+   49488
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_sacrifice_3.png",
+  "k": "mossling",
+  "sha": "da54788acde0178ef47c8dbc21fe3badd2126a3fcc9f70edab06e2149d7fe0ef",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   238220,
+   234836,
+   141901,
+   57078
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_sacrifice_4.png",
+  "k": "mossling",
+  "sha": "0d7f9082b73c91df4d27ca8b56aa79d6bee231e6522c826656875bb1333d106a",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   203985,
+   200120,
+   121225,
+   47670
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_stun_1.png",
+  "k": "mossling",
+  "sha": "b7b9f5a893e28e2e39d618cfb584870f59b8adb8122cabc2aba783e681150b1b",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   216083,
+   212082,
+   129599,
+   51462
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_stun_2.png",
+  "k": "mossling",
+  "sha": "dc33a5c1be18b9a83b354c4f54a8d949fa948236272f90988e231c4711f928f1",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   215910,
+   211097,
+   129307,
+   50744
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_stun_3.png",
+  "k": "mossling",
+  "sha": "beb2dc2cf21fecc62ddd5f33a8b1c906e5018d0c2eb13a59c72572c8391dcb93",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   215630,
+   211639,
+   129442,
+   51186
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_stun_4.png",
+  "k": "mossling",
+  "sha": "f6577c18f257c14d63ba0a65779749f9c5ca9d34cf518c35f95e2d9d500b5dd2",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   219155,
+   215317,
+   131367,
+   52622
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ultimate_1.png",
+  "k": "mossling",
+  "sha": "e2338b4791a8d02edf171082e5a01ea58dd075e11816ef7183f495b6c1d816f0",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   206417,
+   201581,
+   123875,
+   49286
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ultimate_2.png",
+  "k": "mossling",
+  "sha": "af0719574f9177dd01e31d0504c483ffc22e04fc83c1706b74581390116c134f",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   214737,
+   210763,
+   128546,
+   51448
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ultimate_3.png",
+  "k": "mossling",
+  "sha": "f5530dd9edec47a21d4a9c6c2ff8fff1c602e0df310302f765deb5215fd59048",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   229773,
+   226094,
+   137793,
+   55052
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_ultimate_4.png",
+  "k": "mossling",
+  "sha": "7ea7de428975d695089c7e63b343bb26b3dc70271e6cae6fc69c97afb2a53f62",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   211299,
+   207332,
+   127256,
+   50446
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_victory_1.png",
+  "k": "mossling",
+  "sha": "cbb1fdd5f9eae7ae67e1cee57520c1f9494cca93a47689d2249a7f7ac6ecd780",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   256180,
+   247100,
+   131559,
+   36038
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_victory_2.png",
+  "k": "mossling",
+  "sha": "d12d98f6c9e9da76db37a97f4221348b38d67ddc17c76fdf7e125b61ce6ab3c7",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   256899,
+   247983,
+   130509,
+   35498
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_victory_3.png",
+  "k": "mossling",
+  "sha": "2e54ca753f1498551da816d3243f39ba901f0baabaa689740574121e43715c7f",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   259559,
+   250671,
+   131295,
+   36158
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_victory_4.png",
+  "k": "mossling",
+  "sha": "527a28b5f0988c18c4f4790d47158c086720541bc4b0bcf9e4bfd224e4202c57",
+  "u": [
+   190.390625,
+   190.390625
+  ],
+  "side": 512,
+  "limit": 381,
+  "bytes": [
+   261093,
+   252318,
+   133959,
+   36778
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_attack_1.png",
+  "k": "old_treant",
+  "sha": "0370ef47189e758b3b2ce4f726f470d72eab5878578754094249833e78e57ebd",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   596652,
+   581600,
+   371011,
+   149522
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_attack_2.png",
+  "k": "old_treant",
+  "sha": "e888efcf8ef8582fa2c49a9bc9ecea9239c6181051a1cfac03523fd155372aba",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   604822,
+   591155,
+   376103,
+   154440
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_attack_3.png",
+  "k": "old_treant",
+  "sha": "abe5dddf7be61b9a967f871ad0c833327122b56694916bb74ae61f7cac796d06",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   549853,
+   537577,
+   342950,
+   140468
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_attack_4.png",
+  "k": "old_treant",
+  "sha": "f52d6b76ac3528f608d92c82ebc58f82cd0cf5c0035b57edb70509b26cd1f86d",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   560583,
+   548180,
+   349524,
+   141862
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_cast_1.png",
+  "k": "old_treant",
+  "sha": "6cc89a86b20e8e6c85dc4c5229a0f4cdae0f0ce45cc17013e729cb35fa103e5c",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   581631,
+   569439,
+   362663,
+   141248
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_cast_2.png",
+  "k": "old_treant",
+  "sha": "10436a78f2f9835a82114c6ad3bc6fdd6369c7c76f313948585a0b8fc715501c",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   683315,
+   667859,
+   425853,
+   177548
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_cast_3.png",
+  "k": "old_treant",
+  "sha": "f15b0dce105e1269fb1f78542926e3aba427887faf294cdbba3d8186972b1372",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   697166,
+   680918,
+   435266,
+   183028
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_cast_4.png",
+  "k": "old_treant",
+  "sha": "4670d836a0c77bd2a823967b0d9a50ecc7459ea0b8b0cf07c4ee04659100ef4a",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   689586,
+   674488,
+   430900,
+   181908
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_dodge_1.png",
+  "k": "old_treant",
+  "sha": "ebbba903803d88bf7eb7f45277cc0a482d78faee83aa1abde769cf913c1d3284",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   695671,
+   679653,
+   436009,
+   179648
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_dodge_2.png",
+  "k": "old_treant",
+  "sha": "9c754e84f63ffc3bdd7ef378de978d737ce9d30df8a77a56133a14730a7c01d1",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   662895,
+   648592,
+   414936,
+   173548
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_dodge_3.png",
+  "k": "old_treant",
+  "sha": "ab71cb0cab4e370f8f403215d3ccf165d0d9b4a87ee97db2601d302bccc2c644",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   731613,
+   715595,
+   457975,
+   188584
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_dodge_4.png",
+  "k": "old_treant",
+  "sha": "75905482a613a9a330aed485f71d2d4aa6141cd52a79d9131feb41395e15ae3a",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   746454,
+   730787,
+   467845,
+   193398
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_guard_1.png",
+  "k": "old_treant",
+  "sha": "709795cb28d5122d0263599a727c8bce33508eb68d9ac7557722da0d39674366",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   654549,
+   638502,
+   405667,
+   155274
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_guard_2.png",
+  "k": "old_treant",
+  "sha": "d3312573c3b38d0e93105afdb1a49277fc855c2ffc11587513769ac948d92190",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   555582,
+   541063,
+   342562,
+   127446
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_guard_3.png",
+  "k": "old_treant",
+  "sha": "b034e3ef81a36d65b5948076b8495171acecdf2eb5da5601de42d6b7c930a420",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   543052,
+   529594,
+   335807,
+   124246
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_guard_4.png",
+  "k": "old_treant",
+  "sha": "293bdd0a46cf850926f53b5e166d8d1aea4fdf6ac5aee73777ce35abc691fade",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   654398,
+   637858,
+   405273,
+   154676
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_hurt_1.png",
+  "k": "old_treant",
+  "sha": "19bc4362cdee6a9251f55082492940d41855fcac8446d0d4b2d867698bf4b112",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   635385,
+   620420,
+   396361,
+   163662
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_hurt_2.png",
+  "k": "old_treant",
+  "sha": "cd32cd4a68795794bfdecaadb536e0728af805703a5498457b96c9c7d2133760",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   578613,
+   563411,
+   360809,
+   144112
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_hurt_3.png",
+  "k": "old_treant",
+  "sha": "51a26c04f312098f71161ffe5b616de8e7f37f07881a2792ac63159203eb15f7",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   644228,
+   628874,
+   401551,
+   161956
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_hurt_4.png",
+  "k": "old_treant",
+  "sha": "ed75b90ec68669456ea4f0c4721d2cf678d88d840c4b43da8f97f80cfe3c4859",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   674888,
+   659711,
+   420538,
+   172452
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_1.png",
+  "k": "old_treant",
+  "sha": "75ff6a2cd53eb1b7f92dcd55b51b38bad9f2c535b06eb8a48dd8f71cd0a108d8",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   744131,
+   727463,
+   467295,
+   191100
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_2.png",
+  "k": "old_treant",
+  "sha": "0a194b14fedaa5797deb085bd8aebd44abf60a68a531b6f3692acb5b4de97026",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   770006,
+   752600,
+   484205,
+   196516
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_3.png",
+  "k": "old_treant",
+  "sha": "60e1bacef8a2d5572c14299257b40cb8ae8e6209517462cbce529b24fd669af2",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   743008,
+   725851,
+   467673,
+   190020
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_4.png",
+  "k": "old_treant",
+  "sha": "8d6f09fbde4750a9979e145fe583746234eb5c477594096ed1e6d1738a64dc83",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   749957,
+   732828,
+   472132,
+   190918
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_intro_1.png",
+  "k": "old_treant",
+  "sha": "eb52cf049b79e40f4a08afe2a12efc8c616b6a38c15b280cd723eb514f5f2086",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   634310,
+   623909,
+   395372,
+   153714
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_intro_2.png",
+  "k": "old_treant",
+  "sha": "35ab1a702ddfe414cdc12428f634b526571b6c6e5d2c38015bc3b4c6b5b89599",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   778123,
+   762334,
+   486015,
+   200568
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_intro_3.png",
+  "k": "old_treant",
+  "sha": "c6a8038aa6b0473fbb393576e70a4379ce593b97855c7cf66c216845d4f35ed9",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   808983,
+   792694,
+   504174,
+   205558
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_intro_4.png",
+  "k": "old_treant",
+  "sha": "3bfef1fbd93c99df4f6c1066738ef2094c992b8a3b1a1a6a412485f4587cd777",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   827697,
+   811618,
+   517470,
+   211422
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ko_1.png",
+  "k": "old_treant",
+  "sha": "ad280cec60de1b9c9dca4e3085aff5afa3cddeeea65e5a54a3d22035eaf0a6b8",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   692400,
+   677431,
+   433230,
+   173390
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ko_2.png",
+  "k": "old_treant",
+  "sha": "f2b99746f3bf799ce31207bebd205f5f0974e561ebacb3df3b8fedbfba917bac",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   607610,
+   594950,
+   380325,
+   153248
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ko_3.png",
+  "k": "old_treant",
+  "sha": "9662faac455c8f5a3a18c4c46837ecb1e6bf585d762a4b125640a618adb59477",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   506231,
+   494901,
+   316609,
+   125526
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ko_4.png",
+  "k": "old_treant",
+  "sha": "e91bdbe6aef6ea651a6533fe216212cb9725f1f89c219b30688faa8aaa5c619c",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   423040,
+   413815,
+   264928,
+   104560
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_attack_1.png",
+  "k": "old_treant",
+  "sha": "41fc70bc4b0e12f8a5686fde4d32494637b2c6476413d4248771ff6e9fadd1f8",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   782223,
+   760584,
+   487861,
+   203676
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_attack_2.png",
+  "k": "old_treant",
+  "sha": "7e4a04d7b5420d590b165407f5076b5f4f7cb53fb693c59e57489633a7a7e58a",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   844176,
+   823093,
+   526775,
+   224746
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_attack_3.png",
+  "k": "old_treant",
+  "sha": "d65a418ed9af19d9bf5f20eb1b5b18440b1d1197457ca3465f4555ba36902796",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   794602,
+   774514,
+   496168,
+   203790
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_attack_4.png",
+  "k": "old_treant",
+  "sha": "b81286f77ef2a40aac4df9cec354cd0859837353bbfe9a267d6dde6a11f99ca8",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   836807,
+   816308,
+   522703,
+   220204
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_cast_1.png",
+  "k": "old_treant",
+  "sha": "ccc4674b293672efaf237d8916005e17120e74ba3c45a95ce3a57e88b0889f4a",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   751018,
+   733026,
+   465096,
+   186106
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_cast_2.png",
+  "k": "old_treant",
+  "sha": "42357f605c8e17345705ffd16d868250aeeb0bdefd24890648594821d6f0183d",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   732886,
+   715279,
+   453615,
+   184986
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_cast_3.png",
+  "k": "old_treant",
+  "sha": "5f3402fd8a8ff16012eccac25eaf2b41762ea78792a48da289802cefcb33d5a1",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   814302,
+   795583,
+   503822,
+   205910
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_cast_4.png",
+  "k": "old_treant",
+  "sha": "ece70ad89912229163c30b409c44d8b11108e841431e5993d762fe881c9f5fa6",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   821246,
+   801947,
+   508339,
+   207324
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_guard_1.png",
+  "k": "old_treant",
+  "sha": "b8806b7aec16b06af6df2545f4cd307ec70961ef4cfb9d0158b3d93f59a8b023",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   849078,
+   829442,
+   527540,
+   214072
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_guard_2.png",
+  "k": "old_treant",
+  "sha": "4ee9ca47875b1439d7e5d655918193a7efc600b1d534390d24a77192c499ac1b",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   677062,
+   658395,
+   418672,
+   165372
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_guard_3.png",
+  "k": "old_treant",
+  "sha": "49777e9906dd632264f7ef2a55c1221d6f8d93a24b052e042b313ff33f67cfca",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   630792,
+   612470,
+   391280,
+   149712
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_guard_4.png",
+  "k": "old_treant",
+  "sha": "2ffdebc404debf4a3aaf215643fdbd6e0dfb6c54226a44f00b301cdb77c37ca5",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   840123,
+   819696,
+   521718,
+   213524
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_hurt_1.png",
+  "k": "old_treant",
+  "sha": "d5329d670701bdf94abdc941b7026be05477490a3b68784d34c251cd5edc0a3a",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   802748,
+   785081,
+   494875,
+   209584
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_hurt_2.png",
+  "k": "old_treant",
+  "sha": "056c12b786ecbac61d260efded3005cc250cda00ff9b0ff812bfdb7960bd0f48",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   671161,
+   654558,
+   412968,
+   172068
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_hurt_3.png",
+  "k": "old_treant",
+  "sha": "9a0f524406aad522cfca00e00e5c89c5d48c9bc8bc98f4b2e046fa8237984817",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   754864,
+   738594,
+   465246,
+   200310
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_hurt_4.png",
+  "k": "old_treant",
+  "sha": "f5d3b80b1be353feb72a1b9226516e6998d50c5cd86b44e61a27f212330209cf",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   778793,
+   762378,
+   480202,
+   206208
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_idle_1.png",
+  "k": "old_treant",
+  "sha": "8da8539541dc4384d4d5ff892a4cfc00deb0e3409e07afddee872d97bbee1757",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   876013,
+   855073,
+   545577,
+   231834
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_idle_2.png",
+  "k": "old_treant",
+  "sha": "1683ff5bc77838014488a12fe584ff1559bd4a0a5d4332597a4f5989d6fd2066",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   915611,
+   892547,
+   570788,
+   236702
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_idle_3.png",
+  "k": "old_treant",
+  "sha": "cdca04489c05bd2cc4b41971795f04f66037c890ad5a08ced70a173eb5dcafc4",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   870524,
+   849495,
+   543042,
+   229714
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_idle_4.png",
+  "k": "old_treant",
+  "sha": "a8b594d1ee62fd391e7a491d6be0282f1af2601dd8740bffaa15749308a354d6",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   884198,
+   861905,
+   551589,
+   232608
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ko_1.png",
+  "k": "old_treant",
+  "sha": "4bff1325a10024b56062c3d3c21d38da4cb6c6b21cd4cc6731dcc7a176d1982d",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   854847,
+   835187,
+   528258,
+   222404
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ko_2.png",
+  "k": "old_treant",
+  "sha": "f446d33581b3bae356687517cf8c8df8e98cb4113f2f7000e2345dddacd5f1cb",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   743776,
+   726527,
+   461014,
+   193370
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ko_3.png",
+  "k": "old_treant",
+  "sha": "8d72bc22a2c777bcc4473f7d3f45e82c943c7f7cd30a92178643d6b5ab5a38f2",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   663553,
+   647127,
+   409894,
+   167616
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ko_4.png",
+  "k": "old_treant",
+  "sha": "c2a6b3f9e788a0ee7cdf5215b011d1b71a62f0c7ef239dee7b87c8ae68d9f69c",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   563502,
+   550144,
+   347632,
+   138482
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_stun_1.png",
+  "k": "old_treant",
+  "sha": "f2d1438b288a0e49a63adfa87632c4a20a995597b90d1545546906619a13b04f",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   807482,
+   787563,
+   500731,
+   206404
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_stun_2.png",
+  "k": "old_treant",
+  "sha": "f5748776af7004f88544eaf400fbbc228454c7487e8a3c4c67a17ad1eab52312",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   771405,
+   751625,
+   478518,
+   194074
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_stun_3.png",
+  "k": "old_treant",
+  "sha": "9503ef688001e486ae85bef6e366c780d1ff869460e74973b5bd3b54c7051a29",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   806741,
+   786166,
+   500357,
+   205382
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_stun_4.png",
+  "k": "old_treant",
+  "sha": "2a675b3b77a900f16cbf2522831a08bcbee74f28f487136ab429f2ee245574a7",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   795717,
+   775707,
+   493490,
+   205246
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_transform_1.png",
+  "k": "old_treant",
+  "sha": "956a61ef5cf1b1b06b1d3c9fe5bae6116f658f8266413094c7c2be9b8ebad653",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   822493,
+   808416,
+   511643,
+   208166
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_transform_2.png",
+  "k": "old_treant",
+  "sha": "c6fd853bd9b425c6a1122614785dc93f0034402de2c10ebad8109ab1a536d350",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   837325,
+   821860,
+   520663,
+   213690
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_transform_3.png",
+  "k": "old_treant",
+  "sha": "a69e37dea90d6e46be9ff492e65dad11dd89b284b8ad9c7bfa8fa1fbd13d3480",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   927046,
+   908558,
+   575408,
+   240976
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_transform_4.png",
+  "k": "old_treant",
+  "sha": "603539315a226ef379c1fdb849122bd9a9c2cc8c3506a05e2c8d32a53f7d39a0",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   973410,
+   954065,
+   603683,
+   251466
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ultimate_1.png",
+  "k": "old_treant",
+  "sha": "109231a0222fe5dd4dc051aa15af58cb528c497f74fe2f3cb4d339aa3c8b31e6",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   632764,
+   612980,
+   393630,
+   158072
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ultimate_2.png",
+  "k": "old_treant",
+  "sha": "f9eddd5041e22e0ab1c889976e6038b412b52b9f81b15bece8151a31056b6888",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   788384,
+   766218,
+   494441,
+   213740
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ultimate_3.png",
+  "k": "old_treant",
+  "sha": "2116df8031c18143a26e0aeda5e90ec8566788ba6adb70b2f6ec196fe27aa778",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   808926,
+   784884,
+   505183,
+   218006
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_p2_ultimate_4.png",
+  "k": "old_treant",
+  "sha": "748007b8149e07b9ce1ff2aece46944b67721d2255d8fbf1312c704c34116406",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   769834,
+   749077,
+   482483,
+   211210
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_stun_1.png",
+  "k": "old_treant",
+  "sha": "85d1813466d938c1814657e2a1e88ea28ec302940c2a5bdace4c0d42450efe61",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   684371,
+   670247,
+   425186,
+   175488
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_stun_2.png",
+  "k": "old_treant",
+  "sha": "445e299c8adca26b25c049c8fe565abd8943818c0867f7352d74f847f615198b",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   643152,
+   630554,
+   399795,
+   162554
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_stun_3.png",
+  "k": "old_treant",
+  "sha": "789119fe842cda848a0f4ce2c2b4ae4420bf5dd263183e0fd9da2ebf46b845f4",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   659880,
+   646566,
+   410182,
+   170398
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_stun_4.png",
+  "k": "old_treant",
+  "sha": "253e3f44ff3098ae6439cb7a286e6554d11a4ab3ebe4f7aa9e5ba969bc41175f",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   705124,
+   690995,
+   437976,
+   180836
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ultimate_1.png",
+  "k": "old_treant",
+  "sha": "38e76ed480c6790c9ebeae988a47fc0673f224dca7afc824b6792231c6e366d2",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   569275,
+   552306,
+   356922,
+   134386
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ultimate_2.png",
+  "k": "old_treant",
+  "sha": "ff120deec1f880094d1757877257a2e3041906a8a8281e0f12e35d4469bf2c7c",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   601855,
+   584532,
+   377823,
+   146692
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ultimate_3.png",
+  "k": "old_treant",
+  "sha": "21385fd0b58a2a2aa6dab2a4257a03ac72371250367f5835ba0db99148aa5df4",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   645815,
+   627940,
+   405690,
+   160132
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_ultimate_4.png",
+  "k": "old_treant",
+  "sha": "bf2b518af1ebb12dc0b4e484fcab8b515de5388e4ece5a6fa608a8bb416c4bbb",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   689096,
+   671682,
+   434187,
+   179704
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_victory_1.png",
+  "k": "old_treant",
+  "sha": "c45efb614d44777c27d8f5773d32e40a65c8f4b35a2549e6c19b15842aa597c3",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   549273,
+   537375,
+   342533,
+   140740
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_victory_2.png",
+  "k": "old_treant",
+  "sha": "7042ec46097e70b5800cc668f431aa718135e7005682fcc12c3be23e1f111525",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   572362,
+   560239,
+   356979,
+   148186
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_victory_3.png",
+  "k": "old_treant",
+  "sha": "fdf34b846d5549a909c05cafea51ac8e68abcc9e2f981d890c76f7d6dd5048fc",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   622617,
+   609472,
+   387876,
+   162182
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_victory_4.png",
+  "k": "old_treant",
+  "sha": "588705f31af7a1b61471dc1f17c1ef78089cf38702d8f9087f28b18b1069273f",
+  "u": [
+   382.390625,
+   382.390625
+  ],
+  "side": 1024,
+  "limit": 765,
+  "bytes": [
+   615801,
+   603474,
+   383642,
+   158278
+  ]
+ }
+]

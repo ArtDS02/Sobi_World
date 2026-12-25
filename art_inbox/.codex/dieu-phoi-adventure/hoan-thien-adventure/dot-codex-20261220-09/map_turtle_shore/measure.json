@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_t1_a": 0.0,
+  "g_t1_b": 0.0,
+  "g_t1_c": 0.0,
+  "g_t1_d": 0.0,
+  "g_t1_e": 0.0,
+  "g_t1_f": 0.0,
+  "g_t1_g": 0.0,
+  "g_t1_h": 0.0,
+  "g_t1_i": 0.0,
+  "g_t1_j": 0.0,
+  "g_t1_k": 0.0,
+  "g_t1_l": 0.0,
+  "g_t1_elite": 0.0
+ },
+ "diff": {
+  "chest_t1_a": 0.06813,
+  "chest_t1_b": 0.07143,
+  "chest_t1_c": 0.05677,
+  "chest_t1_hidden": 0.08551,
+  "chest_t1_pocket": 0.05797,
+  "gate_t1_water": 0.30326,
+  "map_turtle_shore": 0.1916,
+  "exit_t1_w": 0.21042,
+  "exit_t1_e": 0.19562,
+  "exit_t1_s": 0.10684
+ },
+ "points": 36,
+ "moves": [
+  {
+   "n": 899,
+   "moved": 67,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 958,
+   "moved": 73,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

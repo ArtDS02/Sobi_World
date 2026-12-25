@@ -1,0 +1,243 @@
+// An Area's shop (decision 029, laid out again by decision 031): a fixed head (intro, the Sobi Coin balance) over a grid
+// of item cards that alone scrolls. The frame around it is the popup standard's (core/_popup.scss). Built by
+// ui/components/shopGrid.ts.
+@use '../core/tokens' as *;
+@use '../core/mixins' as *;
+
+.c-shop {
+  // The popup standard's palette (§2): every Area's shop looks the same, only its keeper differs.
+  --shop-rim: #f7d9a6;
+  --shop-card: #fff9ec;
+  --shop-ink: #68432e;
+  --shop-muted: #83604a;
+  --shop-btn: #c9365a; // small buttons in a card: white on it passes 4.5:1
+  --shop-btn-ink: #ffffff;
+  --shop-btn-edge: #9c2a46;
+  --shop-field: #d99a55;
+  --shop-tag: #f7e6c4;
+  --shop-tag-ink: #68432e;
+  --shop-head: #ffe7a8;
+
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: $sp-3;
+  min-height: 0;
+
+  &__head {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    gap: $sp-2 $sp-3;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__intro { flex: 1 1 14rem; margin: 0; font-size: $fs-sm; color: var(--shop-muted); }
+
+  &__balance {
+    display: inline-flex;
+    gap: $sp-2;
+    align-items: center;
+    padding: 0.2rem $sp-3 0.2rem $sp-2;
+    color: var(--shop-ink);
+    white-space: nowrap;
+    background: var(--shop-head);
+    border: 2px solid var(--shop-rim);
+    border-radius: 999px;
+
+    .c-icon { width: 1.5rem; height: 1.5rem; }
+    small { font-size: $fs-xs; font-weight: $fw-bold; color: var(--shop-muted); }
+    b { font-size: $fs-lg; line-height: 1.2; }
+  }
+
+  // Only this part scrolls; 4 columns on a desktop window, fewer as it narrows, never under two.
+  &__grid {
+    display: grid;
+    flex: 1;
+    grid-template-columns: repeat(auto-fill, minmax(min(12rem, calc(50% - #{$sp-3})), 1fr));
+    grid-auto-rows: min-content;
+    gap: $sp-3;
+    min-height: 0;
+    padding: 0.3rem 0.3rem $sp-2;
+    margin: 0 -0.3rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+
+  &__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    align-items: center;
+    min-width: 0;
+    padding: $sp-3 $sp-3 $sp-2;
+    text-align: center;
+    background: var(--shop-card);
+    border: 2px solid var(--shop-rim);
+    border-radius: 1.1rem;
+    box-shadow: 0 3px 0 var(--shop-rim);
+    transition: transform $dur-fast ease-out, box-shadow $dur-fast ease-out;
+
+    &:hover { transform: translateY(-2px); box-shadow: 0 5px 0 var(--shop-rim), 0 8px 16px rgba(90, 60, 30, 0.08); }
+  }
+
+  &__tag, &__owned {
+    position: absolute;
+    top: $sp-2;
+    padding: 0 $sp-2;
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    line-height: 1.5;
+    border-radius: 999px;
+  }
+
+  &__tag { left: $sp-2; color: var(--shop-tag-ink); background: var(--shop-tag); }
+  &__card--fertilizer &__tag { color: #7a5420; background: #fbecd0; }
+  &__card--water &__tag { color: #2f6f9a; background: #e2f2fc; }
+  &__owned { right: $sp-2; color: var(--shop-muted); background: #ffffff; border: 1px solid var(--shop-rim); }
+
+  &__pic { display: grid; place-items: center; height: 4.4rem; margin-top: 1.1rem; }
+  &__art { max-width: 4.2rem; max-height: 4.2rem; object-fit: contain; }
+
+  &__name {
+    max-width: 100%;
+    margin: 0;
+    overflow: hidden;
+    font-size: $fs-md;
+    color: var(--shop-ink);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__line {
+    display: -webkit-box;
+    min-height: 2.3em;
+    margin: 0;
+    overflow: hidden;
+    font-size: $fs-sm;
+    line-height: 1.15;
+    color: var(--shop-muted);
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  &__each {
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+    margin: 0.1rem 0 0.2rem;
+    font-size: $fs-sm;
+    color: var(--shop-ink);
+
+    .c-icon { width: 1.1rem; height: 1.1rem; }
+  }
+
+  &__buys {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.3rem;
+    width: 100%;
+    margin-top: auto;
+  }
+
+  // Any-quantity purchase (decision 057, B2): number field + "Max" on one row, the buy button under them.
+  &__buys--qty { grid-template-columns: minmax(0, 1fr) auto; }
+
+  &__qty {
+    min-width: 0;
+    min-height: 2rem;
+    padding: 0.1rem 0.4rem;
+    font: inherit;
+    font-weight: 700;
+    color: inherit;
+    text-align: center;
+    background: rgb(255 255 255 / 85%);
+    border: 2px solid var(--shop-field);
+    border-radius: 9999px;
+
+    &:focus-visible { outline: 3px solid var(--shop-btn); outline-offset: 1px; }
+  }
+
+  &__max {
+    min-height: 2rem;
+    padding: 0.1rem 0.55rem;
+    font: inherit;
+    font-size: $fs-sm;
+    font-weight: 700;
+    color: var(--shop-ink);
+    white-space: nowrap;
+    cursor: pointer;
+    background: var(--shop-card);
+    border: 2px solid var(--shop-field);
+    border-radius: 9999px;
+    box-shadow: 0 2px 0 var(--shop-rim);
+
+    &:disabled { cursor: not-allowed; filter: grayscale(0.7); opacity: 0.6; }
+  }
+
+  &__buy--wide { grid-column: 1 / -1; }
+
+  &__buy {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 $sp-2;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.15rem 0.1rem;
+    font: inherit;
+    line-height: 1.1;
+    color: var(--shop-btn-ink);
+    cursor: pointer;
+    background: var(--shop-btn);
+    border: 0;
+    border-radius: 9999px;
+    box-shadow: 0 3px 0 var(--shop-btn-edge);
+    transition: transform $dur-fast ease-out, filter $dur-fast ease-out, box-shadow $dur-fast ease-out;
+
+    &:hover:not(:disabled) { filter: brightness(1.08); transform: translateY(-1px); }
+    &:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 var(--shop-btn-edge); }
+    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
+
+    // Off: flat and greyed; the card writes out why below the buttons.
+    &:disabled {
+      color: var(--shop-muted);
+      cursor: not-allowed;
+      background: #eee1c9;
+      box-shadow: none;
+    }
+
+    // Pressed and waiting for the world to answer: no second press.
+    &.is-busy { pointer-events: none; filter: brightness(0.92); }
+
+    b { font-size: $fs-md; font-weight: 800; }
+
+    small {
+      display: inline-flex;
+      gap: 0.1rem;
+      align-items: center;
+      font-size: $fs-md;
+      font-weight: 800;
+
+      .c-icon { width: 1.1rem; height: 1.1rem; }
+    }
+  }
+
+  &__off {
+    display: grid;
+    width: 100%;
+    margin: 0.15rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    color: var(--c-danger, #b93232);
+
+    span::before { content: '⚠ '; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c-shop__card, .c-shop__buy { transition: none; }
+}

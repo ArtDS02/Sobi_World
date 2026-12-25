@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.7927472064094455,
+  "normalizedMetric": 208.88888888888889,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "dew_frog_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        485,
+        369
+      ],
+      "metric": 263,
+      "factor": 0.79425,
+      "anchorY": 492,
+      "bounds": [
+        61,
+        199,
+        446,
+        492
+      ]
+    },
+    "attack": {
+      "source": "dew_frog_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        594,
+        336
+      ],
+      "metric": 264,
+      "factor": 0.79125,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        226,
+        490,
+        492
+      ]
+    },
+    "cast": {
+      "source": "dew_frog_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        507,
+        441
+      ],
+      "metric": 262,
+      "factor": 0.79729,
+      "anchorY": 492,
+      "bounds": [
+        51,
+        140,
+        455,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "dew_frog_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        426,
+        425
+      ],
+      "metric": 244,
+      "factor": 0.8561,
+      "anchorY": 492,
+      "bounds": [
+        71,
+        128,
+        436,
+        492
+      ]
+    },
+    "ko": {
+      "source": "dew_frog_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        594,
+        262
+      ],
+      "metric": 272,
+      "factor": 0.76797,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        291,
+        476,
+        492
+      ]
+    },
+    "victory": {
+      "source": "dew_frog_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        538,
+        478
+      ],
+      "metric": 278,
+      "factor": 0.7514,
+      "anchorY": 492,
+      "bounds": [
+        48,
+        133,
+        452,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "dew_frog_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        572,
+        390
+      ],
+      "metric": 273,
+      "factor": 0.76516,
+      "anchorY": 492,
+      "bounds": [
+        36,
+        194,
+        474,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "dew_frog_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        418,
+        350
+      ],
+      "metric": 262,
+      "factor": 0.79729,
+      "anchorY": 492,
+      "bounds": [
+        81,
+        213,
+        414,
+        492
+      ]
+    }
+  }
+}

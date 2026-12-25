@@ -1,0 +1,200 @@
+[
+ {
+  "id": "map_forest_edge",
+  "saves": 229,
+  "battle": "g_f1_elite",
+  "objects": 14,
+  "groups": 11,
+  "things": 13,
+  "reach": 1113,
+  "open": 1124,
+  "pictures": 153
+ },
+ {
+  "id": "map_forest_deep",
+  "saves": 229,
+  "battle": "g_f2_elite",
+  "objects": 13,
+  "groups": 12,
+  "things": 12,
+  "reach": 1071,
+  "open": 1128,
+  "pictures": 777
+ },
+ {
+  "id": "map_forest_heart",
+  "saves": 229,
+  "battle": "g_f3_boss",
+  "objects": 13,
+  "groups": 11,
+  "things": 12,
+  "reach": 510,
+  "open": 513,
+  "pictures": 100
+ },
+ {
+  "id": "map_mountain_foot",
+  "saves": 229,
+  "battle": "g_m1_elite",
+  "objects": 16,
+  "groups": 22,
+  "things": 15,
+  "reach": 961,
+  "open": 1010,
+  "pictures": 183
+ },
+ {
+  "id": "map_mountain_mine",
+  "saves": 229,
+  "battle": "g_m2_elite",
+  "objects": 15,
+  "groups": 12,
+  "things": 14,
+  "reach": 592,
+  "open": 600,
+  "pictures": 160
+ },
+ {
+  "id": "map_mountain_peak",
+  "saves": 229,
+  "battle": "g_m3_boss",
+  "objects": 12,
+  "groups": 9,
+  "things": 11,
+  "reach": 476,
+  "open": 492,
+  "pictures": 109
+ },
+ {
+  "id": "map_ruins_gate",
+  "saves": 229,
+  "battle": "g_r1_elite",
+  "objects": 14,
+  "groups": 11,
+  "things": 13,
+  "reach": 1315,
+  "open": 1325,
+  "pictures": 153
+ },
+ {
+  "id": "map_ruins_hall",
+  "saves": 229,
+  "battle": "g_r2_elite",
+  "objects": 15,
+  "groups": 12,
+  "things": 14,
+  "reach": 788,
+  "open": 854,
+  "pictures": 152
+ },
+ {
+  "id": "map_ruins_sanctum",
+  "saves": 229,
+  "battle": "g_r3_boss",
+  "objects": 11,
+  "groups": 9,
+  "things": 10,
+  "reach": 748,
+  "open": 755,
+  "pictures": 97
+ },
+ {
+  "id": "map_forest_hollow",
+  "saves": 229,
+  "battle": "g_n1_boss",
+  "objects": 15,
+  "groups": 17,
+  "things": 14,
+  "reach": 1007,
+  "open": 1020,
+  "pictures": 155
+ },
+ {
+  "id": "map_forest_falls",
+  "saves": 229,
+  "battle": "g_n2_boss",
+  "objects": 14,
+  "groups": 17,
+  "things": 13,
+  "reach": 1130,
+  "open": 1147,
+  "pictures": 173
+ },
+ {
+  "id": "map_forest_marsh",
+  "saves": 229,
+  "battle": "g_n3_elite",
+  "objects": 14,
+  "groups": 19,
+  "things": 13,
+  "reach": 1632,
+  "open": 1666,
+  "pictures": 173
+ },
+ {
+  "id": "map_mountain_pass",
+  "saves": 229,
+  "battle": "g_n4_boss",
+  "objects": 16,
+  "groups": 17,
+  "things": 15,
+  "reach": 1077,
+  "open": 1101,
+  "pictures": 176
+ },
+ {
+  "id": "map_mountain_tunnels",
+  "saves": 229,
+  "battle": "g_n5_elite",
+  "objects": 16,
+  "groups": 16,
+  "things": 15,
+  "reach": 470,
+  "open": 528,
+  "pictures": 170
+ },
+ {
+  "id": "map_ruins_crypt",
+  "saves": 229,
+  "battle": "g_n6_elite",
+  "objects": 14,
+  "groups": 18,
+  "things": 13,
+  "reach": 1046,
+  "open": 1065,
+  "pictures": 170
+ },
+ {
+  "id": "map_coast_beach",
+  "saves": 229,
+  "battle": "g_c1_elite",
+  "objects": 14,
+  "groups": 12,
+  "things": 13,
+  "reach": 1561,
+  "open": 1590,
+  "pictures": 158
+ },
+ {
+  "id": "map_coast_reef",
+  "saves": 229,
+  "battle": "g_c2_elite",
+  "objects": 12,
+  "groups": 16,
+  "things": 11,
+  "reach": 720,
+  "open": 820,
+  "pictures": 143
+ },
+ {
+  "id": "map_coast_cove",
+  "saves": 229,
+  "battle": "g_c3_boss",
+  "objects": 11,
+  "groups": 10,
+  "things": 10,
+  "reach": 739,
+  "open": 739,
+  "pictures": 149
+ }
+]

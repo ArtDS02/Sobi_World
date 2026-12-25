@@ -1,0 +1,41 @@
+
+> sobi-world@0.13.0 sim:adventure
+> tsx scripts/sim-adventure.ts
+
+Win % of a whole trip of zone_forest by team level (gear: common, 80 trips each)
+team                      L1     L3     L5     L7     L9    L12   rounds  battles
+tank+dps+support           0      0     75   91.3    100    100      4.2     33.7
+starter trio               0     25   96.3   98.8    100    100      3.9       34
+mage trio                  0      0      0      0      0    2.5        3     16.6
+water+thunder              0      0      0      0      0    7.5      5.4     20.5
+void trio                  0      0      5   72.5    100    100      4.2     33.4
+dark+light                 0    1.3   66.3   93.8   98.8    100      4.4     33.8
+all strikers               0      0      0      0    1.3   58.8      2.7     23.3
+nature poison            1.3   71.3   98.8    100    100    100      3.4       34
+
+Every line × class alone in a mixed team at level 7 (with a Thiết Giáp tanker and a Nam Hải support):
+  nam_hai     tanker:   85  striker:   80  mage: 52.5  support:   80
+  quy_son     tanker: 82.5  striker: 87.5  mage: 67.5  support: 97.5
+  da_mac      tanker: 87.5  striker: 92.5  mage:   70  support:   90
+  quang_tru   tanker: 92.5  striker: 97.5  mage:   60  support: 92.5
+  loi_duong   tanker:   75  striker:   70  mage: 52.5  support:   70
+  thiet_giap  tanker: 97.5  striker: 87.5  mage: 62.5  support: 92.5
+  hoa_giai    tanker:   80  striker:   90  mage:   70  support:  100
+  moc_mau     tanker:  100  striker:  100  mage:   95  support:  100
+  hu_khong    tanker:   85  striker: 92.5  mage: 67.5  support: 97.5
+
+Reactions per trip (water+thunder): { reaction_shock: 11 }
+Skill uses per trip (water+thunder): [
+  [ 'skill_qs_rock_smash', 45.3 ],
+  [ 'skill_cl_power_strike', 20.1 ],
+  [ 'skill_cl_energy_orb', 17.4 ],
+  [ 'skill_nh_bubble', 15.7 ],
+  [ 'skill_cl_hold_fast', 14.6 ],
+  [ 'skill_cl_combo', 14.5 ],
+  [ 'skill_ld_thunder_strike', 13.7 ],
+  [ 'skill_cl_taunt', 5.9 ],
+  [ 'skill_cl_elemental_rain', 5.1 ],
+  [ 'skill_qs_stone_skin', 3.7 ],
+  [ 'skill_cl_second_wind', 3.7 ],
+  [ 'skill_cl_rend', 3.2 ]
+]

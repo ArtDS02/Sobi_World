@@ -1,103 +1,103 @@
-# ASSET_TODO — art còn thiếu hoặc là bản tạm
+# ASSET_TODO — ảnh và âm thanh còn thiếu hoặc là bản tạm
 
-`npm run assets:release` chỉ qua khi hết hàng `placeholder`. Art Sobi Farm đã ổn, không đụng tới.
+Rà lại toàn bộ 2026-12-24: đối chiếu manifest (6.559 dòng, tất cả `production`), content và code. Bản cũ xem bằng `git log -- docs/ASSET_TODO.md`.
 
-> **Chính sách (decision 017, gameplay trước, art sau):** danh sách này là backlog của **GĐ14** (art, animation, VFX, âm thanh). Các giai đoạn gameplay GĐ10–GĐ13 chỉ **thêm dòng** vào đây và dùng placeholder; không làm art, và không quay lại phase đã nghiệm thu để làm art hay polish UI. Ảnh tham khảo: `docs/reference-assets/` và `asset/reference/`.
+- `npm run assets:release` đạt chỉ có nghĩa là không còn dòng `placeholder`. Nó **không** thấy chỗ mượn ảnh khác hay ảnh chưa có dòng manifest; các chỗ đó nằm ở đây.
+- Chỉ ghi việc **còn thiếu**. Làm xong thì xóa dòng, ghi vào `PROGRESS.md`. Ảnh chờ duyệt không ghi ở đây.
+- Ảnh mới: thiết kế gốc (decision 048, AGENT_RULES §9), phong cách Sobi Farm (decision 022), đi qua manifest. Kế hoạch batch: `asset/batches/README.md`.
 
-## GĐ12 — Thế giới động
-Tất cả là placeholder (CSS, ký tự) — làm art ở GĐ14 (decision 017):
-| Việc | Ghi chú |
+## Tóm tắt
+
+| Ưu tiên | Nhóm | Số ảnh | Đang chờ |
+|---|---|--:|---|
+| 1 | Ảnh tạm ở map Rừng Sâu | vài vật | Thay bằng bộ dùng chung (code), xem riêng phần còn lại |
+| 2 | Ảnh đang mượn hoặc dùng tạm trong game | 71 | Viết prompt |
+| 3 | Icon bổ sung cho chỗ đang là chữ, bộ skin Tinh Tú | 18 | Viết prompt |
+| 4 | Cutscene | 154 tranh | Chủ dự án duyệt kịch bản, chốt phạm vi |
+| 5 | Không bắt buộc | — | Chỉ làm khi chủ dự án yêu cầu |
+
+Âm thanh ghi riêng ở cuối.
+
+## 1. Vật bản đồ 2D (decision 102)
+
+Codex vẽ 246 vật cho 39 map; hồ sơ ghi 126 ảnh "chưa đạt" vì lệch ô dự kiến hoặc vượt tông **trên ảnh gốc**. Đã đo lại 24/12/2026 đúng chỗ map đang dùng: **không ảnh nào cần vẽ lại để chơi được**.
+
+- 119/126 ảnh đang dùng. Bộ ghép co giãn đều theo bề ngang từng cảnh nên lệch ô dự kiến không hiện trong game; ảnh vẫn đủ nét ở cỡ xuất.
+- Tông được `tone.py` kéo về nền lúc ghép. Chỗ còn vượt là màu cố ý chỉnh theo mẫu đã duyệt (`retouch`) và hai vệt bọt nước xoáy.
+- Đã sửa bằng code: cổng sét dài Tổ Mây (bỏ thùng giữa lối), chắn mai và chắn bến lúc mở (trụ không nhảy), miếu lá (dịu mảng sáng).
+- 7 ảnh chưa map nào dùng: vảy rồng, chỉ bạc b, màn tối đoạn, đá rễ dài, cầu xoắn, phù điêu cửa, ván nhỏ.
+- Tùy chủ dự án, chỉ sửa được bằng vẽ lại: người giữ đài trông còn trẻ, vệt sét giống đường nứt.
+- **Rừng Sâu** còn dùng ảnh game cũ cho rương, cổng, lối ra, dịch chuyển, suối, lữ khách, bia và vòng đá (`scripts/art/map2d/scenes/forest_deep.json`). Rương, suối, dịch chuyển, bia đã có bản 2D dùng chung (`*__chung__*`, `stone__rung__suoi_nho`): thay bằng code. Còn phải xem riêng: vòng đá, tường đá nứt, dây leo đã rẽ, lối ra.
+
+## 2. Ảnh đang mượn hoặc dùng tạm (71)
+
+Xếp theo mức người chơi dễ thấy.
+
+| # | Ảnh cần | Số | Hiện dùng | Nơi nối |
+|--:|---|--:|---|---|
+| 1 | Icon kỹ năng `ui_skill_*` (danh sách dưới) | 30 | icon hệ hoặc icon kỹ năng chung | `skillIcon` trong `viewKit.ts`, tự nhận khi manifest có id |
+| 2 | Chân dung NPC: Bà Ngan Lai, Cô Gà Mơ Màng, Hiệp Sĩ Heo Dũng Cảm, Thương nhân | 4 | ảnh vật nuôi vịt, gà kem, heo, lạc đà | `artId` trong `content/shared/npcs.json`, `merchant.json` |
+| 3 | Cảnh riêng Garden khu 5–10 `scn_garden_landmark_05..10`: Đồng Cải Hoa Vàng, Ruộng Bậc Thang, Đồi Dâu Đỏ, Bãi Bí Ngô, Vườn Gió Chiều, Thảo Nguyên Mặt Trời | 6 | lặp 4 cảnh cũ | `sceneryForZone` |
+| 4 | Vòi tưới cấp 6–7 `bld_sprinkler_l6`, `_l7` | 2 | hình cũ phóng to | `gardenView` |
+| 5 | Nền Vết Nứt Umbraflux `bg_adventure_rift` (1600×900) | 1 | `bg_adventure_ruins` | `engagement.json` → `rift.backdrop` |
+| 6 | Icon thời tiết: nắng, mưa, sương, tuyết, cầu vồng | 5 | ký tự ☀ ☂ ☁ ❄ 🌈 | `WEATHER_GLYPH` trong `liveVm.ts` |
+| 7 | Lễ hội: 4 hình (Thu hoạch, Cá, Hoa, Heo) và icon Vé Lễ Hội | 5 | ảnh vật nuôi, icon xu | `content/shared/festivals.json` |
+| 8 | Huy hiệu 6 biến thể quái: Hăng Máu, Bọc Giáp, Nhanh Nhẹn, Ướt Sũng, Nhiễm Umbraflux, Vàng Óng | 6 | icon chỉ số, trạng thái, xu | `engagement.json` |
+| 9 | Nút mở thanh chức năng `ui_dock_open_garden`, `_cloud`, `_aquarium`, `_farm` (128 px, tròn) | 4 | icon lai giống, hoa, cá, cho ăn | `DOCK_OPEN_ART` trong `assetIds.ts` |
+| 10 | Aquarium: `prop_drone_aquarium`, `prop_drone_water`, `fx_fish_pellet`, `fx_water_ripple` | 4 | drone Garden / Cloud, hình vẽ bằng code | `aquariumView.ts`, tự nhận khi có id |
+| 11 | `ui_hud_bell` (chuông), `ui_cursor_harvest` (32×32), `fx_syringe` (mũi tiêm) | 3 | SVG hoặc hình vẽ bằng code | `guideLayer.ts`, `harvestCursor.ts`, `syringe.ts` |
+| 12 | Icon Cài đặt / Lưu (bánh răng) | 1 | `ui_hud_menu` | Menu của HUD khám phá |
+
+**30 icon kỹ năng còn thiếu**, id manifest là `ui_` + id kỹ năng:
+- Hư Không (dòng `hk`): `skill_hk_pure_impact`, `skill_hk_void_veil`, `skill_hk_phase_shift`, `skill_hk_void_vortex`, `skill_hk_star_fall`, `skill_hk_null_ward`
+- Class: `skill_cl_rally`, `skill_cl_channel`, `skill_cl_undying`, `skill_cl_aura`
+- Dòng khác: `skill_nh_whirlpool`, `skill_nh_rising_tide`, `skill_tg_spike_barrage`, `skill_tg_iron_oath`, `skill_qs_boulder_roll`, `skill_qs_dust_cloud`, `skill_qt_prism`, `skill_qt_dawn_spear`
+- Quái: `skill_e_glare`, `skill_e_halo_burst`, `skill_e_prism_lance`, `skill_e_void_touch`, `skill_e_rift_pulse`, `skill_e_null_gaze`, `skill_e_tide_slap`, `skill_e_whirlpool`, `skill_e_shield_bash`, `skill_e_spike_volley`, `skill_e_boulder_toss`, `skill_e_sand_veil`
+
+8 icon đầu của hai nhóm trên cùng (sheet K5, CP2) đã có prompt nhưng lượt vẽ cũ hỏng: vẽ lại, không vẽ dải cỏ, không lặp hàng.
+
+## 3. Icon bổ sung (18)
+
+| Ảnh cần | Số | Hiện dùng |
+|---|--:|---|
+| Icon tính trạng | 11 | chip chữ |
+| Icon công nghệ: xưởng, lò, bếp, lều | 4 | thẻ chữ |
+| Garden skin Tinh Tú: máy xay, thùng ủ, vòi tưới `*_starry` (`garden-08` sheet S4: máy xay vẽ nhầm thành tháp, hai món kia dùng được) | 3 | công trình thường |
+
+## 4. Cutscene (decision 100)
+
+- Kịch bản: **50 cảnh, 154 tranh** ([từng tranh](../art_inbox/.codex/story/kich-ban/so-tay-v1/02-Kich-ban-50-canh.md)), mỗi tranh 3–5 lớp WebP 90 ở 1920×1080. Hiện có hai phim thử (A01, C01), chưa vào game; game chưa có trình phát.
+- **Cần chủ dự án chốt:** 8 cảnh giải thoát E01–E08 trùng chỗ với cảnh ngắn sau trận trùm ở decision 104. Chọn một trong hai trước khi vẽ nhóm E.
+
+**Thanh tẩy (decision 104):** không vẽ thêm. Còn việc đưa ảnh `calm_idle` của 8 trùm khu vào manifest khi làm cảnh sau trận trùm.
+
+## 5. Không bắt buộc
+
+Game đã có hình hoặc hiệu ứng thay thế chấp nhận được.
+
+- **Adventure, trận:** khung 4 của `fx_shield_dome` (đang dựng bằng code); `fxp_*` sheet B7–B12 nguồn ~300 px nên hơi mềm; icon kỹ năng K2, E1 hơi hẹp; Phượng Hoàng dáng hurt / ko nhỏ hơn idle; Heo Ngân Hà nguồn 1024 px; khung Tuyệt kỹ, băng phản ứng (đang là CSS).
+- **Adventure, map:** ảnh riêng cho quái biến dị, kỳ dị, trùm phụ (đang phủ gân tím, cụm gai); hào quang cho quái Vàng Óng; ảnh riêng cho từng NPC trên map (đang dùng chung `adv_npc_traveler`); cổng dịch chuyển riêng `adv_warp_gate` (đang dùng `adv_portal`); nền xa `bg_adventure_<vùng>_beyond`.
+- **Kiểu map cũ:** diorama vùng Rừng (bánh xe nước, ống gỗ, cổng gai, nền rêu, tia nắng, thác, cá, cầu vồng, rune…) và bộ ghép 2D cổ điển (vật mốc 8 map, mép chuyển tiếp, đạo cụ kit chưa dùng). Chỉ làm nếu chủ dự án giữ các kiểu này sau khi mở map 2D nhiều lớp.
+- **Heo Sấm** `pig_storm`: đang dùng ảnh dựng bằng code, có đủ ngủ / thức. Vẽ lại theo thiết kế gốc nếu muốn nét đồng bộ hơn.
+- **Farm, Garden, Cloud, Sảnh:** ổ khóa riêng từng cổng Sảnh; sạp Thương nhân, cờ và đồ trang trí lễ hội; trứng nở; hiệu ứng lên bậc ô đất, rèn skin; thanh canh nhịp tưới; cần câu, phao, nước bắn khi câu; vạc Tinh Tú vẽ rỗng.
+- **Popup (`UI_POPUP_STANDARD.md`):** bảng gỗ tiêu đề, góc trang trí, icon chất lượng / cân nặng ở bảng bán, hình túi rỗng.
+- **32 hậu duệ** (sheet D1–D4): gameplay để sau (decision 037).
+
+## Âm thanh
+
+- Nhạc nền: manifest chỉ có `music_farm`. Thiếu nhạc riêng cho Sảnh, Garden, Aquarium, Cloud, Adventure và trận.
+- Tiếng riêng: gieo hạt, máy xay, câu cá, chích thuốc, mưa / gió, báo lễ hội và Thương nhân tới (đang dùng chung bộ có sẵn).
+- Âm lượng bộ `adv_*` chưa chuẩn hóa: chỉnh `volume` trong manifest nếu to nhỏ lệch.
+
+## Đã bỏ khỏi danh sách
+
+| Mục cũ | Lý do |
 |---|---|
-| Hiệu ứng thời tiết | Lớp CSS `.sky__fx` (tông màu, vệt mưa, tuyết, vòng cầu vồng) phủ lên mọi Area; cần VFX thật theo từng Area (mưa trên ruộng và mặt nước gợn sóng, sương trên bến, tuyết đọng, cầu vồng thật), cùng tông ánh sáng ngày / đêm và âm thanh mưa, gió. |
-| Biểu tượng thời tiết (`WEATHER_GLYPH`) | Đang là ký tự (☀ ☂ ☁ ❄ 🌈); cần 5 icon cho chip, popup Thời tiết và dự báo. |
-| Lễ hội (4) | Chip chỉ là ★ + chữ; cần banner / cờ trang trí Sảnh và từng Area theo lễ hội (Thu hoạch, Cá, Hoa, Heo), icon Vé Lễ Hội (hiện dùng icon xu), `artId` của mỗi lễ hội đang mượn ảnh `prop_animal_*`. |
-| Đồ trang trí độc quyền lễ hội | Chưa có (cần art); cửa hàng lễ hội hiện chỉ bán vật phẩm sẵn có. |
-| Thương nhân | Dùng ảnh `prop_animal_llama`; cần sạp hàng trong Sảnh (chỉ hiện khi ông ghé), ảnh Thương nhân riêng, hiệu ứng đến / đi. |
-| Toast "lễ hội bắt đầu / Thương nhân đến" và dòng lễ hội trong màn "vắng mặt" | Chưa có (cần chữ và âm báo). |
-
-## GĐ11 — Adventure liên hệ thống
-Tất cả là placeholder sinh bằng `npm run assets:placeholders` (decision 017: làm art ở GĐ14):
-| Việc | Ghi chú |
-|---|---|
-| 11 kẻ địch mới `enemy_*` | Núi: Bọ Đá, Diều Hâu Vách Đá, Sa Giông Dung Nham, Dê Tuyết, Tượng Quặng (240×240), Rồng Dung Nham (trùm 320×360). Tàn Tích: Lính Gác Đá, Hồn Rune, Bóng Thủy Triều, Tượng Thần Lửa, Hộ Pháp Cổ Đại (trùm 320×360). |
-| `bg_adventure_mountain`, `bg_adventure_ruins` (1600×900) | Nền hai vùng mới. |
-| 10 icon `ui_item_*` (128×128) | Quặng Núi, Bánh Răng Cổ, Rune Cổ, 3 khẩu phần, Trứng Heo Hoang, 3 trang bị Sử thi (Kiếm Rune, Giáp Đá Cổ, Bùa Rune Cổ). |
-| Panel Công nghệ | Đang là danh sách thẻ chữ; cần icon cho 4 công nghệ (xưởng, lò, bếp, lều) và hiệu ứng khi nâng cấp. |
-| Quả trứng nở ở Nông trại | Chỉ có toast và tiếng `birth_fanfare`; cần animation trứng nở. |
-
-## GĐ10 — Sobi Adventure
-Tất cả là placeholder sinh bằng `npm run assets:placeholders` (decision 017: làm art ở GĐ14):
-| Việc | Ghi chú |
-|---|---|
-| 8 kẻ địch `enemy_*` (192×192, trùm Cổ Thụ 320×360, nhìn sang trái) | Rêu Con, Mầm Gai, Chim Sẻ Gió, Cáo Lửa, Ếch Sương, Sói Rừng, Heo Rừng Gai, Cổ Thụ Giận Dữ. Ảnh tham khảo: `docs/reference-assets/` (chưa có bộ kẻ địch). |
-| `bg_adventure_forest` (1600×900) | Nền Rừng Thì Thầm (cảnh chỉ vẽ nền, UI ở DOM). |
-| 11 icon `ui_item_equip_*`, `ui_item_forest_herb`, `ui_item_beast_fang` (128×128) | 9 trang bị (vũ khí, giáp, bùa × 3 bậc) và 2 vật liệu. |
-| Ảnh Hiệp Sĩ Heo (`npc_knight`) | Đang dùng ảnh heo `prop_animal_pig_a`. |
-| Animation trận đánh, VFX đòn / nguyên tố / trạng thái, âm thanh | Hiện chỉ có chữ nhật ký và âm UI có sẵn. |
-| Bản đồ chuyến có nhân vật đi | Manifest ghi `movement: character`; GĐ10 dùng chuỗi nút. |
-
-## GĐ9 — Sobi Cloud
-Ảnh tham khảo (do chủ dự án cấp): `docs/reference-assets/sobi-cloud/` (`item-assets.png`, `environment-assets.png`, `asset-design.png`).
-| Thứ cần ở GĐ9 | Có trong ảnh tham khảo | Ghi chú |
-|---|---|---|
-| Hạt (`ui_item_seed_*`) | "Hạt Giống" (gói hạt Economy / Item / Material / Mystery) | Dùng kiểu gói hạt, đổi hình hoa trên gói theo từng loài. |
-| Hoa (`flower_*` 4 giai đoạn) | "Cây Hoa" (mầm → cây → nở, trong chậu), hoa trên các Tầng mây | Bản tham khảo là cây trong chậu; cần vẽ lại theo từng loài (Cúc, Bồ Công Anh, Hồng, Lan, Huệ, Chuông) và ô mây trống. |
-| Potion (`ui_item_potion_*`) | Lọ thuốc ở "Dụng cụ và tiêu dùng" (Phân Bón Đặc Biệt), "Túi Nước May Mắn" | Lấy dáng lọ; cần 3 màu (xanh lá / hồng / tím). |
-| Nước tinh khiết, suối mây | Không có đúng hình ("Túi Nước May Mắn" gần nhất) | Cần vẽ mới. |
-| Vạc nấu (`bld_cauldron`) | "Chậu Lửa Rồng", "Forged Pots" (gần nhất) | Cần vẽ mới theo phong cách đó. |
-| Ô mây (`plot_cloud`), nền (`bg_cloud`) | "Tầng 1 / Tầng 2" các tầng mây | Dùng được cho ô mây và nền. |
-| NPC Cú Giả Kim | Không có ("Thương Gia Chim Mây" cùng phong cách) | Cần vẽ mới. |
-Ngoài phạm vi GĐ9 (để dành sau): chậu hoa 4 bậc hiếm, tầng mây theo mùa, Cửa hàng / Lò Rèn / Viện Nghiên Cứu / Kho, sóc và chim gõ kiến trợ thủ, hiệu ứng thời tiết (cầu vồng, mưa, tuyết), Tháp Viễn Vọng, Trạm Hơi Nước, thợ rèn.
-Tất cả là placeholder sinh bằng `npm run assets:placeholders`:
-| Việc | Ghi chú |
-|---|---|
-| 6 hoa × 4 giai đoạn `flower_<hoa>_<sprout|grow|ripe|wilt>` (152×132, chân ở đáy) | Cúc Mây, Bồ Công Anh Mây, Hồng Cầu Vồng, Lan Sao, Huệ Trăng, Chuông Mộng. |
-| `plot_cloud` (152×108), `bld_cloud_spring` (220×240), `bld_cauldron` (220×220), `bg_cloud` (1600×900) | Ô mây, suối, vạc, nền trời; vị trí ở `scene/cloudView.ts`. |
-| 16 icon `ui_item_seed_*`, `ui_item_flower_*`, `ui_item_pure_water`, `ui_item_potion_*` (128×128) | Hiện là hình khối màu. |
-| Ảnh Bác Cú Giả Kim (`npc_alchemist`) | Đang dùng ảnh gà kem `prop_animal_hen_cream`. |
-
-## GĐ8 — Sobi Aquarium
-Tất cả là placeholder sinh bằng `npm run assets:placeholders` (chưa có ảnh tham khảo dùng được ở `asset/reference/sobi_aquarium`):
-| Việc | Ghi chú |
-|---|---|
-| 12 cá `fish_<loài>` (192×120, nhìn ngang, quay sang phải) | Cá Vàng, Rô, Chép, Hề, Nóc, Thiên Thần, Phát Sáng, Betta, Đèn Lồng, Ngựa, Koi Rồng, Trăng; mỗi loài một màu. Nên có thêm biến thể bệnh / đói nếu muốn. |
-| `bld_fish_tank` (640×400), `bld_fish_dock` (520×300), `bg_aquarium` (1600×900) | Bể kính, bến câu (cây cần vẽ trên bến), nền biển. Vị trí nước trong bể ở `scene/aquariumView.ts` (`water`) phải khớp art thật. |
-| 15 icon vật phẩm `ui_item_fish_*`, `ui_item_scale`, `ui_item_pearl`, `ui_item_food_fish` (128×128) | Icon cá hiện là hình cá cùng màu. |
-| Ảnh cô Gà Mơ Màng (`npc_fisher`) | Đang dùng ảnh gà kem `prop_animal_hen_cream`. |
-| Cây cần câu, phao, hiệu ứng nước bắn khi câu được; âm thanh riêng (nước, câu) | Chưa có: dùng bộ âm có sẵn (`water_splash`, `coin_collect`). |
-
-## GĐ7 — Lai giống nâng cao
-| Việc | Ghi chú |
-|---|---|
-| 6 giống heo mới: `pig_mushroom`, `pig_firefly`, `pig_cloud`, `pig_coral`, `pig_crystal`, `pig_aurora` (mỗi giống 3 ảnh: đứng, ngủ, thức, như các giống khác) | Placeholder sinh bằng `npm run assets:placeholders` (màu theo giống). Heo Nấm, Đom Đóm, Mây, San Hô, Pha Lê, Cực Quang; mô tả ngoại hình trong `docs/decisions/014-advanced-breeding.md`. |
-| Icon cho tính trạng | Hiện là chip chữ; chưa có icon riêng cho 11 tính trạng. |
-| Ảnh bà Ngan Lai (Nhà lai giống) | Đang dùng ảnh vịt của bác Vịt Cần (`prop_animal_duck`). |
-
-## GĐ5 — Sobi Garden
-Tất cả là placeholder sinh bằng `npm run assets:placeholders` (chưa có ảnh tham khảo `asset/reference/sobi_garden`):
-| Việc | Ghi chú |
-|---|---|
-| Ô đất `plot_soil`, `plot_soil_wet`, `plot_locked` (152×108) | đất khô, đất ướt, ô chưa mở |
-| 5 cây × 4 giai đoạn `crop_<cây>_{sprout,grow,ripe,wilt}` (152×132, chân ở đáy) | cỏ, lúa mì, bắp, khoai tây, cà rốt |
-| `bld_feed_mill` (260×260), `bld_composter` (220×200), `bld_sprinkler` (120×200) | Máy xay, Thùng ủ, Vòi tưới |
-| 12 icon vật phẩm `ui_item_*` (128×128) | 5 hạt, 5 nông sản, thức ăn cao cấp, phân bón |
-| Nền Garden | vẽ bằng code (`GardenScene.paintGround`), chưa có ảnh; còn thiếu đường, hàng rào, cây quanh vườn |
-| Âm thanh | dùng chung bộ có sẵn (`water_splash`, `feed_munch`…); chưa có tiếng riêng cho gieo / xay |
-
-## GĐ4 — Bản cài
-| Việc | Ghi chú |
-|---|---|
-| Icon app Sobi World (`build/icon.png` 1024, `build/icon.ico` 256) | Vẫn là mặt heo hồng vẽ bằng script (`npm run icon`). Thay bằng art thật rồi chạy lại `npm run dist:win`. |
-
-## GĐ3 — Nhân vật và Sảnh
-Đã có (cắt từ `asset/reference/sobi_world`, `npx tsx scripts/cut-plaza.ts`, ảnh mô phỏng nên là bản tạm cho tới khi có art gốc): nhân vật So và Bi, mỗi người 12 khung (`chr_so`, `chr_bi`, 96×144), cổng Adventure / Garden / Aquarium / Cloud, đài phun nước, ghế, đèn, thuyền, cây, rương, rơm, biển gỗ.
-
-Còn thiếu:
-| Việc | Ghi chú |
-|---|---|
-| `ui_icon_lock` (128×128) | Ổ khóa trên cổng chưa mở: vẫn là placeholder. |
-| Trạng thái khóa riêng của từng cổng | Hiện cổng khóa = ảnh cổng bị làm tối + ổ khóa. Spec §3.1: rào, mây che, cổng tắt. |
-| Nhân vật Kai (nam) | Có trong ảnh `sobi_world_character_moving.png`; game hiện chỉ dùng Sobi. |
-| Nền đất, đường, bãi cát, biển | Hiện vẽ bằng hình tô màu trong cảnh (`content/plaza/layout.json` → `ground`). Ảnh tham khảo có ô nền (cỏ, đá lát, đường đất, biển) để cắt thành tile. |
-| Bảng đơn hàng, Chợ, NPC ở Sảnh | GĐ6. |
-| Art Sobi Garden / Aquarium / Cloud / Adventure | Ảnh tham khảo ở `asset/reference/sobi_{garden,aquarium,cloud}`; làm cùng từng Area. |
+| Hoa, cây trồng, cá, công trình, vật phẩm, nền các Area, kẻ địch GĐ5–GĐ11 | Đã có ảnh `production` |
+| 26 cảnh theo bậc `scn_*`, skin ô đất, sâu mây, `ui_icon_lock`, `bg_cloud`, ảnh Bác Cú Giả Kim | Đã có ảnh `production` |
+| Icon app | Đã thay bằng tranh heo thám hiểm (`build/icon.png`) |
+| 25 dải VFX theo kịch bản, VFX 9 hệ `fx_adv_*` | 134 skill đã có hiệu ứng 3D được duyệt (decision 059, 060) |
+| 12 quái N01–N12 | Không còn trong danh sách 81 sinh vật |
+| Bộ phận rig, key pose trận, dáng map quái | 81 sinh vật đã đủ khung trận và dáng map |
+| "Cổng Nước là ảnh hàng rào lửa" | Đúng thiết kế: tên cổng là hệ dùng để mở (lửa cần Nước, bụi gai cần Lửa) |
+| 81 dáng thanh tẩy | Chốt không vẽ (decision 104) |

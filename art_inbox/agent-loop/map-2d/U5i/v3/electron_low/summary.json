@@ -1,0 +1,9 @@
+{
+ "loadSeconds": 24,
+ "gpu": "low",
+ "steps": [
+  "deep_steps_over_cdp:PASS",
+  "C3_flush_on_close:PASS"
+ ],
+ "errors": []
+}

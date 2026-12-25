@@ -34,11 +34,15 @@ export interface UninBridge {
     backupBeforeReset(): Promise<void>;
     /** Before the first write of a migrated save: a permanent saves/before-migration-v<N>-*.json copy. */
     backupBeforeMigration(fromVersion: number): Promise<void>;
+    /** Before the first write after damaged Area slices were recreated: a permanent saves/before-slice-repair-*.json copy. */
+    backupBeforeSliceRepair(): Promise<void>;
     /** Native save dialog; false when cancelled. */
     exportTo(json: string, suggestedName: string): Promise<boolean>;
     /** Native open dialog; backs up the current save, returns the file text or null when cancelled. */
     importFrom(): Promise<string | null>;
     openFolder(): Promise<void>;
+    /** Native save dialog for a PNG of the stage (D9); false when cancelled. */
+    savePhoto(png: Uint8Array, suggestedName: string): Promise<boolean>;
     /** save.json was replaced by another program while the game runs (AM-1). */
     onExternalChange(fn: () => void): void;
   };
@@ -50,6 +54,8 @@ export interface UninBridge {
   };
   app: {
     version: string;
+    /** Fire-and-forget line for the local error log (logs/error.log); never throws. */
+    logError(where: string, message: string): void;
     /** Main asks for a flush before the window closes; it waits at most 3 s for the promise. */
     onFlushRequest(flush: () => Promise<void>): void;
   };
@@ -67,12 +73,15 @@ export type IpcChannel =
   | 'unin:save:restoreBackup'
   | 'unin:save:backupBeforeReset'
   | 'unin:save:backupBeforeMigration'
+  | 'unin:save:backupBeforeSliceRepair'
   | 'unin:save:exportTo'
   | 'unin:save:importFrom'
   | 'unin:save:openFolder'
+  | 'unin:save:savePhoto'
   | 'unin:save:changed'
   | 'unin:settings:load'
   | 'unin:settings:write'
   | 'unin:app:version'
+  | 'unin:log:error'
   | 'unin:app:flushRequest'
   | 'unin:app:flushDone';

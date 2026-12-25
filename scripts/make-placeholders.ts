@@ -274,6 +274,89 @@ function drawCloudScenery(r: Raster, id: string) {
   for (const dx of [-0.22, 0.22]) r.roundRect(w * (0.5 + dx) - 6, h * 0.82, 12, h * 0.1, 4, [70, 64, 88, 255]); // legs
 }
 
+/** A skinned plot bed (decision 056): the plain plot's shape in the skin's own colour, so a skin reads at a glance until the art arrives. */
+const SKIN_TINTS: Record<string, Rgba> = {
+  verdant: [112, 176, 92, 255],
+  pearl_sea: [120, 190, 210, 255],
+  crystal: [190, 170, 232, 255],
+  starry: [90, 90, 160, 255],
+  blossom: [244, 170, 196, 255],
+  dew: [170, 224, 214, 255],
+  amber: [226, 170, 80, 255],
+  moonlit: [120, 130, 190, 255],
+  sunset: [246, 150, 96, 255],
+};
+function drawSkinPlot(r: Raster, id: string) {
+  const [, name, kind] = /^skin_(.+?)_(cloud|soil_wet|soil)$/.exec(id) ?? [];
+  const tint = SKIN_TINTS[name ?? ''] ?? [200, 200, 200, 255];
+  const w = r.width;
+  const h = r.height;
+  if (kind === 'cloud') {
+    r.ellipse(w * 0.5, h * 0.58, w * 0.46, h * 0.34, shade(tint, 0.85));
+    r.ellipse(w * 0.34, h * 0.5, w * 0.26, h * 0.3, tint);
+    r.ellipse(w * 0.64, h * 0.48, w * 0.28, h * 0.3, tint);
+    return;
+  }
+  const soil: Rgba = kind === 'soil_wet' ? shade(tint, 0.55) : shade(tint, 0.75);
+  r.roundRect(4, h * 0.18, w - 8, h * 0.74, 20, shade(soil, 0.78));
+  r.roundRect(8, h * 0.14, w - 16, h * 0.7, 18, soil);
+  r.ellipse(w * 0.5, h * 0.48, w * 0.16, h * 0.14, tint);
+}
+
+/** Rank scenery (decision 056): a rough silhouette per kind so the layers read in the scene until the art arrives. */
+function drawScenery(r: Raster, id: string) {
+  const w = r.width;
+  const h = r.height;
+  const garden = id.startsWith('scn_garden');
+  const ground: Rgba = garden ? [150, 110, 70, 255] : [226, 230, 248, 255];
+  const green: Rgba = [96, 170, 84, 255];
+  const raw = id.replace(/^scn_(cloud|garden)_/, '');
+  // Rank variants (`border_r3`), per-group ids (`landmark_02_b`, `critter_03`) and the big accents read as their base kind.
+  const kind = raw.replace(/_r\d$/, '').replace(/_\d+(_b)?$/, '').replace(/^accent$/, 'landmark');
+  if (kind === 'border' || kind === 'fence') {
+    const n = 12;
+    for (let i = 0; i < n; i += 1) {
+      const x = ((i + 0.5) * w) / n;
+      if (kind === 'fence') r.roundRect(x - 8, h * 0.2, 16, h * 0.7, 5, ground);
+      else {
+        r.ellipse(x, h * 0.6, 22, 14, green);
+        r.ellipse(x, h * 0.4, 12, 12, i % 2 ? [244, 150, 180, 255] : [250, 214, 110, 255]);
+      }
+    }
+    if (kind === 'fence') r.rect(0, h * 0.42, w, 14, shade(ground, 0.85));
+  } else if (kind === 'path') {
+    for (const [x, y] of [[0.2, 0.3], [0.45, 0.5], [0.7, 0.35], [0.55, 0.78], [0.25, 0.72]] as const) r.ellipse(w * x, h * y, w * 0.11, h * 0.14, [214, 206, 190, 255]);
+  } else if (kind === 'petal' || kind === 'leaf' || kind === 'firefly') {
+    r.ellipse(w / 2, h / 2, w * 0.3, h * 0.2, kind === 'firefly' ? [255, 240, 150, 255] : kind === 'leaf' ? [120, 180, 90, 255] : [250, 190, 210, 255]);
+  } else if (kind === 'landmark') {
+    const hue = (Number(raw.replace(/\D/g, '').slice(0, 2)) * 37) % 200;
+    const body: Rgba = [120 + (hue % 90), 140 + ((hue * 3) % 80), 190 - (hue % 70), 255];
+    r.ellipse(w / 2, h * 0.94, w * 0.36, h * 0.04, [0, 0, 0, 50]);
+    r.roundRect(w * 0.3, h * 0.36, w * 0.4, h * 0.56, 16, body);
+    r.ellipse(w / 2, h * 0.3, w * 0.3, h * 0.2, shade(body, 0.8));
+  } else if (kind === 'lanterns') {
+    for (const x of [0.04, 0.96]) {
+      r.rect(w * x - 5, h * 0.3, 10, h * 0.66, [110, 84, 60, 255]);
+      r.ellipse(w * x, h * 0.26, 18, 22, [255, 214, 120, 255]);
+    }
+  } else if (kind === 'critter') {
+    r.ellipse(w / 2, h * 0.58, w * 0.32, h * 0.3, [250, 232, 200, 255]);
+    for (const dx of [-0.1, 0.1]) r.ellipse(w * (0.5 + dx), h * 0.52, 6, 8, [60, 50, 40, 255]);
+  } else if (kind === 'waterfall') {
+    r.roundRect(w * 0.15, h * 0.04, w * 0.7, h * 0.92, 18, [150, 200, 245, 230]);
+    for (const x of [0.3, 0.5, 0.7]) r.rect(w * x - 5, h * 0.08, 10, h * 0.84, [235, 246, 255, 230]);
+  } else if (kind === 'halo') {
+    r.ellipse(w / 2, h / 2, w * 0.48, h * 0.46, [255, 244, 200, 40]);
+    r.ellipse(w / 2, h / 2, w * 0.34, h * 0.32, [255, 244, 200, 50]);
+  } else if (kind === 'oldtree') {
+    r.roundRect(w * 0.4, h * 0.45, w * 0.2, h * 0.5, 14, [110, 80, 54, 255]);
+    r.ellipse(w / 2, h * 0.32, w * 0.42, h * 0.28, green);
+  } else if (kind === 'market') {
+    r.roundRect(w * 0.12, h * 0.4, w * 0.76, h * 0.5, 12, ground);
+    r.roundRect(w * 0.06, h * 0.22, w * 0.88, h * 0.22, 12, [200, 90, 80, 255]);
+  } else drawStructure(r, ground);
+}
+
 /** Body colours of the enemy placeholders by element (one blob with eyes per enemy of content/adventure/enemies.json). */
 const ENEMY_COLOURS: Record<string, Rgba> = {
   enemy_mossling: [96, 150, 84, 255],
@@ -352,6 +435,8 @@ function render(
   const colour = PIG_COLOURS[id] ?? colourFor(id);
   if (id.startsWith('chr_')) drawCharacter(r, key);
   else if (id === 'ui_icon_lock') drawLock(r);
+  else if (id.startsWith('scn_')) drawScenery(r, id);
+  else if (id.startsWith('skin_')) drawSkinPlot(r, id);
   else if (id.startsWith('crop_')) drawCrop(r, id);
   else if (id.startsWith('enemy_')) drawEnemy(r, id);
   else if (id === 'bg_adventure_forest') drawForestBackdrop(r);

@@ -1,0 +1,3 @@
+ground  median=87 p90=141 saturation=92
+bark__vat_moc_f1.png               bark     (69, 95, 66) -> (69, 95, 66)  ok
+1 files, 0 failing

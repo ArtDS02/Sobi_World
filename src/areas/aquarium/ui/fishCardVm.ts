@@ -1,7 +1,7 @@
 // What a fish's dialog shows, as plain data: needs, health and its warning, hearts, favourite food, traits, the purpose
 // chips, what each care button can do, and the sale quote. Availability comes from dry-running the real action. Pure.
 import type { Purpose } from '../../../../content/schemas/vocab';
-import { itemArtId } from '../../../core/config/assetIds';
+import { itemArtId, type UiIcon } from '../../../core/config/assetIds';
 import { BOND } from '../../../core/config/bond';
 import { HEALTH } from '../../../core/config/health';
 import type { ItemId } from '../../../core/config/ids';
@@ -88,7 +88,7 @@ export interface FishCardVm {
   potions: (ButtonVm & { itemId: ItemId })[];
   sell: ButtonVm;
   purposes: PurposeChip[];
-  quote: { lines: string[]; price: number };
+  quote: { rows: QuoteRow[]; price: number };
 }
 
 const HEART_FULL = '♥';
@@ -160,20 +160,29 @@ export function fishCardVm(world: WorldSave, fishId: string, now: number, dayOff
       const active = f.purpose === id;
       return { id, label: vi.purpose[id].name, title: vi.purpose[id].desc, active, reason: active ? null : error === 'FISH_NOT_MATURE' ? vi.aquarium.needAdult : error ? reasonFor(error) : null, run: r };
     }),
-    quote: { price: quote.price, lines: quoteLines(f, now) },
+    quote: { price: quote.price, rows: quoteRows(f, now) },
   };
 }
 
-/** The lines of the sale dialog: the price is a base times named factors. */
-export function quoteLines(f: Fish, now: number): string[] {
+/** One row of the sale dialog: the base price, then one named factor each. */
+export interface QuoteRow {
+  icon: UiIcon;
+  label: string;
+  value: string;
+  tone?: 'bad';
+}
+
+/** The price is a base times named factors. */
+export function quoteRows(f: Fish, now: number): QuoteRow[] {
   const q = fishQuote(f, now);
-  const lines = [
-    t(vi.aquarium.quote.base, { gold: gold(q.base) }),
-    t(vi.aquarium.quote.growth, { percent: Math.round(f.growthProgress), mult: num(q.growthFactor) }),
-    t(vi.aquarium.quote.quality, { quality: vi.quality[q.quality], mult: num(q.qualityFactor) }),
+  const Q = vi.aquarium.quote;
+  const mult = (factor: number) => t(vi.sell.mult, { mult: num(factor) });
+  const rows: QuoteRow[] = [
+    { icon: 'gold', label: Q.base, value: gold(q.base) },
+    { icon: 'growth', label: t(Q.growth, { percent: Math.round(f.growthProgress) }), value: mult(q.growthFactor) },
+    { icon: 'happiness', label: t(Q.quality, { quality: vi.quality[q.quality] }), value: mult(q.qualityFactor) },
   ];
-  if (q.healthFactor !== 1) lines.push(t(vi.aquarium.quote.health, { mult: num(q.healthFactor) }));
-  if (q.traitFactor !== 1) lines.push(t(vi.aquarium.quote.trait, { mult: num(q.traitFactor) }));
-  lines.push(t(vi.aquarium.quote.final, { gold: gold(q.price) }));
-  return lines;
+  if (q.healthFactor !== 1) rows.push({ icon: 'health', label: Q.health, value: mult(q.healthFactor), tone: 'bad' });
+  if (q.traitFactor !== 1) rows.push({ icon: 'breed', label: Q.trait, value: mult(q.traitFactor) });
+  return rows;
 }

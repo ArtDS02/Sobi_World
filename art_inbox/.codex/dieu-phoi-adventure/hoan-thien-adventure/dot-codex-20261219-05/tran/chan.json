@@ -1,0 +1,946 @@
+{
+ "chain_censer/cast": [
+  {
+   "tep": "chain_censer_corr_idle_1.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     222,
+     279
+    ]
+   ],
+   "max_alpha_phia_duoi": 3
+  },
+  {
+   "tep": "chain_censer_corr_cast_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     161,
+     214
+    ],
+    [
+     253,
+     264
+    ],
+    [
+     266,
+     335
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "chain_censer_corr_cast_2.png",
+   "hang": [
+    479,
+    489
+   ],
+   "tiep_dat": [
+    [
+     230,
+     288
+    ]
+   ],
+   "max_alpha_phia_duoi": 125
+  },
+  {
+   "tep": "chain_censer_corr_cast_3.png",
+   "hang": [
+    438,
+    448
+   ],
+   "tiep_dat": [
+    [
+     182,
+     235
+    ]
+   ],
+   "max_alpha_phia_duoi": 97
+  },
+  {
+   "tep": "chain_censer_corr_cast_4.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     129,
+     166
+    ],
+    [
+     243,
+     300
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  }
+ ],
+ "thorn_sprout/cast": [
+  {
+   "tep": "thorn_sprout_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     122,
+     188
+    ],
+    [
+     312,
+     352
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "thorn_sprout_corr_cast_1.png",
+   "hang": [
+    479,
+    489
+   ],
+   "tiep_dat": [
+    [
+     57,
+     129
+    ],
+    [
+     224,
+     229
+    ],
+    [
+     273,
+     354
+    ]
+   ],
+   "max_alpha_phia_duoi": 92
+  },
+  {
+   "tep": "thorn_sprout_corr_cast_2.png",
+   "hang": [
+    479,
+    489
+   ],
+   "tiep_dat": [
+    [
+     111,
+     183
+    ],
+    [
+     278,
+     351
+    ]
+   ],
+   "max_alpha_phia_duoi": 84
+  },
+  {
+   "tep": "thorn_sprout_corr_cast_3.png",
+   "hang": [
+    479,
+    489
+   ],
+   "tiep_dat": [
+    [
+     66,
+     141
+    ],
+    [
+     264,
+     340
+    ]
+   ],
+   "max_alpha_phia_duoi": 71
+  },
+  {
+   "tep": "thorn_sprout_corr_cast_4.png",
+   "hang": [
+    479,
+    489
+   ],
+   "tiep_dat": [
+    [
+     116,
+     188
+    ],
+    [
+     286,
+     351
+    ]
+   ],
+   "max_alpha_phia_duoi": 100
+  }
+ ],
+ "storm_yak/attack": [
+  {
+   "tep": "storm_yak_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     90,
+     131
+    ],
+    [
+     252,
+     299
+    ],
+    [
+     369,
+     396
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "storm_yak_corr_attack_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     112,
+     161
+    ],
+    [
+     253,
+     307
+    ],
+    [
+     344,
+     390
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "storm_yak_corr_attack_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     61,
+     109
+    ],
+    [
+     148,
+     165
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "storm_yak_corr_attack_3.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     292,
+     344
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "storm_yak_corr_attack_4.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     89,
+     132
+    ],
+    [
+     295,
+     349
+    ],
+    [
+     425,
+     442
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  }
+ ],
+ "dark_lamp_knight/sacrifice": [
+  {
+   "tep": "dark_lamp_knight_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     134,
+     205
+    ],
+    [
+     263,
+     355
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     159,
+     231
+    ],
+    [
+     262,
+     371
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     171,
+     243
+    ],
+    [
+     261,
+     371
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     133,
+     205
+    ],
+    [
+     260,
+     371
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     167,
+     238
+    ],
+    [
+     260,
+     370
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  }
+ ],
+ "stone_sentinel/attack": [
+  {
+   "tep": "stone_sentinel_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     189,
+     249
+    ],
+    [
+     262,
+     324
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "stone_sentinel_corr_attack_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     170,
+     174
+    ],
+    [
+     187,
+     320
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "stone_sentinel_corr_attack_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     191,
+     250
+    ],
+    [
+     320,
+     338
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "stone_sentinel_corr_attack_3.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     180,
+     238
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "stone_sentinel_corr_attack_4.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     186,
+     251
+    ],
+    [
+     286,
+     345
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  }
+ ],
+ "shadow_priest/cast": [
+  {
+   "tep": "shadow_priest_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     188,
+     190
+    ],
+    [
+     195,
+     205
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     354,
+     356
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_cast_1.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     175,
+     196
+    ],
+    [
+     206,
+     212
+    ],
+    [
+     345,
+     349
+    ],
+    [
+     363,
+     365
+    ]
+   ],
+   "max_alpha_phia_duoi": 99
+  },
+  {
+   "tep": "shadow_priest_corr_cast_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     182,
+     191
+    ],
+    [
+     206,
+     209
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_cast_3.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     186,
+     195
+    ],
+    [
+     206,
+     211
+    ],
+    [
+     328,
+     332
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_cast_4.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     173,
+     195
+    ],
+    [
+     205,
+     211
+    ],
+    [
+     328,
+     334
+    ],
+    [
+     347,
+     349
+    ]
+   ],
+   "max_alpha_phia_duoi": 87
+  }
+ ],
+ "shadow_priest/hurt": [
+  {
+   "tep": "shadow_priest_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     188,
+     190
+    ],
+    [
+     195,
+     205
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     354,
+     356
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_hurt_1.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     157,
+     178
+    ],
+    [
+     189,
+     194
+    ],
+    [
+     302,
+     305
+    ]
+   ],
+   "max_alpha_phia_duoi": 81
+  },
+  {
+   "tep": "shadow_priest_corr_hurt_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     171,
+     179
+    ],
+    [
+     194,
+     197
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_hurt_3.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     127,
+     129
+    ],
+    [
+     161,
+     184
+    ],
+    [
+     197,
+     201
+    ],
+    [
+     400,
+     407
+    ]
+   ],
+   "max_alpha_phia_duoi": 72
+  },
+  {
+   "tep": "shadow_priest_corr_hurt_4.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     157,
+     178
+    ],
+    [
+     189,
+     195
+    ],
+    [
+     310,
+     313
+    ]
+   ],
+   "max_alpha_phia_duoi": 90
+  }
+ ],
+ "shadow_priest/ultimate": [
+  {
+   "tep": "shadow_priest_corr_idle_1.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     188,
+     190
+    ],
+    [
+     195,
+     205
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     354,
+     356
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_ultimate_1.png",
+   "hang": [
+    480,
+    490
+   ],
+   "tiep_dat": [
+    [
+     156,
+     158
+    ],
+    [
+     386,
+     417
+    ],
+    [
+     441,
+     453
+    ],
+    [
+     471,
+     476
+    ]
+   ],
+   "max_alpha_phia_duoi": 103
+  },
+  {
+   "tep": "shadow_priest_corr_ultimate_2.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     207,
+     214
+    ],
+    [
+     227,
+     230
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_ultimate_3.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     142,
+     174
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "shadow_priest_corr_ultimate_4.png",
+   "hang": [
+    481,
+    491
+   ],
+   "tiep_dat": [
+    [
+     144,
+     163
+    ],
+    [
+     174,
+     180
+    ],
+    [
+     282,
+     288
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  }
+ ],
+ "guard_crooked_mirror/hurt": [
+  {
+   "tep": "guard_crooked_mirror_corr_idle_1.png",
+   "hang": [
+    949,
+    959
+   ],
+   "tiep_dat": [
+    [
+     408,
+     421
+    ],
+    [
+     435,
+     438
+    ],
+    [
+     443,
+     452
+    ],
+    [
+     478,
+     481
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "guard_crooked_mirror_corr_hurt_1.png",
+   "hang": [
+    948,
+    958
+   ],
+   "tiep_dat": [
+    [
+     335,
+     340
+    ],
+    [
+     344,
+     416
+    ],
+    [
+     465,
+     525
+    ],
+    [
+     535,
+     537
+    ]
+   ],
+   "max_alpha_phia_duoi": 120
+  },
+  {
+   "tep": "guard_crooked_mirror_corr_hurt_2.png",
+   "hang": [
+    949,
+    959
+   ],
+   "tiep_dat": [
+    [
+     413,
+     418
+    ],
+    [
+     423,
+     498
+    ]
+   ],
+   "max_alpha_phia_duoi": 0
+  },
+  {
+   "tep": "guard_crooked_mirror_corr_hurt_3.png",
+   "hang": [
+    948,
+    958
+   ],
+   "tiep_dat": [
+    [
+     348,
+     431
+    ],
+    [
+     474,
+     523
+    ],
+    [
+     533,
+     536
+    ],
+    [
+     546,
+     548
+    ]
+   ],
+   "max_alpha_phia_duoi": 124
+  },
+  {
+   "tep": "guard_crooked_mirror_corr_hurt_4.png",
+   "hang": [
+    948,
+    958
+   ],
+   "tiep_dat": [
+    [
+     330,
+     333
+    ],
+    [
+     346,
+     411
+    ],
+    [
+     463,
+     473
+    ],
+    [
+     475,
+     482
+    ],
+    [
+     486,
+     509
+    ],
+    [
+     519,
+     522
+    ],
+    [
+     532,
+     534
+    ],
+    [
+     656,
+     683
+    ]
+   ],
+   "max_alpha_phia_duoi": 108
+  }
+ ]
+}

@@ -1,0 +1,2377 @@
+{
+ "thong_ke": {
+  "dir": "art_inbox/.codex/sobi-monsters/ket-qua/08/lamp_eater",
+  "frames": 80,
+  "points": 24,
+  "other": {
+   "lamp_eater_corr_p1_map.png": "45357b4fac378f6aa809c68168b4d48c36dc63ab288ab7a1ed91b47ac3981d1b"
+  },
+  "master": "lamp_eater_corr_p1_master.png",
+  "status": "Đạt tĩnh",
+  "note": "Pha 2 có hai đèn trên lưng. Các đèn xích nhỏ bị giản lược ở một số khung đánh và tuyệt kỹ. Phát từ hàm trên hoặc vùng đèn bụng.",
+  "record": {
+   "id": "lamp_eater",
+   "ten": "Kẻ Nuốt Đèn",
+   "goi": "08",
+   "so_anh_goc": 27,
+   "so_anh_thanh_tay": 1,
+   "master": "lamp_eater_corr_p1_master.png",
+   "hanh_dong_dat": [
+    "p1_intro",
+    "p1_idle",
+    "p1_attack",
+    "p1_guard",
+    "p1_cast",
+    "p1_hurt",
+    "p1_stun",
+    "p1_dodge",
+    "p1_ultimate",
+    "p1_victory",
+    "p1_ko",
+    "p2_transform",
+    "p2_idle",
+    "p2_attack",
+    "p2_guard",
+    "p2_cast",
+    "p2_hurt",
+    "p2_stun",
+    "p2_ultimate",
+    "p2_ko"
+   ],
+   "hanh_dong_thieu": [],
+   "ngoai_tran_dat": [
+    "p1_map"
+   ],
+   "ngoai_tran_thieu": [],
+   "so_anh_cat_tran": 81,
+   "luot_tao": {
+    "pure_sheet": 1,
+    "corr_master": 1,
+    "corr_p1_map": 1,
+    "corr_p2_master": 1,
+    "corr_p1_intro_sheet": 1,
+    "corr_p1_idle_sheet": 1,
+    "corr_p1_attack_sheet": 1,
+    "corr_p1_guard_sheet": 1,
+    "corr_p1_cast_sheet": 1,
+    "corr_p1_hurt_sheet": 1,
+    "corr_p1_stun_sheet": 1,
+    "corr_p1_dodge_sheet": 1,
+    "corr_p1_ultimate_sheet": 1,
+    "corr_p1_victory_sheet": 1,
+    "corr_p1_ko_sheet": 1,
+    "corr_p2_transform_sheet": 2,
+    "corr_p2_idle_sheet": 2,
+    "corr_p2_attack_sheet": 1,
+    "corr_p2_guard_sheet": 1,
+    "corr_p2_cast_sheet": 1,
+    "corr_p2_hurt_sheet": 1,
+    "corr_p2_stun_sheet": 1,
+    "corr_p2_ultimate_sheet": 2,
+    "corr_p2_ko_sheet": 1
+   }
+  }
+ },
+ "kiem": [
+  {
+   "file": "lamp_eater_corr_p1_intro_1.png",
+   "hanh_dong": "p1_intro",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    272,
+    597,
+    750,
+    960
+   ],
+   "sha256": "de69df8ef582feeca7eed6d86a58b02157f88b6e0d300f0e28e6a2bee53e8d40",
+   "ty_le": 0.8756823703905844,
+   "chieu_cao": 363
+  },
+  {
+   "file": "lamp_eater_corr_p1_intro_2.png",
+   "hanh_dong": "p1_intro",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    270,
+    559,
+    756,
+    960
+   ],
+   "sha256": "810901485dc03205883a34c6f2b6a9e557b1c570b9fca4569504d679df569815",
+   "ty_le": 0.8756823703905844,
+   "chieu_cao": 401
+  },
+  {
+   "file": "lamp_eater_corr_p1_intro_3.png",
+   "hanh_dong": "p1_intro",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    386,
+    528,
+    870,
+    960
+   ],
+   "sha256": "e75e281a466bfd4f6fe07434e88604b4eda383a4cc23fdcd326889a816e52d37",
+   "ty_le": 0.8756823703905844,
+   "chieu_cao": 432
+  },
+  {
+   "file": "lamp_eater_corr_p1_intro_4.png",
+   "hanh_dong": "p1_intro",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    262,
+    549,
+    762,
+    960
+   ],
+   "sha256": "aefa5fe4ad68fdfeb8f47555de478b130bcc5c61c5eb730a9a84f8b4bd9e78bc",
+   "ty_le": 0.8756823703905844,
+   "chieu_cao": 411
+  },
+  {
+   "file": "lamp_eater_corr_p1_idle_1.png",
+   "hanh_dong": "p1_idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    266,
+    547,
+    750,
+    960
+   ],
+   "sha256": "ec4f5f1d7f31c17ae85d3feb69173306f426d7f3ab3b38a78e18b4cfc641636f",
+   "ty_le": 0.8437119945292451,
+   "chieu_cao": 413
+  },
+  {
+   "file": "lamp_eater_corr_p1_idle_2.png",
+   "hanh_dong": "p1_idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    271,
+    542,
+    751,
+    960
+   ],
+   "sha256": "b367d7955541be0c17b83c571fe239e87ed933273a538133ff5536a70756b3a1",
+   "ty_le": 0.8437119945292451,
+   "chieu_cao": 418
+  },
+  {
+   "file": "lamp_eater_corr_p1_idle_3.png",
+   "hanh_dong": "p1_idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    266,
+    550,
+    750,
+    960
+   ],
+   "sha256": "c44e89e8f8a3a89a371fd4bd27409723c3053052b0abc4b517e7b8694daf0a12",
+   "ty_le": 0.8437119945292451,
+   "chieu_cao": 410
+  },
+  {
+   "file": "lamp_eater_corr_p1_idle_4.png",
+   "hanh_dong": "p1_idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    268,
+    549,
+    750,
+    960
+   ],
+   "sha256": "fa7590839d99a1e5ca77961604af02e44350585ea3492443a189e85c7724c97e",
+   "ty_le": 0.8437119945292451,
+   "chieu_cao": 411
+  },
+  {
+   "file": "lamp_eater_corr_p1_attack_1.png",
+   "hanh_dong": "p1_attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    723,
+    794
+   ],
+   "bbox": [
+    268,
+    525,
+    750,
+    960
+   ],
+   "sha256": "e06c1b843fe7d295d2b3f382b34eebac00b71fc2ff1e1967a50d44fa21f62d7d",
+   "ty_le": 0.9319339773322329,
+   "chieu_cao": 435
+  },
+  {
+   "file": "lamp_eater_corr_p1_attack_2.png",
+   "hanh_dong": "p1_attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    796,
+    695
+   ],
+   "bbox": [
+    369,
+    530,
+    919,
+    960
+   ],
+   "sha256": "0d800b0224cde13313977af2ec7910f1d9e20d0fc2ce2638c5a4bf2e3476eeb0",
+   "ty_le": 0.9319339773322329,
+   "chieu_cao": 430
+  },
+  {
+   "file": "lamp_eater_corr_p1_attack_3.png",
+   "hanh_dong": "p1_attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    767,
+    793
+   ],
+   "bbox": [
+    264,
+    564,
+    851,
+    960
+   ],
+   "sha256": "b8e418ed1087316bffa302af05536ec085e08d92784f11f8c4a8044068a8dc94",
+   "ty_le": 0.9319339773322329,
+   "chieu_cao": 396
+  },
+  {
+   "file": "lamp_eater_corr_p1_attack_4.png",
+   "hanh_dong": "p1_attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    736,
+    769
+   ],
+   "bbox": [
+    256,
+    544,
+    769,
+    960
+   ],
+   "sha256": "a2c7c6e1c4e96886557425984d9b2476e9305d1865f8a02d3db0443e4c5156da",
+   "ty_le": 0.9319339773322329,
+   "chieu_cao": 416
+  },
+  {
+   "file": "lamp_eater_corr_p1_guard_1.png",
+   "hanh_dong": "p1_guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    261,
+    534,
+    764,
+    960
+   ],
+   "sha256": "50502e923f5084f22f6c14ca5e09c8fb73d73377b933e1af405bba1221ab3c14",
+   "ty_le": 0.9191742311619397,
+   "chieu_cao": 426
+  },
+  {
+   "file": "lamp_eater_corr_p1_guard_2.png",
+   "hanh_dong": "p1_guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    359,
+    550,
+    810,
+    960
+   ],
+   "sha256": "67f548d6b8781b96748d11d7476414e13db85913d3a3e780502d84964b721c97",
+   "ty_le": 0.9191742311619397,
+   "chieu_cao": 410
+  },
+  {
+   "file": "lamp_eater_corr_p1_guard_3.png",
+   "hanh_dong": "p1_guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    353,
+    544,
+    774,
+    960
+   ],
+   "sha256": "fe7b903a58b4545164ee39c2d9949f81169b0f38a8ab6bebf0377c442be66172",
+   "ty_le": 0.9191742311619397,
+   "chieu_cao": 416
+  },
+  {
+   "file": "lamp_eater_corr_p1_guard_4.png",
+   "hanh_dong": "p1_guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    344,
+    520,
+    840,
+    960
+   ],
+   "sha256": "457c4c7bfe27bfb46f3e55576d1fb7651aef59bf3436ca5c8878de3edd78b72b",
+   "ty_le": 0.9191742311619397,
+   "chieu_cao": 440
+  },
+  {
+   "file": "lamp_eater_corr_p1_cast_1.png",
+   "hanh_dong": "p1_cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    681,
+    808
+   ],
+   "bbox": [
+    271,
+    549,
+    755,
+    960
+   ],
+   "sha256": "85ca7d4365d83cb8ca6db75fd50c423d8c1615a97c6bb850407b2333427ba606",
+   "ty_le": 0.9400702295913383,
+   "chieu_cao": 411
+  },
+  {
+   "file": "lamp_eater_corr_p1_cast_2.png",
+   "hanh_dong": "p1_cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    641,
+    682
+   ],
+   "bbox": [
+    270,
+    537,
+    734,
+    960
+   ],
+   "sha256": "d978218af400edbeb545e1fe938151b43932f52ea3cfedff4bbec3ca4bd4d31b",
+   "ty_le": 0.9400702295913383,
+   "chieu_cao": 423,
+   "sua_neo": {
+    "dx": -45,
+    "sha256_cu": "d8579a3e9bac9a9208cc63e32bf7ad7675d0d51fdf828944d50b5ff24c6a482a",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p1_cast_3.png",
+   "hanh_dong": "p1_cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    643,
+    721
+   ],
+   "bbox": [
+    269,
+    550,
+    796,
+    960
+   ],
+   "sha256": "64eda4e1984c202e2eddab9fa463a8aecf4c056395114da767f3df08a8302317",
+   "ty_le": 0.9400702295913383,
+   "chieu_cao": 410,
+   "sua_neo": {
+    "dx": -80,
+    "sha256_cu": "65b8f203fdebcdd9581cb96c208ce76fb5e3f3983ba98232ea963250775125d2",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p1_cast_4.png",
+   "hanh_dong": "p1_cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    701,
+    794
+   ],
+   "bbox": [
+    272,
+    551,
+    749,
+    960
+   ],
+   "sha256": "8d3ff5e5eaf3eef202e0612729422b8ae5367856fc8461cd40cfa7b2811ed5fe",
+   "ty_le": 0.9400702295913383,
+   "chieu_cao": 409
+  },
+  {
+   "file": "lamp_eater_corr_p1_hurt_1.png",
+   "hanh_dong": "p1_hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    269,
+    549,
+    754,
+    960
+   ],
+   "sha256": "1233f252ae640059706cae19a70f2de1f2161e02c6429c620d64768c894d06d5",
+   "ty_le": 0.9247175100936744,
+   "chieu_cao": 411
+  },
+  {
+   "file": "lamp_eater_corr_p1_hurt_2.png",
+   "hanh_dong": "p1_hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    391,
+    534,
+    858,
+    960
+   ],
+   "sha256": "f9c42a1c93c36f0961691ed464b16f2840a5fc2a4f28aaebcdc898e74adddd29",
+   "ty_le": 0.9247175100936744,
+   "chieu_cao": 426
+  },
+  {
+   "file": "lamp_eater_corr_p1_hurt_3.png",
+   "hanh_dong": "p1_hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    268,
+    563,
+    777,
+    960
+   ],
+   "sha256": "d89be24df3b4069bbef19372cca99b76cb6c9d9be5f2726371b3ba970e488e4f",
+   "ty_le": 0.9247175100936744,
+   "chieu_cao": 397
+  },
+  {
+   "file": "lamp_eater_corr_p1_hurt_4.png",
+   "hanh_dong": "p1_hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    266,
+    544,
+    759,
+    960
+   ],
+   "sha256": "d7734f4fa4e458df2fe621db83c295d76443c7bb39e4527b9a95a9cb23c4bb5b",
+   "ty_le": 0.9247175100936744,
+   "chieu_cao": 416
+  },
+  {
+   "file": "lamp_eater_corr_p1_stun_1.png",
+   "hanh_dong": "p1_stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    277,
+    545,
+    759,
+    960
+   ],
+   "sha256": "26a35ebaa9a6af1355e0a44f0b373fdd690e0479b2f2d8924b43cd906046fb28",
+   "ty_le": 0.9098806238498034,
+   "chieu_cao": 415
+  },
+  {
+   "file": "lamp_eater_corr_p1_stun_2.png",
+   "hanh_dong": "p1_stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    253,
+    574,
+    760,
+    960
+   ],
+   "sha256": "e06dddb808abb74a6e3dc9df0517cfe9fbbbf495fd0c69add8e2e55e0f89e8f3",
+   "ty_le": 0.9098806238498034,
+   "chieu_cao": 386
+  },
+  {
+   "file": "lamp_eater_corr_p1_stun_3.png",
+   "hanh_dong": "p1_stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    277,
+    548,
+    730,
+    960
+   ],
+   "sha256": "f0edad164a1262cb6ea2aa883c0f325f3c8f28769f9530242ffbdd28f073fab2",
+   "ty_le": 0.9098806238498034,
+   "chieu_cao": 412
+  },
+  {
+   "file": "lamp_eater_corr_p1_stun_4.png",
+   "hanh_dong": "p1_stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    271,
+    544,
+    753,
+    960
+   ],
+   "sha256": "9c3c36ed3ea91cd25b0f90ce3d98a9ae2adf6ba0abeb948e83acc40aaee3e06f",
+   "ty_le": 0.9098806238498034,
+   "chieu_cao": 416
+  },
+  {
+   "file": "lamp_eater_corr_p1_dodge_1.png",
+   "hanh_dong": "p1_dodge",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    244,
+    589,
+    773,
+    960
+   ],
+   "sha256": "d597215225568e1be9a9965311eed7c6849e5ce28b474512b47a9b99d315ece6",
+   "ty_le": 0.9312384704299776,
+   "chieu_cao": 371
+  },
+  {
+   "file": "lamp_eater_corr_p1_dodge_2.png",
+   "hanh_dong": "p1_dodge",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    310,
+    461,
+    796,
+    902
+   ],
+   "sha256": "dad34d65e611d1d24028ca50827b45513bff2f7f066b90d5fd603d0b8e1104b3",
+   "ty_le": 0.9312384704299776,
+   "chieu_cao": 441
+  },
+  {
+   "file": "lamp_eater_corr_p1_dodge_3.png",
+   "hanh_dong": "p1_dodge",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    331,
+    541,
+    825,
+    960
+   ],
+   "sha256": "5c279d18012dc816223eee88f3130aa9ad1412bbec13e7ffee9c1cb9f696685c",
+   "ty_le": 0.9312384704299776,
+   "chieu_cao": 419
+  },
+  {
+   "file": "lamp_eater_corr_p1_dodge_4.png",
+   "hanh_dong": "p1_dodge",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    260,
+    561,
+    768,
+    960
+   ],
+   "sha256": "38ee40c9177f37f73dab7e0a1631bcf22a5b12fa3108625a17b9010af32bb1b4",
+   "ty_le": 0.9312384704299776,
+   "chieu_cao": 399
+  },
+  {
+   "file": "lamp_eater_corr_p1_ultimate_1.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    596,
+    667
+   ],
+   "bbox": [
+    271,
+    541,
+    733,
+    960
+   ],
+   "sha256": "a7d6dd8bc0ad21c1661428c47fb15f6ddb9c91a04a1d03b136d95825e01278cf",
+   "ty_le": 0.898037007905029,
+   "chieu_cao": 419,
+   "sua_neo": {
+    "dx": -56,
+    "sha256_cu": "26e4978e94d699d21f6395cca3bbfb3db5efef1adff2cee4bd4efa4c6fac455d",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p1_ultimate_2.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    592,
+    624
+   ],
+   "bbox": [
+    272,
+    524,
+    698,
+    960
+   ],
+   "sha256": "f6af8c2c1050cff9a33ee5795a46dc7a7313616433f5390bc03b2f20ca80a815",
+   "ty_le": 0.898037007905029,
+   "chieu_cao": 436,
+   "sua_neo": {
+    "dx": -55,
+    "sha256_cu": "4f96065b27292cff623b8a030bca4312e3f3821d2b3ce4fe187e6557bacefa72",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p1_ultimate_3.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    711,
+    727
+   ],
+   "bbox": [
+    327,
+    559,
+    885,
+    960
+   ],
+   "sha256": "c905d8fde1efcf1e5d10f900d9442dfcdb3364397f5f8d7aa928a728e0cc4172",
+   "ty_le": 0.898037007905029,
+   "chieu_cao": 401
+  },
+  {
+   "file": "lamp_eater_corr_p1_ultimate_4.png",
+   "hanh_dong": "p1_ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    670,
+    817
+   ],
+   "bbox": [
+    274,
+    568,
+    757,
+    960
+   ],
+   "sha256": "02b5fe28a1608d43ef0013c6976e9be09584f494fd5c9f938ecfba5be57dc1b6",
+   "ty_le": 0.898037007905029,
+   "chieu_cao": 392
+  },
+  {
+   "file": "lamp_eater_corr_p1_victory_1.png",
+   "hanh_dong": "p1_victory",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    238,
+    576,
+    782,
+    960
+   ],
+   "sha256": "2cf7daca14de5c4fe95aa79a5f3e4a4e5d627fbda1e955be5eb6bf0942a3e012",
+   "ty_le": 1.0,
+   "chieu_cao": 384
+  },
+  {
+   "file": "lamp_eater_corr_p1_victory_2.png",
+   "hanh_dong": "p1_victory",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    348,
+    543,
+    889,
+    960
+   ],
+   "sha256": "19aeb1b3a79a65b3d4b1dc94565c8c5cc11d4a9b39d8d938d8333af6d797ca9b",
+   "ty_le": 1.0,
+   "chieu_cao": 417
+  },
+  {
+   "file": "lamp_eater_corr_p1_victory_3.png",
+   "hanh_dong": "p1_victory",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    257,
+    366,
+    800,
+    820
+   ],
+   "sha256": "0d604ce2e162d078c69463e381581649a426562cb9b93296021508c8495d0371",
+   "ty_le": 1.0,
+   "chieu_cao": 454
+  },
+  {
+   "file": "lamp_eater_corr_p1_victory_4.png",
+   "hanh_dong": "p1_victory",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    244,
+    543,
+    780,
+    960
+   ],
+   "sha256": "aee5695de61f7e9413ef3b05566a01b1894c82b411ed6ff1eaf25d510bf83e5c",
+   "ty_le": 1.0,
+   "chieu_cao": 417
+  },
+  {
+   "file": "lamp_eater_corr_p1_ko_1.png",
+   "hanh_dong": "p1_ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    378,
+    507,
+    895,
+    960
+   ],
+   "sha256": "797803f575444897a1ca8793b32a06240a1c28eefc8159c77a264472bcc921e1",
+   "ty_le": 0.9924234693652645,
+   "chieu_cao": 453
+  },
+  {
+   "file": "lamp_eater_corr_p1_ko_2.png",
+   "hanh_dong": "p1_ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    269,
+    526,
+    781,
+    960
+   ],
+   "sha256": "4ddfb19d4bccfe7143622ec8ac47e60e0c33e79d1e5c8c0fb8a88580cb879e44",
+   "ty_le": 0.9924234693652645,
+   "chieu_cao": 434
+  },
+  {
+   "file": "lamp_eater_corr_p1_ko_3.png",
+   "hanh_dong": "p1_ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    308,
+    568,
+    856,
+    960
+   ],
+   "sha256": "0035ac5d1f90138f4fa4c7f2644b5264850bfb792a4aaa877fe1e677c83a8b37",
+   "ty_le": 0.9924234693652645,
+   "chieu_cao": 392
+  },
+  {
+   "file": "lamp_eater_corr_p1_ko_4.png",
+   "hanh_dong": "p1_ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    311,
+    610,
+    867,
+    960
+   ],
+   "sha256": "fffece80c2398a30c68f74d7a7c756e71cdac35c347b9d4e61c13d9ddc246554",
+   "ty_le": 0.9924234693652645,
+   "chieu_cao": 350
+  },
+  {
+   "file": "lamp_eater_corr_p2_transform_1.png",
+   "hanh_dong": "p2_transform",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    272,
+    577,
+    758,
+    960
+   ],
+   "sha256": "dbbab6b3fb5fc37b718b2e0b9f607e0ce11e40f14f83d38750e0dd6eac1bfad2",
+   "ty_le": 0.9078996665858241,
+   "chieu_cao": 383
+  },
+  {
+   "file": "lamp_eater_corr_p2_transform_2.png",
+   "hanh_dong": "p2_transform",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    256,
+    581,
+    755,
+    960
+   ],
+   "sha256": "d9d732ef8d6bbaabdb7fc4e7e496ca70f0a9a9e84a87e3174318c4400e82cc62",
+   "ty_le": 0.9078996665858241,
+   "chieu_cao": 379
+  },
+  {
+   "file": "lamp_eater_corr_p2_transform_3.png",
+   "hanh_dong": "p2_transform",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    314,
+    489,
+    795,
+    960
+   ],
+   "sha256": "5f489b16e45f6e46e8ec7225e8cbe055fcccbf18adc1025cb97c3ba3b0df378d",
+   "ty_le": 0.9078996665858241,
+   "chieu_cao": 471
+  },
+  {
+   "file": "lamp_eater_corr_p2_transform_4.png",
+   "hanh_dong": "p2_transform",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    259,
+    570,
+    763,
+    960
+   ],
+   "sha256": "194ffdb65c4adbe807067d61b5bfa597e599e8cadb5b388a17df8e9e5e27af37",
+   "ty_le": 0.9078996665858241,
+   "chieu_cao": 390
+  },
+  {
+   "file": "lamp_eater_corr_p2_idle_1.png",
+   "hanh_dong": "p2_idle",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    270,
+    564,
+    757,
+    960
+   ],
+   "sha256": "9a9a622f6d7f3a85eacf790c1e3c0e19a473259d0b3394e4ad8750b13b270f0e",
+   "ty_le": 0.9143517038455445,
+   "chieu_cao": 396
+  },
+  {
+   "file": "lamp_eater_corr_p2_idle_2.png",
+   "hanh_dong": "p2_idle",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    272,
+    552,
+    757,
+    960
+   ],
+   "sha256": "8c9ad7e77b420c817985f2bcf575cef504586eb723b7f96654af0017d808a2b9",
+   "ty_le": 0.9143517038455445,
+   "chieu_cao": 408
+  },
+  {
+   "file": "lamp_eater_corr_p2_idle_3.png",
+   "hanh_dong": "p2_idle",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    269,
+    564,
+    757,
+    960
+   ],
+   "sha256": "c30dfea54a0119fda69f021c29dcb8afba88f4767ee2dd454fbe88058ad2779a",
+   "ty_le": 0.9143517038455445,
+   "chieu_cao": 396
+  },
+  {
+   "file": "lamp_eater_corr_p2_idle_4.png",
+   "hanh_dong": "p2_idle",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    271,
+    564,
+    757,
+    960
+   ],
+   "sha256": "805f8aefd01e59ecb282a1b8df488eceb5ddfef8adf1458bad62fd31f6fda548",
+   "ty_le": 0.9143517038455445,
+   "chieu_cao": 396
+  },
+  {
+   "file": "lamp_eater_corr_p2_attack_1.png",
+   "hanh_dong": "p2_attack",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    699,
+    850
+   ],
+   "bbox": [
+    261,
+    545,
+    794,
+    960
+   ],
+   "sha256": "410e9acc18b70352ab1a4b14aae13aadd8c7f6e8f09fbf5c4fd23883472e8464",
+   "ty_le": 0.9707426198623845,
+   "chieu_cao": 415
+  },
+  {
+   "file": "lamp_eater_corr_p2_attack_2.png",
+   "hanh_dong": "p2_attack",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    749,
+    709
+   ],
+   "bbox": [
+    338,
+    562,
+    904,
+    960
+   ],
+   "sha256": "66149090886479104d6ca5ac109ea8217fd471a0c504f446ba8c0afd00251eee",
+   "ty_le": 0.9707426198623845,
+   "chieu_cao": 398
+  },
+  {
+   "file": "lamp_eater_corr_p2_attack_3.png",
+   "hanh_dong": "p2_attack",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    703,
+    804
+   ],
+   "bbox": [
+    230,
+    586,
+    833,
+    960
+   ],
+   "sha256": "ba5ca362016582abd438b1031771c20081528a406274812125ae28ee31bfc476",
+   "ty_le": 0.9707426198623845,
+   "chieu_cao": 374
+  },
+  {
+   "file": "lamp_eater_corr_p2_attack_4.png",
+   "hanh_dong": "p2_attack",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    704,
+    797
+   ],
+   "bbox": [
+    275,
+    578,
+    786,
+    960
+   ],
+   "sha256": "15eda9f2ae3451b7275c4b2e47f6f376949c427c27567d40adc5de006f13a1ed",
+   "ty_le": 0.9707426198623845,
+   "chieu_cao": 382
+  },
+  {
+   "file": "lamp_eater_corr_p2_guard_1.png",
+   "hanh_dong": "p2_guard",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    285,
+    547,
+    757,
+    960
+   ],
+   "sha256": "d465028867891976b6b06840937d30eb91c4147dbbe7874dcdc54b1692358c56",
+   "ty_le": 0.8397249588537311,
+   "chieu_cao": 413
+  },
+  {
+   "file": "lamp_eater_corr_p2_guard_2.png",
+   "hanh_dong": "p2_guard",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    318,
+    554,
+    780,
+    960
+   ],
+   "sha256": "d7a7ebba537c181d3df2fee47574b88f1037b855271eb43ff88df8f5e08b2ddd",
+   "ty_le": 0.8397249588537311,
+   "chieu_cao": 406
+  },
+  {
+   "file": "lamp_eater_corr_p2_guard_3.png",
+   "hanh_dong": "p2_guard",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    307,
+    575,
+    742,
+    960
+   ],
+   "sha256": "262928efd1c65263f0359347aef8a5f4f40e3223d374de13a93acc779f2619c7",
+   "ty_le": 0.8397249588537311,
+   "chieu_cao": 385
+  },
+  {
+   "file": "lamp_eater_corr_p2_guard_4.png",
+   "hanh_dong": "p2_guard",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    364,
+    549,
+    833,
+    960
+   ],
+   "sha256": "995788cdb7d65cabdc112fb3dd57d8f8194c4b4babe3d748157a8f78117cd837",
+   "ty_le": 0.8397249588537311,
+   "chieu_cao": 411
+  },
+  {
+   "file": "lamp_eater_corr_p2_cast_1.png",
+   "hanh_dong": "p2_cast",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    531,
+    857
+   ],
+   "bbox": [
+    263,
+    566,
+    745,
+    960
+   ],
+   "sha256": "09eed3c4cf518c00c556c61d0571de14800e4afac22023bdf9c30f0254ff13e1",
+   "ty_le": 0.903589259626703,
+   "chieu_cao": 394,
+   "sua_neo": {
+    "dx": -94,
+    "sha256_cu": "68f0db4c2368faf4456613cce242163f007b36320879a8d63ef17fbfe720f0a3",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p2_cast_2.png",
+   "hanh_dong": "p2_cast",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    548,
+    801
+   ],
+   "bbox": [
+    265,
+    552,
+    741,
+    960
+   ],
+   "sha256": "fc45dd6eca0649ffb134692b28d7695b0f722e4d83d585d2eab0ce4bb5cf226f",
+   "ty_le": 0.903589259626703,
+   "chieu_cao": 408,
+   "sua_neo": {
+    "dx": -52,
+    "sha256_cu": "6e396f175c9a58175de45b1047184b8e99107eee3eeefd3ee57766b3a452c3e5",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p2_cast_3.png",
+   "hanh_dong": "p2_cast",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    592,
+    824
+   ],
+   "bbox": [
+    313,
+    551,
+    828,
+    960
+   ],
+   "sha256": "0ebe51d48f5a04e1e0de06535eb27b743677ef02319323ee0e18daded8fe1045",
+   "ty_le": 0.903589259626703,
+   "chieu_cao": 409
+  },
+  {
+   "file": "lamp_eater_corr_p2_cast_4.png",
+   "hanh_dong": "p2_cast",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    542,
+    845
+   ],
+   "bbox": [
+    269,
+    558,
+    754,
+    960
+   ],
+   "sha256": "cdb4ae406ddec321d1ed251050829e3387fa048d22d71f5f87f696e5a2521745",
+   "ty_le": 0.903589259626703,
+   "chieu_cao": 402
+  },
+  {
+   "file": "lamp_eater_corr_p2_hurt_1.png",
+   "hanh_dong": "p2_hurt",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    281,
+    561,
+    759,
+    960
+   ],
+   "sha256": "0f56a1e0544008695f85da57ebdb7eedc16eccf6e8fcb628a725fa48e561432c",
+   "ty_le": 0.9183604126676386,
+   "chieu_cao": 399
+  },
+  {
+   "file": "lamp_eater_corr_p2_hurt_2.png",
+   "hanh_dong": "p2_hurt",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    388,
+    554,
+    865,
+    960
+   ],
+   "sha256": "caa219354f4908088e16be0e289343225e3ffe2aa968551c8d0358245fe4e24b",
+   "ty_le": 0.9183604126676386,
+   "chieu_cao": 406
+  },
+  {
+   "file": "lamp_eater_corr_p2_hurt_3.png",
+   "hanh_dong": "p2_hurt",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    271,
+    578,
+    765,
+    960
+   ],
+   "sha256": "98acd2a8656f5f0bc7c2ef89d5d34f058dc1f960a68a9f1c109fa1055617ee51",
+   "ty_le": 0.9183604126676386,
+   "chieu_cao": 382
+  },
+  {
+   "file": "lamp_eater_corr_p2_hurt_4.png",
+   "hanh_dong": "p2_hurt",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    266,
+    560,
+    759,
+    960
+   ],
+   "sha256": "ee3a9971a4769ddbb5c27978ac68ff2610fd78995ec743b0150afbe9e627a187",
+   "ty_le": 0.9183604126676386,
+   "chieu_cao": 400
+  },
+  {
+   "file": "lamp_eater_corr_p2_stun_1.png",
+   "hanh_dong": "p2_stun",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    274,
+    553,
+    774,
+    960
+   ],
+   "sha256": "d5ba5e00050335911ea749068d4b2c796ff0146813b4744683617c63b57a5882",
+   "ty_le": 0.9199530544784839,
+   "chieu_cao": 407
+  },
+  {
+   "file": "lamp_eater_corr_p2_stun_2.png",
+   "hanh_dong": "p2_stun",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    249,
+    583,
+    758,
+    960
+   ],
+   "sha256": "0a39759d1302a7a0d5a40a3bfd1b644b1418238e8a99dec570e35b997da12f56",
+   "ty_le": 0.9199530544784839,
+   "chieu_cao": 377
+  },
+  {
+   "file": "lamp_eater_corr_p2_stun_3.png",
+   "hanh_dong": "p2_stun",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    267,
+    548,
+    734,
+    960
+   ],
+   "sha256": "5c5dfd4b3b7b30fc5b42e2b647f003e1855e8b4b29d27e1ad3ffed4945745478",
+   "ty_le": 0.9199530544784839,
+   "chieu_cao": 412
+  },
+  {
+   "file": "lamp_eater_corr_p2_stun_4.png",
+   "hanh_dong": "p2_stun",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    274,
+    553,
+    764,
+    960
+   ],
+   "sha256": "ea4b7981af594e8ff8ba23c5d52dacef93e8ccc87b9838dfb6831bcbb55eda41",
+   "ty_le": 0.9199530544784839,
+   "chieu_cao": 407
+  },
+  {
+   "file": "lamp_eater_corr_p2_ultimate_1.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    572,
+    839
+   ],
+   "bbox": [
+    271,
+    495,
+    748,
+    960
+   ],
+   "sha256": "21249163d01cfcdffd3e52ecf87a2d0b89443d2cef0a6cd80b734e7b23076e8e",
+   "ty_le": 0.8814446865062233,
+   "chieu_cao": 465,
+   "sua_neo": {
+    "dx": -44,
+    "sha256_cu": "4af97142f1c1feccdbedda1c429becc2d49b14bedef515fdbaa86a1fb517280f",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p2_ultimate_2.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    558,
+    825
+   ],
+   "bbox": [
+    271,
+    495,
+    702,
+    960
+   ],
+   "sha256": "958ca736627a5bfff382d430135f05551cc123c9800b1fcd8761c6af9a49ac11",
+   "ty_le": 0.8814446865062233,
+   "chieu_cao": 465,
+   "sua_neo": {
+    "dx": -57,
+    "sha256_cu": "7f721e7778208487ce0bacbd171bb03c9cb4304ed9255b23f111e72f12ce64dc",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
+  },
+  {
+   "file": "lamp_eater_corr_p2_ultimate_3.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    610,
+    881
+   ],
+   "bbox": [
+    323,
+    573,
+    860,
+    960
+   ],
+   "sha256": "7fce80757665f343872781c8b9f0a1cf697be9ebd70b8c8590307ad97acaf14d",
+   "ty_le": 0.8814446865062233,
+   "chieu_cao": 387
+  },
+  {
+   "file": "lamp_eater_corr_p2_ultimate_4.png",
+   "hanh_dong": "p2_ultimate",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "diem_phat": [
+    558,
+    878
+   ],
+   "bbox": [
+    268,
+    592,
+    761,
+    960
+   ],
+   "sha256": "7be29315ffbdf37491c4839c2cc8d4bba74653bab50cd9fd98a998f960ca5c44",
+   "ty_le": 0.8814446865062233,
+   "chieu_cao": 368
+  },
+  {
+   "file": "lamp_eater_corr_p2_ko_1.png",
+   "hanh_dong": "p2_ko",
+   "o": 1,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    382,
+    531,
+    880,
+    960
+   ],
+   "sha256": "cbae2ae8fd4c4b8328127612ea3d6621941d9481d3d1c2b87fd531b9cb20e8ee",
+   "ty_le": 0.9560834006890011,
+   "chieu_cao": 429
+  },
+  {
+   "file": "lamp_eater_corr_p2_ko_2.png",
+   "hanh_dong": "p2_ko",
+   "o": 2,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    272,
+    548,
+    773,
+    960
+   ],
+   "sha256": "ff6523d7cfe818d7e66bf3fde89ab0b6085abcbe9aad3553768d9636746a7988",
+   "ty_le": 0.9560834006890011,
+   "chieu_cao": 412
+  },
+  {
+   "file": "lamp_eater_corr_p2_ko_3.png",
+   "hanh_dong": "p2_ko",
+   "o": 3,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    251,
+    583,
+    785,
+    960
+   ],
+   "sha256": "464bae40a87cb255a301684bad0be23fed0f95126a810752c82ea445b85c3d72",
+   "ty_le": 0.9560834006890011,
+   "chieu_cao": 377
+  },
+  {
+   "file": "lamp_eater_corr_p2_ko_4.png",
+   "hanh_dong": "p2_ko",
+   "o": 4,
+   "chan": [
+    512,
+    960
+   ],
+   "bbox": [
+    256,
+    640,
+    796,
+    960
+   ],
+   "sha256": "fae4e7ca100ba51437b22c2ff8479f9b934c401a9fa42fc0ce8497f206fe41eb",
+   "ty_le": 0.9560834006890011,
+   "chieu_cao": 320
+  }
+ ],
+ "can_xem": [],
+ "so_sanh": [
+  [
+   0.18499,
+   "p1_idle",
+   1,
+   4
+  ],
+  [
+   0.27149,
+   "p2_idle",
+   3,
+   4
+  ],
+  [
+   0.27521,
+   "p1_idle",
+   1,
+   3
+  ],
+  [
+   0.28047,
+   "p2_idle",
+   1,
+   4
+  ],
+  [
+   0.28408,
+   "p1_idle",
+   3,
+   4
+  ],
+  [
+   0.37568,
+   "p2_idle",
+   1,
+   3
+  ],
+  [
+   0.40509,
+   "p2_stun",
+   1,
+   4
+  ],
+  [
+   0.41421,
+   "p2_transform",
+   1,
+   2
+  ],
+  [
+   0.43235,
+   "p1_hurt",
+   1,
+   4
+  ],
+  [
+   0.43421,
+   "p1_stun",
+   1,
+   4
+  ],
+  [
+   0.49367,
+   "p1_intro",
+   2,
+   4
+  ],
+  [
+   0.50588,
+   "p1_cast",
+   1,
+   4
+  ],
+  [
+   0.55684,
+   "p1_attack",
+   1,
+   4
+  ],
+  [
+   0.56408,
+   "p2_transform",
+   1,
+   4
+  ],
+  [
+   0.5647,
+   "p1_guard",
+   2,
+   3
+  ],
+  [
+   0.57077,
+   "p2_transform",
+   2,
+   4
+  ],
+  [
+   0.59641,
+   "p2_hurt",
+   1,
+   4
+  ],
+  [
+   0.60936,
+   "p1_idle",
+   2,
+   3
+  ],
+  [
+   0.61394,
+   "p1_idle",
+   2,
+   4
+  ],
+  [
+   0.62369,
+   "p2_attack",
+   1,
+   4
+  ],
+  [
+   0.62677,
+   "p2_idle",
+   1,
+   2
+  ],
+  [
+   0.63096,
+   "p2_idle",
+   2,
+   3
+  ],
+  [
+   0.6325,
+   "p1_idle",
+   1,
+   2
+  ],
+  [
+   0.64215,
+   "p2_idle",
+   2,
+   4
+  ],
+  [
+   0.64324,
+   "p1_ultimate",
+   1,
+   2
+  ],
+  [
+   0.67347,
+   "p2_cast",
+   2,
+   3
+  ],
+  [
+   0.70607,
+   "p1_hurt",
+   1,
+   3
+  ],
+  [
+   0.71359,
+   "p2_ultimate",
+   1,
+   2
+  ],
+  [
+   0.71897,
+   "p1_victory",
+   1,
+   4
+  ],
+  [
+   0.73438,
+   "p1_ko",
+   3,
+   4
+  ],
+  [
+   0.73945,
+   "p1_hurt",
+   3,
+   4
+  ],
+  [
+   0.75083,
+   "p2_ko",
+   3,
+   4
+  ],
+  [
+   0.77196,
+   "p2_guard",
+   2,
+   3
+  ],
+  [
+   0.77373,
+   "p2_hurt",
+   3,
+   4
+  ],
+  [
+   0.81114,
+   "p2_hurt",
+   1,
+   3
+  ],
+  [
+   0.81255,
+   "p1_dodge",
+   1,
+   4
+  ],
+  [
+   0.81909,
+   "p1_stun",
+   3,
+   4
+  ],
+  [
+   0.8247,
+   "p2_guard",
+   1,
+   3
+  ],
+  [
+   0.82785,
+   "p1_cast",
+   2,
+   3
+  ],
+  [
+   0.83292,
+   "p2_ko",
+   2,
+   3
+  ],
+  [
+   0.84377,
+   "p1_stun",
+   1,
+   3
+  ],
+  [
+   0.86261,
+   "p1_guard",
+   2,
+   4
+  ],
+  [
+   0.86935,
+   "p1_intro",
+   1,
+   4
+  ],
+  [
+   0.88275,
+   "p1_ultimate",
+   1,
+   3
+  ],
+  [
+   0.88356,
+   "p1_ultimate",
+   2,
+   3
+  ],
+  [
+   0.90192,
+   "p1_guard",
+   3,
+   4
+  ],
+  [
+   0.90333,
+   "p2_guard",
+   1,
+   2
+  ],
+  [
+   0.90594,
+   "p2_stun",
+   3,
+   4
+  ],
+  [
+   0.92062,
+   "p1_intro",
+   1,
+   2
+  ],
+  [
+   0.93776,
+   "p2_stun",
+   1,
+   3
+  ],
+  [
+   0.94305,
+   "p1_stun",
+   2,
+   4
+  ],
+  [
+   0.9524,
+   "p1_stun",
+   1,
+   2
+  ],
+  [
+   0.95317,
+   "p1_cast",
+   1,
+   2
+  ],
+  [
+   0.9594,
+   "p2_stun",
+   2,
+   4
+  ],
+  [
+   0.96241,
+   "p2_attack",
+   3,
+   4
+  ],
+  [
+   0.96475,
+   "p2_attack",
+   1,
+   3
+  ],
+  [
+   0.96526,
+   "p1_cast",
+   2,
+   4
+  ],
+  [
+   0.98722,
+   "p2_ultimate",
+   1,
+   3
+  ],
+  [
+   1.00099,
+   "p2_guard",
+   2,
+   4
+  ],
+  [
+   1.01143,
+   "p2_stun",
+   1,
+   2
+  ],
+  [
+   1.01717,
+   "p2_cast",
+   1,
+   2
+  ],
+  [
+   1.02321,
+   "p1_ko",
+   2,
+   3
+  ],
+  [
+   1.02845,
+   "p2_ultimate",
+   2,
+   3
+  ],
+  [
+   1.0302,
+   "p1_stun",
+   2,
+   3
+  ],
+  [
+   1.03121,
+   "p2_cast",
+   3,
+   4
+  ],
+  [
+   1.05323,
+   "p1_attack",
+   3,
+   4
+  ],
+  [
+   1.05991,
+   "p1_guard",
+   1,
+   3
+  ],
+  [
+   1.06184,
+   "p1_dodge",
+   3,
+   4
+  ],
+  [
+   1.06268,
+   "p2_ko",
+   2,
+   4
+  ],
+  [
+   1.07615,
+   "p2_cast",
+   2,
+   4
+  ],
+  [
+   1.07976,
+   "p1_ultimate",
+   1,
+   4
+  ],
+  [
+   1.08557,
+   "p2_cast",
+   1,
+   3
+  ],
+  [
+   1.08799,
+   "p1_attack",
+   1,
+   3
+  ],
+  [
+   1.11716,
+   "p1_ko",
+   2,
+   4
+  ],
+  [
+   1.12988,
+   "p2_attack",
+   2,
+   3
+  ],
+  [
+   1.13124,
+   "p1_cast",
+   1,
+   3
+  ],
+  [
+   1.13591,
+   "p2_stun",
+   2,
+   3
+  ],
+  [
+   1.13753,
+   "p1_cast",
+   3,
+   4
+  ],
+  [
+   1.14479,
+   "p1_guard",
+   1,
+   2
+  ],
+  [
+   1.1552,
+   "p1_ultimate",
+   2,
+   4
+  ],
+  [
+   1.16544,
+   "p1_ultimate",
+   3,
+   4
+  ],
+  [
+   1.16845,
+   "p2_guard",
+   3,
+   4
+  ],
+  [
+   1.17213,
+   "p1_guard",
+   1,
+   4
+  ],
+  [
+   1.17461,
+   "p2_guard",
+   1,
+   4
+  ],
+  [
+   1.18406,
+   "p2_ultimate",
+   1,
+   4
+  ],
+  [
+   1.19771,
+   "p2_cast",
+   1,
+   4
+  ],
+  [
+   1.19962,
+   "p2_ultimate",
+   3,
+   4
+  ],
+  [
+   1.21028,
+   "p1_dodge",
+   1,
+   3
+  ],
+  [
+   1.24779,
+   "p1_ko",
+   1,
+   3
+  ],
+  [
+   1.25285,
+   "p2_attack",
+   1,
+   2
+  ],
+  [
+   1.25733,
+   "p2_attack",
+   2,
+   4
+  ],
+  [
+   1.25943,
+   "p2_transform",
+   3,
+   4
+  ],
+  [
+   1.26841,
+   "p1_attack",
+   2,
+   3
+  ],
+  [
+   1.27882,
+   "p1_intro",
+   3,
+   4
+  ],
+  [
+   1.29381,
+   "p2_ultimate",
+   2,
+   4
+  ],
+  [
+   1.29386,
+   "p2_transform",
+   1,
+   3
+  ],
+  [
+   1.29965,
+   "p1_victory",
+   2,
+   4
+  ],
+  [
+   1.30097,
+   "p2_ko",
+   1,
+   2
+  ],
+  [
+   1.31265,
+   "p2_hurt",
+   1,
+   2
+  ],
+  [
+   1.31588,
+   "p2_transform",
+   2,
+   3
+  ],
+  [
+   1.31888,
+   "p1_ko",
+   1,
+   2
+  ],
+  [
+   1.327,
+   "p2_hurt",
+   2,
+   4
+  ],
+  [
+   1.32761,
+   "p1_hurt",
+   1,
+   2
+  ],
+  [
+   1.3314,
+   "p1_dodge",
+   2,
+   3
+  ],
+  [
+   1.33272,
+   "p1_intro",
+   2,
+   3
+  ],
+  [
+   1.36516,
+   "p1_hurt",
+   2,
+   4
+  ],
+  [
+   1.36864,
+   "p1_victory",
+   1,
+   2
+  ],
+  [
+   1.36932,
+   "p1_intro",
+   1,
+   3
+  ],
+  [
+   1.37747,
+   "p2_hurt",
+   2,
+   3
+  ],
+  [
+   1.38369,
+   "p1_hurt",
+   2,
+   3
+  ],
+  [
+   1.41814,
+   "p1_dodge",
+   2,
+   4
+  ],
+  [
+   1.42188,
+   "p1_ko",
+   1,
+   4
+  ],
+  [
+   1.42313,
+   "p1_attack",
+   2,
+   4
+  ],
+  [
+   1.43164,
+   "p2_ko",
+   1,
+   3
+  ],
+  [
+   1.47356,
+   "p1_attack",
+   1,
+   2
+  ],
+  [
+   1.56938,
+   "p2_ko",
+   1,
+   4
+  ],
+  [
+   1.60552,
+   "p1_dodge",
+   1,
+   2
+  ],
+  [
+   1.88958,
+   "p1_victory",
+   3,
+   4
+  ],
+  [
+   1.91863,
+   "p1_victory",
+   2,
+   3
+  ],
+  [
+   1.95628,
+   "p1_victory",
+   1,
+   3
+  ]
+ ],
+ "canh_bao": []
+}

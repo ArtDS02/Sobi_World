@@ -8,6 +8,8 @@
 
 ## 0. Sources and their weight
 
+**Layout từ 2026-11-26.** [Decision 066](../docs/decisions/066-soft-outline-layout-style.md) quy định nét và bóng cho công trình, đạo cụ và khuôn trong cảnh. Dùng máy xay, thùng ủ, vòi tưới cấp gốc, ô đất và cây đã duyệt ở Garden để đối chiếu. Viền mảnh theo màu vật liệu, bỏ đế trang trí. Bóng công trình và khuôn theo chân từ code. Lấy màu và ánh sáng theo nền của từng khu và mẫu. Các quy tắc định dạng vẫn theo tiêu chuẩn sản xuất.
+
 | Rank | Source | Role |
 |---|---|---|
 | 1 | Art standard §1 (master style text) + this file | Project art direction |
@@ -73,7 +75,7 @@ Measured on `pig_classic` (height ear-tip → hoof = H ≈ 330 px on the 512 can
 |---|---|
 | Pigs (+ sleep) | Side body facing right, head 3/4 (above). Left = runtime flip |
 | Cosmetics (post-v1) | Side view facing right, angled to sit on the pig |
-| Buildings / props | Three-quarter from slightly above, own grass patch + contact shadow (art standard §4.3) |
+| Công trình / đạo cụ trong cảnh | Góc ba phần tư từ trên nhẹ. Bóng bám chân bằng code theo decision 066. |
 | FX / UI icons | Front-on, centred, no ground |
 
 ## 7. Reference change log
@@ -81,5 +83,6 @@ Measured on `pig_classic` (height ear-tip → hoof = H ≈ 330 px on the 512 can
 | Date | Change | Classification | Effect on this file |
 |---|---|---|---|
 | 2026-10-01 | Initial analysis of the 3 sheets | 2 CORE, 1 OUTLIER | Created |
+| 2026-10-12 | Sheets moved to `reference/sobi_farm/`; Sobi World mock-ups (`sobi_cloud/`, `sobi_world/`) registered. Owner decision: Sobi Farm is the canonical style for every Area | 9 CONTENT | None: §1–§5 unchanged; the mock-ups only hint at shapes/content |
 
 A new reference image is classified with `.claude/skills/image-to-asset/workflows/reference-analysis.md`. Only a CORE image may change §1–§5, and only by **adding** precision that the existing accepted pigs still satisfy (run `qa.mjs` on them after the edit) — never by moving the style.

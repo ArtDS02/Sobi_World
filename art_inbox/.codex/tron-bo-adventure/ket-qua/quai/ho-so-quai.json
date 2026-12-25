@@ -1,0 +1,382 @@
+[
+  {
+    "id": "stone_sentinel",
+    "file": "quai/stone_sentinel_map.png",
+    "huong": "phai",
+    "chan": [
+      304,
+      459
+    ],
+    "be_ngang_chan": 190
+  },
+  {
+    "id": "chimera_thornfang",
+    "file": "quai/chimera_thornfang_map.png",
+    "huong": "phai",
+    "chan": [
+      535,
+      710
+    ],
+    "be_ngang_chan": 790
+  },
+  {
+    "id": "tide_wraith",
+    "file": "quai/tide_wraith_map.png",
+    "huong": "phai",
+    "chan": [
+      142,
+      632
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "rune_wisp",
+    "file": "quai/rune_wisp_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      494
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "ember_idol",
+    "file": "quai/ember_idol_map.png",
+    "huong": "phai",
+    "chan": [
+      277,
+      630
+    ],
+    "be_ngang_chan": 396
+  },
+  {
+    "id": "wick_mouse",
+    "file": "quai/wick_mouse_map.png",
+    "huong": "phai",
+    "chan": [
+      293,
+      556
+    ],
+    "be_ngang_chan": 474
+  },
+  {
+    "id": "glass_moth",
+    "file": "quai/glass_moth_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      462
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "lamp_post_stork",
+    "file": "quai/lamp_post_stork_map.png",
+    "huong": "phai",
+    "chan": [
+      233,
+      632
+    ],
+    "be_ngang_chan": 253
+  },
+  {
+    "id": "soot_cat",
+    "file": "quai/soot_cat_map.png",
+    "huong": "phai",
+    "chan": [
+      353,
+      509
+    ],
+    "be_ngang_chan": 457
+  },
+  {
+    "id": "bell_tortoise",
+    "file": "quai/bell_tortoise_map.png",
+    "huong": "phai",
+    "chan": [
+      284,
+      591
+    ],
+    "be_ngang_chan": 508
+  },
+  {
+    "id": "dark_lamp_knight",
+    "file": "quai/dark_lamp_knight_map.png",
+    "huong": "phai",
+    "chan": [
+      192,
+      632
+    ],
+    "be_ngang_chan": 256
+  },
+  {
+    "id": "chimera_blackout",
+    "file": "quai/chimera_blackout_map.png",
+    "huong": "phai",
+    "chan": [
+      615,
+      674
+    ],
+    "be_ngang_chan": 684
+  },
+  {
+    "id": "chimera_first_wound",
+    "file": "quai/chimera_first_wound_map.png",
+    "huong": "phai",
+    "chan": [
+      407,
+      672
+    ],
+    "be_ngang_chan": 600
+  },
+  {
+    "id": "void_mite",
+    "file": "quai/void_mite_map.png",
+    "huong": "phai",
+    "chan": [
+      319,
+      458
+    ],
+    "be_ngang_chan": 618
+  },
+  {
+    "id": "void_stalker",
+    "file": "quai/void_stalker_map.png",
+    "huong": "phai",
+    "chan": [
+      330,
+      1002
+    ],
+    "be_ngang_chan": 482
+  },
+  {
+    "id": "mimic_coast",
+    "file": "quai/mimic_coast_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      550
+    ],
+    "be_ngang_chan": 548
+  },
+  {
+    "id": "cairn_spirit",
+    "file": "quai/cairn_spirit_map.png",
+    "huong": "phai",
+    "chan": [
+      321,
+      592
+    ],
+    "be_ngang_chan": 323
+  },
+  {
+    "id": "chimera_quakeback",
+    "file": "quai/chimera_quakeback_map.png",
+    "huong": "phai",
+    "chan": [
+      474,
+      650
+    ],
+    "be_ngang_chan": 915
+  },
+  {
+    "id": "cliff_rhino",
+    "file": "quai/cliff_rhino_map.png",
+    "huong": "phai",
+    "chan": [
+      275,
+      370
+    ],
+    "be_ngang_chan": 493
+  },
+  {
+    "id": "fossil_snail",
+    "file": "quai/fossil_snail_map.png",
+    "huong": "phai",
+    "chan": [
+      273,
+      405
+    ],
+    "be_ngang_chan": 448
+  },
+  {
+    "id": "pebble_mole",
+    "file": "quai/pebble_mole_map.png",
+    "huong": "phai",
+    "chan": [
+      324,
+      423
+    ],
+    "be_ngang_chan": 573
+  },
+  {
+    "id": "root_crawler",
+    "file": "quai/root_crawler_map.png",
+    "huong": "phai",
+    "chan": [
+      322,
+      364
+    ],
+    "be_ngang_chan": 610
+  },
+  {
+    "id": "shale_lizard",
+    "file": "quai/shale_lizard_map.png",
+    "huong": "phai",
+    "chan": [
+      335,
+      383
+    ],
+    "be_ngang_chan": 552
+  },
+  {
+    "id": "chimera_tempest",
+    "file": "quai/chimera_tempest_map.png",
+    "huong": "phai",
+    "chan": [
+      539,
+      740
+    ],
+    "be_ngang_chan": 805
+  },
+  {
+    "id": "cloud_puffer",
+    "file": "quai/cloud_puffer_map.png",
+    "huong": "phai",
+    "chan": [
+      288,
+      632
+    ],
+    "be_ngang_chan": 380
+  },
+  {
+    "id": "floating_mantis",
+    "file": "quai/floating_mantis_map.png",
+    "huong": "phai",
+    "chan": [
+      237,
+      632
+    ],
+    "be_ngang_chan": 320
+  },
+  {
+    "id": "kite_ray",
+    "file": "quai/kite_ray_map.png",
+    "huong": "phai",
+    "chan": [
+      343,
+      438
+    ],
+    "be_ngang_chan": 430
+  },
+  {
+    "id": "rod_crane",
+    "file": "quai/rod_crane_map.png",
+    "huong": "phai",
+    "chan": [
+      215,
+      610
+    ],
+    "be_ngang_chan": 280
+  },
+  {
+    "id": "spark_squirrel",
+    "file": "quai/spark_squirrel_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      590
+    ],
+    "be_ngang_chan": 530
+  },
+  {
+    "id": "storm_yak",
+    "file": "quai/storm_yak_map.png",
+    "huong": "phai",
+    "chan": [
+      301,
+      472
+    ],
+    "be_ngang_chan": 470
+  },
+  {
+    "id": "blind_stormbird",
+    "file": "quai/blind_stormbird_map.png",
+    "huong": "phai",
+    "chan": [
+      626,
+      635
+    ],
+    "be_ngang_chan": 482
+  },
+  {
+    "id": "guard_crooked_mirror",
+    "file": "quai/guard_crooked_mirror_map.png",
+    "huong": "phai",
+    "chan": [
+      205,
+      696
+    ],
+    "be_ngang_chan": 377
+  },
+  {
+    "id": "guard_hollow_armor",
+    "file": "quai/guard_hollow_armor_map.png",
+    "huong": "phai",
+    "chan": [
+      332,
+      979
+    ],
+    "be_ngang_chan": 530
+  },
+  {
+    "id": "guard_one_voice",
+    "file": "quai/guard_one_voice_map.png",
+    "huong": "phai",
+    "chan": [
+      512,
+      679
+    ],
+    "be_ngang_chan": 689
+  },
+  {
+    "id": "lamp_eater",
+    "file": "quai/lamp_eater_map.png",
+    "huong": "phai",
+    "chan": [
+      521,
+      708
+    ],
+    "be_ngang_chan": 925
+  },
+  {
+    "id": "rooted_colossus",
+    "file": "quai/rooted_colossus_map.png",
+    "huong": "phai",
+    "chan": [
+      516,
+      742
+    ],
+    "be_ngang_chan": 950
+  },
+  {
+    "id": "umbra_vessel",
+    "file": "quai/umbra_vessel_map.png",
+    "huong": "phai",
+    "chan": [
+      513,
+      647
+    ],
+    "be_ngang_chan": 916
+  },
+{
+  "id": "chimera_hollow_pack",
+  "file": "quai/chimera_hollow_pack_map.png",
+  "huong": "phai",
+  "chan": [
+    546,
+    630
+  ],
+  "be_ngang_chan": 753
+}
+]

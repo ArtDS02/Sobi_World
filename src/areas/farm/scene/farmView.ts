@@ -15,6 +15,7 @@ import { MainFarmScene } from './scenes/MainFarmScene';
 import { PreloadScene } from './scenes/PreloadScene';
 
 export interface FarmDeps {
+  deferPigFallbacks?: boolean;
   store: FarmStore;
   assets: AssetRegistry;
   now: () => number;
@@ -22,6 +23,7 @@ export interface FarmDeps {
   onPick: (pick: FarmPick) => void;
   /** The scene to open once loaded: the plaza on a normal start (the app decides). */
   firstScene: () => { key: string; from: string | null };
+  onLoadProgress: (fraction: number) => void;
 }
 
 /** What the farm UI is told about. */
@@ -43,8 +45,6 @@ export interface FarmBridge {
   phasePreview: DayPhase | null;
   /** Admin / dev season preview (SE-1): shown instead of the calendar's season; never saved. */
   seasonPreview: SeasonId | null;
-  /** The farm scene is up: the loading screen is gone (AM-1: the HUD waits for it). */
-  loaded: () => void;
 }
 
 export interface FarmView {
@@ -62,26 +62,30 @@ export interface FarmView {
   showScene(key: string, data?: { from: string | null }): void;
   /** Puts a scene to sleep (the player leaves its Area). */
   sleepScene(key: string): void;
+  /** Waits for the destination to be drawn after any work in its loader. Returns a cancellation function. */
+  afterSceneRender(key: string, ready: () => void, progress?: (fraction: number) => void): () => void;
   /** Hidden on other screens: the loop sleeps, and the scale is refreshed when shown again. */
   setVisible(visible: boolean): void;
   /** Measured frames per second of the farm loop (dev tools), null before it runs. */
   fps(): number | null;
+  /** The Phaser game itself, for the dev-only fx hook (src/app/devFx.ts). */
+  game(): Phaser.Game;
   destroy(): void;
 }
 
 /** Other scenes of the same canvas (the plaza), built by the app; the farm never imports them. */
-export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: Phaser.Scene[] = []): FarmView {
+export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: Phaser.Scene[] = [], fps?: Phaser.Types.Core.FPSConfig): FarmView {
   const bridge: FarmBridge = {
     selectedId: null,
     refresh: () => {},
     effects: noEffects,
     phasePreview: null,
     seasonPreview: null,
-    loaded: () => delete host.dataset.farmLoading,
   };
-  host.dataset.farmLoading = ''; // HUD hidden over the loading screen (styles/core/_layout.scss)
-  const scenes = [new BootScene(deps.assets), new PreloadScene(deps, bridge), new MainFarmScene(deps, bridge), ...extraScenes];
-  const game = new Phaser.Game(phaserConfig(host, FARM_LAYOUT, scenes));
+  const scenes = [new BootScene(deps.deferPigFallbacks), new PreloadScene(deps, bridge), new MainFarmScene(deps, bridge), ...extraScenes];
+  const config = phaserConfig(host, FARM_LAYOUT, scenes);
+  if (fps) config.fps = fps;
+  const game = new Phaser.Game(config);
   let visible = true;
   // The canvas takes the host's size (never 0: a hidden host keeps the last size).
   const fitHost = () => {
@@ -146,6 +150,21 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
     },
     showScene,
     sleepScene,
+    afterSceneRender(key, ready, progress) {
+      const off = () => game.events.off(Phaser.Core.Events.POST_RENDER, check);
+      const check = () => {
+        const { load, sys } = game.scene.getScene(key);
+        if (load.isLoading()) {
+          progress?.(load.progress);
+          return;
+        }
+        if (!sys.isActive() || !sys.isVisible()) return;
+        off();
+        ready();
+      };
+      game.events.on(Phaser.Core.Events.POST_RENDER, check);
+      return off;
+    },
     setVisible(next) {
       if (visible === next) return;
       visible = next;
@@ -153,6 +172,7 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
     },
     effects: () => bridge.effects,
     fps: () => (running ? game.loop.actualFps : null),
+    game: () => game,
     destroy: () => {
       bindFarmStage(null);
       resize.disconnect();

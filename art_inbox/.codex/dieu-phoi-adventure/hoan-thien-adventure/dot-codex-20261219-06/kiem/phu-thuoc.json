@@ -1,0 +1,4707 @@
+{
+ "B/map_coast_reef": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_mountain_tunnels": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_ruins_crypt": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_coast_whirl": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_mountain_mine": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_forest_heart": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_ruins_hall": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_forest_falls": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Giữ lượt cũ. Cần quyết định riêng · Giữ lệnh và lịch sử, không mở thêm."
+ },
+ "B/map_darklamp_citadel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_coast_cove": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Tranh cũ trượt QĐ3, Chân Núi chưa qua B3b. U9 còn nguyên 3 lượt."
+ },
+ "B/map_mountain_foot": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Hết 3 lượt. U9-3 qua B3a, trượt B3b tại mép tây và nam. map/M5.md"
+ },
+ "B/map_ruins_sanctum": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_forest_hollow": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_mountain_pass": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_coast_beach": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Tranh cũ trượt QĐ3, Chân Núi chưa qua B3b. U9 còn nguyên 3 lượt."
+ },
+ "B/map_darklamp_clock": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_darklamp_fountain": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_darklamp_library": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_coast_sunken": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_ruins_workshop": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_sleepless_gate": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "B/map_sleepless_loom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "B/map_sleepless_hill": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "B/map_sleepless_village": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "B/map_sleepless_shade": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "B/map_storm_landing": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_storm_isles": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_storm_eyrie": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_storm_nest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_storm_rods": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_turtle_shore": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_turtle_ridge": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_turtle_crown": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_turtle_fossil": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_turtle_slide": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_mountain_peak": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_mountain_peak"
+ },
+ "B/map_forest_deep": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "Bổ sung 1 QĐ2 và sổ gốc · Rừng Sâu là mẫu khóa, giữ nguyên"
+ },
+ "B/map_darklamp_lighthouse": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận nền/lưới."
+ },
+ "B/map_forest_edge": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_forest_edge"
+ },
+ "B/map_forest_marsh": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_forest_marsh"
+ },
+ "B/map_ruins_gate": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_ruins_gate"
+ },
+ "A/map_coast_reef": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_mountain_tunnels": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_ruins_crypt": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_coast_whirl": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_mountain_mine": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_forest_heart": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_ruins_hall": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_forest_falls": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_darklamp_citadel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_coast_cove": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_mountain_foot": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Hết 3 lượt. U9-3 qua B3a, trượt B3b tại mép tây và nam. map/M5.md"
+ },
+ "A/map_ruins_sanctum": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_forest_hollow": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_mountain_pass": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_coast_beach": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_darklamp_clock": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_darklamp_fountain": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Bảo toàn W · Giữ lệnh và lịch sử, không mở thêm."
+ },
+ "A/map_darklamp_library": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_coast_sunken": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_ruins_workshop": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_sleepless_gate": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_sleepless_loom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_sleepless_hill": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_sleepless_village": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_sleepless_shade": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_storm_landing": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_storm_isles": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_storm_eyrie": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_storm_nest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_storm_rods": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_turtle_shore": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_turtle_ridge": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_turtle_crown": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_turtle_fossil": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_turtle_slide": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chưa nhận lưới cuối."
+ },
+ "A/map_mountain_peak": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_mountain_peak"
+ },
+ "A/map_forest_deep": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_forest_deep"
+ },
+ "A/map_darklamp_lighthouse": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_darklamp_lighthouse"
+ },
+ "A/map_forest_edge": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_forest_edge"
+ },
+ "A/map_forest_marsh": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_forest_marsh"
+ },
+ "A/map_ruins_gate": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa A/map_ruins_gate"
+ },
+ "C/dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/dinh_giong": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "Bổ sung 1 QĐ2 và sổ gốc · Đỉnh Giông Trôi là mẫu khóa, giữ nguyên"
+ },
+ "C/thung_khong_ngu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "C/thanh_den_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/hang_xoay_nuoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/xuong_tuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/the_hollow": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "C/khoang_lang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "F/mossling": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mossling"
+ },
+ "H/mossling": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mossling"
+ },
+ "G/mossling": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/thorn_sprout": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_thorn_sprout"
+ },
+ "H/thorn_sprout": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_thorn_sprout"
+ },
+ "G/thorn_sprout": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/gale_sparrow": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_gale_sparrow"
+ },
+ "H/gale_sparrow": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_gale_sparrow"
+ },
+ "G/gale_sparrow": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/ember_fox": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ember_fox"
+ },
+ "H/ember_fox": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ember_fox"
+ },
+ "G/ember_fox": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/dew_frog": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_dew_frog"
+ },
+ "H/dew_frog": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_dew_frog"
+ },
+ "G/dew_frog": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/forest_wolf": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_forest_wolf"
+ },
+ "H/forest_wolf": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_forest_wolf"
+ },
+ "G/forest_wolf": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/bramble_boar": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_bramble_boar"
+ },
+ "H/bramble_boar": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_bramble_boar"
+ },
+ "G/bramble_boar": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/wolf_alpha": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_wolf_alpha"
+ },
+ "H/wolf_alpha": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_wolf_alpha"
+ },
+ "G/wolf_alpha": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/mushroom_lurker": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/mushroom_lurker": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/mushroom_lurker": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/old_treant": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_old_treant"
+ },
+ "H/old_treant": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_old_treant"
+ },
+ "G/old_treant": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/rock_beetle": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_rock_beetle"
+ },
+ "H/rock_beetle": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_rock_beetle"
+ },
+ "G/rock_beetle": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/cliff_hawk": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_cliff_hawk"
+ },
+ "H/cliff_hawk": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_cliff_hawk"
+ },
+ "G/cliff_hawk": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/lava_newt": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_lava_newt"
+ },
+ "H/lava_newt": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_lava_newt"
+ },
+ "G/lava_newt": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/snow_goat": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_snow_goat"
+ },
+ "H/snow_goat": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_snow_goat"
+ },
+ "G/snow_goat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/ore_golem": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ore_golem"
+ },
+ "H/ore_golem": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ore_golem"
+ },
+ "G/ore_golem": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/thunder_ram": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_thunder_ram"
+ },
+ "H/thunder_ram": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_thunder_ram"
+ },
+ "G/thunder_ram": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/cinder_vulture": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/cinder_vulture": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/cinder_vulture": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/magma_drake": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_magma_drake"
+ },
+ "H/magma_drake": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_magma_drake"
+ },
+ "G/magma_drake": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/reef_crab": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_reef_crab"
+ },
+ "H/reef_crab": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_reef_crab"
+ },
+ "G/reef_crab": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/salt_gull": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_salt_gull"
+ },
+ "H/salt_gull": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_salt_gull"
+ },
+ "G/salt_gull": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/coral_eel": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_coral_eel"
+ },
+ "H/coral_eel": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_coral_eel"
+ },
+ "G/coral_eel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/drift_jelly": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_drift_jelly"
+ },
+ "H/drift_jelly": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_drift_jelly"
+ },
+ "G/drift_jelly": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/brine_wraith": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_brine_wraith"
+ },
+ "H/brine_wraith": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_brine_wraith"
+ },
+ "G/brine_wraith": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/shell_knight": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_shell_knight"
+ },
+ "H/shell_knight": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_shell_knight"
+ },
+ "G/shell_knight": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/bell_angler": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/bell_angler": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/bell_angler": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/abyss_kraken": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_abyss_kraken"
+ },
+ "H/abyss_kraken": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_abyss_kraken"
+ },
+ "G/abyss_kraken": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/stone_sentinel": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_stone_sentinel"
+ },
+ "H/stone_sentinel": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_stone_sentinel"
+ },
+ "G/stone_sentinel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/rune_wisp": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_rune_wisp"
+ },
+ "H/rune_wisp": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_rune_wisp"
+ },
+ "G/rune_wisp": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/tide_wraith": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_tide_wraith"
+ },
+ "H/tide_wraith": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_tide_wraith"
+ },
+ "G/tide_wraith": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/ember_idol": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ember_idol"
+ },
+ "H/ember_idol": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ember_idol"
+ },
+ "G/ember_idol": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/shadow_priest": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_shadow_priest"
+ },
+ "H/shadow_priest": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_shadow_priest"
+ },
+ "G/shadow_priest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chain_censer": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chain_censer": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chain_censer": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/ancient_guardian": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ancient_guardian"
+ },
+ "H/ancient_guardian": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_ancient_guardian"
+ },
+ "G/ancient_guardian": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/pebble_mole": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/pebble_mole": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/pebble_mole": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/shale_lizard": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/shale_lizard": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/shale_lizard": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/fossil_snail": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/fossil_snail": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/fossil_snail": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/root_crawler": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/root_crawler": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/root_crawler": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/cairn_spirit": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/cairn_spirit": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/cairn_spirit": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/cliff_rhino": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/cliff_rhino": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/cliff_rhino": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/rooted_colossus": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/rooted_colossus": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/rooted_colossus": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/spark_squirrel": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/spark_squirrel": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/spark_squirrel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/cloud_puffer": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/cloud_puffer": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/cloud_puffer": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/kite_ray": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/kite_ray": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/kite_ray": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/rod_crane": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/rod_crane": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/rod_crane": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/floating_mantis": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/floating_mantis": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/floating_mantis": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/storm_yak": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/storm_yak": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/storm_yak": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/blind_stormbird": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/blind_stormbird": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/blind_stormbird": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/insomnia_bat": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/insomnia_bat": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/insomnia_bat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/lantern_snail": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/lantern_snail": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/lantern_snail": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/web_weaver": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/web_weaver": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/web_weaver": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/yawn_toad": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/yawn_toad": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/yawn_toad": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/thistle_hedgehog": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/thistle_hedgehog": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/thistle_hedgehog": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/nightmare_stag": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/nightmare_stag": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/nightmare_stag": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/sleepless_moth": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/sleepless_moth": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/sleepless_moth": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/wick_mouse": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/wick_mouse": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/wick_mouse": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/glass_moth": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/glass_moth": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/glass_moth": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/lamp_post_stork": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/lamp_post_stork": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/lamp_post_stork": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/soot_cat": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/soot_cat": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/soot_cat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/bell_tortoise": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/bell_tortoise": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/bell_tortoise": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/dark_lamp_knight": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/dark_lamp_knight": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/dark_lamp_knight": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/lamp_eater": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/lamp_eater": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/lamp_eater": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_thornfang": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_thornfang": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_thornfang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_forgewing": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_forgewing": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_forgewing": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_wreckmaw": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_wreckmaw": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_wreckmaw": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_idol_warden": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_idol_warden": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_idol_warden": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_quakeback": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_quakeback": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_quakeback": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_tempest": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_tempest": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_tempest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_nightterror": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_nightterror": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_nightterror": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "F/chimera_blackout": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_blackout": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_blackout": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_hollow_pack": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_hollow_pack": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_hollow_pack": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/chimera_first_wound": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/chimera_first_wound": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/chimera_first_wound": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/void_mite": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/void_mite": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/void_mite": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/void_stalker": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/void_stalker": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/void_stalker": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/guard_hollow_armor": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/guard_hollow_armor": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/guard_hollow_armor": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/guard_one_voice": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/guard_one_voice": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/guard_one_voice": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/guard_crooked_mirror": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/guard_crooked_mirror": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/guard_crooked_mirror": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/umbra_vessel": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "H/umbra_vessel": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đạt đủ cổng bộ tranh. Không có đối tượng tương ứng trong enemies.json. Đã thử Phaser cô lập, không tự thêm địch."
+ },
+ "G/umbra_vessel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/mimic_forest": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_forest"
+ },
+ "H/mimic_forest": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_forest"
+ },
+ "G/mimic_forest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/mimic_mountain": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_mountain"
+ },
+ "H/mimic_mountain": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_mountain"
+ },
+ "G/mimic_mountain": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/mimic_ruins": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_ruins"
+ },
+ "H/mimic_ruins": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_ruins"
+ },
+ "G/mimic_ruins": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "F/mimic_coast": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_coast"
+ },
+ "H/mimic_coast": {
+  "truoc": "đã tích hợp",
+  "sau": "đã tích hợp",
+  "ly_do": "Trận thật, đủ ảnh, đã kiểm QĐ5. Xem tran/TRAN.html#enemy_mimic_coast"
+ },
+ "G/mimic_coast": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích thử dáng đi."
+ },
+ "I/nen_turtle_thuong": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_turtle_trum": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_storm_thuong": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_storm_trum": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_sleepless_thuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "I/nen_sleepless_trum": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "I/nen_darklamp_thuong": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_darklamp_trum": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_hollow_canve": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "I/nen_hollow_trumcuoi": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Nền tĩnh đã duyệt, chưa có khu chơi tương ứng."
+ },
+ "D/rung/bark__cay_lon_c_than": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__cay_lon_c_tan": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__cay_chet_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__cay_chet_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__re_troi_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__re_troi_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/accent__nam_phat_sang_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/accent__nam_phat_sang_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/accent__nam_phat_sang_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/sapling__nam_cao_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/sapling__nam_cao_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/stone__da_reu_uot_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/stone__da_reu_uot_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/stone__da_reu_uot_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__co_dam_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__co_dam_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__co_dam_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__cay_ngap_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__cay_ngap_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/wood__cau_ngan": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/stone__bac_da_thac": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__vat_moc_f1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/stone__vat_moc_f2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__vat_moc_f3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/sapling__vat_moc_n1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/bark__vat_moc_n2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/wood__vat_moc_n3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_f1_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_f2_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_f3_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_n1_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_n2_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__phu_n3_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__cot_dung_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__cot_dung_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__cot_gay_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__cot_gay_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__cot_gay_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_doan_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_doan_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_doan_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_dau_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_dau_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_doc_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_doc_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__bac_da_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__bac_da_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_nho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__tuong_nho_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__be_tho": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/magic__den_rune_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/magic__den_rune_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__da_lat_vo_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__da_lat_vo_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__da_lat_vo_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/foliage__day_leo_tuong_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/foliage__day_leo_tuong_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/foliage__bui_tan_tich_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/foliage__bui_tan_tich_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/foliage__bui_tan_tich_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__vat_moc_r1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__vat_moc_r2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/magic__vat_moc_r3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__vat_moc_n6": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__phu_r1_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__phu_r2_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__phu_r3_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/tan-tich/stone__phu_n6_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/bark__co_than_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__co_tan_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/bark__co_than_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__co_tan_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__bui_bien_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__bui_bien_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__bui_bien_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__da_bo_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__da_bo_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__da_bo_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__da_ha_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__da_ha_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__san_ho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__san_ho_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__san_ho_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__vo_so_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__vo_so_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/accent__rong_kho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__go_troi_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__go_troi_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__cau_van_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__cau_van_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__cau_van_goc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__coc_cau_van": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__neo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__phao": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__thung_hang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__choi_ca": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__vat_moc_c1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__vat_moc_c2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/wood__vat_moc_c3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/foliage__phu_c1_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__phu_c2_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/bien/stone__phu_c3_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__da_tang_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__da_tang_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__da_tang_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__cot_da_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__cot_da_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vach_doan_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vach_doan_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vach_doan_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vach_dau_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vach_dau_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/sapling__thong_kho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/sapling__thong_kho_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/foliage__bui_kho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/foliage__bui_kho_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/foliage__bui_kho_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__soi_nui_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__soi_nui_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/magic__tinh_the_quang_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/magic__tinh_the_quang_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/magic__tinh_the_quang_c": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__ray_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__ray_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__xe_gooong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__khung_chong_ham": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__lo_ren_bo_hoang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__cau_da_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__cau_da_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__cau_da_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__cau_go_nui": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__vat_moc_m1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/wood__vat_moc_m2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vat_moc_m3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vat_moc_n4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__vat_moc_n5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__phu_m1_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__phu_m2_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__phu_m3_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__phu_n4_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/nui/stone__phu_n5_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "E/chung/wood__ruong_go": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_go_mo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_bac": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_bac_mo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_vang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_vang_mo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__ruong_an": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__ruong_an_mo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__ruong_gia_nguy_trang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_dich_chuyen_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_dich_chuyen_bat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/sapling__cong_thien_nhien_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/sapling__cong_thien_nhien_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/sapling__cong_thien_nhien_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/sapling__cong_thien_nhien_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_dat_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_dat_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_dat_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_dat_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__cong_lua_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__cong_lua_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__cong_lua_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__cong_lua_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_nuoc_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_nuoc_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_nuoc_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_nuoc_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_bong_toi_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_bong_toi_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_bong_toi_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_bong_toi_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_anh_sang_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Giữ bản đối chiếu, không cấp thêm lượt · Giữ lệnh và lịch sử, không mở thêm."
+ },
+ "E/chung/magic__cong_anh_sang_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_anh_sang_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_anh_sang_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_sam_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_sam_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_sam_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cong_sam_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_kim_loai_doan_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_kim_loai_doan_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_kim_loai_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__cong_kim_loai_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_rung_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_rung_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Giữ bản đối chiếu, không cấp thêm lượt · Giữ lệnh và lịch sử, không mở thêm."
+ },
+ "E/chung/wood__loi_rung_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_rung_duong_khoa_doc": {
+  "truoc": "khóa theo lệnh chủ",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa E/chung/wood__loi_rung_duong_khoa_doc"
+ },
+ "E/chung/stone__loi_rung_ham_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_rung_ham_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_rung_ham_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_rung_ham_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_nui_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_nui_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_nui_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_nui_duong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_nui_ham_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_nui_ham_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_nui_ham_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_nui_ham_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_bac_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_bac_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_bac_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_bac_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_duong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_ben_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_ben_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_ben_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_bien_ben_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__suoi_hoi_rung": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__suoi_hoi_tan_tich": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__suoi_hoi_nui": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__suoi_hoi_bien": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__bia_rung": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__bia_tan_tich": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__bia_nui": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__bia_bien": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/accent__goi_y_loi_an_rung": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/accent__goi_y_loi_an_tan_tich": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/accent__goi_y_loi_an_nui": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/accent__goi_y_loi_an_bien": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__lo_lua_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__lo_lua_chay": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__guong_nuoc_dung": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__guong_nuoc_quay": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cot_thu_loi_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__cot_thu_loi_sang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__banh_rang_dung": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__banh_rang_chay": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__phien_sang_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__phien_sang_bat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__trai_dong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/magic__trai_mo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__diem_thao_moc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/foliage__diem_thao_moc_het": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__diem_quang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__diem_quang_het": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_duong_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/stone__loi_tan_tich_ham_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_rung_duong_khoa_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "E/chung/wood__loi_rung_duong_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu nền đích kiểm vật."
+ },
+ "D/hang_xoay_nuoc/accent__goi_y_loi_an_hang_xoay_nuoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/magic__suoi_hoi_hang_xoay_nuoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__da_uot_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__go_da_tron_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__mang_da_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__mang_da_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__phu_khu_an": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__vat_moc_vom_xoay_oc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/rung/foliage__vat_moc_f1_tan": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/accent__goi_y_loi_an_thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/foliage__phu_khu_an": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/magic__suoi_hoi_thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__bia_thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__cot_hau_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__cot_hau_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_khoa_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_khoa_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__loi_thanh_chim_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__tuong_chim_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__tuong_chim_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__tuong_rong_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__tuong_rong_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__vat_moc_cong_thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__vom_do_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/accent__goi_y_loi_an_thanh_den_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/foliage__phu_khu_an": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/magic__den_duong_a_sang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/magic__den_duong_a_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/magic__den_duong_b_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/magic__suoi_hoi_thanh_den_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__bac_them_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__bac_them_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__bia_thanh_den_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_a_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_a_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_a_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_b_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_b_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_b_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cau_cong_c_doc_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_a_cot_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_a_cot_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_a_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_b_cot_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_b_cot_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__cong_pho_b_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__ghe_da_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__ghe_da_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__gieng_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__gieng_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_a_dau_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_a_dau_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_a_giua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_b_dau_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_b_dau_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__nha_ngoi_b_giua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__tuong_nho_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__tuong_nho_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__vat_moc_chan_thap_den": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__vat_moc_cong_thanh_lon": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__vat_moc_cua_thu_vien": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__vat_moc_dai_phun_can": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/stone__vat_moc_thap_dong_ho": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/wood__ke_hang_do_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/wood__ke_hang_do_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/wood__xe_day_hang_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_den_tat/wood__xe_day_hang_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/accent__goi_y_loi_an_xuong_tuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/magic__suoi_hoi_xuong_tuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__be_duc_bua_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__be_duc_bua_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__bia_xuong_tuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__khoi_chong_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__khoi_chong_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_mo_doc_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang_vom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__tuong_gan_xong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__tuong_khoi_tho": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__tuong_nua_deo": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/stone__vat_moc_tuong_dang_do": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/wood__gian_giao_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/wood__phu_khu_an": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thanh_chim/stone__vom_do_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/xuong_tuong/wood__gian_giao_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__da_uot_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__go_da_tron_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__bia_hang_xoay_nuoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__nhu_ru_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/hang_xoay_nuoc/stone__nhu_ru_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/bui_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/bui_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/bui_c": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cau_lan_can_sau": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cau_lan_can_truoc": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cau_mat": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_lon_a_tan": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_lon_a_than": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_lon_b_tan": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_lon_b_than": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_nho_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cay_nho_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cong_cot_phai": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cong_cot_trai": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/cong_vom": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/da_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/da_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/da_c": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/goi_y_loi_an": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/hoa_thap_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/hoa_thap_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/hoa_thap_c": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/kho_vach_phai": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/kho_vach_sau": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/kho_vach_trai": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/lau_say_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/lau_say_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/la_sen_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/la_sen_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/phu_khu_an": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/soi_a": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/mau/soi_b": {
+  "truoc": "đã duyệt",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-6": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/vat-7": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/moc-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/moc-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/moc-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/moc-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/moc-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__bia_dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/loi_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/loi_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/loi_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/loi_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/phu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-6": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/vat-7": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/moc-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/moc-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/moc-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/moc-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/moc-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/magic__suoi_hoi_dinh_giong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__bia_dinh_giong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/accent__goi_y_loi_an_dinh_giong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/loi_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/loi_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/loi_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/loi_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/phu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/thung_khong_ngu/vat-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-6": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-7": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/vat-8": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/moc-1": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/moc-2": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/moc-3": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/moc-4": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/moc-5": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/stone__bia_thung_khong_ngu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/loi_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/loi_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/loi_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/loi_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "D/thung_khong_ngu/phu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "M/vat": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/chung": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/cau": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/van": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "D/dao_mai_rua/stone__da_vay_mai_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__da_vay_mai_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cot_da_phien_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cot_da_phien_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/sapling__bach_lun_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/sapling__bach_lun_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/foliage__co_da_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/foliage__co_da_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/bark__re_da_troi_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/bark__re_da_troi_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vay_hoa_thach_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vay_hoa_thach_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vat_moc_mai_nut": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vat_moc_dau_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/bark__vat_moc_cay_co_mai_than": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/foliage__vat_moc_cay_co_mai_tan": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vat_moc_hoa_thach": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__vat_moc_cot_nghieng": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_a_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_a_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_a_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_b_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_b_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__cau_mai_b_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__bia_dao_mai_rua/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__phu_dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__granit_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__granit_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__cot_thu_loi_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__cot_thu_loi_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/sapling__thong_gio_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/sapling__thong_gio_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/foliage__co_gio_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/foliage__co_gio_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cot_co_bac_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cot_co_bac_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__da_troi_a": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__da_troi_b": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__vat_moc_thu_loi_lon": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__vat_moc_neo_xich": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__vat_moc_chim_gio": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/foliage__vat_moc_to_may": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__vat_moc_vong_dong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_a_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_a_lan_can_sau": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_a_lan_can_truoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_b_mat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_b_day_trai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__cau_day_b_day_phai": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/magic__suoi_hoi_dinh_giong/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__bia_dinh_giong/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/accent__goi_y_loi_an_dinh_giong/png": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/stone__phu_dinh_giong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__loi_dinh_giong_duong_mo_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__loi_dinh_giong_duong_mo_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_ngang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_doc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Thiếu cảnh đích kiểm lớp và tông."
+ },
+ "J/map_darklamp_clock": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_darklamp_fountain": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_darklamp_citadel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_darklamp_library": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_darklamp_lighthouse": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_coast_sunken": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_coast_whirl": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_ruins_workshop": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_sleepless_gate": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_sleepless_loom": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_sleepless_hill": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_sleepless_village": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_sleepless_shade": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_storm_landing": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_storm_isles": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_storm_eyrie": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_storm_nest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_storm_rods": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_turtle_shore": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_turtle_ridge": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_turtle_crown": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_turtle_fossil": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/map_turtle_slide": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/thanh_chim": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/hang_xoay_nuoc": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/xuong_tuong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/thanh_den_tat": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/dinh_giong": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/dao_mai_rua": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "J/thung_khong_ngu": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc."
+ },
+ "K/khoang_lang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "K/the_hollow": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_thornfang": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_forgewing": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_wreckmaw": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_idol_warden": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_quakeback": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_tempest": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_nightterror": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_blackout": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_hollow_pack": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/chimera_first_wound": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/void_mite": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/void_stalker": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/guard_hollow_armor": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/guard_one_voice": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/guard_crooked_mirror": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "L/umbra_vessel": {
+  "truoc": "dừng, chờ chủ",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "B4 · Chân Núi trượt B3b, chưa mở lô. Chờ nền và lưới qua cổng."
+ },
+ "M/khung": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm kỹ thuật, thiếu trận thật cho 48 loài chưa có gameplay."
+ },
+ "M/nhom": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm kỹ thuật, thiếu trận thật cho 48 loài chưa có gameplay."
+ },
+ "M/vung": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/thu": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/khoa": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "M/nguon": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã kiểm hồ sơ gốc. B4 chặn đối chiếu cuối trên cảnh đích."
+ },
+ "N/so": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã xác minh hồ sơ gốc. Chưa thể chốt bàn giao toàn gói khi B4 chặn map và G7."
+ },
+ "N/bao-cao": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã xác minh hồ sơ gốc. Chưa thể chốt bàn giao toàn gói khi B4 chặn map và G7."
+ },
+ "N/zip": {
+  "truoc": "đạt kỹ thuật",
+  "sau": "dừng, chờ chủ",
+  "ly_do": "Đã xác minh hồ sơ gốc. Chưa thể chốt bàn giao toàn gói khi B4 chặn map và G7."
+ },
+ "F/concept/D02_vo_chua": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D03_cu_thach_moc_re": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D04_chim_bao_mu": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D05_buom_mat_ngu": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D06_ke_nuot_den": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D07_can_ve_giap_rong": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D08_can_ve_dan_mot_giong": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ },
+ "F/concept/D09_can_ve_guong_meo": {
+  "truoc": "đã duyệt",
+  "sau": "khóa theo lệnh chủ",
+  "ly_do": "HOAN-THIEN G2, Bổ sung 1 QĐ1 · khóa nhận diện D02–D09"
+ }
+}

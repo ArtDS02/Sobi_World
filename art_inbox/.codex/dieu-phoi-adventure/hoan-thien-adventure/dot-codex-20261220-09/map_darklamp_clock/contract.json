@@ -1,0 +1,33 @@
+{
+ "name": "Phố Đồng Hồ Tắt",
+ "focus": "tháp im tiếng",
+ "landmark": {
+  "nameVi": "Tháp đồng hồ tắt",
+  "x": 30,
+  "y": 9,
+  "w": 3,
+  "h": 5,
+  "map": "map_darklamp_clock"
+ },
+ "water": "kênh ngang chảy sang đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 14,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 4,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

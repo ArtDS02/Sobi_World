@@ -5,15 +5,17 @@ import { describe, expect, it } from 'vitest';
 import { SAVE_CODEC } from '../../src/app/saveCodec';
 import { aquariumArea } from '../../src/areas/aquarium';
 import { aquariumPresentation } from '../../src/areas/aquarium/feedback';
-import { aquariumArtIds } from '../../src/areas/aquarium/logic/art';
+import { aquariumArtIds, BAR_ART, HUD_ART, TANK_ART } from '../../src/areas/aquarium/logic/art';
 import { AB, FISH_LIST } from '../../src/areas/aquarium/logic/config/content';
 import { sceneState } from '../../src/areas/aquarium/logic/derived';
 import { AQUARIUM_EVENT_TYPES, type AquariumEvent } from '../../src/areas/aquarium/logic/events';
 import { rewindAquarium, rewindAquariumInWorld } from '../../src/areas/aquarium/logic/rewind';
 import { aquariumOf, withAquarium } from '../../src/areas/aquarium/logic/save/lens';
-import { AQUARIUM_DESIGN, AQUARIUM_VIEW, eggSpot, fishIcon, fishScale } from '../../src/areas/aquarium/scene/aquariumView';
+import { AQUARIUM_DESIGN, AQUARIUM_PLACES, AQUARIUM_VIEW, aquariumPlace, eggSpot, fishIcon, fishScale } from '../../src/areas/aquarium/scene/aquariumView';
 import { barVm, bagVm, breedablePairs, hudVm, tankVm } from '../../src/areas/aquarium/ui/aquariumVm';
-import { dockVm, markerAt, MINI, scoreOf, zoneCentre } from '../../src/areas/aquarium/ui/dockVm';
+import { dockVm } from '../../src/areas/aquarium/ui/dockVm';
+import { biteLeft, biteTimes, depthOf, earlyPull, fightOver, powerAt, reactionOf, ROD, rodScore, shadowGap, shadowOf, startFight, stepFight } from '../../src/areas/aquarium/ui/fishingGame';
+import { catchOdds } from '../../src/areas/aquarium/logic/fishing';
 import { fishCardVm } from '../../src/areas/aquarium/ui/fishCardVm';
 import { mulberry32 } from '../../src/core/rng';
 import type { WorldSave } from '../../src/core/save/world';
@@ -54,6 +56,19 @@ describe('hud and bar', () => {
     expect(v.level).toBe('Cấp 2');
     expect(v.xp).toBe('150/383 KN');
     expect(v.coins).toBe('10.000');
+    expect(v.levelNumber).toBe(2);
+  });
+
+  it('shows the water, the fish over the capacity and the eggs (decision 030)', () => {
+    const w = base([fish(), fish({ id: 'g' })], {});
+    const v = hudVm(w);
+    const tank = aquariumOf(w).tank;
+    expect(v.water).toBe(Math.round(tank.water));
+    expect(v.waterText).toBe(`${Math.round(tank.water)}%`);
+    expect(v.fishCount).toBe(`2/${AB.tank.levels[tank.level - 1]!.capacity} cá`);
+    expect(v.eggs).toBeNull();
+    expect(Object.values(BAR_ART).every((id) => aquariumArtIds().includes(id))).toBe(true);
+    expect(Object.values(HUD_ART).every((id) => aquariumArtIds().includes(id))).toBe(true);
   });
 
   it('every button says why it is off', () => {
@@ -87,7 +102,8 @@ describe('a fish card', () => {
     expect(c.pet.reason).toBeNull();
     expect(c.sell.reason).toBeNull();
     expect(c.sell.label).toContain(String(c.quote.price).slice(0, 1));
-    expect(c.quote.lines.at(-1)).toContain('Nhận được');
+    expect(c.quote.rows.map((r) => r.label)).toContain('Giá gốc loài');
+    expect(c.quote.rows.every((r) => r.value !== '')).toBe(true);
     expect(c.purposes.map((p) => p.id)).toEqual(['SHIP', 'BREED', 'PET']);
     expect(fishCardVm(w, 'nope', NOON, 0)).toBeNull();
   });
@@ -119,14 +135,15 @@ describe('the tank, the dock, the bag, breeding', () => {
     expect(v.levelText).toBe('Bể cấp 1: chứa 5 cá (1/5)');
     expect(v.waterState).toBe('Nước trong veo');
     expect(v.upgrade?.reason).toBeNull();
-    expect(v.upgrade?.label).toContain('cấp 2');
+    expect(v.upgradeInfo?.title).toContain('cấp 2');
+    expect(v.upgradeInfo?.costs[0]).toMatchObject({ have: 100_000 });
     expect(v.maxText).toBeNull();
     const poor = tankVm(base([fish()], {}, 0), NOON, 0);
     expect(poor.upgrade?.reason).toBe('Thiếu Sobi Coin');
     const lvl3 = tankVm(withAquarium(w, { ...aquariumOf(w), tank: { ...aquariumOf(w).tank, level: 2 } }), NOON, 0);
     expect(lvl3.upgrade?.reason).toContain('Vảy cá');
     expect(lvl3.upgradeNeeds).toEqual([{ name: 'Vảy cá', have: 0, need: 10 }]);
-    const top = tankVm(withAquarium(w, { ...aquariumOf(w), tank: { ...aquariumOf(w).tank, level: 4 } }), NOON, 0);
+    const top = tankVm(withAquarium(w, { ...aquariumOf(w), tank: { ...aquariumOf(w).tank, level: AB.tank.levels.length } }), NOON, 0);
     expect(top.upgrade).toBeNull();
     expect(top.maxText).toBe('Bể đã ở cấp cao nhất.');
     const dirty = tankVm(withAquarium(w, { ...aquariumOf(w), tank: { ...aquariumOf(w).tank, water: 20 } }), NOON, 0);
@@ -168,30 +185,76 @@ describe('the tank, the dock, the bag, breeding', () => {
   });
 });
 
-describe('the rod\'s mini-game', () => {
-  it('the marker sweeps 0 → 1 → 0, the score is 1 on the green spot and 0 far away', () => {
-    expect(markerAt(0)).toBe(0);
-    expect(markerAt(MINI.periodMs / 2)).toBe(1);
-    expect(markerAt(MINI.periodMs)).toBeCloseTo(0, 9);
-    expect(markerAt(MINI.periodMs / 4)).toBeCloseTo(0.5, 9);
-    expect(scoreOf(0.5, 0.5)).toBe(1);
-    expect(scoreOf(0.5 + MINI.zoneHalf, 0.5)).toBeGreaterThan(AB.fishing.missBelow);
-    expect(scoreOf(0.5 + MINI.scoreSpan, 0.5)).toBe(0);
-    expect(scoreOf(0.95, 0.2)).toBe(0);
+describe('the rod\'s mini-game (decision 035)', () => {
+  it('the power bar sweeps 0 → 1 → 0 and sets how far the line lands', () => {
+    expect(powerAt(0)).toBe(0);
+    expect(powerAt(ROD.powerPeriodMs / 2)).toBe(1);
+    expect(depthOf(0.1)).toBe(0);
+    expect(depthOf(0.5)).toBe(1);
+    expect(depthOf(0.9)).toBe(2);
   });
 
-  it('the green spot is the same for a cast and stays inside the bar', () => {
-    for (let t = 0; t < 50; t += 1) {
-      const c = zoneCentre(T0 + t * 7919);
-      expect(c).toBeGreaterThanOrEqual(0.2);
-      expect(c).toBeLessThanOrEqual(0.8);
-      expect(zoneCentre(T0 + t * 7919)).toBe(c);
+  it('nibbles come before the bite, a quick pull reacts best, golden shadows are rare and likelier far out', () => {
+    const b = biteTimes(0.5, 0.9);
+    expect(b.nibbles.length).toBe(2);
+    for (const n of b.nibbles) expect(n).toBeLessThan(b.bite);
+    expect(reactionOf(100)).toBe(1);
+    expect(reactionOf(ROD.biteWindowMs)).toBe(0);
+    expect(shadowOf(0.01, 0)).toBe('golden');
+    expect(shadowOf(0.05, 0)).not.toBe('golden');
+    expect(shadowOf(0.05, 2)).toBe('golden');
+    expect(shadowOf(0.99, 2)).toBe('small');
+  });
+
+  it('the shadow swims in before the bite (a nibble brings it halfway), and the pull bar runs out with the window', () => {
+    expect(shadowGap(ROD.approachMs * 2, false)).toBe(1);
+    expect(shadowGap(ROD.approachMs / 2, false)).toBe(0.5);
+    expect(shadowGap(ROD.approachMs * 2, true)).toBe(0.5);
+    expect(shadowGap(0, false)).toBe(0);
+    expect(biteLeft(0)).toBe(1);
+    expect(biteLeft(ROD.biteWindowMs / 2)).toBe(0.5);
+    expect(biteLeft(ROD.biteWindowMs * 2)).toBe(0);
+    // The bite never comes before the shadow could be seen swimming in.
+    expect(biteTimes(0, 0).bite).toBeGreaterThanOrEqual(ROD.approachMs);
+  });
+
+  it('an early pull only startles the fish (the bite comes later) until the grace runs out', () => {
+    const first = earlyPull(1000, 1, 0);
+    expect(first).toEqual({ bite: 1000 + ROD.startleMs[0] });
+    expect(earlyPull(1000, ROD.earlyGrace, 1)).toEqual({ bite: 1000 + ROD.startleMs[1] });
+    expect(earlyPull(1000, ROD.earlyGrace + 1, 0.5)).toBe('gone');
+  });
+
+  it('the fight starts with the fish inside the catch zone', () => {
+    for (const depth of [0, 1, 2] as const) {
+      const f = startFight(depth);
+      expect(f.fish).toBeGreaterThanOrEqual(f.zone);
+      expect(f.fish).toBeLessThanOrEqual(f.zone + ROD.fight.zone[depth]);
     }
-    expect(new Set(Array.from({ length: 30 }, (_, i) => zoneCentre(T0 + i * 1000)))).not.toEqual(new Set([zoneCentre(T0)]));
   });
 
-  it('the zone is wide enough that a pull inside it is never a miss', () => {
-    expect(scoreOf(0.5 + MINI.zoneHalf, 0.5)).toBeGreaterThan(AB.fishing.missBelow);
+  it('holding keeps the zone on a still fish and lands it; letting go loses it', () => {
+    let held = startFight();
+    let loose = startFight();
+    for (let i = 0; i < 400 && !fightOver(held); i += 1) held = stepFight(held, 0.05, held.zone + ROD.fight.zone[0] / 2 < held.fish, 0, 'small', 0.5);
+    for (let i = 0; i < 400 && !fightOver(loose); i += 1) loose = stepFight(loose, 0.05, false, 0, 'small', 0.5);
+    expect(fightOver(held)).toBe('landed');
+    expect(fightOver(loose)).toBe('escaped');
+  });
+
+  it('an escaped fish is a miss; a landed one scores above the miss line, more for a big fish and a streak', () => {
+    const f = { ...startFight(), time: 10, inside: 8 };
+    expect(rodScore('escaped', 1, f, 'golden', 5)).toBe(0);
+    const small = rodScore('landed', 0.5, f, 'small', 0);
+    expect(small).toBeGreaterThan(AB.fishing.missBelow);
+    expect(rodScore('landed', 0.5, f, 'big', 0)).toBeGreaterThan(small);
+    expect(rodScore('landed', 0.5, f, 'small', 3)).toBeGreaterThan(small);
+  });
+
+  it('far out the rare fish are likelier', () => {
+    const rare = (d: 0 | 1 | 2) => catchOdds(0.6, false, undefined, d).filter((o) => o.species && o.species.rarity !== 'COMMON').reduce((s, o) => s + o.share, 0);
+    expect(rare(2)).toBeGreaterThan(rare(1));
+    expect(rare(1)).toBeGreaterThan(rare(0));
   });
 });
 
@@ -207,19 +270,30 @@ describe('the scene', () => {
 
   it('a fish grows on screen, shows its needs as an icon, and the eggs lie on the sand inside the tank', () => {
     expect(fishScale(0)).toBeLessThan(fishScale(50));
-    expect(fishScale(100)).toBeCloseTo(0.8, 9);
+    expect(fishScale(100)).toBeCloseTo(0.6, 9);
     expect(fishIcon({ sick: true, hunger: 90 })).toBe('🤒');
     expect(fishIcon({ sick: false, hunger: 10 })).toBe('🍽');
     expect(fishIcon({ sick: false, hunger: 90 })).toBe('');
-    const v = AQUARIUM_VIEW;
-    for (let i = 0; i < AB.breeding.maxEggs + 2; i += 1) {
-      const { x, y } = eggSpot(i);
-      expect(x).toBeGreaterThan(v.water.left);
-      expect(x).toBeLessThan(v.water.right);
-      expect(y).toBeGreaterThan(v.water.bottom);
+    // Every tank level has its own painted place: the eggs lie under the water, everything clickable is on the backdrop.
+    const { offsetX, width, height } = AQUARIUM_VIEW.backdrop;
+    expect(AQUARIUM_PLACES.length).toBeGreaterThanOrEqual(AB.tank.levels.length);
+    for (const place of AQUARIUM_PLACES) {
+      expect(TANK_ART.places).toContain(place.art);
+      for (let i = 0; i < AB.breeding.maxEggs + 2; i += 1) {
+        const { x, y } = eggSpot(place, i);
+        expect(x).toBeGreaterThan(place.water.left);
+        expect(x).toBeLessThan(place.water.right);
+        expect(y).toBeGreaterThan(place.water.bottom);
+      }
+      expect(place.water.right).toBeLessThan(AQUARIUM_DESIGN.width);
+      for (const spot of [place.plaque, place.scales, place.dock, ...(place.bite ? [place.bite] : [])]) {
+        expect(spot.x + offsetX).toBeGreaterThan(0);
+        expect(spot.x + offsetX).toBeLessThan(width);
+        expect(spot.y).toBeLessThan(height);
+      }
     }
-    expect(v.water.right).toBeLessThan(AQUARIUM_DESIGN.width);
-    expect(v.dock.x).toBeLessThan(AQUARIUM_DESIGN.width);
+    expect(aquariumPlace(1).art).toBe('bg_aquarium');
+    expect(aquariumPlace(99)).toBe(AQUARIUM_PLACES[AQUARIUM_PLACES.length - 1]);
   });
 });
 
@@ -229,6 +303,7 @@ describe('what its events say', () => {
     AQUARIUM_FEED_BOUGHT: { type: 'AQUARIUM_FEED_BOUGHT', quantity: 2, gold: 40 },
     AQUARIUM_FISH_PETTED: { type: 'AQUARIUM_FISH_PETTED', fishId: 'a', hearts: 1 },
     AQUARIUM_FISH_TREATED: { type: 'AQUARIUM_FISH_TREATED', fishId: 'a' },
+    AQUARIUM_FISH_TREATED_ALL: { type: 'AQUARIUM_FISH_TREATED_ALL', fishIds: ['a', 'b'], left: 1 },
     AQUARIUM_FISH_POTION: { type: 'AQUARIUM_FISH_POTION', fishId: 'a', itemId: 'item_potion_healing', cured: true },
     AQUARIUM_TRAIT_REVEALED: { type: 'AQUARIUM_TRAIT_REVEALED', fishId: 'a', name: 'Sóng', traitId: 'trait_sweet' },
     AQUARIUM_WATER_CHANGED: { type: 'AQUARIUM_WATER_CHANGED' },
@@ -239,6 +314,7 @@ describe('what its events say', () => {
     AQUARIUM_SCALES_COLLECTED: { type: 'AQUARIUM_SCALES_COLLECTED', quantity: 3, left: 0 },
     AQUARIUM_SCALES_SHED: { type: 'AQUARIUM_SCALES_SHED', count: 1 },
     AQUARIUM_TANK_UPGRADED: { type: 'AQUARIUM_TANK_UPGRADED', level: 2, gold: 800 },
+    AQUARIUM_SHOP_BOUGHT: { type: 'AQUARIUM_SHOP_BOUGHT', itemId: 'FOOD_FISH', count: 10, gold: 200 },
     AQUARIUM_EGGS_LAID: { type: 'AQUARIUM_EGGS_LAID', speciesId: 'fish_betta', eggId: 'e', mutated: false },
     AQUARIUM_EGG_HATCHED: { type: 'AQUARIUM_EGG_HATCHED', fishId: 'a', speciesId: 'fish_betta', name: 'Bé Bơi' },
     AQUARIUM_FISH_SICK: { type: 'AQUARIUM_FISH_SICK', fishId: 'a', name: 'Sóng' },
@@ -305,5 +381,34 @@ describe('admin time travel and art', () => {
     expect(aquariumArtIds()).toContain('ui_item_pearl');
     expect(aquariumArtIds()).toContain('ui_item_food_fish');
     expect(aquariumArtIds().filter((id) => id.startsWith('fish_'))).toHaveLength(FISH_LIST.length);
+  });
+});
+
+describe('B8: the rod keys, the dialog kit hooks and the injectable rng', () => {
+  it('rodTakesKey: only during aim/wait/fight, never from a stray control', async () => {
+    const { rodTakesKey } = await import('../../src/areas/aquarium/ui/fishingGame');
+    const body = { tag: 'DIV', isRodButton: false };
+    for (const beat of ['idle', 'result']) expect(rodTakesKey(beat, body)).toBe(false);
+    for (const beat of ['aim', 'wait', 'fight']) expect(rodTakesKey(beat, body)).toBe(true);
+    expect(rodTakesKey('wait', { tag: 'BUTTON', isRodButton: false })).toBe(false); // the close button keeps its Space
+    expect(rodTakesKey('wait', { tag: 'SUMMARY', isRodButton: false })).toBe(false);
+    expect(rodTakesKey('wait', { tag: 'BUTTON', isRodButton: true })).toBe(true); // the pull button is the beat's own
+  });
+
+  it('the kit seeds its rng from the clock (replayable), accepts an injected one, and runs close hooks once', async () => {
+    const { createDialogKit } = await import('../../src/areas/aquarium/ui/dialogKit');
+    const host = { childElementCount: 0, replaceChildren() {} } as unknown as HTMLElement;
+    const base = { host, world: () => null, dispatch: async () => ({ ok: true }) };
+    const a = createDialogKit({ ...base, now: () => 1234 }).kit;
+    const b = createDialogKit({ ...base, now: () => 1234 }).kit;
+    expect([a.rng().next(), a.rng().next()]).toEqual([b.rng().next(), b.rng().next()]);
+    const fixed = mulberry32(9);
+    expect(createDialogKit({ ...base, now: () => 1, rng: () => fixed }).kit.rng()).toBe(fixed);
+    const d = createDialogKit({ ...base, now: () => 1 });
+    let closed = 0;
+    d.kit.onClose(() => (closed += 1));
+    d.close();
+    d.close();
+    expect(closed).toBe(1);
   });
 });

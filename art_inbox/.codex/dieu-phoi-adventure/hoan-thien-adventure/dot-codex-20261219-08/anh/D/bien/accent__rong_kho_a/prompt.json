@@ -1,0 +1,8 @@
+{
+ "prompt": "Create one original standalone hand-painted fantasy exploration game prop on true transparent alpha, isolated and centered with clear margin all around. Subject (Vietnamese art brief, do not write it): curl of dried seaweed only. Use no other objects. 0,5–1 tiles.  Broad asymmetrical form with one longer projection to the left.\nUse image 1 only for the local palette and light. Image 2 only for brushwork and oblique three-quarter overhead camera, do not copy its subject. Show top and front surfaces. Quiet, tactile, soft gouache scumbling with grouped shapes readable small. Warm sunlight from upper left, muted cool plum shade into the right flank and deep foot. Natural edges, no heavy outlines or white rim. No surrounding scenery, dirt base, floor, drop shadow, contact shadow, halo, particles, characters, text, numbers, watermark, grid, border, logo or sheet. All enclosed gaps are transparent. Keep the entire object including extremities within frame. High resolution RGBA PNG.",
+ "referenced_image_paths": [
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/U9-3/goc.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/hoa_thap_b.png"
+ ],
+ "transparent_background": true
+}

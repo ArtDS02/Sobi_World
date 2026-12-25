@@ -6,9 +6,10 @@ import { SAVE_CODEC, parseWorldSave } from '../../src/app/saveCodec';
 import { feedPig } from '../../src/areas/farm/logic/actions/feedPig';
 import { cleanManure } from '../../src/areas/farm/logic/actions/cleanManure';
 import { farmOf, withFarm } from '../../src/areas/farm/logic/save/lens';
-import { CROPS, GARDEN_AREA_ID, GB } from '../../src/areas/garden/logic/config/content';
-import { plotViews, nextExpansion, nextSprinkler } from '../../src/areas/garden/logic/derived';
-import { gardenOf } from '../../src/areas/garden/logic/save/lens';
+import { CROPS, GARDEN_AREA_ID, GB, PLOTS_PER_ZONE, ZONE_COUNT } from '../../src/areas/garden/logic/config/content';
+import { plotViews, nextExpansion, nextSprinkler, ownedZones, zonePlots } from '../../src/areas/garden/logic/derived';
+import { gardenOf, withGarden } from '../../src/areas/garden/logic/save/lens';
+import { emptyPlot } from '../../src/systems/plants/plot';
 import {
   buildWorkshop,
   buyPlots,
@@ -78,13 +79,15 @@ describe('opening the garden', () => {
     const w = ok(plantCrops(gardenWorld(), { cropId: 'crop_corn', plots: [0, 1] }, ctxAt(T0)));
     const parsed = parseWorldSave(JSON.stringify(w));
     expect(parsed.ok && parsed.save).toEqual(w);
-    expect(WORLD_SAVE_VERSION).toBe(11); // the garden is a slice: it needed no world migration of its own (v11 is the living world)
+    expect(WORLD_SAVE_VERSION).toBe(13); // the garden is a slice: it needed no world migration of its own (v11 = living world, v12 = weekly goals, v13 = level rewards)
   });
 
-  it('a corrupt garden slice is refused, not played', () => {
+  it('a corrupt garden slice is recreated and reported, not played as it is', () => {
     const w = gardenWorld();
     const bad = { ...w, areas: { ...w.areas, sobi_garden: { ...gardenOf(w), plots: [] } } };
-    expect(parseWorldSave(JSON.stringify(bad)).ok).toBe(false);
+    const fixed = parseWorldSave(JSON.stringify(bad));
+    expect(fixed.ok && fixed.repairedAreas).toEqual(['sobi_garden']);
+    expect(fixed.ok && gardenOf(fixed.save).plots.length).toBeGreaterThan(0);
   });
 });
 
@@ -173,16 +176,13 @@ describe('growing, watering, harvesting', () => {
     expect(wilted).toBe(2);
   });
 
-  it('a full bag leaves the rest on the vine, a harvest that fits nothing is refused', () => {
+  it('the bag has no limit (decision 038): a bag past the old 40 slots still takes the whole harvest', () => {
     const w = ok(upgradeSprinkler(ok(plantCrops(gardenWorld({}, 100_000), { cropId: 'crop_grass', plots: [0, 1, 2] }, ctxAt(T0))), ctxAt(T0)));
     const grown = advance(w, T0 + 2 * H).state;
-    // every slot is taken but the last stack of grass, which has room for 3 more units: one plot fits, not two
-    const full: WorldSave = { ...grown, inventory: { items: { FOOD_BASIC: (INVENTORY.slots - 1) * INVENTORY.stack, item_grass: INVENTORY.stack - 3 } } };
-    const r = ok(harvestPlots(full, {}, ctxAt(T0 + 2 * H)));
-    expect(items(r).item_grass).toBe(INVENTORY.stack);
-    expect(gardenOf(r).plots.filter((p) => p.cropId !== null)).toHaveLength(2);
-    const stuck: WorldSave = { ...grown, inventory: { items: { FOOD_BASIC: INVENTORY.slots * INVENTORY.stack } } };
-    expect(harvestPlots(stuck, {}, ctxAt(T0 + 2 * H))).toEqual({ ok: false, error: 'INVENTORY_FULL' });
+    const big: WorldSave = { ...grown, inventory: { items: { FOOD_BASIC: 40 * INVENTORY.stack, item_grass: INVENTORY.stack - 3 } } };
+    const r = ok(harvestPlots(big, {}, ctxAt(T0 + 2 * H)));
+    expect(items(r).item_grass).toBeGreaterThan(INVENTORY.stack);
+    expect(gardenOf(r).plots.filter((p) => p.cropId !== null)).toHaveLength(0);
   });
 });
 
@@ -198,15 +198,62 @@ describe('the sprinkler and the plots', () => {
 
   it('opens three more plots at a time at the listed prices; the sprinkler has levels', () => {
     let w = gardenWorld();
-    expect(nextExpansion(gardenOf(w))).toEqual({ plots: 9, price: 200 });
+    expect(nextExpansion(gardenOf(w))).toEqual({ plots: 9, price: 200, level: 1, zone: null });
     w = ok(buyPlots(w, ctxAt(T0)));
     expect(gardenOf(w).plots).toHaveLength(9);
     expect(coins(w)).toBe(10_000 - 200);
     expect(nextSprinkler(gardenOf(w))).toMatchObject({ level: 1, plots: 6 });
     for (let i = 0; i < 5; i += 1) w = ok(buyPlots({ ...w, wallet: { ...w.wallet, coins: 1_000_000 } }, ctxAt(T0)));
     expect(gardenOf(w).plots).toHaveLength(24);
-    expect(buyPlots(w, ctxAt(T0))).toEqual({ ok: false, error: 'MAX_SLOTS_REACHED' });
-    expect(nextExpansion(gardenOf(w))).toBeNull();
+    // The first zone is full: the next step is a whole new zone, behind a world level (decision 028).
+    expect(nextExpansion(gardenOf(w))).toMatchObject({ plots: 48, zone: 1 });
+    expect(buyPlots({ ...w, wallet: { ...w.wallet, coins: 1_000_000 } }, ctxAt(T0))).toEqual({ ok: false, error: 'LEVEL_TOO_LOW' });
+  });
+
+  it('zones: ten zones of 24 plots, each later zone dearer and later; a zone opens whole at its level', () => {
+    expect(PLOTS_PER_ZONE).toBe(24);
+    expect(ZONE_COUNT).toBe(10);
+    const zones = GB.plotExpansions.filter((e) => e.plots > PLOTS_PER_ZONE);
+    expect(zones.map((e) => e.plots)).toEqual([48, 72, 96, 120, 144, 168, 192, 216, 240]);
+    zones.forEach((e, i) => {
+      expect(e.level).toBeDefined();
+      if (i > 0) expect(e.price).toBeGreaterThan(zones[i - 1]!.price);
+      if (i > 0) expect(e.level!).toBeGreaterThan(zones[i - 1]!.level!);
+    });
+    // The sprinkler can grow to cover every zone.
+    expect(GB.sprinkler.at(-1)!.plots).toBe(240);
+    const at = (plots: number, level: number): WorldSave => {
+      const w = gardenWorld({}, 1_000_000);
+      const g = gardenOf(w);
+      const grown = withGarden(w, { ...g, plots: Array.from({ length: plots }, (_, i) => g.plots[i] ?? emptyPlot()) });
+      return { ...grown, progression: { ...grown.progression, areas: { ...grown.progression.areas, world: { xp: WORLD_LEVELS.xp[level - 1]! } } } };
+    };
+    const next = nextExpansion(gardenOf(at(24, 1)))!;
+    const r = buyPlots(at(24, next.level), ctxAt(T0));
+    expect(r.ok).toBe(true);
+    const opened = (r as { state: WorldSave }).state;
+    expect(gardenOf(opened).plots).toHaveLength(48);
+    expect(ownedZones(gardenOf(opened))).toBe(2);
+    expect(zonePlots(gardenOf(opened), 1)).toEqual(Array.from({ length: 24 }, (_, k) => 24 + k));
+    expect((r as { events: unknown[] }).events).toContainEqual(expect.objectContaining({ type: 'GARDEN_PLOTS_BOUGHT', plots: 48, zone: 1 }));
+    expect(nextExpansion(gardenOf(at(240, 44)))).toBeNull();
+    expect(buyPlots(at(240, 44), ctxAt(T0))).toEqual({ ok: false, error: 'MAX_SLOTS_REACHED' });
+  });
+
+  it('zones 5 to 10 (decision 088): the approved levels and prices; zone 5 needs level 20 and 150000; an old 96-plot save loads whole', () => {
+    const ex = (plots: number) => GB.plotExpansions.find((e) => e.plots === plots)!;
+    expect([120, 144, 168, 192, 216, 240].map((n) => [ex(n).level, ex(n).price])).toEqual([[20, 150_000], [24, 240_000], [28, 380_000], [33, 600_000], [38, 900_000], [44, 1_400_000]]);
+    expect(GB.sprinkler.slice(-2).map((x) => x.plots)).toEqual([168, 240]);
+    const g = gardenOf(gardenWorld({}, 1_000_000));
+    const old = withGarden(gardenWorld({}, 1_000_000), { ...g, plots: Array.from({ length: 96 }, (_, i) => g.plots[i] ?? emptyPlot()) });
+    expect(gardenOf(old).plots).toHaveLength(96);
+    expect(nextExpansion(gardenOf(old))).toMatchObject({ plots: 120, zone: 4, level: 20, price: 150_000 });
+    const lowLevel = { ...old, progression: { ...old.progression, areas: { ...old.progression.areas, world: { xp: WORLD_LEVELS.xp[18]! } } } };
+    expect(buyPlots(lowLevel, ctxAt(T0))).toEqual({ ok: false, error: 'LEVEL_TOO_LOW' });
+    const lv20 = { ...old, progression: { ...old.progression, areas: { ...old.progression.areas, world: { xp: WORLD_LEVELS.xp[19]! } } } };
+    const opened = buyPlots(lv20, ctxAt(T0));
+    expect(opened.ok).toBe(true);
+    expect(gardenOf((opened as { state: WorldSave }).state).plots).toHaveLength(120);
   });
 
   it('cannot afford what costs more than the wallet', () => {
@@ -247,14 +294,13 @@ describe('workshops', () => {
     expect(startCraft(w, { building: 'mill', recipeId: 'recipe_pig_feed', batches: GB.maxBatches + 1 }, ctxAt(T0))).toEqual({ ok: false, error: 'INVALID_REQUEST' });
   });
 
-  it('collects as many batches as the bag has room for', () => {
+  it('collects every batch however much the bag holds (no limit, decision 038)', () => {
     const w = ok(startCraft(mill({ item_corn: 4, item_wheat: 2 }), { building: 'mill', recipeId: 'recipe_pig_feed', batches: 2 }, ctxAt(T0)));
-    const room = 4; // units of free space left in the bag: one batch (4 units) fits, two do not
-    const tight: WorldSave = { ...w, inventory: { items: { ...items(w), FOOD_BASIC: INVENTORY.slots * INVENTORY.stack - room } } };
-    const r = ok(collectCraft(tight, { building: 'mill' }, ctxAt(T0 + 30 * MIN)));
-    expect(items(r).FOOD_BASIC).toBe(INVENTORY.slots * INVENTORY.stack);
-    expect(gardenOf(r).jobs.mill).toMatchObject({ batches: 2, collected: 1 }); // the other batch waits in the workshop
-    expect(collectCraft(r, { building: 'mill' }, ctxAt(T0 + 30 * MIN))).toEqual({ ok: false, error: 'INVENTORY_FULL' });
+    const before = 40 * INVENTORY.stack;
+    const big: WorldSave = { ...w, inventory: { items: { ...items(w), FOOD_BASIC: before } } };
+    const r = ok(collectCraft(big, { building: 'mill' }, ctxAt(T0 + 30 * MIN)));
+    expect(items(r).FOOD_BASIC).toBeGreaterThan(before);
+    expect(gardenOf(r).jobs.mill ?? null).toBeNull();
   });
 });
 

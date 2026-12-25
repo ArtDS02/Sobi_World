@@ -29,6 +29,12 @@ export function goalsPresentation(e: EventBase, origin: 'action' | 'tick' | 'cat
       return { sound: 'coin_collect', toast: t(vi.goals.daily.reward, { coins: formatInt(e.coins) }) };
     case 'DAILY_BONUS_CLAIMED':
       return { sound: 'coin_collect', toast: t(vi.goals.daily.bonusReward, { coins: formatInt(e.coins), xp: e.xp }) };
+    case 'WEEKLY_GOAL_REACHED':
+      return { sound: 'level_up', toast: vi.goals.dot };
+    case 'WEEKLY_GOAL_CLAIMED':
+      return { sound: 'coin_collect', toast: t(vi.goals.weekly.reward, { coins: formatInt(e.coins), gems: e.gems }) };
+    case 'WEEKLY_BONUS_CLAIMED':
+      return { sound: 'coin_collect', toast: t(vi.goals.weekly.bonusReward, { coins: formatInt(e.coins), gems: e.gems, tokens: e.eventTokens, xp: e.xp }) };
     case 'DAILY_CLAIMED':
       return { sound: 'coin_collect', toast: t(vi.event.dailyClaimed, { streak: e.streak, what: [e.gold > 0 ? `${formatInt(e.gold)} ${vi.plazaBar.coins}` : '', e.food > 0 ? `${e.food} ${vi.shop.FOOD_BASIC}` : '', e.medicine > 0 ? `${e.medicine} ${vi.shop.MEDICINE_COMMON}` : ''].filter(Boolean).join(', ') }) };
     case 'ACHIEVEMENT_REACHED':
@@ -46,6 +52,18 @@ export function goalsPresentation(e: EventBase, origin: 'action' | 'tick' | 'cat
       return { sound: 'coin_collect', toast: null };
     case 'WORLD_LEVEL_UP':
       return { sound: 'level_up', toast: t(vi.event.levelUp, { level: e.level }) };
+    case 'WORLD_LEVEL_REWARD':
+      return {
+        sound: 'coin_collect',
+        toast: t(e.toLevel > e.fromLevel ? vi.event.levelRewardMany : vi.event.levelReward, {
+          from: e.fromLevel,
+          level: e.toLevel,
+          coins: formatInt(e.coins),
+          gems: e.gems,
+        }),
+      };
+    case 'PLOT_SKIN_FORGED':
+      return { sound: 'level_up', toast: t(vi.plotSkin.forged, { name: vi.plotSkin.names[e.skinId as keyof typeof vi.plotSkin.names] ?? e.skinId }) };
     case 'TECH_UPGRADED':
       return { sound: 'level_up', toast: t(vi.event.techUpgraded, { name: TECHS[e.techId]?.nameVi ?? e.techId, level: e.level }) };
     case 'FESTIVAL_TOKENS':

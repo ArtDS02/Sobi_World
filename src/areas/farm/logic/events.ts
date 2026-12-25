@@ -36,6 +36,8 @@ export type GameEvent =
   | { type: 'PIG_TRAIT_REVEALED'; pigId: string; traitId: string }
   | { type: 'PIG_CLEANED'; pigIds: string[] }
   | { type: 'PIG_TREATED'; pigId: string }
+  // Treat all: the pigs cured, and how many stay ill for want of medicine.
+  | { type: 'PIG_TREATED_ALL'; pigIds: string[]; left: number }
   // GĐ9: a Cloud potion taken (cured = it also ended an illness).
   | { type: 'PIG_POTION_USED'; pigId: string; itemId: ItemId; cured: boolean }
   | { type: 'TROUGH_UPGRADED'; level: number; capacity: number; gold: number }
@@ -55,11 +57,15 @@ export type GameEvent =
   | { type: 'RELIEF_CLAIMED'; gold: number; food: number; medicine: number }
   | { type: 'DECOR_BOUGHT'; decorId: DecorId; gold: number }
   | { type: 'DECOR_ARRANGED'; decorId: DecorId; op: 'place' | 'store' | 'move' }
+  // D3: a pig entered the seasonal show: its place (0 = none), score and the prize paid.
+  | { type: 'SHOW_ENTERED'; pigId: string; name: string; place: number; score: number; coins: number; tokens: number }
   | {
       type: 'SETTING_CHANGED';
       key: 'musicOn' | 'sfxOn' | 'reduceMotion' | 'tutorialDone';
       value: boolean;
-    };
+    }
+  // Decision 057 (B8): the effects intensity, a three-way choice.
+  | { type: 'SETTING_CHANGED'; key: 'effects'; value: 'off' | 'light' | 'full' };
 
 export type GameEventType = GameEvent['type'];
 
@@ -87,6 +93,7 @@ export const GAME_EVENT_TYPES = [
   'PIG_TRAIT_REVEALED',
   'PIG_CLEANED',
   'PIG_TREATED',
+  'PIG_TREATED_ALL',
   'PIG_POTION_USED',
   'TROUGH_UPGRADED',
   'TROUGH_FILLED',
@@ -103,6 +110,7 @@ export const GAME_EVENT_TYPES = [
   'RELIEF_CLAIMED',
   'DECOR_BOUGHT',
   'DECOR_ARRANGED',
+  'SHOW_ENTERED',
   'SETTING_CHANGED',
 ] as const satisfies readonly GameEventType[];
 

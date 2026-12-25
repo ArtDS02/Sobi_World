@@ -1,0 +1,332 @@
+{
+  "pure_calm_idle": {
+    "image": "magma_drake_pure_calm_idle.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      402,
+      839,
+      960
+    ],
+    "gain": 0.59514,
+    "metric": 572,
+    "y": 960
+  },
+  "corr_p1_master": {
+    "image": "magma_drake_corr_p1_master.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      41,
+      403,
+      857,
+      960
+    ],
+    "gain": 0.56927,
+    "metric": 598,
+    "y": 960
+  },
+  "corr_p1_idle": {
+    "image": "magma_drake_corr_p1_idle.png",
+    "size": [
+      1672,
+      941
+    ],
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "bounds": [
+      40,
+      450,
+      885,
+      960
+    ],
+    "gain": 0.57699,
+    "metric": 590,
+    "y": 960
+  },
+  "corr_p1_intro": {
+    "image": "magma_drake_corr_p1_intro.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      329,
+      889,
+      960
+    ],
+    "gain": 0.63393,
+    "metric": 537,
+    "y": 960
+  },
+  "corr_p1_attack": {
+    "image": "magma_drake_corr_p1_attack.png",
+    "size": [
+      1672,
+      941
+    ],
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "bounds": [
+      40,
+      446,
+      982,
+      960
+    ],
+    "gain": 0.61448,
+    "metric": 554,
+    "y": 960
+  },
+  "corr_p1_cast": {
+    "image": "magma_drake_corr_p1_cast.png",
+    "size": [
+      1672,
+      941
+    ],
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "bounds": [
+      40,
+      432,
+      891,
+      960
+    ],
+    "gain": 0.59101,
+    "metric": 576,
+    "y": 960
+  },
+  "corr_p1_hurt": {
+    "image": "magma_drake_corr_p1_hurt.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      359,
+      943,
+      960
+    ],
+    "gain": 0.62463,
+    "metric": 545,
+    "y": 960
+  },
+  "corr_p1_ko": {
+    "image": "magma_drake_corr_p1_ko.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      596,
+      906,
+      960
+    ],
+    "gain": 0.58093,
+    "metric": 586,
+    "y": 960
+  },
+  "corr_p1_map": {
+    "image": "magma_drake_corr_p1_map.png",
+    "size": [
+      1672,
+      941
+    ],
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "bounds": [
+      40,
+      465,
+      907,
+      960
+    ],
+    "gain": 0.63989,
+    "metric": 532,
+    "y": 960
+  },
+  "corr_p2_master": {
+    "image": "magma_drake_corr_p2_master.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      46,
+      402,
+      858,
+      960
+    ],
+    "gain": 0.56455,
+    "metric": 603,
+    "y": 960
+  },
+  "corr_p2_transform": {
+    "image": "magma_drake_corr_p2_transform-2.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      50,
+      345,
+      863,
+      960
+    ],
+    "gain": 0.61337,
+    "metric": 555,
+    "y": 960
+  },
+  "corr_p2_idle": {
+    "image": "magma_drake_corr_p2_idle.png",
+    "size": [
+      1629,
+      965
+    ],
+    "crop": [
+      0,
+      0,
+      1629,
+      965
+    ],
+    "bounds": [
+      40,
+      437,
+      879,
+      960
+    ],
+    "gain": 0.57895,
+    "metric": 588,
+    "y": 960
+  },
+  "corr_p2_attack": {
+    "image": "magma_drake_corr_p2_attack.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      400,
+      939,
+      960
+    ],
+    "gain": 0.62121,
+    "metric": 548,
+    "y": 960
+  },
+  "corr_p2_cast": {
+    "image": "magma_drake_corr_p2_cast.png",
+    "size": [
+      1774,
+      887
+    ],
+    "crop": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "bounds": [
+      40,
+      488,
+      951,
+      960
+    ],
+    "gain": 0.56268,
+    "metric": 605,
+    "y": 960
+  },
+  "corr_p2_hurt": {
+    "image": "magma_drake_corr_p2_hurt.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      391,
+      868,
+      960
+    ],
+    "gain": 0.61117,
+    "metric": 557,
+    "y": 960
+  }
+}

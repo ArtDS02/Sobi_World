@@ -1,0 +1,23 @@
+{
+ "before": "a27771d7f8bd867c47d28e9968cd7261d53360a398c2abea8eb433270bbdf15b",
+ "source": "3dcb175794e45ee5841e19f18dc825818ac58e32d16fd9985f2216c1fdae680c",
+ "extra": 4,
+ "changes": {
+  "exit_s1_s": [
+   0.03175,
+   0.08119
+  ]
+ },
+ "values": {
+  "chest_s1_a": 0.07876,
+  "chest_s1_b": 0.07987,
+  "chest_s1_c": 0.05655,
+  "chest_s1_hidden": 0.10465,
+  "chest_s1_pocket": 0.07013,
+  "gate_s1_cable": 0.15903,
+  "map_storm_landing": 0.26457,
+  "exit_s1_e": 0.1203,
+  "exit_s1_s": 0.08119,
+  "exit_s1_w": 0.12206
+ }
+}

@@ -5,8 +5,16 @@ import { RECIPES } from '../../../core/config/recipes';
 import { batchesReady } from '../../../core/production/production';
 import type { PlotStage } from '../../../systems/plants/plot';
 import { growthShare, harvestYield, plotStage } from '../../../systems/plants/plot';
-import { CB, FLOWERS, MAX_PLOTS, MAX_SPRING_LEVEL, PLOT_RULES, SPRING_LEVELS, springLevel } from './config/content';
+import { CB, CLOUD_TIERS, FLOWERS, MAX_PLOTS, MAX_SPRING_LEVEL, PLOTS_PER_TIER, PLOT_RULES, SPRING_LEVELS, TIER_COUNT, springLevel, tierOf } from './config/content';
 import type { CloudState } from './state';
+import { shownSkins, skinMoment } from '../../../core/plots/skinAuto';
+import { bonusPctOf, nextUpgrade, tierOfGroup, upgradeBlock, type UpgradeBlock, type UpgradeStep } from '../../../systems/plants/tiers';
+
+/** The crossing lab of a save (decision 035); empty when the save predates it. */
+export const labOf = (g: Pick<CloudState, 'lab'>): NonNullable<CloudState['lab']> => g.lab ?? { found: [], misses: {} };
+
+/** Whether the seed of `flowerId` can be bought: a plain flower, or a hybrid the lab has given once. */
+export const seedUnlocked = (g: Pick<CloudState, 'lab'>, flowerId: string): boolean => !FLOWERS[flowerId]?.hybrid || labOf(g).found.includes(flowerId);
 
 /** Is it the night period (the night flowers give more then, the lights in the scene)? */
 export const isNightNow = (now: number, dayOffsetMs: number): boolean => dayPeriod(now, dayOffsetMs, TIME) === 'night';
@@ -32,9 +40,27 @@ export function nextSpringLevel(g: Pick<CloudState, 'spring'>): { level: number;
   return { level: g.spring.level + 1, price: next.price, materials: next.materials };
 }
 
-/** The next plot expansion, or null at the top. */
-export const nextExpansion = (g: Pick<CloudState, 'plots'>): { plots: number; price: number } | null =>
-  g.plots.length >= MAX_PLOTS ? null : (CB.plotExpansions.find((e) => e.plots > g.plots.length) ?? null);
+export interface Expansion {
+  /** Plots owned after it. */
+  plots: number;
+  price: number;
+  /** World level it needs (1 = none). */
+  level: number;
+  /** The tier it opens (0-based), or null when it adds plots to the first tier. */
+  tier: number | null;
+}
+
+/** The next plot expansion (more plots on the first tier, then a whole new tier), or null at the top. */
+export function nextExpansion(g: Pick<CloudState, 'plots'>): Expansion | null {
+  if (g.plots.length >= MAX_PLOTS) return null;
+  const step = CB.plotExpansions.find((e) => e.plots > g.plots.length);
+  if (!step) return null;
+  const tier = step.plots > PLOTS_PER_TIER ? tierOf(step.plots - 1) : null;
+  return { plots: step.plots, price: step.price, level: step.level ?? 1, tier };
+}
+
+/** Tiers the player owns at least one plot on (1 or more). */
+export const ownedTiers = (g: Pick<CloudState, 'plots'>): number => tierOf(g.plots.length - 1) + 1;
 
 /** A growing plot that pure water helps now: not ripe and not wet already. */
 export const needsWater = (plot: Pick<CloudState['plots'][number], 'cropId' | 'ripeAt' | 'wetUntil'>, now: number): boolean =>
@@ -90,13 +116,35 @@ export interface SceneState {
   springLevel: number;
   cauldron: { built: boolean; busy: boolean; ready: number };
   night: boolean;
+  /** Per cloud tier: its upgrade rank (1..5), its yield bonus (percent) and whether the tier owns all its plots and can still rise (the banner offers the upgrade then; decision 056). */
+  ranks: { rank: number; bonus: number; open: boolean }[];
+  /** The plot skin each cloud tier shows now (decision 056): the assigned one, or the moment's pick for a tier on automatic (decision 057, B7); null = the plain look. */
+  skins: (string | null)[];
 }
 
-export const sceneState = (g: CloudState, now: number, dayOffsetMs = 0): SceneState => ({
+/** `ownedSkins`: the skins the player has forged (what an automatic tier may show). */
+export const sceneState = (g: CloudState, now: number, dayOffsetMs = 0, ownedSkins: readonly string[] = []): SceneState => ({
   plots: plotViews(g, now, dayOffsetMs),
   water: springStock(g, now),
   waterCapacity: springLevel(g.spring.level).capacity,
   springLevel: g.spring.level,
   cauldron: { built: g.cauldron.built, busy: g.cauldron.job !== null, ready: cauldronReady(g, now) },
   night: isNightNow(now, dayOffsetMs),
+  skins: shownSkins(g.tierSkins, g.tierSkinAuto, TIER_COUNT, skinMoment(now, dayOffsetMs), ownedSkins),
+  ranks: Array.from({ length: TIER_COUNT }, (_, group) => {
+    const { step, block } = cloudTierUpgrade(g, group, Infinity);
+    return { rank: cloudTierLevel(g, group), bonus: cloudTierBonus(g, group), open: step !== null && block !== 'GROUP_INCOMPLETE' };
+  }),
 });
+
+/** The upgrade tier (1..5) of cloud tier `group` (0-based). */
+export const cloudTierLevel = (g: Pick<CloudState, 'tierLevels'>, group: number): number => tierOfGroup(g.tierLevels, group);
+
+/** Yield bonus (percent) the plots of cloud tier `group` have. */
+export const cloudTierBonus = (g: Pick<CloudState, 'tierLevels'>, group: number): number => bonusPctOf(CLOUD_TIERS, cloudTierLevel(g, group));
+
+/** What upgrading cloud tier `group` takes and whether it can be done now (`block`: why not; coins and items are checked on buying). */
+export function cloudTierUpgrade(g: Pick<CloudState, 'tierLevels' | 'plots'>, group: number, worldLevel: number): { step: UpgradeStep | null; block: UpgradeBlock | null } {
+  const step = nextUpgrade(CLOUD_TIERS, group, cloudTierLevel(g, group));
+  return { step, block: upgradeBlock(step, { plotsOwned: g.plots.length, plotsPerGroup: PLOTS_PER_TIER, group, worldLevel }) };
+}

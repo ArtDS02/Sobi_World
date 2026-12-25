@@ -1,0 +1,33 @@
+{
+ "name": "Tháp Hải Đăng",
+ "focus": "bậc lên tháp",
+ "landmark": {
+  "nameVi": "Chân tháp đèn",
+  "x": 56,
+  "y": 30,
+  "w": 5,
+  "h": 5,
+  "map": "map_darklamp_lighthouse"
+ },
+ "water": "biển ngoài chân tháp hướng đông nam",
+ "direction": [
+  1,
+  1
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

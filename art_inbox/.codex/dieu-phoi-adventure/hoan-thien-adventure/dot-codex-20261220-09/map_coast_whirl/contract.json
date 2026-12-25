@@ -1,0 +1,33 @@
+{
+ "name": "Hang Xoáy Nước",
+ "focus": "rìa xoáy",
+ "landmark": {
+  "nameVi": "Vòm đá xoáy ốc",
+  "x": 34,
+  "y": 4,
+  "w": 5,
+  "h": 4,
+  "map": "map_coast_whirl"
+ },
+ "water": "vành nước quanh đảo giữa xoay thuận kim đồng hồ",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 2,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

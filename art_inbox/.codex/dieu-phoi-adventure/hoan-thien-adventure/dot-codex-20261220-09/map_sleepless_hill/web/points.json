@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 960,
+  "y": 540,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 700
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 920,
+  "y": 420
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 920,
+  "y": 535
+ },
+ {
+  "name": "cover_v3_a",
+  "x": 140,
+  "y": 840
+ },
+ {
+  "name": "exit_v3_w · đóng",
+  "x": 20,
+  "y": 680,
+  "opened": false
+ },
+ {
+  "name": "exit_v3_w · mở",
+  "x": 20,
+  "y": 680,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 180,
+  "y": 460,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 180,
+  "y": 460,
+  "opened": true
+ },
+ {
+  "name": "chest_v3_boss · đóng",
+  "x": 1140,
+  "y": 580,
+  "opened": false
+ },
+ {
+  "name": "chest_v3_boss · mở",
+  "x": 1140,
+  "y": 580,
+  "opened": true
+ },
+ {
+  "name": "chest_v3_a · đóng",
+  "x": 260,
+  "y": 820,
+  "opened": false
+ },
+ {
+  "name": "chest_v3_a · mở",
+  "x": 260,
+  "y": 820,
+  "opened": true
+ },
+ {
+  "name": "chest_v3_hidden · đóng",
+  "x": 1620,
+  "y": 540,
+  "opened": false
+ },
+ {
+  "name": "chest_v3_hidden · mở",
+  "x": 1620,
+  "y": 540,
+  "opened": true
+ },
+ {
+  "name": "Đá đồng hồ cát",
+  "x": 920,
+  "y": 480
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1500,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 900,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 900,
+  "y": 500
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1420,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1580,
+  "y": 140
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1580,
+  "y": 580
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 820,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 420,
+  "y": 140
+ }
+]

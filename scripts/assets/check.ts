@@ -28,6 +28,8 @@ import { layoutFileSchema } from '../../content/schemas/farm/layout';
 import { plazaLayoutSchema } from '../../content/schemas/plaza/layout';
 import characterRaw from '../../content/shared/character.json';
 
+import { arenaIssue, battleFrameIssue } from './adventureWebp';
+
 const FEET_TOLERANCE = 0.02;
 const OPAQUE = 16; // alpha above this counts as painted
 const FILE_NAME = /^[a-z0-9_]+\.(png|ogg|mp3|json)$/;
@@ -153,7 +155,7 @@ export function checkAssets(
   for (const id of SEASON_FX_ART_IDS) need(id, 'fx', 'seasonal FX (MU-2)');
   for (const id of AUDIO_KEYS) need(id, 'audio', 'spec §12 audio key');
   for (const id of gardenArtIds()) {
-    const section = id.startsWith('ui_') ? 'ui' : id.startsWith('bld_') ? 'buildings' : 'props';
+    const section = id.startsWith('ui_') ? 'ui' : id.startsWith('bld_') ? 'buildings' : id.startsWith('bg_') ? 'environment' : 'props';
     need(id, section, 'Sobi Garden art (GĐ5)');
   }
   for (const id of aquariumArtIds()) {
@@ -215,10 +217,18 @@ export function checkAssets(
         const full = join(root, path);
         referenced.add(full);
         const name = path.split('/').pop()!;
-        if (!FILE_NAME.test(name))
+        const battleFrame = section === 'props' && path.startsWith('props/combat/adventure/') && path.endsWith('.webp');
+        const arena = section === 'environment' && path.endsWith('.webp');
+        // The manifest schema restricts WebP to these rows and requires an exact id match.
+        if (!FILE_NAME.test(name) && !battleFrame && !arena)
           errors.push(`${row.id}: file name "${name}" is not lowercase snake_case`);
         if (!existsSync(full)) {
           errors.push(`${row.id}: missing file ${path}`);
+          continue;
+        }
+        if (battleFrame || arena) {
+          const issue = (arena ? arenaIssue : battleFrameIssue)(readFileSync(full));
+          if (issue) errors.push(`${row.id}: ${path} ${issue}`);
           continue;
         }
         if (!path.endsWith('.png')) continue;

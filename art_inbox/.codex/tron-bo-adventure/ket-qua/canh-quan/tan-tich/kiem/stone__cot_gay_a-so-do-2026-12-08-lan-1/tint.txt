@@ -1,0 +1,3 @@
+ground  median=132 p90=166 saturation=69
+stone__cot_gay_a.png               stone    (118, 152, 58) -> (118, 152, 58)  ok
+1 files, 0 failing

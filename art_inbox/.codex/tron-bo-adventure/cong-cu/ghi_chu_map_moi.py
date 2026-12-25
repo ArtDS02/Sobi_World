@@ -1,0 +1,55 @@
+# Hand-written notes for the 23 new maps (layout drafts in docs/maps/atlas/maps_new.json), used by tao_map_md.py.
+# Zone tuple: (zone name, style-key folder under ket-qua/khu-moi/, mood, what the blocked colour means,
+#              blocked colour name on the guide, what the blue "water" colour means, its colour name on the guide).
+
+ZONE_NEW = {
+    "zone_turtle": ("Đảo Mai Rùa", "dao_mai_rua",
+                    "đảo trên lưng rùa đá khổng lồ: đất đỏ son, đá phiến vảy lớn như mảng mai, cỏ thấp xanh ô liu; nắng trưa ấm, bụi đá nhẹ",
+                    "gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy (vật cao đặt sau thành ảnh riêng)", "nâu đỏ sẫm",
+                    "biển nông xanh ngọc giữa các mảng đảo", "xanh ngọc"),
+    "zone_storm": ("Đỉnh Giông Trôi", "dinh_giong",
+                   "mảnh núi granit xám xanh treo trên biển mây, cỏ gió ngả, sỏi bạc; trời xám chì, ánh sét vàng nhạt rất xa",
+                   "vách mảnh núi, mép gãy lởm chởm (vật cao đặt sau thành ảnh riêng)", "xám lam",
+                   "biển mây bên dưới (không đi được): sáng, mềm, thấy đáy mây xa", "trắng xám"),
+    "zone_sleepless": ("Thung Lũng Không Ngủ", "thung_khong_ngu",
+                       "rừng tím chàm, đất tím xám, rêu chàm, lá khô bạc; chiều tà kéo dài ánh hồng tím, KHÔNG tối đen, đường vẫn đọc rõ",
+                       "rừng rậm tối, rễ trồi, đá phủ rêu (cây lớn đặt sau thành ảnh riêng)", "tím than",
+                       "suối tĩnh đen ánh tím, mặt nước như gương", "tím lam"),
+    "zone_darklamp": ("Thành Đèn Tắt", "thanh_den_tat",
+                      "thành phố đèn đã tắt: đường lát đá cuội vàng xám, quảng trường lát phiến; hoàng hôn tắt nắng, vắng",
+                      "khối nhà mái ngói, tường thành (vẽ thành khối mái, tường nhìn 3/4; tháp cao đặt sau)", "xám vàng sẫm",
+                      "kênh nước giữa phố, bờ kè đá (hoặc biển ở map hải đăng)", "xanh lam nhạt"),
+}
+# New maps of old zones use their own style key (D-khu-moi/KHU-MOI.md §1) instead of the zone's old one.
+STYLE_OF_MAP = {"map_coast_sunken": ("thanh_chim", "sàn đá lát phủ cát ướt, rong khô, vỏ sò; triều rút, nắng xuyên lỗ trần, ẩm",
+                                     "tường thành chìm phủ hà", "vũng triều xanh ngọc giữa sân"),
+                "map_coast_whirl": ("hang_xoay_nuoc", "đá bờ ướt đen lam, cát hang; ánh xanh hắt từ mặt nước",
+                                    "vách hang đá vôi biển", "hồ xoáy (vẽ tĩnh, game làm xoáy)"),
+                "map_ruins_workshop": ("xuong_tuong", "sàn sa thạch, bụi đá trắng, mạt đá; nắng gắt, bụi lơ lửng nhẹ",
+                                       "khối đá thô chưa đẽo, tường xưởng đổ", "kênh dẫn nước làm nguội đá")}
+
+NOTE_NEW = {
+    "map_turtle_shore": "Map đầu của Đảo Mai Rùa, vào từ Vịnh Đắm Tàu. Đường W→E chữ Z qua 2 kênh biển dọc bằng 2 cầu; khe nứt quanh 3 mảng mai. Vật mốc: mảng mai nứt.",
+    "map_turtle_ridge": "Sống Lưng Rùa: cao nguyên sống lưng chạy dọc map, lên xuống bằng bậc; dải biển nông phía bắc. Vật mốc: đầu rùa đá.",
+    "map_turtle_crown": "Ngọn Cây Mai, hang ổ trùm khu: sân tròn trên vòm mai, bốn bậc quanh, biển bốn góc, đất rễ quanh sân. Vật mốc: cây cổ trên mai.",
+    "map_turtle_fossil": "Hốc Hóa Thạch, khu bí mật: dốc bậc từ bắc xuống lòng một miệng hố tròn có viền vách; hầm trong sau cổng Đất. Vật mốc: bộ xương đá vảy.",
+    "map_turtle_slide": "Vực Sạt Lở, khu thử thách: vực chéo chẻ đôi map, đường gấp khúc xuống bốn bậc thềm phía tây, một cầu dài sang đông. Vật mốc: cột mốc nghiêng.",
+    "map_storm_landing": "Bến Gió Lên, map đầu của Đỉnh Giông Trôi, vào từ Đèo Gió: đất hình chữ L, biển mây phủ góc và vịnh giữa, cầu dây ra đảo giữa. Vật mốc: bến neo gió.",
+    "map_storm_isles": "Quần Đảo Neo Xích: sáu đảo nổi nối hình chữ Y bằng cầu, ít đất nhất khu. Vật mốc: tảng núi trôi neo xích.",
+    "map_storm_eyrie": "Đài Chim Gió, hang ổ trùm khu: cao nguyên nửa tây, ba đoạn bậc xoắn lên sân trùm; biển mây dải bắc và nam. Vật mốc: tượng chim đá gió.",
+    "map_storm_nest": "Tổ Mây, khu bí mật: đồng cỏ gió rộng rải hồ mây tròn; tổ giữa trong vòng cổng Sấm. Vật mốc: tổ cỏ heo mây.",
+    "map_storm_rods": "Cột Thu Lôi, khu thử thách: quảng trường tròn cao giữa biển mây, bốn đê theo bốn hướng, tám cột xếp vòng. Vật mốc: vòng cột đồng.",
+    "map_sleepless_gate": "Cửa Thung Mộng, map đầu của Thung Lũng Không Ngủ, vào từ Điện Phong Ấn: rừng rậm, suối đen uốn từ bắc xuống nam qua giữa, hai cầu gỗ. Vật mốc: gốc cây mộng rỗng.",
+    "map_sleepless_loom": "Bãi Khung Dệt: trảng bầu dục lớn, hồ gương giữa, đường vòng quanh hồ. Vật mốc: khung dệt đêm đứt.",
+    "map_sleepless_hill": "Đồi Đồng Hồ Cát, hang ổ trùm khu: đồi ba vòng thềm, mỗi vòng một cửa bậc so le; suối đen dải nam. Vật mốc: đá đồng hồ cát.",
+    "map_sleepless_village": "Làng Mộng, khu bí mật: hồ gương phủ giữa-nam, các đảo chòi nối bằng ván; bờ bắc rừng chòi treo. Vật mốc: chòi ngủ treo.",
+    "map_sleepless_shade": "Rừng Bóng, khu thử thách: mê cung rừng, đường chính chữ S ba khúc tới trảng đông nam, nhiều ngõ cụt có rương. Vật mốc: vòm cành khép.",
+    "map_darklamp_clock": "Phố Đồng Hồ Tắt, map đầu của Thành Đèn Tắt, vào từ Ngọn Cây Mai: lưới phố vuông, khối nhà giữa phố, kênh ngang có ba cầu đá. Vật mốc: tháp đồng hồ tắt.",
+    "map_darklamp_fountain": "Quảng Trường Đài Cạn: một quảng trường tròn lớn, các đại lộ tỏa ra, nhà lấp các góc, kênh cung. Vật mốc: đài phun nước cạn.",
+    "map_darklamp_citadel": "Cổng Thành Lớn, hang ổ trùm khu: tường thành chắn suốt chiều cao, hào nước có cầu, một cửa kẹp giữa hai tháp; sân trùm phía đông. Vật mốc: cổng thành lớn.",
+    "map_darklamp_library": "Thư Viện Chìm, khu bí mật: nửa tây dãy kệ dài song song, nửa đông ngập nước với lối ván chữ thập; phòng đọc sau cổng Ánh sáng. Vật mốc: cửa thư viện chạm khắc.",
+    "map_darklamp_lighthouse": "Tháp Hải Đăng, khu thử thách: mũi đá chạy chéo, biển phủ đông và nam, đường xoắn quanh mũi lên ba tầng. Vật mốc: chân tháp đèn.",
+    "map_coast_sunken": "Thành Chìm, khu bí mật của Biển, vào từ Rạn San Hô: lưới sân thành ngăn bởi tường, nửa số sân là vũng triều, phố giữa các sân. Vật mốc: cổng thành chìm.",
+    "map_coast_whirl": "Hang Xoáy Nước, khu thử thách của Biển, MAP NGẦM vào từ miệng hang ở Vịnh Đắm Tàu: vách hang, hồ xoáy tròn giữa, gờ vòng quanh hồ, ba hốc bên. Vật mốc: vòm đá xoáy ốc.",
+    "map_ruins_workshop": "Xưởng Tượng, khu thử thách của Tàn Tích, xuống bậc từ Hành Lang Rune: bốn sân xưởng chữ nhật nối dốc ngắn hình chữ Z, kênh làm nguội có hai cầu. Vật mốc: tượng khổng lồ dang dở.",
+}

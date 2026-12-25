@@ -1,0 +1,1742 @@
+{
+ "moc": "E · C 59dfd341, D be13fc4a. Đã kiểm build, assets:release, E2E 2/2, admin, 107 ảnh xám, 36 mẫu nước, save tạm. Chưa chứng nhận đủ N1–N16 cho 41 map. Có khung chậm trên 25 ms. Duyệt tại /admin.html#/adventure-review. Số đo trong dot-codex-20261220-09/kiem/ket-qua.json.",
+ "so_anh": {
+  "B": 41,
+  "D": 389,
+  "E": 113,
+  "G": 81,
+  "I": 10,
+  "A3": 9
+ },
+ "luot_nhan": 224,
+ "assets_bytes": 850692739,
+ "build_js": 2,
+ "build_khong_co_admin_m2d": true,
+ "kiem": {
+  "npm run check": "Mốc D 237 tệp, 2904 phép thử. Mốc E ghi riêng trong dot-codex-20261219-08/git/E-check.txt sau khi chốt số đo.",
+  "assets:release": "OK",
+  "e2e": "2/2 Adventure",
+  "admin": "WASD, chọn điểm, lọc 81/48, tua và dừng, phiếu giả lập, tải lại, xuất, pha 2. API kiểm riêng trong thư mục tạm."
+ },
+ "map": {
+  "terrain_only": [
+   "map_forest_edge",
+   "map_forest_heart",
+   "map_mountain_foot",
+   "map_mountain_mine",
+   "map_mountain_peak",
+   "map_ruins_gate",
+   "map_ruins_hall",
+   "map_ruins_sanctum",
+   "map_forest_hollow",
+   "map_forest_falls",
+   "map_forest_marsh",
+   "map_mountain_pass",
+   "map_mountain_tunnels",
+   "map_ruins_crypt",
+   "map_coast_beach",
+   "map_coast_reef",
+   "map_coast_cove"
+  ],
+  "total": 41,
+  "live": 18,
+  "groups": 578,
+  "maxOffset": 0.3,
+  "shots": 1347,
+  "walk40": 1201,
+  "deep": 30,
+  "failed": 0,
+  "pairs": 361,
+  "oldCases": 114213,
+  "save4122": 2033,
+  "suspectCells": 2330,
+  "place": 37,
+  "views": 40168,
+  "screensGray": 107,
+  "minAUC": 0.687
+ },
+ "tran": {
+  "actions": 962,
+  "checks05": 957,
+  "checks06": 5,
+  "live": 33,
+  "magic": 26,
+  "fpsMedian": 121.8,
+  "flashes": 0,
+  "over25": 31,
+  "worst": 195.9
+ },
+ "N4_deep": [
+  [
+   true,
+   "U5h_C2_count"
+  ],
+  [
+   true,
+   "P10_off"
+  ],
+  [
+   true,
+   "P4_strip_fade_in"
+  ],
+  [
+   true,
+   "P4_hidden_area"
+  ],
+  [
+   true,
+   "U5h_chest_hidden_open"
+  ],
+  [
+   true,
+   "U5h_P5_P6_gate_f2_vines"
+  ],
+  [
+   true,
+   "U5h_walk_through_gate_f2_vines"
+  ],
+  [
+   true,
+   "U5h_chest_chest_f2_vines_open"
+  ],
+  [
+   true,
+   "U5h_P7_P8_gate_f2_boulder"
+  ],
+  [
+   true,
+   "U5h_walk_through_gate_f2_boulder"
+  ],
+  [
+   true,
+   "U5h_chest_chest_f2_boulder_open"
+  ],
+  [
+   true,
+   "U5h_reload_keeps_open"
+  ],
+  [
+   true,
+   "P9_locked"
+  ],
+  [
+   true,
+   "P9_east_open_after_elite"
+  ],
+  [
+   true,
+   "P10_on_after_elite"
+  ],
+  [
+   true,
+   "U5h_exit_exit_f2_west"
+  ],
+  [
+   true,
+   "U5h_exit_exit_f2_east"
+  ],
+  [
+   true,
+   "U5h_exit_exit_f2_south"
+  ],
+  [
+   true,
+   "U5h_C4_classic_same_state"
+  ]
+ ],
+ "N6_12_deep": [
+  "P1_spawn",
+  "P2_behind",
+  "P3_front",
+  "P13_overview",
+  "U6a_edge_left",
+  "U6a_edge_right",
+  "U6a_edge_top",
+  "U6a_edge_bottom",
+  "U6a_edge_top_left",
+  "U6a_edge_top_right",
+  "U6a_edge_bottom_left",
+  "U6a_edge_bottom_right",
+  "U6a_top_most",
+  "U6v2_4_under_crowns",
+  "U6a_wide_left",
+  "U6a_wide_right",
+  "P11_prop",
+  "P11_npc",
+  "C10_dense_spots",
+  "C11_gray_p1",
+  "C11_gray_p12",
+  "C11_gray_p13",
+  "noflag_classic"
+ ],
+ "N5_temp": {
+  "electron5": [
+   {
+    "passTest": false,
+    "party": [
+     408.4,
+     860
+    ],
+    "save": [
+     102.5,
+     860
+    ],
+    "close": {
+     "wmCloseSent": "True",
+     "exitCode": 0,
+     "closeHandlerRan": true,
+     "saveWrittenAfterCloseAsked": true
+    }
+   }
+  ],
+  "electron6": [
+   {
+    "passTest": true,
+    "party": [
+     410.2,
+     860
+    ],
+    "save": [
+     410.2,
+     860
+    ],
+    "close": {
+     "wmCloseSent": "True",
+     "exitCode": 0,
+     "closeHandlerRan": true,
+     "saveWrittenAfterCloseAsked": true
+    }
+   },
+   {
+    "passTest": true,
+    "movedPx": 334,
+    "party": [
+     385.9,
+     1033
+    ],
+    "save": [
+     385.9,
+     1032.8
+    ]
+   }
+  ],
+  "electron7": [
+   {
+    "passTest": true,
+    "party": [
+     410.3,
+     860
+    ],
+    "save": [
+     410.3,
+     860
+    ],
+    "close": {
+     "wmCloseSent": "True",
+     "exitCode": 0,
+     "closeHandlerRan": true,
+     "saveWrittenAfterCloseAsked": true
+    }
+   },
+   {
+    "passTest": true,
+    "movedPx": 369,
+    "party": [
+     385.9,
+     1033
+    ],
+    "save": [
+     385.3,
+     1032.8
+    ]
+   }
+  ]
+ },
+ "N9_deep": [
+  [
+   true,
+   "U5g2_1_water_moves_only_in_the_mask"
+  ],
+  [
+   true,
+   "U5g2_2_strip_direction_and_loop"
+  ],
+  [
+   true,
+   "U5g2_2b_strip_second_branch"
+  ],
+  [
+   true,
+   "U5g2_3_walk_strip_over_the_bridge"
+  ],
+  [
+   true,
+   "U5g2_4_fps_with_water"
+  ],
+  [
+   true,
+   "U6b_1_fall_strip_runs_down_and_faster"
+  ],
+  [
+   true,
+   "U6v2_1_fall_seen_moving"
+  ],
+  [
+   true,
+   "U6v2_3_grown_rim_and_bank"
+  ],
+  [
+   true,
+   "U6b_2_nothing_outside_the_mask_moves"
+  ],
+  [
+   true,
+   "U6b_3_west_lobe_flows"
+  ],
+  [
+   true,
+   "U6b_4_fps_at_p12_and_the_fall"
+  ]
+ ],
+ "N13_14": {
+  "browser2": [
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 1.03,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 127.9,
+    "ms": 72.3,
+    "where": "P1_to_P3_walk",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.6,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 127.9,
+      "worstMs": 72.3,
+      "over25": [
+       [
+        44,
+        29.6
+       ],
+       [
+        175,
+        72.3
+       ],
+       [
+        1643,
+        36.2
+       ]
+      ]
+     },
+     {
+      "point": "P1",
+      "fps": 136.1,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 136.4,
+      "worstMs": 15.3,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 138.4,
+      "worstMs": 8.3,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 137.5,
+      "worstMs": 15.5,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 136.9,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 138.4,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 138.5,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.9,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 137.3,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 137.5,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 139,
+      "worstMs": 8.2,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": true,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 1.25,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 136.3,
+    "ms": 21.6,
+    "where": "P1_to_P3_walk",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 138.1,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 136.5,
+      "worstMs": 21.6,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 137.2,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 138.3,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136.3,
+      "worstMs": 14.6,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.5,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 136.6,
+      "worstMs": 15,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.4,
+      "worstMs": 8.3,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137.2,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.2,
+      "worstMs": 21.5,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 136.3,
+      "worstMs": 21.6,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 137.8,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 136.9,
+      "worstMs": 14.4,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 1.96,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 124.7,
+    "ms": 65.7,
+    "where": "P1",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 131.8,
+      "worstMs": 36.5,
+      "over25": [
+       [
+        1236,
+        36.5
+       ],
+       [
+        1325,
+        29.5
+       ]
+      ]
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 134.2,
+      "worstMs": 21.8,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 124.7,
+      "worstMs": 65.7,
+      "over25": [
+       [
+        242,
+        65.7
+       ],
+       [
+        1792,
+        36.1
+       ]
+      ]
+     },
+     {
+      "point": "P2",
+      "fps": 136.5,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 137,
+      "worstMs": 14.7,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.4,
+      "worstMs": 15,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 130.2,
+      "worstMs": 43.2,
+      "over25": [
+       [
+        1878,
+        43.2
+       ]
+      ]
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.5,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 138,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 138.9,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 137.3,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 137.5,
+      "worstMs": 14.9,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 136.9,
+      "worstMs": 14.7,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 0.97,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 102.3,
+    "ms": 65.2,
+    "where": "P12",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.7,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 135.1,
+      "worstMs": 21.9,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 137.9,
+      "worstMs": 8.3,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 136.9,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136.9,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 137.2,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 137.6,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.5,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137.2,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.8,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 138,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 102.3,
+      "worstMs": 65.2,
+      "over25": [
+       [
+        634,
+        43.1
+       ],
+       [
+        723,
+        65.2
+       ],
+       [
+        891,
+        28.8
+       ],
+       [
+        1237,
+        60.1
+       ],
+       [
+        1443,
+        51.2
+       ]
+      ]
+     },
+     {
+      "point": "P13",
+      "fps": 135.9,
+      "worstMs": 8.1,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 1.45,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 113.9,
+    "ms": 36.7,
+    "where": "P7_P8",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 136.4,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 137.8,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 138.8,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 137.1,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 137.6,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.6,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 119.7,
+      "worstMs": 35.5,
+      "over25": [
+       [
+        662,
+        35.5
+       ],
+       [
+        1102,
+        35.5
+       ]
+      ]
+     },
+     {
+      "point": "P7_P8",
+      "fps": 116.2,
+      "worstMs": 36.7,
+      "over25": [
+       [
+        443,
+        25.3
+       ],
+       [
+        975,
+        25.3
+       ],
+       [
+        1275,
+        36.7
+       ]
+      ]
+     },
+     {
+      "point": "P9",
+      "fps": 113.9,
+      "worstMs": 35.4,
+      "over25": [
+       [
+        511,
+        30
+       ],
+       [
+        651,
+        25.5
+       ],
+       [
+        978,
+        35.4
+       ],
+       [
+        1439,
+        25.1
+       ]
+      ]
+     },
+     {
+      "point": "P10",
+      "fps": 136.2,
+      "worstMs": 13.7,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 129.4,
+      "worstMs": 24.7,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 118.5,
+      "worstMs": 16.3,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 136.9,
+      "worstMs": 8.1,
+      "over25": []
+     }
+    ]
+   }
+  ],
+  "electron6": [
+   {
+    "ok": true,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     894
+    ],
+    "cpu": {
+     "loopSeconds": 0.97,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 136,
+    "ms": 14.4,
+    "where": "P1_to_P3_walk",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.2,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 137.2,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 136.8,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 136.6,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.8,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 137,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 136.6,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 138,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 136.3,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 136.8,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 136.7,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 136.6,
+      "worstMs": 8.1,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": true,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     894
+    ],
+    "cpu": {
+     "loopSeconds": 1.03,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 135.4,
+    "ms": 15.1,
+    "where": "P12",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.6,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 136.5,
+      "worstMs": 14.6,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 136.1,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 137.1,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136.1,
+      "worstMs": 8.3,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.9,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 136.9,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.3,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 137.2,
+      "worstMs": 8.6,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 135.4,
+      "worstMs": 15.1,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 137.2,
+      "worstMs": 7.9,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     894
+    ],
+    "cpu": {
+     "loopSeconds": 1.49,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 132,
+    "ms": 73.5,
+    "where": "P11",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 135.4,
+      "worstMs": 14.6,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 133.5,
+      "worstMs": 21.8,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 136.3,
+      "worstMs": 14.7,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 136.4,
+      "worstMs": 14.6,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136.8,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.8,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 137.5,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.9,
+      "worstMs": 14.3,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137.3,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 136.8,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 132,
+      "worstMs": 73.5,
+      "over25": [
+       [
+        1757,
+        73.5
+       ]
+      ]
+     },
+     {
+      "point": "P12",
+      "fps": 137.1,
+      "worstMs": 15.6,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 137.3,
+      "worstMs": 14.6,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": true,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     894
+    ],
+    "cpu": {
+     "loopSeconds": 1.7,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 135.8,
+    "ms": 14.7,
+    "where": "P1_to_P3_walk",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.5,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 136.5,
+      "worstMs": 14.7,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 135.8,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 135.8,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 136.3,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.8,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 137.1,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.5,
+      "worstMs": 8.1,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137.3,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 138,
+      "worstMs": 7.7,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 137.2,
+      "worstMs": 7.9,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 136.7,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 137.7,
+      "worstMs": 7.7,
+      "over25": []
+     }
+    ]
+   },
+   {
+    "ok": false,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     894
+    ],
+    "cpu": {
+     "loopSeconds": 1.01,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 135.8,
+    "ms": 30.8,
+    "where": "P11",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 137.5,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 136.2,
+      "worstMs": 15.2,
+      "over25": []
+     },
+     {
+      "point": "P1",
+      "fps": 136.6,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 136.7,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P3",
+      "fps": 135.8,
+      "worstMs": 14.4,
+      "over25": []
+     },
+     {
+      "point": "P4",
+      "fps": 136.9,
+      "worstMs": 14.8,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 136.7,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 136.7,
+      "worstMs": 15.4,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 137.9,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.9,
+      "worstMs": 9.5,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 136,
+      "worstMs": 30.8,
+      "over25": [
+       [
+        689,
+        30.8
+       ]
+      ]
+     },
+     {
+      "point": "P12",
+      "fps": 136.9,
+      "worstMs": 8.3,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 138.9,
+      "worstMs": 8.2,
+      "over25": []
+     }
+    ]
+   }
+  ],
+  "low": [
+   {
+    "ok": true,
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "size": [
+     1600,
+     900
+    ],
+    "cpu": {
+     "loopSeconds": 1.96,
+     "powerLine": "Online",
+     "label": "cắm sạc",
+     "skip": null
+    },
+    "fps": 119.4,
+    "ms": 88.2,
+    "where": "P1_to_P3_walk",
+    "points": [
+     {
+      "point": "P1_idle",
+      "fps": 136.2,
+      "worstMs": 14.9,
+      "over25": []
+     },
+     {
+      "point": "P1_to_P3_walk",
+      "fps": 119.4,
+      "worstMs": 88.2,
+      "over25": [
+       [
+        116,
+        36.7
+       ],
+       [
+        219,
+        88.2
+       ],
+       [
+        1665,
+        50.5
+       ]
+      ]
+     },
+     {
+      "point": "P1",
+      "fps": 136,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P2",
+      "fps": 135,
+      "worstMs": 28.9,
+      "over25": [
+       [
+        267,
+        28.9
+       ]
+      ]
+     },
+     {
+      "point": "P3",
+      "fps": 136.9,
+      "worstMs": 29,
+      "over25": [
+       [
+        956,
+        29
+       ]
+      ]
+     },
+     {
+      "point": "P4",
+      "fps": 138.3,
+      "worstMs": 8,
+      "over25": []
+     },
+     {
+      "point": "P5_P6",
+      "fps": 138.4,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P7_P8",
+      "fps": 137.4,
+      "worstMs": 8.2,
+      "over25": []
+     },
+     {
+      "point": "P9",
+      "fps": 135.9,
+      "worstMs": 21.6,
+      "over25": []
+     },
+     {
+      "point": "P10",
+      "fps": 137.8,
+      "worstMs": 8.4,
+      "over25": []
+     },
+     {
+      "point": "P11",
+      "fps": 136.6,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P12",
+      "fps": 136.6,
+      "worstMs": 14.5,
+      "over25": []
+     },
+     {
+      "point": "P13",
+      "fps": 137.2,
+      "worstMs": 7.9,
+      "over25": []
+     }
+    ]
+   }
+  ]
+ },
+ "N15": {
+  "electron4": [
+   {
+    "passTest": false,
+    "firstBuildMs": {
+     "load": 2983,
+     "build": 28,
+     "total": 3011
+    },
+    "limitMs": 1500,
+    "texturesFirst": 781,
+    "rounds": [
+     {
+      "round": 1,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 2441
+     },
+     {
+      "round": 2,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 2318
+     },
+     {
+      "round": 3,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 2889
+     },
+     {
+      "round": 4,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 3417
+     },
+     {
+      "round": 5,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 4533
+     },
+     {
+      "round": 6,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 3839
+     }
+    ],
+    "newPageErrors": 0
+   }
+  ],
+  "electron5": [
+   {
+    "passTest": true,
+    "firstBuildMs": {
+     "load": 745,
+     "build": 22,
+     "total": 767
+    },
+    "limitMs": 1500,
+    "texturesFirst": 781,
+    "rounds": [
+     {
+      "round": 1,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 675
+     },
+     {
+      "round": 2,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 601
+     },
+     {
+      "round": 3,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 893
+     },
+     {
+      "round": 4,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 848
+     },
+     {
+      "round": 5,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 706
+     },
+     {
+      "round": 6,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 564
+     }
+    ],
+    "newPageErrors": 0
+   }
+  ],
+  "electron6": [
+   {
+    "passTest": false,
+    "firstBuildMs": {
+     "load": 783,
+     "build": 21,
+     "total": 804
+    },
+    "limitMs": 1500,
+    "texturesFirst": 781,
+    "rounds": [
+     {
+      "round": 1,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 702
+     },
+     {
+      "round": 2,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 598
+     },
+     {
+      "round": 3,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 832
+     },
+     {
+      "round": 4,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 766
+     },
+     {
+      "round": 5,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 803
+     },
+     {
+      "round": 6,
+      "installedOnEdge": 157,
+      "afterLeave": -1,
+      "back": 781,
+      "mapMs": 853
+     }
+    ],
+    "newPageErrors": 0
+   }
+  ],
+  "electron7": [
+   {
+    "passTest": false,
+    "firstBuildMs": {
+     "load": 1355,
+     "build": 2040,
+     "total": 3395
+    },
+    "limitMs": 1500,
+    "texturesFirst": 781,
+    "rounds": [
+     {
+      "round": 1,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 1481
+     },
+     {
+      "round": 2,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 906
+     },
+     {
+      "round": 3,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 1010
+     },
+     {
+      "round": 4,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 1007
+     },
+     {
+      "round": 5,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 992
+     },
+     {
+      "round": 6,
+      "installedOnEdge": 157,
+      "afterLeave": 0,
+      "back": 781,
+      "mapMs": 902
+     }
+    ],
+    "newPageErrors": 0
+   }
+  ]
+ },
+ "pham_vi": [
+  "N4 so cặp trên nền. Kiểm trực tiếp đổi trạng thái ở Rừng Sâu, chưa đủ 41 map.",
+  "N6–8 kiểm hình học. Kiểm Electron mép và góc tại Rừng Sâu. N10–11 chưa so đội và HUD tại mọi map.",
+  "N9 đo một mẫu lớp nước mỗi gói, không suy ra mọi nhánh. Cos tính bằng tương quan 12 khoảng 50 ms và nội suy đỉnh. Giữ cả số đo bước nguyên.",
+  "N13–14 đo Rừng Sâu trên máy RTX 3050, không phải cấu hình chuẩn. Lượt low vẫn báo RTX 3050, chưa xác minh GPU tích hợp. Một số lượt trùng tải kiểm khác. Lượt trình duyệt đầu bị tải lại khi sửa mã, chạy lại bằng server tắt HMR.",
+  "N15 electron4 chặn toàn phiên làm chậm tải. electron5 bắt một lần. electron6 mất móc đo sau lượt save, -1 là không đo được số texture. electron7 thử lại với cycles đầu tiên."
+ ]
+}

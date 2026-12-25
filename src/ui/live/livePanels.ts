@@ -3,6 +3,7 @@
 import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { localOffsetMs } from '../localDay';
+import { costList, itemPicture } from '../components/popupParts';
 import { el } from '../dom';
 import type { WorldPanelDeps } from '../goals/panels';
 import { festivalVm, merchantVm, weatherVm, type WeatherCardVm } from './liveVm';
@@ -89,7 +90,7 @@ export function renderMerchantPanel(d: WorldPanelDeps): HTMLElement {
         el(
           'li',
           { class: `live__offer${o.done ? ' is-done' : ''}`, data: { offer: o.id } },
-          el('ul', { class: 'live__lines' }, ...o.lines.map((l) => el('li', { class: l.enough ? '' : 'is-short', text: `${l.name}: ${formatInt(l.have)}/${formatInt(l.need)}` }))),
+          costList(o.lines.map((l) => ({ art: itemPicture(l.itemId), name: l.name, have: l.have, need: l.need }))),
           el('p', { text: o.reward }),
           o.bonus ? el('p', { class: 'c-dialog__hint', text: o.bonus }) : null,
           button(o.deliver.label, o.deliver.reason, () => d.act(d.goals.deliverMerchant(i))),

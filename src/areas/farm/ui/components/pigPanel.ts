@@ -1,5 +1,6 @@
 // Selected pig panel (spec §10.2): portrait column (art, name → rename, breed / gender / stage
-// chips) beside the care column (stat bars, happiness → price multiplier, actions with reasons).
+// chips) beside the care column (stat bars, happiness → price multiplier); the actions, with their
+// reasons, run across the pinned foot.
 import { penMood } from '../../logic/decor';
 import { BREEDS } from '../../logic/config/breeds';
 import type { UiIcon } from '../../../../core/config/assetIds';
@@ -17,6 +18,7 @@ import { pigPanelVm } from '../viewModel';
 import { actionButton } from './actionButton';
 import { art, icon } from '../../../../ui/components/icon';
 import { rarityBadge } from '../../../../ui/components/rarityBadge';
+import { careColumns } from '../../../../ui/components/popupParts';
 
 export interface PigPanelHandlers {
   act: (run: BoundAction) => void;
@@ -48,6 +50,8 @@ const stat = (label: string, value: string, iconName: UiIcon, bar: number | null
         ),
   );
 
+const SECONDARY = 'c-button--ghost';
+
 const chip = (text: string, cls = '') => el('span', { class: `pig-panel__chip ${cls}`.trim(), text });
 
 export function renderPigPanel(
@@ -62,9 +66,24 @@ export function renderPigPanel(
   const breeding = breedingVm(save, pig, now);
   const bond = bondVm(save, pig, now, bonus);
   const def = BREEDS[pig.breed];
-  return el(
-    'section',
-    { class: 'pig-panel' },
+  const care = (action: ActionVm, iconName: UiIcon) => actionButton(action, () => on.act(action.run), SECONDARY, iconName);
+  // The foot: feeding is the one main button; every other care, and the sale at the end, are secondary.
+  const buttons = [
+    care(actions.pet, 'happiness'),
+    actionButton(actions.feed, () => on.act(actions.feed.run), '', 'feed'),
+    actions.feedFavorite ? care(actions.feedFavorite, 'feed') : null,
+    actions.feedPremium ? care(actions.feedPremium, 'feed') : null,
+    actions.feedGrass ? care(actions.feedGrass, 'feed') : null,
+    care(actions.clean, 'clean'),
+    care(actions.treat, 'treat'),
+    care(actions.show, 'happiness'),
+    ...actions.potions.map((potion) => care(potion, 'treat')),
+    actionButton(breeding.button, () => on.breed(pig), SECONDARY, 'breed'),
+    actionButton(actions.sell, () => on.sell(pig, actions.sell), SECONDARY, 'gold'),
+  ].filter((b) => b !== null);
+  const columns = el(
+    'div',
+    { class: 'pig-panel__top' },
     el(
       'div',
       { class: 'pig-panel__portrait' },
@@ -128,7 +147,7 @@ export function renderPigPanel(
         el('span', { class: 'pig-panel__label', text: vi.heredity.traits }),
         traitChipsEl(traitChips(pig)),
         el('button', {
-          class: 'pig-panel__pill',
+          class: 'pig-panel__pill pig-panel__tree',
           text: vi.heredity.pedigree,
           attrs: { type: 'button', title: vi.heredity.pedigree },
           on: { click: () => on.pedigree(pig) },
@@ -139,29 +158,25 @@ export function renderPigPanel(
         'div',
         { class: 'pig-panel__purpose', attrs: { role: 'group', 'aria-label': vi.purpose.title } },
         el('span', { class: 'pig-panel__label', text: vi.purpose.title }),
-        ...bond.purposes.map((p) =>
-          el('button', {
-            class: `pig-panel__pill${p.active ? ' is-active' : ''}`,
-            text: p.label,
-            attrs: { type: 'button', title: p.reason ?? p.title, 'aria-pressed': String(p.active), ...(p.reason !== null ? { disabled: '' } : {}) },
-            on: { click: () => on.act(p.run) },
-          }),
+        el(
+          'span',
+          { class: 'pig-panel__segments' },
+          ...bond.purposes.map((p) =>
+            el('button', {
+              class: `pig-panel__pill${p.active ? ' is-active' : ''}`,
+              text: p.label,
+              attrs: { type: 'button', title: p.reason ?? p.title, 'aria-pressed': String(p.active), ...(p.reason !== null ? { disabled: '' } : {}) },
+              on: { click: () => on.act(p.run) },
+            }),
+          ),
         ),
       ),
-      el(
-        'div',
-        { class: 'pig-panel__actions' },
-        actionButton(actions.pet, () => on.act(actions.pet.run), '', 'happiness'),
-        actionButton(actions.feed, () => on.act(actions.feed.run), '', 'feed'),
-        actions.feedFavorite ? actionButton(actions.feedFavorite, () => on.act(actions.feedFavorite!.run), '', 'feed') : null,
-        actions.feedPremium ? actionButton(actions.feedPremium, () => on.act(actions.feedPremium!.run), '', 'feed') : null,
-        actions.feedGrass ? actionButton(actions.feedGrass, () => on.act(actions.feedGrass!.run), '', 'feed') : null,
-        actionButton(actions.clean, () => on.act(actions.clean.run), '', 'clean'),
-        actionButton(actions.treat, () => on.act(actions.treat.run), '', 'treat'),
-        ...actions.potions.map((potion) => actionButton(potion, () => on.act(potion.run), '', 'treat')),
-        actionButton(breeding.button, () => on.breed(pig), '', 'breed'),
-        actionButton(actions.sell, () => on.sell(pig, actions.sell), 'c-button--warn', 'gold'),
-      ),
     ),
+  );
+  return el(
+    'section',
+    { class: 'pig-panel' },
+    columns,
+    el('div', { class: 'pig-panel__actions', attrs: { style: `--care-cols: ${careColumns(buttons.length)}` } }, ...buttons),
   );
 }

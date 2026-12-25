@@ -1,0 +1,36 @@
+{
+ "name": "Hầm Mộ Rune",
+ "focus": "mạch rune",
+ "landmark": {
+  "id": "prop_adv_lm_n6",
+  "nameVi": "Bức tường cổ",
+  "art": "prop_adv_ruins_wall",
+  "w": 4,
+  "h": 3,
+  "scale": 1,
+  "prop": "prop_adv_lm_n6",
+  "x": 29,
+  "y": 19
+ },
+ "water": "khô",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 18,
+  "chests": 4,
+  "nodes": 0,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 2,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

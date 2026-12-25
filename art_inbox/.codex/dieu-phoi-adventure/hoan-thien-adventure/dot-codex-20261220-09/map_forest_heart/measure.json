@@ -1,0 +1,41 @@
+{
+ "distances": {
+  "g_f3_boss": 0.0,
+  "g_f3_a": 0.0,
+  "g_f3_b": 0.0,
+  "g_f3_c": 0.0,
+  "g_f3_d": 0.0,
+  "g_f3_e": 0.0,
+  "g_f3_f": 0.0,
+  "g_f3_g": 0.0,
+  "g_f3_sleep": 0.0,
+  "g_forest_heart_13": 0.0,
+  "g_forest_heart_11_2": 0.0
+ },
+ "diff": {
+  "chest_f3_hidden": 0.08844,
+  "chest_f3_root": 0.06891,
+  "chest_forest_heart_3": 0.08349,
+  "chest_forest_heart_4": 0.08038,
+  "gate_f3_shadow": 0.15794,
+  "map_forest_heart": 0.19929,
+  "exit_f3_west": 0.19101,
+  "exit_f3_north": 0.08649,
+  "exit_f3_next": 0.22225
+ },
+ "points": 32,
+ "moves": [
+  {
+   "n": 1114,
+   "moved": 136,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1139,
+   "moved": 155,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

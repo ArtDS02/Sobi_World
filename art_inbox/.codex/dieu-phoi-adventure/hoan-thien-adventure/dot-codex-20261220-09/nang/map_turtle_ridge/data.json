@@ -1,0 +1,23 @@
+{
+ "before": "7fafd230551c1cf759699b078fb13abf7b084fc7af86ec265ee3ae2d8240bf9f",
+ "source": "a2cf64cbcb6e22d3610c236a79f9ceb2195c0f02d28783a0d9afd009348b6fdb",
+ "extra": 0,
+ "changes": {
+  "exit_t2_s": [
+   0.03287,
+   0.0998
+  ]
+ },
+ "values": {
+  "chest_t2_a": 0.07726,
+  "chest_t2_b": 0.07932,
+  "chest_t2_c": 0.06681,
+  "chest_t2_hidden": 0.10568,
+  "chest_t2_plateau": 0.07048,
+  "gate_t2_earth": 0.28209,
+  "map_turtle_ridge": 0.31348,
+  "exit_t2_w": 0.24364,
+  "exit_t2_e": 0.2991,
+  "exit_t2_s": 0.0998
+ }
+}

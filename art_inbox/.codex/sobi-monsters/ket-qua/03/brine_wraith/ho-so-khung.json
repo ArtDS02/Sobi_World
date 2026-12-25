@@ -1,0 +1,711 @@
+[
+  {
+    "file": "brine_wraith_corr_idle_1.png",
+    "hanh_dong": "idle",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "dung_lai": "brine_wraith_corr_idle.png"
+  },
+  {
+    "file": "brine_wraith_corr_idle_2.png",
+    "hanh_dong": "idle",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_idle_3.png",
+    "hanh_dong": "idle",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_idle_4.png",
+    "hanh_dong": "idle",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      230,
+      250
+    ],
+    "diem_phat": [
+      232,
+      324
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      262,
+      250
+    ],
+    "diem_phat": [
+      389,
+      330
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      274,
+      250
+    ],
+    "dung_lai": "brine_wraith_corr_attack.png",
+    "dich_xy": [
+      20,
+      7
+    ],
+    "diem_phat": [
+      450,
+      284
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "diem_phat": [
+      408,
+      336
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_guard_1.png",
+    "hanh_dong": "guard",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_guard_2.png",
+    "hanh_dong": "guard",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_guard_3.png",
+    "hanh_dong": "guard",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      231,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_guard_4.png",
+    "hanh_dong": "guard",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_cast_1.png",
+    "hanh_dong": "cast",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "diem_phat": [
+      293,
+      333
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_cast_2.png",
+    "hanh_dong": "cast",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "dung_lai": "brine_wraith_corr_cast.png",
+    "dich_xy": [
+      2,
+      5
+    ],
+    "diem_phat": [
+      316,
+      324
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_cast_3.png",
+    "hanh_dong": "cast",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      286,
+      250
+    ],
+    "diem_phat": [
+      453,
+      276
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_cast_4.png",
+    "hanh_dong": "cast",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "diem_phat": [
+      421,
+      298
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      258,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      222,
+      250
+    ],
+    "dung_lai": "brine_wraith_corr_hurt.png",
+    "dich_xy": [
+      -37,
+      -14
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      245,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      1
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      2
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      2,
+      3
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      4
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      203,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      230,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      237,
+      250
+    ],
+    "nguon_luot_o": [
+      2,
+      1
+    ],
+    "diem_phat": [
+      357,
+      371
+    ],
+    "sheet_nguon": "brine_wraith_corr_stun_sheet-2.png"
+  },
+  {
+    "file": "brine_wraith_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      3,
+      2
+    ],
+    "diem_phat": [
+      313,
+      278
+    ],
+    "sheet_nguon": "brine_wraith_corr_ultimate_sheet-3.png"
+  },
+  {
+    "file": "brine_wraith_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      294,
+      250
+    ],
+    "nguon_luot_o": [
+      3,
+      3
+    ],
+    "diem_phat": [
+      447,
+      261
+    ],
+    "sheet_nguon": "brine_wraith_corr_ultimate_sheet-3.png"
+  },
+  {
+    "file": "brine_wraith_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      2,
+      4
+    ],
+    "diem_phat": [
+      370,
+      347
+    ],
+    "sheet_nguon": "brine_wraith_corr_ultimate_sheet-2.png"
+  },
+  {
+    "file": "brine_wraith_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      310
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      361
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      399
+    ],
+    "dung_lai": "brine_wraith_corr_ko.png",
+    "dich_xy": [
+      -7,
+      -1
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      1
+    ],
+    "diem_phat": [
+      269,
+      347
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      2
+    ],
+    "diem_phat": [
+      288,
+      317
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      2,
+      3
+    ],
+    "diem_phat": [
+      392,
+      295
+    ]
+  },
+  {
+    "file": "brine_wraith_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      265,
+      250
+    ],
+    "nguon_luot_o": [
+      1,
+      4
+    ],
+    "diem_phat": [
+      270,
+      352
+    ]
+  }
+]

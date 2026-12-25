@@ -1,0 +1,36 @@
+{
+ "name": "Điện Phong Ấn",
+ "focus": "tâm phong ấn",
+ "landmark": {
+  "id": "prop_adv_lm_r3",
+  "nameVi": "Đại phong ấn",
+  "art": "prop_adv_ruins_broken",
+  "w": 4,
+  "h": 3,
+  "scale": 1,
+  "prop": "prop_adv_lm_r3",
+  "x": 35,
+  "y": 11
+ },
+ "water": "khô",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 9,
+  "chests": 3,
+  "nodes": 0,
+  "gates": 1,
+  "exits": 2,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 1,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

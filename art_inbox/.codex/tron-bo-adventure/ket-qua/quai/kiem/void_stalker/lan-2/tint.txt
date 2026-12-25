@@ -1,0 +1,3 @@
+ground  median=28 p90=152 saturation=88
+quai/void_stalker_map.png          creature (31, 55, 85) -> (27, 49, 85)  ok
+1 files, 0 failing

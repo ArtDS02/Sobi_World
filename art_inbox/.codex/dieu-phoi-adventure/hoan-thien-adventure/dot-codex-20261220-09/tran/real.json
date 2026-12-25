@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "enemy_mossling",
+  "skill": "skill_e_vine_lash",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   190.390625,
+   190.390625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1210.5416041016579,
+   "y": 712.1610913276672
+  },
+  "fps": 125.1,
+  "frames": 347,
+  "worst": 195.9,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_mossling_idle_2",
+   "adv_enemy_mossling_attack_3",
+   "adv_enemy_mossling_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_thorn_sprout",
+  "skill": "skill_e_poison_spore",
+  "glyph": [
+   "adv_spell_nature"
+  ],
+  "magic": true,
+  "box": [
+   170.234375,
+   170.234375
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1204.9494817852974,
+   "y": 721.4820670485497
+  },
+  "fps": 116.4,
+  "frames": 375,
+  "worst": 59.1,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_thorn_sprout_idle_3",
+   "adv_enemy_thorn_sprout_cast_2",
+   "adv_enemy_thorn_sprout_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_gale_sparrow",
+  "skill": "skill_e_spark_peck",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   180.796875,
+   180.796875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1080.5480081290007,
+   "y": 665.6252335645258
+  },
+  "fps": 117.6,
+  "frames": 356,
+  "worst": 83.7,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_gale_sparrow_idle_3",
+   "adv_enemy_gale_sparrow_attack_3",
+   "adv_enemy_gale_sparrow_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_ember_fox",
+  "skill": "skill_e_ember_bite",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   554.546875,
+   554.546875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 862.3786281049252,
+   "y": 675.1633963361382
+  },
+  "fps": 125.6,
+  "frames": 409,
+  "worst": 59.1,
+  "flashes": 0,
+  "projection": 8.038873388460929e-13,
+  "keys": [
+   "adv_enemy_ember_fox_idle_3",
+   "adv_enemy_ember_fox_attack_3",
+   "adv_enemy_ember_fox_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_dew_frog",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   268.3125,
+   268.3125
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1202.5684883594513,
+   "y": 671.5546045899391
+  },
+  "fps": 121.8,
+  "frames": 352,
+  "worst": 37.5,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_dew_frog_idle_3",
+   "adv_enemy_dew_frog_cast_2",
+   "adv_enemy_dew_frog_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_forest_wolf",
+  "skill": "skill_e_shadow_bite",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   570.71875,
+   570.71875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 389.7986944615841,
+   "y": 751.8877247422934
+  },
+  "fps": 111.1,
+  "frames": 352,
+  "worst": 163.6,
+  "flashes": 0,
+  "projection": 9.25343817704044e-13,
+  "keys": [
+   "adv_enemy_forest_wolf_idle_3",
+   "adv_enemy_forest_wolf_attack_3",
+   "adv_enemy_forest_wolf_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_bramble_boar",
+  "skill": "skill_e_bark_skin",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   257.75,
+   257.75
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1206.9788287878036,
+   "y": 705.8572478294373
+  },
+  "fps": 117.8,
+  "frames": 286,
+  "worst": 87.1,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_bramble_boar_idle_3",
+   "adv_enemy_bramble_boar_cast_2",
+   "adv_enemy_bramble_boar_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_wolf_alpha",
+  "skill": "skill_e_howl",
+  "glyph": [
+   "adv_spell_dark"
+  ],
+  "magic": true,
+  "box": [
+   262.234375,
+   262.234375
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1191.3896358013153,
+   "y": 670.2576034069061
+  },
+  "fps": 122.9,
+  "frames": 396,
+  "worst": 40.7,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_wolf_alpha_idle_3",
+   "adv_enemy_wolf_alpha_cast_2",
+   "adv_enemy_wolf_alpha_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_old_treant",
+  "skill": "skill_e_root_quake",
+  "glyph": [
+   "adv_spell_nature"
+  ],
+  "magic": true,
+  "box": [
+   382.390625,
+   382.390625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1070.8844843743561,
+   "y": 605.4171380201768
+  },
+  "fps": 115.0,
+  "frames": 286,
+  "worst": 66.8,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_old_treant_idle_3",
+   "adv_enemy_old_treant_cast_2",
+   "adv_enemy_old_treant_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_rock_beetle",
+  "skill": "skill_e_iron_shell",
+  "glyph": [
+   "adv_spell_metal"
+  ],
+  "magic": true,
+  "box": [
+   199.671875,
+   199.671875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1198.7254239320755,
+   "y": 708.0989608764648
+  },
+  "fps": 117.0,
+  "frames": 330,
+  "worst": 54.9,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_rock_beetle_idle_3",
+   "adv_enemy_rock_beetle_cast_2",
+   "adv_enemy_rock_beetle_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_cliff_hawk",
+  "skill": "skill_e_dive",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   525.75,
+   525.75
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 790.7556648254395,
+   "y": 266.56160145998
+  },
+  "fps": 121.8,
+  "frames": 390,
+  "worst": 36.4,
+  "flashes": 0,
+  "projection": 6.915300366811401e-13,
+  "keys": [
+   "adv_enemy_cliff_hawk_idle_3",
+   "adv_enemy_cliff_hawk_attack_3",
+   "adv_enemy_cliff_hawk_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_lava_newt",
+  "skill": "skill_e_lava_spit",
+  "glyph": [
+   "adv_spell_fire"
+  ],
+  "magic": true,
+  "box": [
+   213.4375,
+   213.4375
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1199.9212470650673,
+   "y": 718.3545565605164
+  },
+  "fps": 127.7,
+  "frames": 411,
+  "worst": 25.2,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_lava_newt_idle_3",
+   "adv_enemy_lava_newt_cast_2",
+   "adv_enemy_lava_newt_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_snow_goat",
+  "skill": "skill_e_frost_breath",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   200.796875,
+   200.796875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1214.4366788864136,
+   "y": 703.1892427504063
+  },
+  "fps": 131.1,
+  "frames": 375,
+  "worst": 30.7,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_snow_goat_idle_2",
+   "adv_enemy_snow_goat_cast_2",
+   "adv_enemy_snow_goat_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_ore_golem",
+  "skill": "skill_e_iron_shell",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   227.828125,
+   227.828125
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1304.1840649843216,
+   "y": 715.6784973144531
+  },
+  "fps": 121.8,
+  "frames": 370,
+  "worst": 36.5,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_ore_golem_idle_3",
+   "adv_enemy_ore_golem_cast_2",
+   "adv_enemy_ore_golem_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_thunder_ram",
+  "skill": "skill_e_thunder_charge",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   209.265625,
+   209.265625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1125.167183894664,
+   "y": 688.6391917169094
+  },
+  "fps": 122.6,
+  "frames": 337,
+  "worst": 45.4,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_thunder_ram_idle_3",
+   "adv_enemy_thunder_ram_attack_3",
+   "adv_enemy_thunder_ram_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_magma_drake",
+  "skill": "skill_e_magma_breath",
+  "glyph": [
+   "adv_spell_fire"
+  ],
+  "magic": true,
+  "box": [
+   399.1875,
+   399.1875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1076.4113926887512,
+   "y": 520.5180282592773
+  },
+  "fps": 130.6,
+  "frames": 386,
+  "worst": 37.4,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_magma_drake_idle_3",
+   "adv_enemy_magma_drake_cast_2",
+   "adv_enemy_magma_drake_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_stone_sentinel",
+  "skill": "skill_e_sand_veil",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   401.90625,
+   401.90625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1164.808747291565,
+   "y": 628.8762769699097
+  },
+  "fps": 136.3,
+  "frames": 393,
+  "worst": 16.9,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_stone_sentinel_idle_2",
+   "adv_enemy_stone_sentinel_cast_2",
+   "adv_enemy_stone_sentinel_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_rune_wisp",
+  "skill": "skill_e_rune_beam",
+  "glyph": [
+   "adv_spell_light"
+  ],
+  "magic": true,
+  "box": [
+   816,
+   816
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1255.6931647062302,
+   "y": 263.34946036338806
+  },
+  "fps": 136.2,
+  "frames": 351,
+  "worst": 24.6,
+  "flashes": 0,
+  "projection": 7.389644451905042e-13,
+  "keys": [
+   "adv_enemy_rune_wisp_idle_2",
+   "adv_enemy_rune_wisp_cast_2",
+   "adv_enemy_rune_wisp_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_tide_wraith",
+  "skill": "skill_e_wraith_touch",
+  "glyph": [
+   "adv_spell_dark"
+  ],
+  "magic": true,
+  "box": [
+   574.390625,
+   574.390625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1138.8141174316406,
+   "y": 347.07106471061707
+  },
+  "fps": 133.3,
+  "frames": 354,
+  "worst": 37.6,
+  "flashes": 0,
+  "projection": 7.389644451905042e-13,
+  "keys": [
+   "adv_enemy_tide_wraith_idle_3",
+   "adv_enemy_tide_wraith_cast_2",
+   "adv_enemy_tide_wraith_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_ember_idol",
+  "skill": "skill_e_idol_flame",
+  "glyph": [
+   "adv_spell_fire"
+  ],
+  "magic": true,
+  "box": [
+   309.109375,
+   309.109375
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1233.2268235683441,
+   "y": 716.5906180739403
+  },
+  "fps": 116.9,
+  "frames": 343,
+  "worst": 46.3,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_ember_idol_idle_3",
+   "adv_enemy_ember_idol_cast_2",
+   "adv_enemy_ember_idol_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_shadow_priest",
+  "skill": "skill_e_curse",
+  "glyph": [
+   "adv_spell_dark"
+  ],
+  "magic": true,
+  "box": [
+   252,
+   252
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1288.6014841794968,
+   "y": 616.4200277328491
+  },
+  "fps": 121.3,
+  "frames": 362,
+  "worst": 32.3,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_ancient_guardian",
+  "skill": "skill_e_stone_guard",
+  "glyph": [
+   "adv_spell_metal"
+  ],
+  "magic": true,
+  "box": [
+   411.828125,
+   411.828125
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1133.3272092342377,
+   "y": 545.762907743454
+  },
+  "fps": 116.3,
+  "frames": 335,
+  "worst": 120.5,
+  "flashes": 0,
+  "projection": 6.821210263296962e-13,
+  "keys": [
+   "adv_enemy_ancient_guardian_idle_3",
+   "adv_enemy_ancient_guardian_cast_2",
+   "adv_enemy_ancient_guardian_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_reef_crab",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   213.75,
+   213.75
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1247.547092616558,
+   "y": 683.3614815175533
+  },
+  "fps": 119.9,
+  "frames": 277,
+  "worst": 44.8,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_reef_crab_idle_3",
+   "adv_enemy_reef_crab_cast_2",
+   "adv_enemy_reef_crab_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_salt_gull",
+  "skill": "skill_e_dive",
+  "glyph": [],
+  "magic": false,
+  "box": [
+   184,
+   184
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 777.139716655016,
+   "y": 437.9087121486664
+  },
+  "fps": 131.0,
+  "frames": 466,
+  "worst": 32.9,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_salt_gull_idle_2",
+   "adv_enemy_salt_gull_attack_3",
+   "adv_enemy_salt_gull_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_coral_eel",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   227.515625,
+   227.515625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1241.6087334537879,
+   "y": 619.2127358037978
+  },
+  "fps": 123.0,
+  "frames": 289,
+  "worst": 36.9,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_coral_eel_idle_3",
+   "adv_enemy_coral_eel_cast_2",
+   "adv_enemy_coral_eel_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_drift_jelly",
+  "skill": "skill_e_rune_beam",
+  "glyph": [
+   "adv_spell_light"
+  ],
+  "magic": true,
+  "box": [
+   603.828125,
+   603.828125
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1158.817263841629,
+   "y": 540.017523765564
+  },
+  "fps": 123.3,
+  "frames": 388,
+  "worst": 41.8,
+  "flashes": 0,
+  "projection": 6.821210263296962e-13,
+  "keys": [
+   "adv_enemy_drift_jelly_idle_2",
+   "adv_enemy_drift_jelly_cast_2",
+   "adv_enemy_drift_jelly_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_brine_wraith",
+  "skill": "skill_e_wraith_touch",
+  "glyph": [
+   "adv_spell_dark"
+  ],
+  "magic": true,
+  "box": [
+   215.515625,
+   215.515625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1244.4412034749985,
+   "y": 683.9672288894653
+  },
+  "fps": 125.2,
+  "frames": 371,
+  "worst": 30.5,
+  "flashes": 0,
+  "projection": 9.094947017729282e-13,
+  "keys": [
+   "adv_enemy_brine_wraith_idle_3",
+   "adv_enemy_brine_wraith_cast_2",
+   "adv_enemy_brine_wraith_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_shell_knight",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   285.4375,
+   285.4375
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1292.58332157135,
+   "y": 653.2796821594238
+  },
+  "fps": 116.9,
+  "frames": 310,
+  "worst": 39.7,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_shell_knight_idle_3",
+   "adv_enemy_shell_knight_cast_2",
+   "adv_enemy_shell_knight_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_abyss_kraken",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   376.796875,
+   376.796875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1225.7750244889176,
+   "y": 579.9407158786198
+  },
+  "fps": 115.8,
+  "frames": 283,
+  "worst": 119.3,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_abyss_kraken_idle_3",
+   "adv_enemy_abyss_kraken_cast_2",
+   "adv_enemy_abyss_kraken_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_mimic_forest",
+  "skill": "skill_e_bark_skin",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   544,
+   544
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1068.2375955581665,
+   "y": 607.2622336149216
+  },
+  "fps": 128.0,
+  "frames": 366,
+  "worst": 40.4,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_mimic_forest_idle_3",
+   "adv_enemy_mimic_forest_cast_2",
+   "adv_enemy_mimic_forest_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_mimic_mountain",
+  "skill": "skill_e_iron_shell",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   544.46875,
+   544.46875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1095.7285203933716,
+   "y": 577.6765403747559
+  },
+  "fps": 113.8,
+  "frames": 262,
+  "worst": 60.7,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_mimic_mountain_idle_2",
+   "adv_enemy_mimic_mountain_cast_2",
+   "adv_enemy_mimic_mountain_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_mimic_ruins",
+  "skill": "skill_e_stone_guard",
+  "glyph": [
+   "adv_spell_earth"
+  ],
+  "magic": true,
+  "box": [
+   713.90625,
+   713.90625
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1230.0412524938583,
+   "y": 585.7724542617798
+  },
+  "fps": 120.7,
+  "frames": 357,
+  "worst": 39.3,
+  "flashes": 0,
+  "projection": 6.821210263296962e-13,
+  "keys": [
+   "adv_enemy_mimic_ruins_idle_3",
+   "adv_enemy_mimic_ruins_cast_2",
+   "adv_enemy_mimic_ruins_hurt_3"
+  ]
+ },
+ {
+  "id": "enemy_mimic_coast",
+  "skill": "skill_e_bubble",
+  "glyph": [
+   "adv_spell_water"
+  ],
+  "magic": true,
+  "box": [
+   563.671875,
+   563.671875
+  ],
+  "foot": {
+   "x": 1270,
+   "y": 757.703125
+  },
+  "flip": true,
+  "source": {
+   "x": 1182.9368782043457,
+   "y": 559.8835314512253
+  },
+  "fps": 128.2,
+  "frames": 399,
+  "worst": 28.3,
+  "flashes": 0,
+  "projection": 7.958078640513122e-13,
+  "keys": [
+   "adv_enemy_mimic_coast_idle_3",
+   "adv_enemy_mimic_coast_cast_2",
+   "adv_enemy_mimic_coast_hurt_3"
+  ]
+ }
+]

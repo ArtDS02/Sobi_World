@@ -5,6 +5,7 @@
 import type { PNG } from 'pngjs';
 
 export type Box = readonly [number, number, number, number]; // x0, y0, x1, y1 (inclusive)
+type Pixel = readonly [number, number];
 
 /**
  * `mask`: the dark pupil (+ enclosed highlights) is the eye. `oval`: the whole box ellipse.
@@ -14,6 +15,12 @@ export type Box = readonly [number, number, number, number]; // x0, y0, x1, y1 (
 export interface EyeSpec {
   box: Box;
   mode: 'mask' | 'oval' | 'patch';
+  /** Limit the soft-edge growth beside a face marking. */
+  grow?: number;
+  /** Sample coat color away from the blush or a seam. */
+  skinAt?: Pixel;
+  /** Use a light lid stroke when the entire eye sits in a dark marking. */
+  lightInk?: boolean;
 }
 
 export interface EyeGeometry {
@@ -23,6 +30,7 @@ export interface EyeGeometry {
   x1: number;
   y1: number;
   light?: boolean; // lids in light ink (patch mode)
+  skinAt?: Pixel;
 }
 
 const lum = (d: Buffer, k: number) => 0.299 * d[k]! + 0.587 * d[k + 1]! + 0.114 * d[k + 2]!;
@@ -113,7 +121,7 @@ export function eyeGeometry(p: PNG, eye: EyeSpec): EyeGeometry | null {
         if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1 && lum(d, (y * W + x) * 4) > 150)
           hole.add(y * W + x);
     for (const i of [...hole]) for (const n of [i - 1, i + 1, i - W, i + W]) hole.add(n);
-    return { hole, x0: bx0, y0: by0, x1: bx1, y1: by1, light: true };
+    return { hole, x0: bx0, y0: by0, x1: bx1, y1: by1, light: true, skinAt: eye.skinAt };
   }
   if (eye.mode === 'oval') {
     const cx = (bx0 + bx1) / 2,
@@ -178,7 +186,7 @@ export function eyeGeometry(p: PNG, eye: EyeSpec): EyeGeometry | null {
     );
     return dist < 28 || lum(d, n * 4) > skinLum + 6;
   };
-  for (let r = 0; r < 8; r++)
+  for (let r = 0; r < (eye.grow ?? 8); r++)
     for (const i of [...hole])
       for (const n of [i - 1, i + 1, i - W, i + W]) if (glow(n)) hole.add(n);
   // Highlights cut off by the dark eye ring (dark skins): near-white pixels touching the eye.
@@ -188,7 +196,7 @@ export function eyeGeometry(p: PNG, eye: EyeSpec): EyeGeometry | null {
     const spread = Math.max(d[k]!, d[k + 1]!, d[k + 2]!) - Math.min(d[k]!, d[k + 1]!, d[k + 2]!);
     return lum(d, k) > 200 && spread < 40 && lum(d, k) > skinLum + 40;
   };
-  for (let r = 0; r < 6; r++)
+  for (let r = 0; r < (eye.grow ?? 6); r++)
     for (const i of [...hole])
       for (const n of [i - 1, i + 1, i - W, i + W]) if (white(n)) hole.add(n);
   let x0 = W,
@@ -203,7 +211,7 @@ export function eyeGeometry(p: PNG, eye: EyeSpec): EyeGeometry | null {
     y0 = Math.min(y0, y);
     y1 = Math.max(y1, y);
   }
-  return { hole, x0, y0, x1, y1 };
+  return { hole, x0, y0, x1, y1, skinAt: eye.skinAt, light: eye.lightInk };
 }
 
 /** Ring of pixels 2..`width` px outside the hole. */
@@ -232,7 +240,7 @@ const median = (v: number[]) => v.sort((a, b) => a - b)[v.length >> 1] ?? 0;
  * border is the surrounding skin only — outline ink, highlights and sclera (far from the ring's
  * median colour) are not used as border, so they never bleed in.
  */
-function inpaint(p: PNG, src: Buffer, hole: Set<number>, blocked: Set<number> = hole) {
+function inpaint(p: PNG, src: Buffer, hole: Set<number>, blocked: Set<number>, skinAt?: Pixel) {
   if (hole.size === 0) return;
   const W = p.width,
     d = p.data;
@@ -240,7 +248,10 @@ function inpaint(p: PNG, src: Buffer, hole: Set<number>, blocked: Set<number> = 
   // Outline ink / masks around the eye are not skin, unless the skin itself is that dark.
   const light = ringPx.filter((n) => lum(src, n * 4) >= 80);
   const around = light.length >= ringPx.length * 0.5 ? light : ringPx;
-  const ref = [0, 1, 2].map((c) => median(around.map((n) => src[n * 4 + c]!)));
+  const sample = skinAt === undefined ? -1 : (skinAt[1] * W + skinAt[0]) * 4;
+  const ref = [0, 1, 2].map((c) => sample >= 0 && solid(src, sample)
+    ? src[sample + c]!
+    : median(around.map((n) => src[n * 4 + c]!)));
   const skin = (n: number) =>
     !blocked.has(n) &&
     n >= 0 &&
@@ -332,7 +343,7 @@ function stroke(
 /** Closed lids: eye painted over with the surrounding skin, then a soft downward lash curve. */
 export function closeEye(p: PNG, src: Buffer, eye: EyeGeometry) {
   const ink = eye.light ? LIGHT_INK : inkOf(src, eye.hole);
-  inpaint(p, src, eye.hole);
+  inpaint(p, src, eye.hole, eye.hole, eye.skinAt);
   const w = eye.x1 - eye.x0,
     h = eye.y1 - eye.y0,
     yc = eye.y0 + h * 0.5,
@@ -353,7 +364,7 @@ export function droopEye(p: PNG, src: Buffer, eye: EyeGeometry) {
   const h = eye.y1 - eye.y0,
     cut = eye.y0 + h * 0.5;
   const upper = new Set([...eye.hole].filter((i) => ((i / p.width) | 0) < cut));
-  inpaint(p, src, upper, eye.hole);
+  inpaint(p, src, upper, eye.hole, eye.skinAt);
   const row = eye.light
     ? [eye.x0 + 4, eye.x1 - 4]
     : [...eye.hole].filter((i) => ((i / p.width) | 0) === Math.round(cut)).map((i) => i % p.width);

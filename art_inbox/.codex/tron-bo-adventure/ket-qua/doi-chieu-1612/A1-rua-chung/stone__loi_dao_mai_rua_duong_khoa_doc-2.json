@@ -1,0 +1,13 @@
+{
+  "prompt": "EDIT the FIRST image only. Reproduce both original pillars in precisely the same locations with IDENTICAL outlines, bases, height, width, lichen pattern, carved notch, shading, NO movement or redesign. ONLY change the open passage between them. Add a narrow vertical continuous ridge of collapsed overlapping slate shards to close the space directly from below the upper post to just above the bottom post. Rubble runs DOWN the center of the image. Stay strictly within the original width of the posts. Use smoky dark brown-plum stone #55474b with thin warm edge accents from upper left, in the same hand-painted style. The other references are island palette, game perspective and paint technique only. No surrounding scene, floor, ground shadow, stray stones, dirt, vegetation around the bases, effects, text, numbers, borders or arrows. Preserve transparent alpha and the same framing and original margins exactly.\nFoot alignment only: the far (upper) pillar must retain its exact sole position, its bottommost point at y=500 on a 1536-high canvas, or 32.55% of image height, just as in the first reference. The broken slabs must begin behind that sole without extending the pillar downward.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/rua-chung/stone__loi_dao_mai_rua_duong_mo_doc/goc/stone__loi_dao_mai_rua_duong_mo_doc-1.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png"
+  ],
+  "transparent_background": true,
+  "change": "Foot alignment only: the far (upper) pillar must retain its exact sole position, its bottommost point at y=500 on a 1536-high canvas, or 32.55% of image height, just as in the first reference. The broken slabs must begin behind that sole without extending the pillar downward.",
+  "id": "stone__loi_dao_mai_rua_duong_khoa_doc",
+  "attempt": 2
+}
