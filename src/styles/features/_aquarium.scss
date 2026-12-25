@@ -740,7 +740,7 @@ $rod-waterline: 46%;
 @keyframes rod-reel { to { transform: rotate(-30deg); } }
 @keyframes rod-spin { to { transform: rotate(360deg); } }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .aquarium-rod *, .aquarium-rod *::before, .aquarium-rod *::after, .aquarium-rod__scene::after { animation: none !important; }
 }
 

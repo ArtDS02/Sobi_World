@@ -238,6 +238,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .c-shop__card, .c-shop__buy { transition: none; }
 }

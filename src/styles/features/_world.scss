@@ -189,7 +189,7 @@ $sign-edge: #8a5a2b;
 
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .world-prompt,
   .keys__slot.is-listening {
     animation: none;

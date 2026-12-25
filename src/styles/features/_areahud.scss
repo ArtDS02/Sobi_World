@@ -375,6 +375,6 @@ $_main-deep: #4f9a33;
   .a-dock__act-reason { -webkit-line-clamp: 1; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .a-hud__btn, .a-dock__seed, .a-dock__act { transition: none; }
 }

@@ -122,7 +122,3 @@ $_rim: #ece4fb;
 .is-reduced-motion .c-sidemenu__panel.is-fresh { animation: none; }
 .is-reduced-motion .c-sidemenu__toggle,
 .is-reduced-motion .c-sidemenu__item { transition: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  .c-sidemenu__panel.is-fresh { animation: none; }
-}

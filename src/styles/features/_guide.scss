@@ -143,7 +143,7 @@
   from { opacity: 0; transform: translateY(-4px); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .notices__bell, .notices__panel { transition: none; animation: none; }
   .notices__icon { animation: none !important; }
 }

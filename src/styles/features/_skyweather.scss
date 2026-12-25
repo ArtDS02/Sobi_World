@@ -215,7 +215,7 @@ $fog-edge: linear-gradient(180deg, transparent 0%, #000 34%, #000 66%, transpare
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .sky__band {
     animation: none !important;
   }

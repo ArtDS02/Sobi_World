@@ -1651,7 +1651,7 @@ $adv-pink: #ef5a78;
   80% { transform: translate(3px, -1px); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .adventure-ui__unit, .adventure-ui__unit-art, .adventure-ui__meter--rage .c-bar__fill { animation: none !important; }
   .adventure-ui__field, .adventure-ui__round-pill { animation: none !important; }
   .adventure-ui__float, .adventure-ui__fxbanner { animation-name: adventure-fade !important; }
@@ -1866,7 +1866,7 @@ $adv-pink: #ef5a78;
   100% { opacity: 1; transform: none; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .adventure-board, .adventure-board__item { animation-duration: 0.01ms !important; }
 }
 

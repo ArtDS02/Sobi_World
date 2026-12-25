@@ -95,7 +95,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
   const hudFx = createExploreHudFx(d.host, () => render(), d.now, () => active && !dialogs.isOpen() && !d.modalOpen?.() && !!d.input && [...d.input.held()].some((c) => c.startsWith('move')));
   let active = false, busy = false;
-  const reduceNow = () => !!world()?.settings.reduceMotion || (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const reduceNow = () => !!world()?.settings.reduceMotion;
   d.host.classList.toggle('has-stage', !!d.stage);
   let drawn = 0, battleOn = false, hudHidden = false; // hudHidden: the player hid the exploration HUD with the control `dock` (session only, never saved)
   const stageCache = { drawn: -1, size: '', at: 0, units: [] as BattleStageState['units'] };

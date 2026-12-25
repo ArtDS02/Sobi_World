@@ -48,8 +48,8 @@ export function defaultDeps(): DefaultDeps {
     sleep: (ms) => new Promise((resolve) => globalThis.setTimeout(resolve, ms)),
     page: browserPage(),
     backups: null,
-    prefersReducedMotion: () =>
-      typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches,
+    // The game's own setting decides, never Windows: with its animations off a player saw battles without a single effect.
+    prefersReducedMotion: () => false,
   };
 }
 

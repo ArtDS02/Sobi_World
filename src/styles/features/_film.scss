@@ -134,6 +134,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .film__bar { transition: none; }
 }
