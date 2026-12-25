@@ -271,3 +271,8 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Khối "lối mở" màu xanh nhạt bị họa sĩ vẽ thành mặt nước ở ba map (Thung Nấm, Rừng Bóng, Thư Viện Chìm). Lượt sau dùng màu không giống nước.
 - `mock_guide.py` chỉ tô ô `#`; hốc đi được nhưng tách rời đường chính không được tô nên mẫu để trống (Đường Hầm Cổ 143 ô). Lượt sau phải tô cả hốc này.
 - Một đối tượng chỉ gọi bằng **một** tên trong đề bài: Rạn San Hô ghi cả "hàu" lẫn "guồng nước" nên mẫu có cả hai.
+
+### Ba lỗi hình sau khi trả bố cục (2026-12-25)
+- Quái cùng màu nền: đo khoảng cách màu quái và nền rồi mới thêm quầng sáng. Quầng phải mờ dần; viền gọn nét nhìn như hình dán.
+- Chỉnh màu cầu theo **số đo cạnh nền** (trung vị màu mặt cầu và gạch hai đầu), không theo mắt: hai kiểu mặt cầu lệch hai hướng ngược nhau.
+- Hình "lối mở" không đặt vật nằm giữa đường: vật chắn rẽ sang hai bên, lòng lối trống.

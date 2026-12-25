@@ -10,3 +10,4 @@
 5. **Đi lại**: nhân vật không nghiêng qua lại; đội thú chạm đất, nhún nhẹ, chỉ đứng trên ô đi được và né mép.
 6. **Quái trên map chỉ hiện tên**, hiện dần khi lại gần. Bỏ hạng, nguyên tố, số con, mức tha hóa ở thẻ này và ở ô "Giao chiến"
    (thay phần tương ứng của decision 045).
+7. **Quái trùng màu nền** ở Thung Lũng Không Ngủ và Tàn Tích có quầng sáng mềm theo dáng con quái; con đã nổi thì không có (25/12).
