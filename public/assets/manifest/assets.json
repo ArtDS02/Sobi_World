@@ -1580,6 +1580,17 @@
       "id": "fxp_finisher_emblem",
       "status": "production",
       "asset": "fx/battle/fxp_finisher_emblem.png"
+    },
+    {
+      "id": "fx_fish_pellet",
+      "status": "production",
+      "asset": "fx/fx_fish_pellet.png",
+      "particle": true
+    },
+    {
+      "id": "fx_syringe",
+      "status": "production",
+      "asset": "fx/fx_syringe.png"
     }
   ],
   "props": [
@@ -30180,6 +30191,66 @@
       "id": "enemy_shale_lizard",
       "status": "production",
       "asset": "props/enemy_shale_lizard.png"
+    },
+    {
+      "id": "prop_drone_aquarium",
+      "status": "production",
+      "asset": "props/prop_drone_aquarium.png"
+    },
+    {
+      "id": "prop_drone_water",
+      "status": "production",
+      "asset": "props/prop_drone_water.png"
+    },
+    {
+      "id": "prop_npc_breeder",
+      "status": "production",
+      "asset": "props/prop_npc_breeder.png"
+    },
+    {
+      "id": "prop_npc_fisher",
+      "status": "production",
+      "asset": "props/prop_npc_fisher.png"
+    },
+    {
+      "id": "prop_npc_knight",
+      "status": "production",
+      "asset": "props/prop_npc_knight.png"
+    },
+    {
+      "id": "prop_npc_merchant",
+      "status": "production",
+      "asset": "props/prop_npc_merchant.png"
+    },
+    {
+      "id": "scn_garden_landmark_05",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_05.png"
+    },
+    {
+      "id": "scn_garden_landmark_06",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_06.png"
+    },
+    {
+      "id": "scn_garden_landmark_07",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_07.png"
+    },
+    {
+      "id": "scn_garden_landmark_08",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_08.png"
+    },
+    {
+      "id": "scn_garden_landmark_09",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_09.png"
+    },
+    {
+      "id": "scn_garden_landmark_10",
+      "status": "production",
+      "asset": "props/scn_garden_landmark_10.png"
     }
   ],
   "buildings": [
@@ -30552,6 +30623,31 @@
       "id": "bld_sprinkler_sunset",
       "status": "production",
       "asset": "buildings/bld_sprinkler_sunset.png"
+    },
+    {
+      "id": "bld_composter_starry",
+      "status": "production",
+      "asset": "buildings/bld_composter_starry.png"
+    },
+    {
+      "id": "bld_feed_mill_starry",
+      "status": "production",
+      "asset": "buildings/bld_feed_mill_starry.png"
+    },
+    {
+      "id": "bld_sprinkler_l6",
+      "status": "production",
+      "asset": "buildings/bld_sprinkler_l6.png"
+    },
+    {
+      "id": "bld_sprinkler_l7",
+      "status": "production",
+      "asset": "buildings/bld_sprinkler_l7.png"
+    },
+    {
+      "id": "bld_sprinkler_starry",
+      "status": "production",
+      "asset": "buildings/bld_sprinkler_starry.png"
     }
   ],
   "environment": [
@@ -31385,6 +31481,11 @@
       "id": "bg_battle_turtle_boss",
       "status": "production",
       "asset": "environment/bg_battle_turtle_boss.webp"
+    },
+    {
+      "id": "bg_adventure_rift",
+      "status": "production",
+      "asset": "environment/bg_adventure_rift.png"
     }
   ],
   "ui": [
@@ -33212,6 +33313,341 @@
       "id": "ui_icon_foe_special",
       "status": "production",
       "asset": "ui/adventure/ui_icon_foe_special.png"
+    },
+    {
+      "id": "ui_dock_open_aquarium",
+      "status": "production",
+      "asset": "ui/ui_dock_open_aquarium.png"
+    },
+    {
+      "id": "ui_dock_open_cloud",
+      "status": "production",
+      "asset": "ui/ui_dock_open_cloud.png"
+    },
+    {
+      "id": "ui_dock_open_farm",
+      "status": "production",
+      "asset": "ui/ui_dock_open_farm.png"
+    },
+    {
+      "id": "ui_dock_open_garden",
+      "status": "production",
+      "asset": "ui/ui_dock_open_garden.png"
+    },
+    {
+      "id": "ui_fest_fish",
+      "status": "production",
+      "asset": "ui/ui_fest_fish.png"
+    },
+    {
+      "id": "ui_fest_flower",
+      "status": "production",
+      "asset": "ui/ui_fest_flower.png"
+    },
+    {
+      "id": "ui_fest_harvest",
+      "status": "production",
+      "asset": "ui/ui_fest_harvest.png"
+    },
+    {
+      "id": "ui_fest_pig",
+      "status": "production",
+      "asset": "ui/ui_fest_pig.png"
+    },
+    {
+      "id": "ui_hud_bell",
+      "status": "production",
+      "asset": "ui/ui_hud_bell.png"
+    },
+    {
+      "id": "ui_hud_settings",
+      "status": "production",
+      "asset": "ui/ui_hud_settings.png"
+    },
+    {
+      "id": "ui_icon_affix_armored",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_armored.png"
+    },
+    {
+      "id": "ui_icon_affix_bloodlust",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_bloodlust.png"
+    },
+    {
+      "id": "ui_icon_affix_corrupted",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_corrupted.png"
+    },
+    {
+      "id": "ui_icon_affix_golden",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_golden.png"
+    },
+    {
+      "id": "ui_icon_affix_soaked",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_soaked.png"
+    },
+    {
+      "id": "ui_icon_affix_swift",
+      "status": "production",
+      "asset": "ui/ui_icon_affix_swift.png"
+    },
+    {
+      "id": "ui_icon_festival_ticket",
+      "status": "production",
+      "asset": "ui/ui_icon_festival_ticket.png"
+    },
+    {
+      "id": "ui_icon_tech_batch",
+      "status": "production",
+      "asset": "ui/ui_icon_tech_batch.png"
+    },
+    {
+      "id": "ui_icon_tech_camp",
+      "status": "production",
+      "asset": "ui/ui_icon_tech_camp.png"
+    },
+    {
+      "id": "ui_icon_tech_kitchen",
+      "status": "production",
+      "asset": "ui/ui_icon_tech_kitchen.png"
+    },
+    {
+      "id": "ui_icon_tech_workshop",
+      "status": "production",
+      "asset": "ui/ui_icon_tech_workshop.png"
+    },
+    {
+      "id": "ui_icon_trait_ancient_blood",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_ancient_blood.png"
+    },
+    {
+      "id": "ui_icon_trait_cheerful",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_cheerful.png"
+    },
+    {
+      "id": "ui_icon_trait_cuddly",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_cuddly.png"
+    },
+    {
+      "id": "ui_icon_trait_golden_hoof",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_golden_hoof.png"
+    },
+    {
+      "id": "ui_icon_trait_lucky_star",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_lucky_star.png"
+    },
+    {
+      "id": "ui_icon_trait_plump",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_plump.png"
+    },
+    {
+      "id": "ui_icon_trait_quick_grower",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_quick_grower.png"
+    },
+    {
+      "id": "ui_icon_trait_spirit_touch",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_spirit_touch.png"
+    },
+    {
+      "id": "ui_icon_trait_star_born",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_star_born.png"
+    },
+    {
+      "id": "ui_icon_trait_sweet",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_sweet.png"
+    },
+    {
+      "id": "ui_icon_trait_swift_growth",
+      "status": "production",
+      "asset": "ui/ui_icon_trait_swift_growth.png"
+    },
+    {
+      "id": "ui_icon_weather_foggy",
+      "status": "production",
+      "asset": "ui/ui_icon_weather_foggy.png"
+    },
+    {
+      "id": "ui_icon_weather_rainbow",
+      "status": "production",
+      "asset": "ui/ui_icon_weather_rainbow.png"
+    },
+    {
+      "id": "ui_icon_weather_rainy",
+      "status": "production",
+      "asset": "ui/ui_icon_weather_rainy.png"
+    },
+    {
+      "id": "ui_icon_weather_snowy",
+      "status": "production",
+      "asset": "ui/ui_icon_weather_snowy.png"
+    },
+    {
+      "id": "ui_icon_weather_sunny",
+      "status": "production",
+      "asset": "ui/ui_icon_weather_sunny.png"
+    },
+    {
+      "id": "ui_skill_cl_aura",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_aura.png"
+    },
+    {
+      "id": "ui_skill_cl_channel",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_channel.png"
+    },
+    {
+      "id": "ui_skill_cl_rally",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_rally.png"
+    },
+    {
+      "id": "ui_skill_cl_undying",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_undying.png"
+    },
+    {
+      "id": "ui_skill_e_boulder_toss",
+      "status": "production",
+      "asset": "ui/ui_skill_e_boulder_toss.png"
+    },
+    {
+      "id": "ui_skill_e_glare",
+      "status": "production",
+      "asset": "ui/ui_skill_e_glare.png"
+    },
+    {
+      "id": "ui_skill_e_halo_burst",
+      "status": "production",
+      "asset": "ui/ui_skill_e_halo_burst.png"
+    },
+    {
+      "id": "ui_skill_e_null_gaze",
+      "status": "production",
+      "asset": "ui/ui_skill_e_null_gaze.png"
+    },
+    {
+      "id": "ui_skill_e_prism_lance",
+      "status": "production",
+      "asset": "ui/ui_skill_e_prism_lance.png"
+    },
+    {
+      "id": "ui_skill_e_rift_pulse",
+      "status": "production",
+      "asset": "ui/ui_skill_e_rift_pulse.png"
+    },
+    {
+      "id": "ui_skill_e_sand_veil",
+      "status": "production",
+      "asset": "ui/ui_skill_e_sand_veil.png"
+    },
+    {
+      "id": "ui_skill_e_shield_bash",
+      "status": "production",
+      "asset": "ui/ui_skill_e_shield_bash.png"
+    },
+    {
+      "id": "ui_skill_e_spike_volley",
+      "status": "production",
+      "asset": "ui/ui_skill_e_spike_volley.png"
+    },
+    {
+      "id": "ui_skill_e_tide_slap",
+      "status": "production",
+      "asset": "ui/ui_skill_e_tide_slap.png"
+    },
+    {
+      "id": "ui_skill_e_void_touch",
+      "status": "production",
+      "asset": "ui/ui_skill_e_void_touch.png"
+    },
+    {
+      "id": "ui_skill_e_whirlpool",
+      "status": "production",
+      "asset": "ui/ui_skill_e_whirlpool.png"
+    },
+    {
+      "id": "ui_skill_hk_null_ward",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_null_ward.png"
+    },
+    {
+      "id": "ui_skill_hk_phase_shift",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_phase_shift.png"
+    },
+    {
+      "id": "ui_skill_hk_pure_impact",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_pure_impact.png"
+    },
+    {
+      "id": "ui_skill_hk_star_fall",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_star_fall.png"
+    },
+    {
+      "id": "ui_skill_hk_void_veil",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_void_veil.png"
+    },
+    {
+      "id": "ui_skill_hk_void_vortex",
+      "status": "production",
+      "asset": "ui/ui_skill_hk_void_vortex.png"
+    },
+    {
+      "id": "ui_skill_nh_rising_tide",
+      "status": "production",
+      "asset": "ui/ui_skill_nh_rising_tide.png"
+    },
+    {
+      "id": "ui_skill_nh_whirlpool",
+      "status": "production",
+      "asset": "ui/ui_skill_nh_whirlpool.png"
+    },
+    {
+      "id": "ui_skill_qs_boulder_roll",
+      "status": "production",
+      "asset": "ui/ui_skill_qs_boulder_roll.png"
+    },
+    {
+      "id": "ui_skill_qs_dust_cloud",
+      "status": "production",
+      "asset": "ui/ui_skill_qs_dust_cloud.png"
+    },
+    {
+      "id": "ui_skill_qt_dawn_spear",
+      "status": "production",
+      "asset": "ui/ui_skill_qt_dawn_spear.png"
+    },
+    {
+      "id": "ui_skill_qt_prism",
+      "status": "production",
+      "asset": "ui/ui_skill_qt_prism.png"
+    },
+    {
+      "id": "ui_skill_tg_iron_oath",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_iron_oath.png"
+    },
+    {
+      "id": "ui_skill_tg_spike_barrage",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_spike_barrage.png"
     }
   ],
   "audio": [

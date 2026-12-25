@@ -8,10 +8,11 @@ import { festivalOfDay, NO_FESTIVAL } from '../../src/core/live/festival';
 import { merchantVisits } from '../../src/core/live/visit';
 import { vi } from '../../src/i18n/vi';
 import { WEATHER_VALUES, weatherOfDay } from '../../src/systems/weather/weather';
-import { WEATHER_GLYPH } from '../../src/ui/live/liveVm';
 import type { WorldSave } from '../../src/core/save/world';
 import { esc } from './labels';
 import { edit } from './userDraft';
+
+const WEATHER_GLYPH = { sunny: '☀', rainy: '☂', foggy: '☁', snowy: '❄', rainbow: '🌈' } as const;
 import { users } from './users';
 import { setCurrency, setPart } from './worldEdits';
 

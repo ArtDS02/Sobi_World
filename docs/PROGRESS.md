@@ -18,6 +18,11 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Đưa các hình còn thiếu vào game (batch missing-01)
+- ✅ Nối đủ hình ở mục 2, 3 của `ASSET_TODO.md`: icon kỹ năng, NPC, thương nhân, thời tiết, lễ hội, biến thể quái, tính trạng, công nghệ, drone Aquarium, vòi tưới cấp 6–7, công trình Tinh Tú, chuông, cài đặt, con trỏ hái, nền Vết Nứt (bản tối chủ dự án chọn thêm). Viền dày được làm mảnh trước khi nhập.
+- 🧪 Chụp Chrome ngầm: Sảnh, Garden, Aquarium, Cloud, Farm, trại Adventure, Vết Nứt và các bảng.
+- ⚠️ 10 cảnh trang trí Garden chưa hiện vì `RANK_SPRITES_ON` tắt. Chưa xem tận mắt mũi tiêm, con trỏ hái, huy hiệu biến thể lúc chơi, bản Electron.
+
 ### 2026-12-25 — Map 2D: bố cục bản trước, cảnh vật rõ, đội thú đi trên mặt đất (decision 105)
 - ✅ 30 map ở Núi, Tàn Tích, Bờ Biển, Thành Đèn Tắt, Thung Lũng Không Ngủ, Đỉnh Giông Trời trở về bố cục trước decision 103; Rừng và Mai Rùa ghim bố cục đang có (`scripts/art/map2d/layouts/`). Cảnh vật cả 41 map bỏ sương phủ, đủ màu và tương phản.
 - ✅ Bỏ vệt gió, cát; thêm bóng mây trôi, sét phân nhánh ở Đỉnh Giông Trời. Quái chỉ hiện tên, hiện dần.

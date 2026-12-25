@@ -284,7 +284,7 @@ export class GardenScene extends Phaser.Scene {
     const themed = skinBuildingArt(SPRINKLER_ART, this.zoneSkin, 'garden');
     const painted = themed === SPRINKLER_ART && level >= 2 && this.textures.exists(textureKey(own));
     s.img.setTexture(KEY(painted ? own : themed, this.textures));
-    s.img.setPosition(v.sprinkler.x - (painted || themed !== SPRINKLER_ART ? v.sprinklerTierInset : 0), v.sprinkler.y + (themed !== SPRINKLER_ART ? v.sprinklerSkinDrop : 0)).setTint(gardenBuildingTint(level > 0, this.zoneSkin));
+    s.img.setPosition(v.sprinkler.x - (painted || themed !== SPRINKLER_ART ? v.sprinklerTierInset : 0), v.sprinkler.y + (themed !== SPRINKLER_ART ? v.sprinklerSkinDrop : 0)).setTint(gardenBuildingTint(level > 0));
     s.scale = v.sprinkler.scale * (painted ? 1 : 1 + Math.max(0, level - 1) * v.sprinklerGrow);
     if (!this.tweens.isTweening(s.img)) s.img.setScale(s.scale);
   }
@@ -292,7 +292,7 @@ export class GardenScene extends Phaser.Scene {
   private setWorkshop(id: BuildingId, view: WorkshopView) {
     const w = this.workshops.get(id);
     if (!w) return;
-    w.img.setTint(gardenBuildingTint(view.built, this.zoneSkin));
+    w.img.setTint(gardenBuildingTint(view.built));
     const text = view.ready > 0 ? `✓ ${view.ready}` : view.busy ? '…' : '';
     w.badge.setText(text).setBackgroundColor(view.ready > 0 ? GARDEN_VIEW.badge.readyBackground : GARDEN_VIEW.badge.background).setVisible(text !== '');
   }

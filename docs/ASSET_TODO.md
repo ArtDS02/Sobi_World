@@ -11,8 +11,7 @@ Rà lại toàn bộ 2026-12-24: đối chiếu manifest (6.559 dòng, tất c�
 | Ưu tiên | Nhóm | Số ảnh | Đang chờ |
 |---|---|--:|---|
 | 1 | Ảnh tạm ở map Rừng Sâu | vài vật | Thay bằng bộ dùng chung (code), xem riêng phần còn lại |
-| 2 | Ảnh đang mượn hoặc dùng tạm trong game | 71 | Viết prompt |
-| 3 | Icon bổ sung cho chỗ đang là chữ, bộ skin Tinh Tú | 18 | Viết prompt |
+| 2, 3 | Ảnh mượn, icon bổ sung | 0 | Xong 2026-12-25 |
 | 4 | Cutscene | 154 tranh | Chủ dự án duyệt kịch bản, chốt phạm vi |
 | 5 | Không bắt buộc | — | Chỉ làm khi chủ dự án yêu cầu |
 
@@ -29,42 +28,13 @@ Codex vẽ 246 vật cho 39 map; hồ sơ ghi 126 ảnh "chưa đạt" vì lệc
 - Tùy chủ dự án, chỉ sửa được bằng vẽ lại: người giữ đài trông còn trẻ, vệt sét giống đường nứt.
 - **Rừng Sâu** còn dùng ảnh game cũ cho rương, cổng, lối ra, dịch chuyển, suối, lữ khách, bia và vòng đá (`scripts/art/map2d/scenes/forest_deep.json`). Rương, suối, dịch chuyển, bia đã có bản 2D dùng chung (`*__chung__*`, `stone__rung__suoi_nho`): thay bằng code. Còn phải xem riêng: vòng đá, tường đá nứt, dây leo đã rẽ, lối ra.
 
-## 2. Ảnh đang mượn hoặc dùng tạm (71)
+## 2. Ảnh đang mượn hoặc dùng tạm (0)
 
-Xếp theo mức người chơi dễ thấy.
+Đã vẽ và nối đủ ngày 2026-12-25 (batch `missing-01`, prompt ở `scripts/art/prompts/missing_art.py`). `fx_water_ripple` không cần ảnh: `aquariumFxTextures.ts` vẽ luôn. 10 cảnh `scn_garden_landmark_01..10` có sẵn nhưng chưa hiện: `RANK_SPRITES_ON` đang tắt theo ý chủ dự án (2026-11-09).
 
-| # | Ảnh cần | Số | Hiện dùng | Nơi nối |
-|--:|---|--:|---|---|
-| 1 | Icon kỹ năng `ui_skill_*` (danh sách dưới) | 30 | icon hệ hoặc icon kỹ năng chung | `skillIcon` trong `viewKit.ts`, tự nhận khi manifest có id |
-| 2 | Chân dung NPC: Bà Ngan Lai, Cô Gà Mơ Màng, Hiệp Sĩ Heo Dũng Cảm, Thương nhân | 4 | ảnh vật nuôi vịt, gà kem, heo, lạc đà | `artId` trong `content/shared/npcs.json`, `merchant.json` |
-| 3 | Cảnh riêng Garden khu 5–10 `scn_garden_landmark_05..10`: Đồng Cải Hoa Vàng, Ruộng Bậc Thang, Đồi Dâu Đỏ, Bãi Bí Ngô, Vườn Gió Chiều, Thảo Nguyên Mặt Trời | 6 | lặp 4 cảnh cũ | `sceneryForZone` |
-| 4 | Vòi tưới cấp 6–7 `bld_sprinkler_l6`, `_l7` | 2 | hình cũ phóng to | `gardenView` |
-| 5 | Nền Vết Nứt Umbraflux `bg_adventure_rift` (1600×900) | 1 | `bg_adventure_ruins` | `engagement.json` → `rift.backdrop` |
-| 6 | Icon thời tiết: nắng, mưa, sương, tuyết, cầu vồng | 5 | ký tự ☀ ☂ ☁ ❄ 🌈 | `WEATHER_GLYPH` trong `liveVm.ts` |
-| 7 | Lễ hội: 4 hình (Thu hoạch, Cá, Hoa, Heo) và icon Vé Lễ Hội | 5 | ảnh vật nuôi, icon xu | `content/shared/festivals.json` |
-| 8 | Huy hiệu 6 biến thể quái: Hăng Máu, Bọc Giáp, Nhanh Nhẹn, Ướt Sũng, Nhiễm Umbraflux, Vàng Óng | 6 | icon chỉ số, trạng thái, xu | `engagement.json` |
-| 9 | Nút mở thanh chức năng `ui_dock_open_garden`, `_cloud`, `_aquarium`, `_farm` (128 px, tròn) | 4 | icon lai giống, hoa, cá, cho ăn | `DOCK_OPEN_ART` trong `assetIds.ts` |
-| 10 | Aquarium: `prop_drone_aquarium`, `prop_drone_water`, `fx_fish_pellet`, `fx_water_ripple` | 4 | drone Garden / Cloud, hình vẽ bằng code | `aquariumView.ts`, tự nhận khi có id |
-| 11 | `ui_hud_bell` (chuông), `ui_cursor_harvest` (32×32), `fx_syringe` (mũi tiêm) | 3 | SVG hoặc hình vẽ bằng code | `guideLayer.ts`, `harvestCursor.ts`, `syringe.ts` |
-| 12 | Icon Cài đặt / Lưu (bánh răng) | 1 | `ui_hud_menu` | Menu của HUD khám phá |
+## 3. Icon bổ sung (0)
 
-**30 icon kỹ năng còn thiếu**, id manifest là `ui_` + id kỹ năng:
-- Hư Không (dòng `hk`): `skill_hk_pure_impact`, `skill_hk_void_veil`, `skill_hk_phase_shift`, `skill_hk_void_vortex`, `skill_hk_star_fall`, `skill_hk_null_ward`
-- Class: `skill_cl_rally`, `skill_cl_channel`, `skill_cl_undying`, `skill_cl_aura`
-- Dòng khác: `skill_nh_whirlpool`, `skill_nh_rising_tide`, `skill_tg_spike_barrage`, `skill_tg_iron_oath`, `skill_qs_boulder_roll`, `skill_qs_dust_cloud`, `skill_qt_prism`, `skill_qt_dawn_spear`
-- Quái: `skill_e_glare`, `skill_e_halo_burst`, `skill_e_prism_lance`, `skill_e_void_touch`, `skill_e_rift_pulse`, `skill_e_null_gaze`, `skill_e_tide_slap`, `skill_e_whirlpool`, `skill_e_shield_bash`, `skill_e_spike_volley`, `skill_e_boulder_toss`, `skill_e_sand_veil`
-
-**Prompt đã viết cho mọi ảnh ở mục 2 và 3** (2026-12-25): batch `missing-01`, 18 ảnh Gemini = 88 hình, trang có nút chép `asset/batches/missing-01.html`, sửa ở `scripts/art/prompts/missing_art.py`. Riêng `fx_water_ripple` không cần vẽ: vòng sóng do `aquariumFxTextures.ts` vẽ luôn.
-
-8 icon đầu của hai nhóm trên cùng (sheet K5, CP2) đã có prompt nhưng lượt vẽ cũ hỏng: vẽ lại, không vẽ dải cỏ, không lặp hàng.
-
-## 3. Icon bổ sung (18)
-
-| Ảnh cần | Số | Hiện dùng |
-|---|--:|---|
-| Icon tính trạng | 11 | chip chữ |
-| Icon công nghệ: xưởng, lò, bếp, lều | 4 | thẻ chữ |
-| Garden skin Tinh Tú: máy xay, thùng ủ, vòi tưới `*_starry` (`garden-08` sheet S4: máy xay vẽ nhầm thành tháp, hai món kia dùng được) | 3 | công trình thường |
+Đã nối cùng đợt: 11 icon tính trạng, 4 icon công nghệ, 3 công trình Garden skin Tinh Tú.
 
 ## 4. Cutscene (decision 100)
 

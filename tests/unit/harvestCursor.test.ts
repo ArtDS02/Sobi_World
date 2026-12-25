@@ -18,22 +18,18 @@ describe('harvest hand: when it shows', () => {
 });
 
 describe('harvest hand: the pointer picture', () => {
-  it('is an inline SVG no larger than 32 × 32 with its hotspot inside, and falls back to the plain pointer', () => {
+  it('is an inline PNG no larger than 32 × 32 with its hotspot inside, and falls back to the plain pointer', () => {
     expect(HARVEST_CURSOR_SIZE).toBeLessThanOrEqual(32);
     expect(HARVEST_CURSOR_HOTSPOT.x).toBeGreaterThanOrEqual(0);
     expect(HARVEST_CURSOR_HOTSPOT.x).toBeLessThan(HARVEST_CURSOR_SIZE);
     expect(HARVEST_CURSOR_HOTSPOT.y).toBeGreaterThanOrEqual(0);
     expect(HARVEST_CURSOR_HOTSPOT.y).toBeLessThan(HARVEST_CURSOR_SIZE);
-    expect(HARVEST_CURSOR).toMatch(/^url\("data:image\/svg\+xml,[^"]+"\) 10 5, pointer$/);
+    expect(HARVEST_CURSOR).toMatch(/^url\("data:image\/png;base64,[A-Za-z0-9+/=]+"\) 6 3, pointer$/);
   });
 
-  it('needs no file and no network: nothing in it points outside the picture itself', () => {
-    const svg = decodeURIComponent(HARVEST_CURSOR.slice('url("data:image/svg+xml,'.length, HARVEST_CURSOR.indexOf('")')));
-    expect(svg.startsWith('<svg ')).toBe(true);
-    expect(svg.endsWith('</svg>')).toBe(true);
-    expect(svg).toContain('width="32" height="32"');
-    // The only URL is the SVG namespace; no href, no image, no script.
-    expect(svg.match(/https?:\/\//g)).toEqual(['http://']);
-    expect(svg).not.toMatch(/href|<image|<script|<use/);
+  it('really is a 32 × 32 PNG', () => {
+    const png = Buffer.from(HARVEST_CURSOR.slice('url("data:image/png;base64,'.length, HARVEST_CURSOR.indexOf('")')), 'base64');
+    expect(png.subarray(1, 4).toString('latin1')).toBe('PNG');
+    expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([32, 32]);
   });
 });

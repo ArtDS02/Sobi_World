@@ -19,14 +19,13 @@ import type { WeatherId } from '../../systems/weather/weather';
 const itemName = (id: string): string => (vi.shop as Record<string, string>)[id] ?? id;
 const dayAt = (now: number, offset: number): number => Math.floor((now + offset) / DAY_MS);
 
-/** Placeholder pictures of the weather (art comes in GĐ14): one glyph each. */
-export const WEATHER_GLYPH: Readonly<Record<WeatherId, string>> = { sunny: '☀', rainy: '☂', foggy: '☁', snowy: '❄', rainbow: '🌈' };
 
 // ---- Weather ---------------------------------------------------------------------------------------------------
 
 export interface WeatherCardVm {
   id: WeatherId;
-  glyph: string;
+  /** Asset id of its picture. */
+  art: string;
   name: string;
   effect: string;
   label: string;
@@ -35,7 +34,7 @@ export interface WeatherCardVm {
 export function weatherCard(id: WeatherId, label: string): WeatherCardVm {
   const E = WEATHER_RULES.effects;
   const params = { percent: Math.round((E.rain.growthRate - 1) * 100), points: E.rainbow.mutationBoost };
-  return { id, glyph: WEATHER_GLYPH[id], name: vi.weather.names[id], effect: t(vi.weather.effects[id], params), label };
+  return { id, art: `ui_icon_weather_${id}`, name: vi.weather.names[id], effect: t(vi.weather.effects[id], params), label };
 }
 
 export function weatherVm(world: WorldSave, now: number, dayOffsetMs: number): { today: WeatherCardVm; tomorrow: WeatherCardVm } {
@@ -59,6 +58,7 @@ export interface FestivalVm {
   active: {
     id: string;
     name: string;
+    art: string;
     desc: string;
     area: string;
     dayText: string;
@@ -94,6 +94,7 @@ export function festivalVm(world: WorldSave, now: number, dayOffsetMs: number): 
     active: {
       id: fest.id,
       name: fest.nameVi,
+      art: fest.artId,
       desc: fest.descVi,
       area: t(vi.festival.goTo, { area: vi.festival.areas[fest.area as keyof typeof vi.festival.areas] ?? fest.area }),
       dayText: t(vi.festival.dayOf, { day: progress.dayOf, length: FESTIVAL_RULES.lengthDays, left: progress.daysLeft }),
@@ -131,6 +132,7 @@ export interface MerchantOfferVm {
 
 export interface MerchantVm {
   name: string;
+  art: string;
   greeting: string;
   present: boolean;
   /** What he says today, or when he comes back. */
@@ -149,7 +151,7 @@ export function merchantVm(world: WorldSave, now: number, dayOffsetMs: number, d
   const day = dayAt(now, dayOffsetMs);
   const m = world.live.merchant;
   const present = merchantVisits(day, MERCHANT_RULES, world.live.dev.merchant);
-  const base = { name: MERCHANT_RULES.nameVi, greeting: MERCHANT_RULES.greetingVi, present };
+  const base = { name: MERCHANT_RULES.nameVi, art: MERCHANT_RULES.artId, greeting: MERCHANT_RULES.greetingVi, present };
   if (!present || m.day !== day || !m.present) {
     const inDays = nextVisitIn(day, world.live.dev.merchant);
     const line = inDays === null ? vi.merchant.unknownNext : inDays === 1 ? vi.merchant.nextTomorrow : t(vi.merchant.nextIn, { days: inDays });

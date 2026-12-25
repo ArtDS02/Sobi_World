@@ -52,11 +52,11 @@ export const SKIN_BUILDING_PARTS: Readonly<Record<BackdropArea, readonly string[
  * shows its themed buildings; any other skin keeps the plain ones. Add a skin id here once ALL the Area's buildings for it are
  * delivered and registered in the manifest.
  */
-// Delivered 2026-11-10: every Cloud set (spring + cauldron); every Garden set but `starry` (its mill was drawn as a windmill
-// tower, a different building: rejected, so Tinh Tú keeps the plain Garden buildings).
+// Delivered 2026-11-10: every Cloud set (spring + cauldron); every Garden set (`starry` redrawn 2026-12-25, batch
+// missing-01).
 export const SKIN_BUILDING_READY: Readonly<Record<BackdropArea, readonly string[]>> = {
   cloud: ['verdant', 'pearl_sea', 'crystal', 'starry', 'blossom', 'dew', 'amber', 'moonlit', 'sunset'],
-  garden: ['verdant', 'pearl_sea', 'crystal', 'blossom', 'dew', 'amber', 'moonlit', 'sunset'],
+  garden: ['verdant', 'pearl_sea', 'crystal', 'starry', 'blossom', 'dew', 'amber', 'moonlit', 'sunset'],
 };
 
 /** The art id of a building for a skin: its themed art when delivered, else the plain art. */

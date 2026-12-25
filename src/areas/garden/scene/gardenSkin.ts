@@ -14,10 +14,7 @@ export function themeBuildings(textures: Phaser.Textures.TextureManager, parts: 
   }
 }
 
-/** Tinh Tú uses the approved plain buildings; colour them for the night backdrop. */
-export function gardenBuildingTint(built: boolean, skin: string | null): number {
-  return built ? (skin === 'starry' ? 0xb7c5e6 : 0xffffff) : GARDEN_VIEW.unbuiltTint;
-}
+export const gardenBuildingTint = (built: boolean): number => (built ? 0xffffff : GARDEN_VIEW.unbuiltTint);
 
 const shadows = new WeakMap<Phaser.GameObjects.Image, Phaser.GameObjects.Image>();
 

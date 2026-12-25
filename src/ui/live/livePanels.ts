@@ -1,9 +1,9 @@
-// The popups of the living world (GĐ12): the weather, the festival with its shop, the visiting merchant. Placeholder looks:
-// glyphs and text; the pictures come with the art phase (docs/ASSET_TODO.md).
+// The popups of the living world (GĐ12): the weather, the festival with its shop, the visiting merchant.
 import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { localOffsetMs } from '../localDay';
 import { costList, itemPicture } from '../components/popupParts';
+import { art } from '../components/icon';
 import { el } from '../dom';
 import type { WorldPanelDeps } from '../goals/panels';
 import { festivalVm, merchantVm, weatherVm, type WeatherCardVm } from './liveVm';
@@ -12,7 +12,7 @@ const card = (c: WeatherCardVm) =>
   el(
     'li',
     { class: `live__weather is-${c.id}`, data: { weather: c.id } },
-    el('span', { class: 'live__glyph', text: c.glyph, attrs: { 'aria-hidden': 'true' } }),
+    art(c.art, 'live__picture'),
     el('div', { class: 'live__weather-body' }, el('span', { class: 'live__label', text: c.label }), el('b', { text: c.name }), el('p', { class: 'c-dialog__hint', text: c.effect })),
   );
 
@@ -41,12 +41,13 @@ const button = (label: string, reason: string | null, click: () => void) =>
 
 export function renderFestivalPanel(d: WorldPanelDeps): HTMLElement {
   const vm = festivalVm(d.world, d.now, localOffsetMs(d.now));
-  const tokens = el('p', { class: 'live__tokens' }, el('b', { text: `${vi.festival.tokens}: ${formatInt(vm.tokens)}` }), el('span', { class: 'c-dialog__hint', text: ` · ${vi.festival.tokensHint}` }));
+  const tokens = el('p', { class: 'live__tokens' }, art('ui_icon_festival_ticket', 'live__ticket'), el('b', { text: `${vi.festival.tokens}: ${formatInt(vm.tokens)}` }), el('span', { class: 'c-dialog__hint', text: ` · ${vi.festival.tokensHint}` }));
   const f = vm.active;
   if (!f) return el('section', { class: 'live', data: { screen: 'festival' } }, tokens, el('p', { text: vi.festival.closed }), vm.next ? el('p', { class: 'c-dialog__hint', text: vm.next }) : null);
   return el(
     'section',
     { class: 'live', data: { screen: 'festival', festival: f.id } },
+    art(f.art, 'live__banner'),
     el('h3', { class: 'live__title', text: f.name }),
     el('p', { text: f.desc }),
     el('p', { class: 'c-dialog__hint', text: `${f.dayText} · ${f.area}` }),
@@ -73,7 +74,7 @@ export function renderFestivalPanel(d: WorldPanelDeps): HTMLElement {
 
 export function renderMerchantPanel(d: WorldPanelDeps): HTMLElement {
   const vm = merchantVm(d.world, d.now, localOffsetMs(d.now), (i) => d.goals.deliverMerchant(i));
-  const head = el('div', { class: 'live__head' }, el('h3', { class: 'live__title', text: vm.name }), el('p', { class: 'c-dialog__hint', text: vm.present ? vm.greeting : '' }));
+  const head = el('div', { class: 'live__head' }, vm.present ? art(vm.art, 'live__banner') : null, el('h3', { class: 'live__title', text: vm.name }), el('p', { class: 'c-dialog__hint', text: vm.present ? vm.greeting : '' }));
   if (!vm.present) return el('section', { class: 'live', data: { screen: 'merchant' } }, head, el('p', { text: vm.line }));
   return el(
     'section',

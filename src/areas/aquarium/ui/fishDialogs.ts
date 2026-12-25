@@ -40,7 +40,7 @@ const traitList = (card: FishCardVm): HTMLElement =>
             el(
               'li',
               { class: `aquarium-dialog__chip${c.tier ? ` is-${c.tier.toLowerCase()}` : ''}${c.hidden ? ` is-${c.hidden}` : ''}`, attrs: { title: [c.desc, c.effects].filter(Boolean).join(' · ') } },
-              el('b', { text: c.name }),
+              el('b', {}, c.id ? art(`ui_icon_${c.id}`, 'traits__icon') : null, c.name),
               c.effects ? el('small', { text: c.effects }) : null,
             ),
           ),

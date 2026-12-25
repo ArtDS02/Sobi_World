@@ -83,7 +83,7 @@
       "area": "sobi_farm",
       "nameVi": "Bà Ngan Lai",
       "station": "breeding",
-      "artId": "prop_animal_duck",
+      "artId": "prop_npc_breeder",
       "greetingVi": "Chào bạn! Mình là Lai, chuyên để ý chuyện phối giống. Có tin gì mình kể bạn nghe, nhưng kể chuyện thì phải kể nửa vời mới vui.",
       "topics": [
         {
@@ -117,7 +117,7 @@
       "id": "npc_fisher",
       "area": "sobi_aquarium",
       "nameVi": "Cô Gà Mơ Màng",
-      "artId": "prop_animal_hen_cream",
+      "artId": "prop_npc_fisher",
       "greetingVi": "Cục tác... Chào bạn! Mình là Mơ Màng, trông coi bể cá và bến câu này.",
       "topics": [
         {
@@ -185,7 +185,7 @@
       "id": "npc_knight",
       "area": "sobi_adventure",
       "nameVi": "Hiệp Sĩ Heo Dũng Cảm",
-      "artId": "prop_animal_pig_a",
+      "artId": "prop_npc_knight",
       "greetingVi": "Ủn ỉn! Chào bạn, ta là Hiệp Sĩ Heo. Rừng Thì Thầm đang chờ những chiến binh dũng cảm!",
       "topics": [
         {

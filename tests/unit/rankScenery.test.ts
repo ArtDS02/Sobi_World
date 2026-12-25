@@ -36,7 +36,7 @@ describe('what each rank shows', () => {
     expect(landmark(CLOUD_SCENERY)).toHaveLength(TIER_COUNT);
     expect(landmark(GARDEN_SCENERY)).toHaveLength(ZONE_COUNT);
     for (let z = 0; z < ZONE_COUNT; z += 1) expect(landmark(GARDEN_SCENERY)[z]).toBe(sceneryForZone(z));
-    expect(sceneryForZone(4)).toBe(sceneryForZone(0));
+    expect(new Set(landmark(GARDEN_SCENERY)).size).toBe(ZONE_COUNT);
   });
 });
 
@@ -82,7 +82,7 @@ describe('art ids', () => {
     const ids = new Map(manifest.props.map((p) => [p.id, p.status]));
     for (const id of [...sceneryArtIds(CLOUD_SCENERY), ...sceneryArtIds(GARDEN_SCENERY)]) expect(ids.has(id), id).toBe(true);
     expect(sceneryArtIds(CLOUD_SCENERY)).toHaveLength(16);
-    expect(new Set(sceneryArtIds(GARDEN_SCENERY)).size).toBe(10);
+    expect(new Set(sceneryArtIds(GARDEN_SCENERY)).size).toBe(16);
   });
 });
 

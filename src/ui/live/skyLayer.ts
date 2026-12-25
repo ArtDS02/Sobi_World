@@ -12,7 +12,7 @@ import { weatherNow } from '../../systems/weather/live';
 import type { PanelId } from '../components/popup';
 import { el } from '../dom';
 import { localOffsetMs } from '../localDay';
-import { WEATHER_GLYPH } from './liveVm';
+import { art } from '../components/icon';
 import { skyClip, skyPlan, type SkyScope } from './skyLook';
 import type { EffectsMode } from '../../systems/animation/rankAtmosphere';
 
@@ -52,11 +52,11 @@ export function createSkyLayer(d: SkyDeps): SkyLayer {
     fx.style.setProperty('-webkit-mask-image', clip.mask ?? '');
   };
 
-  const chip = (glyph: string, label: string, panel: PanelId, kind: string) =>
+  const chip = (picture: HTMLElement | string | null, label: string, panel: PanelId, kind: string) =>
     el(
       'button',
       { class: `sky__chip sky__chip--${kind}`, attrs: { type: 'button', title: label, 'aria-label': label }, on: { click: () => d.open(panel) } },
-      el('span', { class: 'sky__glyph', text: glyph, attrs: { 'aria-hidden': 'true' } }),
+      typeof picture === 'string' ? el('span', { class: 'sky__glyph', text: picture, attrs: { 'aria-hidden': 'true' } }) : picture,
       el('span', { class: 'sky__text', text: label }),
     );
 
@@ -95,9 +95,9 @@ export function createSkyLayer(d: SkyDeps): SkyLayer {
         fx.replaceChildren(...plan.bands.map((band) => el('div', { class: `sky__band sky__band--${band}` })));
       }
       chips.replaceChildren(
-        chip(WEATHER_GLYPH[weather], vi.weather.names[weather], 'weather', 'weather'),
-        ...(festival ? [chip('★', gift ? `${festival.nameVi} · ${vi.festival.giftWaiting}` : festival.nameVi, 'festival', 'festival')] : []),
-        ...(merchant ? [chip('⛺', vi.weather.merchantBadge, 'merchant', 'merchant')] : []),
+        chip(art(`ui_icon_weather_${weather}`, 'sky__picture'), vi.weather.names[weather], 'weather', 'weather'),
+        ...(festival ? [chip(art(festival.artId, 'sky__picture'), gift ? `${festival.nameVi} · ${vi.festival.giftWaiting}` : festival.nameVi, 'festival', 'festival')] : []),
+        ...(merchant ? [chip(art(MERCHANT_RULES.artId, 'sky__picture'), vi.weather.merchantBadge, 'merchant', 'merchant')] : []),
       );
     },
   };

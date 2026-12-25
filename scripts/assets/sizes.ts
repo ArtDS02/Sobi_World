@@ -67,7 +67,7 @@ CATALOGUE_SIZES.bld_shop_cloud = { width: 260, height: 240 };
 // Decision 034: the Aquarium's stalls, the dock one (tank level 1) and the undersea one (levels 2-5), batch aquarium-05-shop.
 CATALOGUE_SIZES.bld_shop_aquarium = { width: 300, height: 380 };
 CATALOGUE_SIZES.bld_shop_aquarium_sea = { width: 300, height: 380 };
-for (const level of [2, 3, 4, 5]) CATALOGUE_SIZES[`bld_sprinkler_l${level}`] = { width: 140, height: 220 };
+for (const level of [2, 3, 4, 5, 6, 7]) CATALOGUE_SIZES[`bld_sprinkler_l${level}`] = { width: 140, height: 220 };
 // Aquarium scene props (asset/AQUARIUM_ART_PLAN.md §4.1), drawn by the scene once it is rebuilt.
 CATALOGUE_SIZES.prop_fish_egg = { width: 64, height: 64 };
 CATALOGUE_SIZES.prop_scale_pile = { width: 128, height: 96 };
@@ -270,6 +270,7 @@ CATALOGUE_SIZES.scn_garden_landmark_01 = { width: 280, height: 300 };
 CATALOGUE_SIZES.scn_garden_landmark_02 = { width: 280, height: 300 };
 CATALOGUE_SIZES.scn_garden_landmark_03 = { width: 280, height: 300 };
 CATALOGUE_SIZES.scn_garden_landmark_04 = { width: 280, height: 300 };
+for (let zone = 5; zone <= 10; zone += 1) CATALOGUE_SIZES[`scn_garden_landmark_${String(zone).padStart(2, '0')}`] = { width: 280, height: 300 };
 CATALOGUE_SIZES.scn_garden_lanterns = { width: 900, height: 120 };
 CATALOGUE_SIZES.scn_garden_critter = { width: 120, height: 110 };
 CATALOGUE_SIZES.scn_garden_oldtree = { width: 300, height: 380 };
@@ -315,3 +316,13 @@ for (const skin of ['verdant', 'pearl_sea', 'crystal', 'starry', 'blossom', 'dew
 
 // Decision 057 (B4): the Cloud's decorative caterpillar, four poses at one scale (batch cloud-10-caterpillar).
 for (const pose of ['a', 'b', 'perch', 'caught']) CATALOGUE_SIZES[`prop_cloud_caterpillar_${pose}`] = { width: 96, height: 64 };
+
+// Batch missing-01 (2026-12-25): the NPC portraits, the merchant, the Aquarium's drones, the starry Garden set and the rift's backdrop.
+for (const npc of ['breeder', 'fisher', 'knight']) CATALOGUE_SIZES[`prop_npc_${npc}`] = { width: 240, height: 300 };
+CATALOGUE_SIZES.prop_npc_merchant = { width: 300, height: 300 };
+CATALOGUE_SIZES.prop_drone_aquarium = { width: 256, height: 228 };
+CATALOGUE_SIZES.prop_drone_water = { width: 256, height: 228 };
+CATALOGUE_SIZES.bld_feed_mill_starry = CATALOGUE_SIZES.bld_feed_mill;
+CATALOGUE_SIZES.bld_composter_starry = CATALOGUE_SIZES.bld_composter;
+CATALOGUE_SIZES.bld_sprinkler_starry = CATALOGUE_SIZES.bld_sprinkler;
+CATALOGUE_SIZES.bg_adventure_rift = { width: 1600, height: 900 };

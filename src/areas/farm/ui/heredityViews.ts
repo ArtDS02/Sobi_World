@@ -14,11 +14,15 @@ export function traitChipsEl(chips: readonly TraitChipVm[], emptyText: string | 
     'span',
     { class: 'traits' },
     ...chips.map((c) =>
-      el('span', {
-        class: `traits__chip${c.tier ? ` is-${c.tier.toLowerCase()}` : ''}${c.hidden ? ` is-hidden-${c.hidden}` : ''}`,
-        text: `${c.hidden === 'locked' ? '🔒 ' : ''}${c.name}`,
-        attrs: { title: [c.desc, c.effects].filter(Boolean).join(' — ') },
-      }),
+      el(
+        'span',
+        {
+          class: `traits__chip${c.tier ? ` is-${c.tier.toLowerCase()}` : ''}${c.hidden ? ` is-hidden-${c.hidden}` : ''}`,
+          attrs: { title: [c.desc, c.effects].filter(Boolean).join(' — ') },
+        },
+        c.id ? art(`ui_icon_${c.id}`, 'traits__icon') : null,
+        `${c.hidden === 'locked' ? '🔒 ' : ''}${c.name}`,
+      ),
     ),
   );
 }

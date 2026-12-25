@@ -4,6 +4,7 @@ import { TECH_LIST } from '../../core/config/tech';
 import { t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { coinCost, costList, itemPicture, progressBar } from '../components/popupParts';
+import { art } from '../components/icon';
 import { el } from '../dom';
 import type { WorldPanelDeps } from './panels';
 import { techCards, type TechCardVm } from './techVm';
@@ -14,6 +15,7 @@ function card(c: TechCardVm, d: WorldPanelDeps): HTMLElement {
   return el(
     'li',
     { class: `tech__card${c.next ? '' : ' is-max'}`, data: { tech: c.id } },
+    art(`ui_icon_${c.id}`, 'tech__art'),
     el('b', { class: 'tech__name', text: c.name }),
     progressBar(c.levelPercent, c.level, c.next ? undefined : 'ready'),
     el('p', { class: 'c-dialog__hint tech__desc', text: c.desc }),
