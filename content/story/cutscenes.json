@@ -47,6 +47,54 @@
       "variants": [{ "id": "late", "after": "C01", "lines": { "0": 2 } }]
     },
     {
+      "id": "B02",
+      "place": "sobi_garden",
+      "when": { "kind": "event", "types": ["GARDEN_WATERED", "GARDEN_HARVESTED"] },
+      "seconds": 12,
+      "music": "story_music_b02",
+      "shots": [0, 6],
+      "art": {
+        "bud": "story_shoot", "seed": "story_sprout", "leaf": "story_leaf"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0, "who": "vit" },
+        { "from": 6.45, "to": 11.58, "line": 1 }
+      ]
+    },
+    {
+      "id": "B03",
+      "place": "sobi_aquarium",
+      "when": { "kind": "event", "types": ["AQUARIUM_RELEASED", "AQUARIUM_FISH_FED"] },
+      "seconds": 13,
+      "music": "story_music_b03",
+      "shots": [0, 6],
+      "art": {
+        "sea": "story_reef", "bell": "story_bell", "turtle": "fish_sea_turtle", "butterfly": "fish_butterflyfish", "parrot": "fish_parrotfish", "tang": "fish_blue_tang"
+      },
+      "band": [0.18, 12.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0 },
+        { "from": 6.45, "to": 12.58, "line": 1, "who": "ga" }
+      ]
+    },
+    {
+      "id": "B04",
+      "place": "sobi_cloud",
+      "when": { "kind": "event", "types": ["CLOUD_WATER_COLLECTED", "CLOUD_WATERED"] },
+      "seconds": 13,
+      "music": "story_music_b04",
+      "shots": [0, 6],
+      "art": {
+        "sky": "story_sky", "leaf": "story_leaf"
+      },
+      "band": [0.18, 12.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0, "who": "cu" },
+        { "from": 6.45, "to": 12.58, "line": 1 }
+      ]
+    },
+    {
       "id": "C01",
       "place": "sobi_adventure",
       "when": { "kind": "arrive" },
@@ -69,6 +117,70 @@
         { "from": 34.76, "to": 37.55, "line": 7 }
       ],
       "titleAt": 37.35
+    },
+    {
+      "id": "D01",
+      "place": "sobi_adventure",
+      "when": { "kind": "enterZone", "zone": "zone_forest", "waitFor": { "map": "map_forest_deep", "fromCol": 29, "orOn": ["map_forest_heart"] } },
+      "seconds": 12,
+      "music": "story_music_d01",
+      "shots": [0, 6],
+      "art": {
+        "bridge": "story_bridge", "creep": "story_creep", "leaf": "story_leaf"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0 },
+        { "from": 6.45, "to": 11.58, "line": 1 }
+      ]
+    },
+    {
+      "id": "D02",
+      "place": "sobi_adventure",
+      "when": { "kind": "enterZone", "zone": "zone_mountain" },
+      "seconds": 12,
+      "music": "story_music_d02",
+      "shots": [0, 6],
+      "art": {
+        "hammer": "story_hammer", "peak": "bg_battle_mountain_boss", "drake": "enemy_magma_drake"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0 },
+        { "from": 6.45, "to": 11.58, "line": 1 }
+      ]
+    },
+    {
+      "id": "D03",
+      "place": "sobi_adventure",
+      "when": { "kind": "enterZone", "zone": "zone_coast" },
+      "seconds": 12,
+      "music": "story_music_d03",
+      "shots": [0, 6],
+      "art": {
+        "shore": "story_shore", "kraken": "enemy_abyss_kraken"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0 },
+        { "from": 6.45, "to": 11.58, "line": 1 }
+      ]
+    },
+    {
+      "id": "D04",
+      "place": "sobi_adventure",
+      "when": { "kind": "enterZone", "zone": "zone_ruins" },
+      "seconds": 12,
+      "music": "story_music_d04",
+      "shots": [0, 6],
+      "art": {
+        "gate": "story_emptyguard", "hall": "bg_battle_ruins_boss", "statue": "adv_map_ruins_landmark_statue_broken", "shield": "ui_item_equip_stone_shield", "armor": "adv_enemy_guard_hollow_armor_idle_1", "pillar": "adv_map_ruins_prop_pillar", "leaf": "story_leaf"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0 },
+        { "from": 6.45, "to": 11.58, "line": 1 }
+      ]
     }
   ]
 }

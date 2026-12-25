@@ -29,9 +29,9 @@ export function aquariumPresentation(e: EventBase, origin: 'action' | 'tick' | '
     case 'AQUARIUM_FISH_PETTED':
       return { sound: 'pig_oink_happy', toast: null };
     case 'AQUARIUM_FISH_TREATED':
-      return { sound: 'level_up', toast: null };
+      return { sound: 'sfx_inject', toast: null };
     case 'AQUARIUM_FISH_TREATED_ALL':
-      return { sound: 'level_up', toast: t(e.left > 0 ? T.treatedAllShort : T.treatedAll, { count: e.fishIds.length, left: e.left }) };
+      return { sound: 'sfx_inject', toast: t(e.left > 0 ? T.treatedAllShort : T.treatedAll, { count: e.fishIds.length, left: e.left }) };
     case 'AQUARIUM_FISH_POTION':
       return { sound: 'level_up', toast: t(e.cured ? T.potionCured : T.potionMood, { potion: itemName(e.itemId) }) };
     case 'AQUARIUM_TRAIT_REVEALED':
@@ -40,7 +40,7 @@ export function aquariumPresentation(e: EventBase, origin: 'action' | 'tick' | '
       return { sound: 'water_splash', toast: T.water };
     case 'AQUARIUM_CAST':
       if (e.itemId === null) return { sound: 'ui_error', toast: T.miss };
-      return { sound: 'coin_collect', toast: t(e.speciesId ? T.cast : T.castOyster, { name: e.speciesId ? speciesName(e.speciesId) : itemName(e.itemId) }) };
+      return { sound: 'sfx_reel', toast: t(e.speciesId ? T.cast : T.castOyster, { name: e.speciesId ? speciesName(e.speciesId) : itemName(e.itemId) }) };
     case 'AQUARIUM_RELEASED':
       return { sound: 'water_splash', toast: t(T.released, { name: speciesName(e.speciesId) }) };
     case 'AQUARIUM_FISH_SOLD':

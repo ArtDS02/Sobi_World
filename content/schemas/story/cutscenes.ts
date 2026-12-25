@@ -8,17 +8,29 @@ const lineNo = z.number().int().min(0);
 
 export const STORY_PLACES = ['plaza', 'sobi_farm', 'sobi_garden', 'sobi_aquarium', 'sobi_cloud', 'sobi_adventure'] as const;
 /** Who says a line (vi.story.who). */
-export const STORY_SPEAKERS = ['dau', 'mo'] as const;
+export const STORY_SPEAKERS = ['dau', 'mo', 'vit', 'ga', 'cu'] as const;
 
 const sceneSchema = z.strictObject({
   id: z.string().regex(/^[A-I]\d\d$/),
   /** The film waits until the player is here. */
   place: z.enum(STORY_PLACES),
-  /** What makes it due: a new game, arriving at its place, or one of the game's own events. */
+  /**
+   * What makes it due: a new game, arriving at its place, one of the game's own events, or how far the Adventure has got:
+   * `enterZone` = a trip stands in the zone and its boss is not beaten yet (`waitFor`: not before the party is east of column `fromCol`
+   * of `map`, or stands on one of the `orOn` maps); `zoneCleared` = the zone's boss is beaten; `campAfter` = back at the camp with that
+   * many zones freed.
+   */
   when: z.discriminatedUnion('kind', [
     z.strictObject({ kind: z.literal('newWorld') }),
     z.strictObject({ kind: z.literal('arrive') }),
     z.strictObject({ kind: z.literal('event'), types: z.array(z.string().min(1)).min(1) }),
+    z.strictObject({
+      kind: z.literal('enterZone'),
+      zone: z.string().min(1),
+      waitFor: z.strictObject({ map: z.string().min(1), fromCol: z.number().int().min(0), orOn: z.array(z.string().min(1)).min(1) }).optional(),
+    }),
+    z.strictObject({ kind: z.literal('zoneCleared'), zone: z.string().min(1) }),
+    z.strictObject({ kind: z.literal('campAfter'), cleared: z.number().int().min(1) }),
   ]),
   seconds: z.number().positive(),
   music: z.string().min(1),
@@ -32,7 +44,7 @@ const sceneSchema = z.strictObject({
   /** The film's name over the last picture. */
   titleAt: seconds.optional(),
   /** The same film told differently once another one has been: cue index -> line (that line has no speaker). */
-  variants: z.array(z.strictObject({ id: z.string().min(1), after: z.string(), lines: z.record(z.string().regex(/^\d+$/), lineNo) })).optional(),
+  variants: z.array(z.strictObject({ id: z.string().min(1), after: z.string(), lines: z.record(z.string().regex(/^\d+$/), lineNo), who: z.enum(STORY_SPEAKERS).optional() })).optional(),
 });
 
 export const cutscenesFileSchema = z.strictObject({ scenes: z.array(sceneSchema).min(1) }).superRefine((f, ctx) => {

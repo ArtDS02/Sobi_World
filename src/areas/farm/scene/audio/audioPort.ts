@@ -3,7 +3,7 @@
 import type { AudioKey } from '../../../../core/config/assetIds';
 
 export interface AudioPort {
-  play(key: AudioKey): void;
+  play(key: AudioKey): unknown;
 }
 
 export const silentAudio: AudioPort = { play: () => {} };

@@ -25,7 +25,7 @@ export function cloudPresentation(e: EventBase, origin: 'action' | 'tick' | 'cat
   if (!isCloudEvent(e) || origin === 'catchup') return null;
   switch (e.type) {
     case 'CLOUD_PLANTED':
-      return { sound: null, toast: t(T.planted, { count: e.plots.length, name: FLOWERS[e.flowerId]?.nameVi ?? '' }) };
+      return { sound: 'sfx_sow', toast: t(T.planted, { count: e.plots.length, name: FLOWERS[e.flowerId]?.nameVi ?? '' }) };
     case 'CLOUD_WATERED':
       return { sound: 'water_splash', toast: e.tip ? t(T.wateredTip, { count: e.plots, tip: e.tip }) : t(T.watered, { count: e.plots }) };
     case 'CLOUD_FERTILIZED':

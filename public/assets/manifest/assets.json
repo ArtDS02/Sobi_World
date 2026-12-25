@@ -33666,7 +33666,7 @@
       "status": "production",
       "asset": "audio/ui_click.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.92,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33675,7 +33675,7 @@
       "status": "production",
       "asset": "audio/ui_error.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.38,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33684,7 +33684,7 @@
       "status": "production",
       "asset": "audio/pig_oink_happy.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.89,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33693,7 +33693,7 @@
       "status": "production",
       "asset": "audio/pig_oink_hungry.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.87,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33702,7 +33702,7 @@
       "status": "production",
       "asset": "audio/feed_munch.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 1,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33711,7 +33711,7 @@
       "status": "production",
       "asset": "audio/water_splash.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 1,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33720,7 +33720,7 @@
       "status": "production",
       "asset": "audio/coin_collect.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.79,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33729,7 +33729,7 @@
       "status": "production",
       "asset": "audio/breed_chime.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.53,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33738,7 +33738,7 @@
       "status": "production",
       "asset": "audio/birth_fanfare.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.97,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33747,7 +33747,7 @@
       "status": "production",
       "asset": "audio/level_up.mp3",
       "kind": "sfx",
-      "volume": 0.45,
+      "volume": 0.44,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33756,7 +33756,7 @@
       "status": "production",
       "asset": "audio/notify.mp3",
       "kind": "sfx",
-      "volume": 0.8,
+      "volume": 0.58,
       "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33765,7 +33765,7 @@
       "status": "production",
       "asset": "audio/adv_battle_start.mp3",
       "kind": "sfx",
-      "volume": 0.7,
+      "volume": 0.66,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33774,7 +33774,7 @@
       "status": "production",
       "asset": "audio/adv_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.57,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33783,7 +33783,7 @@
       "status": "production",
       "asset": "audio/adv_hit.mp3",
       "kind": "sfx",
-      "volume": 0.7,
+      "volume": 1,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33792,7 +33792,7 @@
       "status": "production",
       "asset": "audio/adv_crit.mp3",
       "kind": "sfx",
-      "volume": 0.75,
+      "volume": 1,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33801,7 +33801,7 @@
       "status": "production",
       "asset": "audio/adv_miss.mp3",
       "kind": "sfx",
-      "volume": 0.5,
+      "volume": 0.78,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33810,7 +33810,7 @@
       "status": "production",
       "asset": "audio/adv_heal.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.66,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33819,7 +33819,7 @@
       "status": "production",
       "asset": "audio/adv_ko.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.41,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33828,7 +33828,7 @@
       "status": "production",
       "asset": "audio/adv_teleport.mp3",
       "kind": "sfx",
-      "volume": 0.6,
+      "volume": 0.62,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33837,7 +33837,7 @@
       "status": "production",
       "asset": "audio/adv_victory.mp3",
       "kind": "sfx",
-      "volume": 0.6,
+      "volume": 0.67,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33846,7 +33846,7 @@
       "status": "production",
       "asset": "audio/adv_exp_fill.mp3",
       "kind": "sfx",
-      "volume": 0.45,
+      "volume": 0.5,
       "credit": "Sobi Adventure — synthesised in scripts/art/sfx.ts",
       "license": "Original work, project-owned"
     },
@@ -33855,7 +33855,7 @@
       "status": "production",
       "asset": "audio/adv_bell.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.41,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33864,7 +33864,7 @@
       "status": "production",
       "asset": "audio/adv_bonk.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.81,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33873,7 +33873,7 @@
       "status": "production",
       "asset": "audio/adv_buff.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.42,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33882,7 +33882,7 @@
       "status": "production",
       "asset": "audio/adv_cheer.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.58,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33891,7 +33891,7 @@
       "status": "production",
       "asset": "audio/adv_dark_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.43,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33900,7 +33900,7 @@
       "status": "production",
       "asset": "audio/adv_dark_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.89,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33909,7 +33909,7 @@
       "status": "production",
       "asset": "audio/adv_debuff.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.42,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33918,7 +33918,7 @@
       "status": "production",
       "asset": "audio/adv_doom.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.37,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33927,7 +33927,7 @@
       "status": "production",
       "asset": "audio/adv_earth_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.49,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33936,7 +33936,7 @@
       "status": "production",
       "asset": "audio/adv_earth_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.62,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33945,7 +33945,7 @@
       "status": "production",
       "asset": "audio/adv_fire_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.45,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33954,7 +33954,7 @@
       "status": "production",
       "asset": "audio/adv_fire_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.57,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33963,7 +33963,7 @@
       "status": "production",
       "asset": "audio/adv_forge.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.42,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33972,7 +33972,7 @@
       "status": "production",
       "asset": "audio/adv_guard.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.52,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33981,7 +33981,7 @@
       "status": "production",
       "asset": "audio/adv_light_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.4,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33990,7 +33990,7 @@
       "status": "production",
       "asset": "audio/adv_light_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.41,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -33999,7 +33999,7 @@
       "status": "production",
       "asset": "audio/adv_metal_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.43,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34008,7 +34008,7 @@
       "status": "production",
       "asset": "audio/adv_metal_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.5,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34017,7 +34017,7 @@
       "status": "production",
       "asset": "audio/adv_meteor.mp3",
       "kind": "sfx",
-      "volume": 0.6,
+      "volume": 0.52,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34026,7 +34026,7 @@
       "status": "production",
       "asset": "audio/adv_nature_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.43,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34035,7 +34035,7 @@
       "status": "production",
       "asset": "audio/adv_nature_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.85,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34044,7 +34044,7 @@
       "status": "production",
       "asset": "audio/adv_phoenix.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.42,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34053,7 +34053,7 @@
       "status": "production",
       "asset": "audio/adv_pow.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.96,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34062,7 +34062,7 @@
       "status": "production",
       "asset": "audio/adv_quake.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.43,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34071,7 +34071,7 @@
       "status": "production",
       "asset": "audio/adv_roar.mp3",
       "kind": "sfx",
-      "volume": 0.6,
+      "volume": 0.51,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34080,7 +34080,7 @@
       "status": "production",
       "asset": "audio/adv_shield_break.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.88,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34089,7 +34089,7 @@
       "status": "production",
       "asset": "audio/adv_stun.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.61,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34098,7 +34098,7 @@
       "status": "production",
       "asset": "audio/adv_thunder_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.74,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34107,7 +34107,7 @@
       "status": "production",
       "asset": "audio/adv_thunder_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.39,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34116,7 +34116,7 @@
       "status": "production",
       "asset": "audio/adv_ult_cutin.mp3",
       "kind": "sfx",
-      "volume": 0.7,
+      "volume": 0.79,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34125,7 +34125,7 @@
       "status": "production",
       "asset": "audio/adv_void_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.41,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34134,7 +34134,7 @@
       "status": "production",
       "asset": "audio/adv_void_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.47,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34143,7 +34143,7 @@
       "status": "production",
       "asset": "audio/adv_water_cast.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.41,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34152,7 +34152,7 @@
       "status": "production",
       "asset": "audio/adv_water_hit.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.65,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34161,7 +34161,7 @@
       "status": "production",
       "asset": "audio/adv_wave.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.53,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34170,7 +34170,7 @@
       "status": "production",
       "asset": "audio/adv_whale_song.mp3",
       "kind": "sfx",
-      "volume": 0.6,
+      "volume": 0.52,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     },
@@ -34179,9 +34179,192 @@
       "status": "production",
       "asset": "audio/adv_whoosh.mp3",
       "kind": "sfx",
-      "volume": 0.55,
+      "volume": 0.61,
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
+    },
+    {
+      "id": "music_plaza",
+      "status": "production",
+      "asset": "audio/music_plaza.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_farm_own",
+      "status": "production",
+      "asset": "audio/music_farm_own.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.37,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_garden",
+      "status": "production",
+      "asset": "audio/music_garden.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_aquarium",
+      "status": "production",
+      "asset": "audio/music_aquarium.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_cloud",
+      "status": "production",
+      "asset": "audio/music_cloud.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_adventure_camp",
+      "status": "production",
+      "asset": "audio/music_adventure_camp.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_explore",
+      "status": "production",
+      "asset": "audio/music_explore.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.37,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_explore_dark",
+      "status": "production",
+      "asset": "audio/music_explore_dark.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_battle",
+      "status": "production",
+      "asset": "audio/music_battle.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.37,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "music_boss",
+      "status": "production",
+      "asset": "audio/music_boss.mp3",
+      "kind": "music",
+      "loop": true,
+      "volume": 0.36,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_sow",
+      "status": "production",
+      "asset": "audio/sfx_sow.mp3",
+      "kind": "sfx",
+      "volume": 1,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_mill",
+      "status": "production",
+      "asset": "audio/sfx_mill.mp3",
+      "kind": "sfx",
+      "volume": 0.78,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_cast",
+      "status": "production",
+      "asset": "audio/sfx_cast.mp3",
+      "kind": "sfx",
+      "volume": 1,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_reel",
+      "status": "production",
+      "asset": "audio/sfx_reel.mp3",
+      "kind": "sfx",
+      "volume": 1,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_inject",
+      "status": "production",
+      "asset": "audio/sfx_inject.mp3",
+      "kind": "sfx",
+      "volume": 0.65,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_festival",
+      "status": "production",
+      "asset": "audio/sfx_festival.mp3",
+      "kind": "sfx",
+      "volume": 1,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "sfx_merchant",
+      "status": "production",
+      "asset": "audio/sfx_merchant.mp3",
+      "kind": "sfx",
+      "volume": 0.61,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "amb_rain",
+      "status": "production",
+      "asset": "audio/amb_rain.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "volume": 0.17,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
+    },
+    {
+      "id": "amb_wind",
+      "status": "production",
+      "asset": "audio/amb_wind.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "volume": 0.15,
+      "credit": "Sobi Farm — synthesised in scripts/art/sfx.ts",
+      "license": "Original work, project-owned"
     }
   ],
   "story": [
@@ -34202,8 +34385,22 @@
     {"id": "story_leaf", "status": "production", "asset": "story/story_leaf.webp", "kind": "picture"},
     {"id": "story_dau", "status": "production", "asset": "story/story_dau.webp", "kind": "picture"},
     {"id": "story_black_stone", "status": "production", "asset": "story/story_black_stone.webp", "kind": "picture"},
+    {"id": "story_bell", "status": "production", "asset": "story/story_bell.webp", "kind": "picture"},
+    {"id": "story_sky", "status": "production", "asset": "story/story_sky.webp", "kind": "picture"},
+    {"id": "story_bridge", "status": "production", "asset": "story/story_bridge.webp", "kind": "picture"},
+    {"id": "story_creep", "status": "production", "asset": "story/story_creep.webp", "kind": "picture"},
+    {"id": "story_hammer", "status": "production", "asset": "story/story_hammer.webp", "kind": "picture"},
+    {"id": "story_shore", "status": "production", "asset": "story/story_shore.webp", "kind": "picture"},
+    {"id": "story_emptyguard", "status": "production", "asset": "story/story_emptyguard.webp", "kind": "picture"},
     {"id": "story_music_a01", "status": "production", "asset": "story/story_music_a01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
     {"id": "story_music_b01", "status": "production", "asset": "story/story_music_b01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
-    {"id": "story_music_c01", "status": "production", "asset": "story/story_music_c01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"}
+    {"id": "story_music_c01", "status": "production", "asset": "story/story_music_c01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_b02", "status": "production", "asset": "story/story_music_b02.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_b03", "status": "production", "asset": "story/story_music_b03.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_b04", "status": "production", "asset": "story/story_music_b04.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_d01", "status": "production", "asset": "story/story_music_d01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_d02", "status": "production", "asset": "story/story_music_d02.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_d03", "status": "production", "asset": "story/story_music_d03.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_d04", "status": "production", "asset": "story/story_music_d04.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"}
   ]
 }

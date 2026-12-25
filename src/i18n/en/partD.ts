@@ -563,7 +563,7 @@ export const partD = {
       skip: "Skip",
       goOn: "Play the game",
     },
-    who: { dau: "Dau", mo: "Mo the Sheep" },
+    who: { dau: "Dau", mo: "Mo the Sheep", vit: "Uncle Duck", ga: "Dreamy the Hen", cu: "Alchemist Owl" },
     scenes: {
       A01: {
         title: "Sobi World",
@@ -588,6 +588,24 @@ export const partD = {
         summary: "Dau has a place at the trough now. The pig knows you by your footsteps.",
         lines: ["It knows the sound of your steps already.", "Can I sit here again tomorrow?", "I remember the first time Dau came to eat."],
       },
+      B02: {
+        title: "Sobi Garden",
+        subtitle: "Ground that remembers",
+        summary: "The garden soil keeps the prints of those who passed. Grass you harvest can feed the Farm.",
+        lines: ["Look, someone has been visiting this spot.", "Where the footprints are, a little water turns them green again."],
+      },
+      B03: {
+        title: "Sobi Aquarium",
+        subtitle: "A bell under the water",
+        summary: "Under the water there is a dome, and a bell carved with a piglet.",
+        lines: ["I thought there was nothing but sand down there.", "Do you hear that? No one is ringing any bell."],
+      },
+      B04: {
+        title: "Sobi Cloud",
+        subtitle: "Steps in the clouds",
+        summary: "Among the clouds are stone steps worn as if people once walked them. The wind carries back the sound of a bell.",
+        lines: ["Odd. These steps are worn right down the middle.", "A great many feet have come this way."],
+      },
       C01: {
         title: "Sobi Adventure",
         subtitle: "The call from the deep woods",
@@ -602,6 +620,30 @@ export const partD = {
           "Then, from deep in the woods, I heard…",
           "…Dau's four notes.",
         ],
+      },
+      D01: {
+        title: "Whispering Forest",
+        subtitle: "Roots that listen",
+        summary: "The roots are passing an order along. The other end is in the Heart of the Forest.",
+        lines: ["From here on, every footprint lands right on the one before.", "Something is calling the whole forest to walk the same way."],
+      },
+      D02: {
+        title: "Echo Mountains",
+        subtitle: "One hammer too many",
+        summary: "The mine is abandoned, yet a hammer beat still comes down from the peak.",
+        lines: ["Is someone still working in the mine?", "Every time it stops, that knocking drives it on again."],
+      },
+      D03: {
+        title: "Salt Coast",
+        subtitle: "Footprints to the sea",
+        summary: "Small prints run down to the sea, right beside the drag mark of a long arm.",
+        lines: ["I almost called out for Dau.", "But why is every print chipped at the same corner?"],
+      },
+      D04: {
+        title: "Ancient Ruins",
+        subtitle: "Where did the keeper go?",
+        summary: "Something still guards the door, though the keeper is long gone.",
+        lines: ["Who walked away in the middle of the watch?", "The arm still does its work, though there is no one inside."],
       },
     },
   },

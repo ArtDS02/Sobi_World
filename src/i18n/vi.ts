@@ -2695,7 +2695,7 @@ export const vi = {
       skip: "Bỏ qua",
       goOn: "Vào chơi",
     },
-    who: { dau: "Đậu", mo: "Cô Cừu Mơ" },
+    who: { dau: "Đậu", mo: "Cô Cừu Mơ", vit: "Bác Vịt Cần", ga: "Cô Gà Mơ Màng", cu: "Bác Cú" },
     scenes: {
       A01: {
         title: "Sobi World",
@@ -2720,6 +2720,24 @@ export const vi = {
         summary: "Đậu đã có một chỗ bên máng ăn. Chú heo nhận ra bạn từ tiếng chân.",
         lines: ["Nó nhớ tiếng chân con rồi đấy.", "Mai tớ lại ngồi chỗ này nhé?", "Tôi nhớ lần đầu Đậu ghé ăn."],
       },
+      B02: {
+        title: "Sobi Garden",
+        subtitle: "Chỗ đất biết nhớ",
+        summary: "Đất vườn giữ dấu những bàn chân từng ghé. Cỏ thu về có thể dùng ở Farm.",
+        lines: ["Nhìn xem, chỗ này có khách ghé qua.", "Có những dấu chân, tưới nước vào lại mọc xanh."],
+      },
+      B03: {
+        title: "Sobi Aquarium",
+        subtitle: "Tiếng chuông dưới nước",
+        summary: "Bên dưới mặt nước có một mái vòm và chiếc chuông khắc hình heo con.",
+        lines: ["Tôi cứ ngỡ phía dưới chỉ có cát.", "Em nghe thấy chứ? Có ai gõ chuông đâu."],
+      },
+      B04: {
+        title: "Sobi Cloud",
+        subtitle: "Bậc thềm trên mây",
+        summary: "Giữa mây có bậc đá mòn như từng có người qua lại. Gió đưa về một tiếng chuông.",
+        lines: ["Lạ nhỉ, bậc đá này mòn ở chính giữa.", "Đã từng có rất nhiều bước chân đi qua đây."],
+      },
       C01: {
         title: "Sobi Adventure",
         subtitle: "Tiếng gọi từ Rừng Sâu",
@@ -2734,6 +2752,30 @@ export const vi = {
           "Rồi từ sâu trong rừng, tôi nghe thấy…",
           "…bốn nốt nhạc của Đậu.",
         ],
+      },
+      D01: {
+        title: "Rừng Thì Thầm",
+        subtitle: "Rễ cây biết nghe",
+        summary: "Rễ đang chuyền một mệnh lệnh. Đầu kia ở Lõi Rừng.",
+        lines: ["Từ đây, mọi dấu chân đều giẫm đúng lên nhau.", "Có thứ gì đang gọi cả khu rừng đi cùng một hướng."],
+      },
+      D02: {
+        title: "Núi Đá Vọng",
+        subtitle: "Nhịp búa thừa",
+        summary: "Mỏ đã bỏ hoang nhưng vẫn có nhịp búa vọng lên từ đỉnh núi.",
+        lines: ["Có ai còn làm việc trong mỏ sao?", "Mỗi lần nó dừng, tiếng gõ kia lại thúc nó tiếp."],
+      },
+      D03: {
+        title: "Bờ Biển Muối",
+        subtitle: "Dấu chân đi ra biển",
+        summary: "Dấu nhỏ chạy xuống biển, sát bên vết kéo của xúc tu.",
+        lines: ["Tôi suýt gọi tên Đậu.", "Nhưng sao dấu nào cũng sứt cùng một góc?"],
+      },
+      D04: {
+        title: "Tàn Tích Cổ",
+        subtitle: "Người gác đã đi đâu",
+        summary: "Có thứ vẫn canh cửa dù người gác đã vắng bóng.",
+        lines: ["Ai đã bỏ phiên gác giữa chừng?", "Cánh tay vẫn làm việc của nó, dù chẳng có ai bên trong."],
       },
     },
   },

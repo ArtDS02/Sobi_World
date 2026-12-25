@@ -63,6 +63,26 @@ export const AUDIO_KEYS = [
   'adv_wave',
   'adv_whale_song',
   'adv_whoosh',
+  // Release 1.0, all synthesised by our own scripts: a loop per place, the work and news sounds, two weather loops.
+  'music_plaza',
+  'music_farm_own',
+  'music_garden',
+  'music_aquarium',
+  'music_cloud',
+  'music_adventure_camp',
+  'music_explore',
+  'music_explore_dark',
+  'music_battle',
+  'music_boss',
+  'sfx_sow',
+  'sfx_mill',
+  'sfx_cast',
+  'sfx_reel',
+  'sfx_inject',
+  'sfx_festival',
+  'sfx_merchant',
+  'amb_rain',
+  'amb_wind',
 ] as const;
 export type AudioKey = (typeof AUDIO_KEYS)[number];
 

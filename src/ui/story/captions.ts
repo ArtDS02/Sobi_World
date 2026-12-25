@@ -15,13 +15,14 @@ export interface Caption {
   opacity: number;
 }
 
-/** The line at second `t`; a variant's line is the storyteller's, so it has no speaker. */
+/** The line at second `t`; a variant's line is the storyteller's (no speaker) unless the variant names one. */
 export function captionAt(scene: Cutscene, texts: Pick<FilmTexts, 'lines'>, variant: string | null, t: number): Caption | null {
   const i = scene.cues.findIndex((c) => t >= c.from && t <= c.to);
   const cue = scene.cues[i];
   if (!cue) return null;
-  const other = scene.variants?.find((v) => v.id === variant)?.lines[String(i)];
-  return { text: texts.lines[other ?? cue.line] ?? '', who: other === undefined ? (cue.who ?? null) : null, opacity: env(t, cue.from, cue.to, 0.36) };
+  const told = scene.variants?.find((v) => v.id === variant);
+  const other = told?.lines[String(i)];
+  return { text: texts.lines[other ?? cue.line] ?? '', who: other === undefined ? (cue.who ?? null) : (told?.who ?? null), opacity: env(t, cue.from, cue.to, 0.36) };
 }
 
 export const bandAt = (scene: Cutscene, t: number): number => env(t, scene.band[0], scene.band[1], 0.72);

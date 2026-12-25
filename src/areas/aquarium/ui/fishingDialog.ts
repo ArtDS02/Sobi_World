@@ -192,7 +192,10 @@ export function openFishing(k: DialogKit) {
     if (!taken) return; // idle / result, or focus on another control: the key keeps its normal job
     e.preventDefault();
     if (phase.kind === 'fight') holding = e.type === 'keydown';
-    else if (e.type === 'keydown' && !e.repeat) act();
+    else if (e.type === 'keydown' && !e.repeat) { // A throw goes through its button: the app plays the cast on that click.
+      if (phase.kind === 'aim') document.querySelector<HTMLButtonElement>('.aquarium-rod__go')?.click();
+      else act();
+    }
   };
   document.addEventListener('keydown', onKey);
   document.addEventListener('keyup', onKey);

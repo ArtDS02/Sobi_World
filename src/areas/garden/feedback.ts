@@ -26,7 +26,7 @@ export function gardenPresentation(e: EventBase, origin: 'action' | 'tick' | 'ca
   if (!isGardenEvent(e) || origin === 'catchup') return null;
   switch (e.type) {
     case 'GARDEN_PLANTED':
-      return { sound: null, toast: t(T.planted, { count: e.plots.length, name: CROPS[e.cropId]?.nameVi ?? '' }) };
+      return { sound: 'sfx_sow', toast: t(T.planted, { count: e.plots.length, name: CROPS[e.cropId]?.nameVi ?? '' }) };
     case 'GARDEN_WATERED':
       return { sound: 'water_splash', toast: e.tip ? t(T.wateredTip, { count: e.plots, tip: e.tip }) : t(T.watered, { count: e.plots }) };
     case 'GARDEN_FERTILIZED':
@@ -46,7 +46,7 @@ export function gardenPresentation(e: EventBase, origin: 'action' | 'tick' | 'ca
     case 'GARDEN_BUILT':
       return { sound: 'level_up', toast: t(T.built, { name: buildingName(e.building) }) };
     case 'GARDEN_CRAFT_STARTED':
-      return { sound: null, toast: t(T.started, { name: buildingName(e.building), batches: e.batches }) };
+      return { sound: e.building === 'mill' ? 'sfx_mill' : null, toast: t(T.started, { name: buildingName(e.building), batches: e.batches }) };
     case 'GARDEN_BATCH_DONE':
       return { sound: 'notify', toast: t(T.batchDone, { name: buildingName(e.building), batches: e.batches }) };
     case 'GARDEN_CRAFT_COLLECTED': {

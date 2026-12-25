@@ -35,11 +35,19 @@ PICTURES = {
     'story_leaf': ('intro-adventure-demo/la.png', 480),
     'story_dau': ('intro-adventure-demo/dau.png', 1000),
     'story_black_stone': ('intro-adventure-demo/da.png', 640),
+    'story_bell': ('_xuong/art/bell.png', FULL),
+    'story_sky': ('_xuong/art/sky.png', FULL),
+    'story_bridge': ('_xuong/art/bridge.png', FULL),
+    'story_creep': ('_xuong/sua2/art/creep.png', FULL),
+    'story_hammer': ('_xuong/art/hammer.png', FULL),
+    'story_shore': ('_xuong/art/shore.png', FULL),
+    'story_emptyguard': ('_xuong/art/emptyguard.png', FULL),
 }
 MUSIC = {
     'story_music_a01': 'intro-world-demo/lumina.mp3',
     'story_music_b01': '_xuong/audio/B01.mp3',
     'story_music_c01': 'intro-adventure-demo/bon-not.mp3',
+    **{f'story_music_{f.lower()}': f'_xuong/audio/{f}.mp3' for f in ('B02', 'B03', 'B04', 'D01', 'D02', 'D03', 'D04')},
 }
 
 
