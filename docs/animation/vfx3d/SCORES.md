@@ -252,3 +252,70 @@ Bộ phần dùng lại của hệ; file `glowExtra.ts`, `riftExtra.ts`, `waterE
 | `skill_qs_boulder_roll` Lăn Tảng | `boulder_roll` | 7,5 | — |
 | `skill_qs_dust_cloud` Mây Bụi | `dust_cloud` | 7 | — |
 Bài học: `lines.ts` vẽ lõi trắng, màu chỉ ở quầng, nên tia nhiều màu (cầu vồng) phải là chuỗi hạt sơn. FPS RTX 3050: Lăng Kính Tán Sắc, Xoáy Nước Cổ, Màn Cát, Mưa Chông đều 60 fps.
+
+## V6 R4 · Sáu skill mẫu dựng lại (vòng lặp v6-r4, 2026-12-18, chờ chủ dự án duyệt G1)
+
+Dựng lại trên bộ phần đã duyệt (`vfx3d/v6/r4/`), cộng lớp dàn dựng chung cho mọi khóa V6 (`content/schemas/adventure/v6Stage.ts`). Reviewer độc lập chấm theo §7 trên ảnh chụp sau lần sửa cuối (`docs/animation/vfx3d/v6/r4/*_sheet.jpg`, 7–10 mốc tuyệt đối mỗi khóa). FPS RTX 3050: 043 / 037 / 120 / 005 đều 60,2, khung chậm nhất ≤ 17 ms. Điểm chủ dự án là điểm cuối.
+
+| Khóa | Tự chấm | R3 | Thấy gì | Còn yếu |
+|---|---|---|---|---|
+| v6_043 / _plus | 8,0 / 8,0 | ~5 | Mây giông tụ tại chỗ trên hàng địch (shader riêng, bụng tối đỉnh bạc), vách nước hai bên từng đích, ba tia sét 1810/1930/2050, cú cuối lớn nhất + hai vòng xung kích; _plus vòng giọt Ướt + vành điện đích 1 | Mây lệch phải khi hàng địch sát mép; khung sau cú cuối sáng mạnh (hit-stop giữ); _plus khác cast ít |
+| v6_126 / _plus | 8,0 / 8,0 | ~5 | Lưỡi thép dài tụ sáng, cung thép bạc sơn ~400 px, nổ sao 8 tia lúc trúng, mảnh thép/đồng nảy; _plus rãnh nứt đỏ cam ở ngực + 2 clang | Lực sau cú trúng còn nhẹ; rãnh _plus hơi giống thanh dán |
+| v6_005 / _plus | 9,0 / 9,0 | ~5 | Tàn lửa xoáy tụ, thảm lửa liền một dải quét hàng, mép lửa lệch 90 ms mỗi đích, không che đích, đuôi cuộn bay + khói mảnh; _plus than âm ỉ đỏ lại | Lưỡi lửa còn cùng kiểu; dư âm cuối hơi mỏng |
+| v6_120_tell / v6_120 / _plus | 8,0 / 8,5 / 9,0 | ~5 | Chuông đồng tiện tròn nhô từ đất sau hàng, hai chốt 3D + dây sét qua vết nứt, ngả – vung – rung, vòng thép torus phóng xuống từng đích, chốt bật văng, chuông vỡ mảnh đồng; _plus chuông khàn, điện thoát khe | Vòng cảnh báo _tell mảnh; mảnh vỡ nhỏ so với chuông |
+| v6_001 / _proc | 7,0 / 7,5 | ~5 | Bản in thú mực (tai nhọn, đuôi nét bút, vằn) mọc từ vũng cạnh người tung, dây mực đứt; _proc lỗ ngực, vỡ, nét bút cong 600 px quét tới đích, dòng mực chảy về vũng | Bản in còn phẳng; va chạm _proc chưa có "nổ" thị giác |
+| v6_037 / _plus | 8,0 / 8,0 | ~5 | Ba vòng đồng mức vàng tụ, đảo đá cát ba tầng nhô tại chỗ có rễ đá, mặt trời + chùm nắng ấm, vòm lục giác khép từng đồng đội lệch 110 ms, mũi tên DEF, chìm từng tầng; _plus cỏ + dấu cộng HEAL | Đảo ít chuyển động khi đứng; dấu cộng _plus phẳng như icon |
+
+## V6 R4 · L1 tuyệt kỹ (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm như mục trên (reviewer độc lập, §7, ảnh sau lần sửa cuối ở `docs/animation/vfx3d/v6/r4/*_sheet.jpg`). FPS RTX 3050 60,1, khung chậm nhất ≤ 17 ms.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_040 | 7,5 | ~4,5 | 3 | Dải mực sơn dày chảy tới chân đích, ba lưỡi liềm mực đầu dày đuôi thon quanh đích, bốn nhịp quật mỗi nhịp một vết mực + giọt văng (cú cuối ×2), ấn trăng khuyết có khối viền bạc dựng sau đích rồi nằm xuống sân | Khói mực cú cuối phủ thân đích 1; trăng còn trơn, ít loang mực |
+| v6_042 | 7,7 | ~5 | 3 | Bóng nước trong nảy trên vũng, sóng chở bóng qua vòng bọt, mỗi đích một con sóng cuộn đổ trước mặt viền bọt (lệch 108 ms, cú cuối lớn nhất), thấu kính nước phản quang sau-trên đồng đội + mũi tên ACC + giọt MP | Dải sóng 1200 cạnh còn thẳng; kính 2250 xa đồng đội |
+| v6_041 / _plus | 7,5 / 7,5 | ~5 | 3 | Dải lụa lửa xoắn lật mặt (cam-vàng / đỏ thẫm) tụ tại chỗ, bung thành cốc cánh lụa 3D 16 cánh nghiêng về camera, lửa chạy dọc mép cánh, cánh đỏ đáp cạnh từng đích + fireBurst (đích 3 ×1,35), tan so le thành mảnh cháy + khói; _plus than dưới đích 1–2, nụ xanh 3 cánh khép trên vai người tung rồi nở + dấu cộng HEAL | Vòng lụa đầu chỉ ~1 vòng; đóa còn hơi dẹt; khói 2700 đặc; cú 1740 nhỏ |
+| v6_038 / _plus | 7,5 / **7,4** | ~5 | 3b | Dải trời đêm chàm viền lam/hồng đầu tròn tụ tại chỗ trên hàng địch, sáu hốc sao quầng mềm (cast 3 sáng / plus 6 sáng), chòm sao nối, mỗi địch một phễu dày mũi tròn rót xuống, vòng không gian mảnh trong suốt, sao bay về giọt MP lam trên đội | _plus thiếu 0,1: giọt to che đầu trái dải; đầu dải dưới giọt thô; một khung chậm 66,6 ms chưa rõ nguồn |
+| v6_039 | **7,2** | ~5,5 | 3b | Giọt mưa tụ thành cung sáng lõi kem viền lam/hồng mảnh dệt từ giọt, chân cầu sau từng đồng đội, cột quét lệch 110 ms nâng vảy mực, dấu HEAL + mũi tên SPD nhỏ bám thân, mưa bay ngược | CHƯA ĐẠT 7,5 sau 3 vòng + 3b: cung 2900 nhạt lẫn mưa, viền mảnh kém đọc ở cỡ nhỏ — chờ chủ dự án quyết |
+
+## V6 R4 · L2 phối hợp (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm; skill phối hợp phải đọc rõ hai hệ. FPS RTX 3050 60,1.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_044 / _plus | 7,5 / 7,7 | ~4 | 1 | Rễ cây mọc từ đất dưới hàng địch, đốm lửa leo thân, mỗi đích một đóa 7 cánh cam sơn (SDF mép nhiễu) bung với lưỡi lửa mọc từ lòng hoa, hoa cuối 1,26×; _plus 3 lá độc tím, hoa 1,3×, tàn gấp đôi | Lửa trên rễ chỉ là quầng; rễ thẳng cứng; hoa không rũ trước khi tắt; hoa to chồng nhau ở _plus |
+| v6_047 / _plus | 7,8 / 7,8 | ~4 | 2 | Mạch nước phun thành cột nước trong viền trắng sát người tung, ba dòng rót mảnh rơi vào ba chén hoa lathe trắng-hồng treo cạnh từng đồng đội (lệch 110 ms), dây leo nâng chén, dấu HEAL, cột hạ và vũng thấm; _plus cả 3 chén cùng tràn, màn nước ngắn trên từng đồng đội, chồi xanh | Dây leo còn thẳng, cắt chéo thân; dòng rót 1200 nhạt; chồi nằm trên đỉnh đầu |
+| v6_048 | 7,6 | ~4,5 | 1 | Giọt dung nham vỏ nứt bay cung lên trên đích rồi nở tại chỗ, tia sét trắng-vàng nhiều nhánh cắt giọt thành ba mảnh (mặt cắt nóng chảy), hai mảnh nhỏ rơi trúng 1640/1850, mảnh nặng rơi 2060 thành quạt lửa sơn + vết cháy + vòng chấn (1,9× nhịp đầu), mưa lửa và tàn bay ngược | Lưỡi lửa trên giọt như vương miện gai; mưa lửa mảnh như kim; quạt cuối thấp dẹt; nền đêm khó thấy |
+
+Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
+
+## V6 R3 · Chờ duyệt chuyển động
+
+Chủ dự án đánh giá R2 khoảng **5/10**. Mây đi ngang từ phía đồng đội, các hiệu ứng thiếu thời gian để phân biệt tụ lực, thi triển, bùng nổ và giảm dần. [Bản R3](v6/README.md) đã thay nhịp và cách đặt mây. Chưa chấm lại.
+
+## V6 R2 · Điểm tự chấm cũ trong Xưởng ngày 17/12/2026
+
+Các mẫu dưới đây đang chờ duyệt, tách khỏi 134 chiêu đã duyệt. Chấm theo §7 của [chuẩn animation](../../SKILL_ANIMATION_STANDARD.md). Dãy điểm lần lượt là đúng mô tả, dễ đọc, chuyển động, vật liệu và hiệu năng/an toàn. Chấm chuyển động qua các khung tĩnh nên tối đa 1,5. FPS trung bình trên RTX 3050 sau một lượt làm nóng, ba lượt đo. Chi tiết và giới hạn mô phỏng ở [hồ sơ V6](v6/README.md).
+
+| Chiêu · ảnh gốc | Tự chấm | Năm tiêu chí | FPS | Thấy gì | Còn yếu |
+|---|---:|---|---:|---|---|
+| [039 · Cầu Vồng Qua Mưa](v6/r2/v6_039_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,1 | Cung tách bảy màu, chân cầu nhấc lên từng ô, mưa rút ngược. Dấu cộng và mũi tên cách nhau 280 ms. | Các dấu sáng chồng nhau khi đội đứng gần. Chưa có thông tin về từng trạng thái bị gỡ. |
+| [043 · Bão Điện Đại Dương](v6/r2/v6_043_sheet.jpg) · [tiêu Ướt](v6/r2/v6_043_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,2 | Mây tối, nước dựng hai mép để hở lõi, sét từ bụng mây vào từng ô cách 111 ms. Một vòng điện chỉ xuất hiện ở ô đầu của bản tiêu Ướt. | Các vũng sát nhau, điểm trúng thứ hai khá sáng. Xưởng quy ước ô đầu có Ướt ở nhánh thử. FPS đo nhánh này. |
+| [049 · Đại Thụ Hộ Mệnh](v6/r2/v6_049_sheet.jpg) · [gãy rễ](v6/r2/v6_049_proc_sheet.jpg) · [hết hạn](v6/r2/v6_049_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 / 60,1 | Cây mọc sau đội, ba rễ bám ba cung. Một lần chắn tách cung, hết hạn mới rải lá hồi. FPS đo triệu hồi và hết hạn. | Gốc đá còn thô. Các lượt độc lập chưa diễn được số rễ còn lại giữa hai lượt. |
+| [075 · Mưa Ngược Đáy Giếng](v6/r2/v6_075_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,4 | Gợn co vào tâm giếng, giọt vọt lên riêng ở ba ô, cặn tối rơi trễ. | Màu mực lấn sắc nước, giọt hơi dày ở chân giếng. |
+| [117 · Biển Treo Ngược](v6/r2/v6_117_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,0 | Mép biển chảy ngược phía trên, cặn đen và bọt trắng, cột đổ từng ô rồi rút. | Cột đặc khi đi qua mặt. Khung chậm nhất 33,3 ms. Nhánh có khiên mới giả lập theo cả hàng. |
+| [128 · Mưa Chông Thép](v6/r2/v6_128_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,2 | Bốn lần nhả theo thứ tự A, B, C, A. Tấm ảnh giữ đủ bốn cú chạm. | Điểm lóe còn gắt, chông trên ray sát nhau. Chưa kiểm trường hợp một ô gục giữa chuỗi trong trận thật. |
+| [035 · Chia Bữa](v6/r2/v6_035_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,4 | Lá võng theo sức nặng của giọt, giọt chính tách trước rồi mới đến các ô khác. | Khó phân biệt hai giọt nhỏ khi chúng đi cùng hướng. |
+| [038 · Chòm Sao Lạc Nhịp](v6/r2/v6_038_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Sáu sao rỗng nổi trên mép khe. Nhánh mẫu thắp ba sao, thu về giọt đầu dải. | Mảnh vụn ở điểm chia đường còn tụ dày. Số huy hiệu được mô phỏng. |
+| [041 · Lụa Lửa Khai Hoa](v6/r2/v6_041_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,1 | Mười nếp lụa có lõi nóng, từng đầu cánh bén lửa lệch pha, nhánh than quay về ô nguồn. | Đuôi lửa dễ nhập vào cánh hoa trên ô sát nhất. |
+| [042 · Rạp Xiếc Thủy Triều](v6/r2/v6_042_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Bóng có phản quang, ba vòng bọt, ba điểm đổ nước. Thấu kính và vạch ngắm xuất hiện cuối lượt. | Vòng bọt xa bị chìm trước nền sáng. Xem thấu kính rõ hơn ở 2.852 ms trong bản chạy. |
+| [071 · Vườn Chuông Trái Mùa](v6/r2/v6_071_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Ba cuống cong, nụ rủ có gân, phấn tách khỏi mỗi miệng chuông. | Mép các nụ sát nhau. Mới có trường hợp còn cả ba hoặc mất hết. |
+| [088 · Kim Chỉ Bão](v6/r2/v6_088_sheet.jpg) | 7 | 1 / 1,5 / 1,5 / 1,5 / 1,5 | 58,7–60,3 | Kim kim loại quay theo nấc trong vòng có vạch, phóng khỏi trục cùng điện phân nhánh. | Một khung 133,4 ms ở lượt đo đầu, đo lại chậm nhất 16,8 ms. Tia dò hiện quanh trục, chưa lần lượt quét hết đội hình. |
+| [102 · Thánh Đường Không Bóng](v6/r2/v6_102_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,3 | Mười một ô kính ghép thành mái, ba mảnh tối rời vòm đến các ô theo thứ tự. | Vệt phản chiếu mờ sớm, chưa kiểm đủ các cách sắp đội hình. |
+
+Kinh nghiệm kiểm hình R2
+
+- Mặt phẳng của cột sáng và tia sáng có thể hiện thành mảng trắng chữ nhật khi khử răng cưa lấy mẫu ngoài mép UV. Giới hạn đầu vào của phép lũy thừa phân số trước khi cộng sáng.
+- Giữ khung trúng cuối khi lịch có bốn nhịp. Ưu tiên bỏ khung dư âm trung gian.
+- So ảnh cùng mốc và xem vùng trúng ở tỉ lệ gốc trước khi chấm. Bảng thu nhỏ chỉ giúp phát hiện chiêu mất hình hoặc che sai ô.

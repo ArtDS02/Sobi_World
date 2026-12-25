@@ -1,0 +1,79 @@
+// See docs/animation/vfx3d/v6/<fx>.md. No timers or access to the combat state.
+import { V6_TRACKS, poseTime, type V6Id } from '../../../../../../../content/schemas/adventure/v6';
+import { disposeTree, type Vfx3dFactory } from '../stage3d';
+import { type Score, Cue } from './cue';
+import { Paint, ease } from './paint';
+import { elemental } from './elemental';
+import { ultimates } from './ultimates';
+import { heroes } from './heroes';
+import { monsters } from './monsters';
+import { blight } from './blight';
+import { hollow } from './hollow';
+import { eclipse } from './eclipse';
+import { elementsSecond } from './elementsSecond';
+import { duets } from './duets';
+import { revisions } from './revisions';
+import { voidAndHybrids } from './voidAndHybrids';
+import { monsterTells } from './monsterTells';
+import { corruptStorm } from './corruptStorm';
+import { trigger } from './trigger';
+import { v6_043, v6_043_plus } from './r4/oceanStorm';
+import { v6_126, v6_126_plus } from './r4/steelSlash';
+import { v6_005, v6_005_plus } from './r4/fireCarpet';
+import { v6_120, v6_120_plus, v6_120_tell } from './r4/crackedBell';
+import { v6_001, v6_001_proc } from './r4/inkTwin';
+import { v6_037, v6_037_plus } from './r4/dawnIsle';
+import { v6_041, v6_041_plus } from './r4/silkBloom';
+import { v6_038, v6_038_plus } from './r4/starDrift';
+import { v6_039 } from './r4/rainBridge';
+import { v6_040 } from './r4/crescentSeal';
+import { v6_042 } from './r4/tideBall';
+import { v6_044, v6_044_plus } from './r4/emberBed';
+import { v6_047, v6_047_plus } from './r4/springCup';
+import { v6_045 } from './r4/bronzeGate';
+import { v6_045_proc } from './r4/bronzeGateProc';
+import { v6_049, v6_049_plus } from './r4/guardTree';
+import { v6_049_proc } from './r4/guardTreeProc';
+import { v6_046, v6_046_plus } from './r4/twinEclipse';
+import { v6_050, v6_050_plus } from './r4/cometOrbit';
+import { v6_048 } from './r4/splitEmber';
+
+const cast: Record<number, Score> = {
+  ...elemental,
+  ...elementsSecond,
+  ...duets,
+  ...revisions,
+  ...heroes,
+  ...ultimates,
+  ...monsters,
+  ...monsterTells,
+  ...blight,
+  ...corruptStorm,
+  ...hollow,
+  ...voidAndHybrids,
+  ...eclipse,
+};
+export const v6Effects = {} as Record<V6Id, Vfx3dFactory>;
+for (const [key, track] of V6_TRACKS) {
+  v6Effects[key] = (env) => {
+    const score = (track.mode === 'proc' ? trigger : cast)[track.n]!;
+    const drawing = { ...track, ...track.pose };
+    const brush = new Paint(env, drawing);
+    return {
+      update(age) {
+        const t = (age * track.end) / (env.durationMs || track.end);
+        const entry = ease(t / (track.release * 0.61));
+        const exit = ease((track.end - t) / ((track.end - track.settle) * 0.68));
+        brush.start(poseTime(track, t), entry * exit);
+        score(new Cue(brush, drawing));
+        brush.finish();
+      },
+      dispose() {
+        env.scene.remove(brush.root);
+        disposeTree(brush.root);
+      },
+    };
+  };
+}
+// R4 rebuilds (docs/agent-loop/v6-r4/design.md) replace the shared score for their keys.
+Object.assign(v6Effects, { v6_043, v6_043_plus, v6_126, v6_126_plus, v6_005, v6_005_plus, v6_120_tell, v6_120, v6_120_plus, v6_001, v6_001_proc, v6_037, v6_037_plus, v6_038, v6_038_plus, v6_039, v6_041, v6_041_plus, v6_040, v6_042, v6_044, v6_044_plus, v6_047, v6_047_plus, v6_045, v6_045_proc, v6_049, v6_049_plus, v6_049_proc, v6_046, v6_046_plus, v6_050, v6_050_plus, v6_048 });

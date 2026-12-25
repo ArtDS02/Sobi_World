@@ -1,18 +1,12 @@
-// How a fighter's body moves on the battle stage (adventure-big-update-1 §5–§8): at any moment of a step, from the step's clock,
-// where it is pushed, turned, squashed or stretched, how bright it is and how faded — its idle loop (breathing, or bobbing for the
-// ones that fly, float or swim), its own beats (the magic circle's rise, a melee dash to its target and back, a slam, a cast's lean
-// and thrust, a guard's crouch, a stunned wobble), its reactions (knocked back and flashing on a hit, leaning away on a miss, a hop
-// on a buff, a shiver on a curse, the fall of a knock-out) and the flicker of coming in at the start of a battle. Pure arithmetic
-// on the step and the anchors the stage measured; the battle scene (scene/battle/) applies it to the unit's sprite every frame, and
-// picks the key pose (`posture`) whose picture is shown: idle, attack, cast, hurt, ko (decision 042).
+// Pure stage pose from the step clock, action beats, reactions and measured anchors. BattleScene applies the transform and
+// shows the resulting key pose or the creature's drawn idle loop (decision 042).
 import type { PoseArt } from '../../../../content/schemas/adventure/battleFx';
 import { ENTER_MS, type PlayingStep } from './battleFxView';
 import { addMoves, easeOutBack, settle, type MoveAcc } from './battleMoves';
 import { stepScript, type Side } from './battleScript';
 import { CAST_BY_BODY, CAST_TRACKS, trackFor } from './castTracks';
-import { BODY, bodyOf, lookOf } from './motionProfiles';
+import { BODY, READY_LOOPS, bodyOf, lookOf } from './motionProfiles';
 import { bump, clamp01, easeIn, easeInOut, easeOut, hash, idleLife, lerp, REACT_MS, type Pt } from './poseKit';
-
 /** How long after its release a cast keeps settling (ms). */
 const CAST_SETTLE_MS = 360;
 
@@ -52,6 +46,8 @@ export interface BodyPose {
   posture: PoseArt;
   /** How high the body is off the ground (px, ≥ 0): its shadow shrinks and fades with it, and stays on the ground. */
   air: number;
+  /** The drawn ready loop can play; no action, reaction or status is moving the figure. */
+  ready?: boolean;
 }
 
 /** The body of a unit at `t` ms into the step: where it is pushed, turned, squashed and how bright it is. */
@@ -64,13 +60,14 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
   const idleMs = a.low ? profile.idleMs * 0.6 : profile.idleMs;
   const phase = ((hash(id) >>> 0) % idleMs) / idleMs;
   const cyc = Math.sin(((now / idleMs + phase) % 1) * Math.PI * 2);
+  const drawnIdle = !!READY_LOOPS[a.art];
   // Set when a beat or a reaction has the body: the small idle movements leave it alone then.
   let busy = false;
   let dx = 0;
-  let dy = cyc * profile.bob;
-  let rot = plan === 'aquatic' ? cyc * 1.5 : 0;
-  let sx = 1 - cyc * 0.012;
-  let sy = 1 + cyc * profile.breathe;
+  let dy = drawnIdle ? 0 : cyc * profile.bob;
+  let rot = !drawnIdle && plan === 'aquatic' ? cyc * 1.5 : 0;
+  let sx = drawnIdle ? 1 : 1 - cyc * 0.012;
+  let sy = drawnIdle ? 1 : 1 + cyc * profile.breathe;
   let bright = 1;
   let gray = 0;
   let opacity = 1;
@@ -78,7 +75,7 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
   let tint: number | null = null;
   let posture: PoseArt = 'idle';
   // Bodies that fly or float hover over their shadow; the rest stand on it.
-  let air = profile.bob * (1 - cyc);
+  let air = drawnIdle ? 0 : profile.bob * (1 - cyc);
   if (a.swaying && !a.frozen) {
     // Dizzy: no breathing, a slow lurch side to side (ANIM-050).
     dy = 0;
@@ -278,7 +275,7 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
         break;
     }
   }
-  if (!busy && !a.frozen && !a.swaying) {
+  if (!drawnIdle && !busy && !a.frozen && !a.swaying) {
     const life = idleLife(id, now, a.low === true);
     dx += life.dx;
     rot += life.rot;
@@ -294,5 +291,6 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
     else if (into < 0.45) opacity = Math.min(opacity, Math.sin(into * 70) > 0 ? 0.25 + into : 0.05);
     bright = Math.max(bright, into < 0.6 ? 1.8 - into : 1);
   }
-  return { dx, dy, rot, sx, sy, bright, gray, opacity, glow, tint, posture, air: Math.max(0, air) };
+  const ready = drawnIdle && !busy && !a.frozen && !a.swaying && posture === 'idle' && dx === 0 && dy === 0 && rot === 0 && sx === 1 && sy === 1;
+  return { dx, dy, rot, sx, sy, bright, gray, opacity, glow, tint, posture, air: Math.max(0, air), ...(drawnIdle ? { ready } : {}) };
 }

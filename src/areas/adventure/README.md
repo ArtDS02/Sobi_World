@@ -53,3 +53,7 @@ Bộ vẽ map duyệt bỏ qua ảnh thẳng nằm hẳn ngoài camera, có ch�
 Trong Chơi thử với WebGL, WaterBatch dùng một đối tượng cho các ô cùng lớp nước. Mỗi ô giữ nguyên góc màu, vùng texture và độ tròn pixel. Phaser vẫn quản lý thứ tự lớp và gửi đỉnh lên GPU. Ngoài Chơi thử vẫn dựng ảnh riêng cho từng ô.
 
 Trong bản duyệt, ảnh cùng gói dùng chung một lần đọc chỉ mục. Tệp thiếu được tải riêng theo URL, các ảnh có sẵn được giải mã ngay. Khi rời map, bộ vẽ giải phóng bộ đệm alpha riêng nếu trình duyệt hỗ trợ. Nhãn tương tác dùng lại danh sách vật trên map, vẫn cập nhật ngay khi đổi mục tiêu.
+
+### Chiến binh dưới nước
+
+Mười loài lấy từ Aquarium ([decision 092](../../../docs/decisions/092-sinh-vat-duoi-nuoc-adventure.md)). `battle_fx.json → creatures → readyLoop` khai báo điểm neo, nhịp khung và các trang atlas; sân trận chỉ nạp trang của con đang trong đội và nhả khi hết trận.

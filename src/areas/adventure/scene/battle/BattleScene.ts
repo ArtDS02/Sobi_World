@@ -34,6 +34,8 @@ const rigPictures = (art: string): string[] => {
 
 /** What the battle's UI tells the stage every frame. */
 export interface BattleStageState {
+  /** The Admin lab asks for the drawing of one exact moment of the step (ms); the game never sets it. */
+  sampleMs?: number;
   /** A battle (or the replay of its last blow) is on screen. */
   active: boolean;
   /** The fighters, their feet in page px (client coordinates). */
@@ -92,7 +94,7 @@ export class BattleScene extends Phaser.Scene {
   create() {
     ensureFxTextures(this);
     for (const element of ELEMENTS) this.want(spellGlyph(element));
-    this.units = new BattleUnits(this, (id) => this.want(id));
+    this.units = new BattleUnits(this, (id, frameSize) => this.want(id, frameSize));
     this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, performance.now() + ms)), ghosts: () => this.units.allGhosts() });
     this.badges = new StatusBadges(this, (id) => this.want(id));
     this.turn = new TurnMarker(this);
@@ -107,13 +109,14 @@ export class BattleScene extends Phaser.Scene {
   }
 
   /** Loads a manifest image the first time it is wanted (one that has no file is asked once and never again). */
-  private want(id: string) {
+  private want(id: string, frameSize?: number) {
     if (this.asked.has(id) || this.textures.exists(id)) return;
     this.asked.add(id);
     const img = this.deps.image(id);
     if (!img) return;
-    if (id.startsWith('adv_enemy_')) this.resident.add(id);
-    if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
+    if (id.startsWith('adv_enemy_') || frameSize) this.resident.add(id);
+    const cell = frameSize ? { frameWidth: frameSize, frameHeight: frameSize } : img.frames && { frameWidth: img.frames.width, frameHeight: img.frames.height };
+    if (cell) this.load.spritesheet(id, img.url, cell);
     else this.load.image(id, img.url);
     if (!this.load.isLoading()) this.load.start();
   }
@@ -177,7 +180,7 @@ export class BattleScene extends Phaser.Scene {
       this.cues = stepPlan(p, sides, s.reduce).map((c) => ({ ...c, done: false }));
       // A step already under way when it first shows (a reload) skips what is long past.
       const into = now - p.at;
-      for (const c of this.cues) if (c.at < into - 250) c.done = true;
+      for (const c of this.cues) if (s.sampleMs === undefined && c.at < into - 250) c.done = true;
       // The pictures its scripts name are asked for now, so they are there when their act plays.
       for (const c of this.cues) if (c.kind === 'act') for (const id of actImages(c.cue.act)) this.want(id);
       this.holdUntil = 0;
@@ -187,7 +190,7 @@ export class BattleScene extends Phaser.Scene {
     const scale = s.reduce ? 1 : this.fx.screen.timeScale(now);
     this.lost += Math.min(50, now - (this.stageLast || now)) * (1 - scale);
     this.stageLast = now;
-    const t = now - this.lost - (p.at - this.lostAtStep);
+    const t = s.sampleMs ?? now - this.lost - (p.at - this.lostAtStep);
     // Hit stop: the bodies keep the pose they had, the effects and particles wait.
     const holding = !s.reduce && now < this.holdUntil;
     this.tweens.timeScale = holding ? 0 : scale;

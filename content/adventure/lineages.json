@@ -162,6 +162,16 @@
     "PIG_SUNFLOWER": { "lineage": "moc_mau", "classId": "support" }
   },
   "fish": {
+    "fish_ca_tran_de": { "lineage": "nam_hai", "classId": "striker" },
+    "fish_hai_quy_mien_da": { "lineage": "quy_son", "classId": "tanker" },
+    "fish_ha_da_hong_lo": { "lineage": "hoa_giai", "classId": "tanker" },
+    "fish_hai_cau_doi_trieu": { "lineage": "nam_hai", "classId": "striker" },
+    "fish_hai_sam_gu_gai": { "lineage": "moc_mau", "classId": "support" },
+    "fish_rua_mai_bac": { "lineage": "quy_son", "classId": "tanker" },
+    "fish_ca_ngua_bom_chop": { "lineage": "loi_duong", "classId": "striker" },
+    "fish_bach_tuoc_mo_neo": { "lineage": "thiet_giap", "classId": "striker" },
+    "fish_muc_nang_bong_ran": { "lineage": "da_mac", "classId": "mage" },
+    "fish_sua_chuong_ho_phach": { "lineage": "quang_tru", "classId": "support" },
     "fish_pufferfish": { "lineage": "moc_mau", "classId": "mage" },
     "fish_betta": { "lineage": "hoa_giai", "classId": "striker" }
   }
