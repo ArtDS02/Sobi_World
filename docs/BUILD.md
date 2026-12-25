@@ -20,7 +20,7 @@ Node.js 22+ và `npm ci` đã chạy. Build cần mạng **một lần** để `
 
 ## File ra ở đâu (thư mục `release/`, không commit)
 
-- `release/SobiWorld-Setup-<version>.exe` — **file cài gửi cho người chơi** (~145 MB). Cài theo người dùng (không cần quyền quản trị), cho chọn thư mục, tạo shortcut Desktop và Start Menu "Sobi World".
+- `release/SobiWorld-Setup-<version>.exe` — **file cài gửi cho người chơi** (~550 MB). Cài theo người dùng (không cần quyền quản trị), cho chọn thư mục, tạo shortcut Desktop và Start Menu "Sobi World".
 - `release/win-unpacked/SobiWorld.exe` — bản đã giải nén, chạy thẳng không cần cài (dùng để kiểm nhanh).
 - `release/latest.yml`, `*.blockmap`, `builder-debug.yml` — file của electron-builder, không cần gửi.
 

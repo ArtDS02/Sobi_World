@@ -20,14 +20,8 @@ Chủ dự án duyệt kế hoạch 5 chặng ngày 2026-12-25 và cho chạy nh
 - Nhiều nhất hai trình duyệt ngầm cùng lúc trên máy; mỗi agent một. Không mở cửa sổ game.
 - Test đỏ ở file của người khác: ghi vào báo cáo, không sửa.
 
-## Đang làm (00:01)
-| Việc | Ai | Báo cáo ở `art_inbox/agent-loop/release-1-0/` |
-|---|---|---|
-| V1 vệt tím tan, khu sáng lại | coder | purify/report.md |
-| F3 phim G01–G08, F01–F08, H01 | coder | film3/report.md |
-| P1 bảng "Phim kể chuyện" ở Sảnh | coder | replay/report.md |
-
-Kế tiếp: đọc lại chữ Việt, Anh của phim và bảng mới; rồi chặng 5 (báo chủ dự án trước khi mở cửa sổ game).
+## Đang làm (00:53)
+— (VIỆC XONG: bản 1.0.0 đã đóng, chờ chủ dự án cài thử)
 
 ## Xong
 - Chặng 1: ảnh nén lúc đóng gói 976 → 497 MB, nạp ảnh khi cần, hai bước kiểm phát hành xanh (decision 109).

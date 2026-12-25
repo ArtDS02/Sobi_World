@@ -235,3 +235,9 @@ mọi vòng 2 dùng opus đều đạt. Coder sonnet 165–270k / lượt, opus 
 5. **Đo tốc độ phải chạy một mình**: cùng mã, lúc máy bận 102 fps và khung 90 ms, lúc rảnh ≥ 126 fps và 21 ms.
 6. **Test ở ngoài phạm vi** bắt được lỗi thật: `copyMap` của Map Builder không đổi `guard.of` sang rương bản sao. → Trường dữ liệu mới phải
    tìm mọi nơi sao chép bản ghi đó.
+
+## release-1-0 (2026-12-26)
+- Test e2e không chạy từ khi save lên v14 nên hai bài vẫn chờ v11: đổi phiên bản save thì `grep schemaVersion tests/e2e` ngay trong commit đó.
+- Đổi định dạng ảnh ở bước build phải cho schema của game đọc lại manifest đã build (`verify-build.ts`): file có đủ nhưng game từ chối danh sách.
+- Test chạy lâu (bot chơi 24 ngày) đỏ vì hết giờ khi máy bận: rút số ngày và đặt giờ riêng, đừng coi là lỗi logic.
+- Nhiều agent chung một cây thư mục chạy được khi brief ghi rõ file nào của ai; file chung (i18n, manifest) chỉ chèn nhỏ.

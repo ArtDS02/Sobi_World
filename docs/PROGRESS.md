@@ -18,6 +18,12 @@
 
 ## Nhật ký
 
+### 2026-12-26 — Đóng bản Sobi World 1.0.0 (tag `sobi-world-v1.0.0`)
+- ✅ Bản cài `release/SobiWorld-Setup-1.0.0.exe` (553 MB, cài xong 828 MB). Giới thiệu: `docs/RELEASE_NOTES_1.0.0.md`.
+- 🧪 Trên bản đóng gói: mở, lưu, không gọi mạng; e2e 14/14 (2 bài cũ sửa vì còn chờ save v11); cài và gỡ thử sạch, không đụng save. Chạy 9 phút, vào ra các khu 90 lần: không sập, 144 hình/giây (RTX 3050). Bộ nhớ khoảng 1,4 GB ở Sảnh lúc mở, 2,0–2,25 GB sau khi vào mọi khu; phần trang tăng chậm khoảng 1 MB mỗi lần đổi khu.
+- ⚠️ Bản cài chưa ký số. Chưa thử máy khác, máy yếu. Chưa ai nghe nhạc. Tên "Sobi World" chưa tra nhãn hiệu.
+- 👉 Chủ dự án: cài thử theo `docs/TEST_MAY_SACH.md`. Không tự đăng bán ở đâu.
+
 ### 2026-12-26 — Phát hành 1.0: đủ 39 phim, khu sống lại (decision 104, 108, 109)
 - ✅ 39 phim có phụ đề Việt, Anh; bảng "Phim kể chuyện" trong Menu. Quái gục thì vệt tím tan; hạ trùm thì khu sáng lên 10–18 %, FPS không đổi.
 - ✅ Thế giới mới bật sẵn nhạc và tiếng. Rà bản quyền phần mới đã sửa xong. Bản đóng gói bỏ quái chưa ra mắt.

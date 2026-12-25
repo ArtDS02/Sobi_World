@@ -101,11 +101,12 @@ test('v4 save with outfits: refunded, robot body becomes a species, written back
     await page.keyboard.press('Escape');
     await app.close();
     const s = readSave(dir);
-    expect(s.schemaVersion).toBe(11);
+    expect(s.schemaVersion).toBe(14);
     expect(s.areas.sobi_farm.decor).toEqual([]);
     expect(s.areas.sobi_farm.pigs.map((p: { breed: string }) => p.breed)).toEqual(['PIG_ROBOT', 'PIG_EARTH_PINK']);
     expect(s.wallet.coins).toBe(9000);
-    expect(JSON.stringify(s)).not.toMatch(/skinId|ownedSkins|cosmetics|discoveredSkins/);
+    // `cosmetics` at the top of the save is the player's own wardrobe, newer than the outfits a pig used to carry.
+    expect(JSON.stringify([s.areas.sobi_farm, s.player, s.collection])).not.toMatch(/skinId|ownedSkins|cosmetics|discoveredSkins/);
   });
 });
 
