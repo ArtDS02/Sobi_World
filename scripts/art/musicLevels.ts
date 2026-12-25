@@ -10,8 +10,8 @@ import { WORK_SFX_IDS } from './sfx';
 const MANIFEST = join('public', 'assets', 'manifest', 'assets.json');
 const AUDIO = join('public', 'assets', 'audio');
 
-/** Music sits where the farm track always sat: its integrated loudness at volume 0.35. */
-const MUSIC_REFERENCE = { id: 'music_farm', volume: 0.35 };
+/** Music sits where the first farm track always sat: its integrated loudness after the volume (LUFS). */
+const MUSIC_TARGET = -25.6;
 /** Effects: loudness of their loudest 400 ms after the volume (dBFS). */
 const EFFECT_TARGET = -21;
 const TARGETS: Readonly<Record<string, number>> = {
@@ -42,14 +42,13 @@ function loudest(file: string): number {
 const text = readFileSync(MANIFEST, 'utf8');
 const manifest = JSON.parse(text) as { audio: Record<string, unknown>[] };
 const known = new Map(manifest.audio.map((row) => [row.id as string, row]));
-const music = integrated(join(AUDIO, `${MUSIC_REFERENCE.id}.mp3`)) + 20 * Math.log10(MUSIC_REFERENCE.volume);
 
 const rows = AUDIO_KEYS.map((id) => {
   const file = join(AUDIO, `${id}.mp3`);
   const isMusic = id.startsWith('music_');
   const level = isMusic ? integrated(file) : loudest(file);
-  const target = isMusic ? music : (TARGETS[id] ?? EFFECT_TARGET);
-  const volume = id === MUSIC_REFERENCE.id ? MUSIC_REFERENCE.volume : Math.round(Math.min(1, 10 ** ((target - level) / 20)) * 100) / 100;
+  const target = isMusic ? MUSIC_TARGET : (TARGETS[id] ?? EFFECT_TARGET);
+  const volume = Math.round(Math.min(1, 10 ** ((target - level) / 20)) * 100) / 100;
   console.log(`${id.padEnd(22)} ${level.toFixed(1).padStart(6)} → volume ${volume} (${(level + 20 * Math.log10(volume)).toFixed(1)})`);
   const row = known.get(id) ?? {
     id,

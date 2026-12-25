@@ -1,16 +1,21 @@
-// How the balance bot walks a trip (decision 037): area by area it beats every group it can reach (normal ones, the guardian, the boss),
-// drinks the spring when the team is hurt, opens the treasure chests it can reach with the gates it has opened (and opens the gates its
-// party's elements allow), plays every battle on Auto, takes the exit to the next area, and goes home by the portal after the boss — or
-// as soon as it is too hurt to go on. It stands where a player would walk to (the actions check the ground, not the path).
+// How the balance bot walks a trip (decision 037): along a route of areas it uses what it finds (gates, chests, spots, travellers,
+// shrines), drinks the spring when the team is hurt, fights the guardians and as many other groups as its kind of player would, plays
+// each battle on Auto (with potions when it drinks them), takes the exit to the next area of the route, and goes home at the end — or
+// as soon as it is too hurt to go on. It stands where a player would walk to (the actions check the ground, not the path), and counts
+// the time the walk and the battles would take.
 import { battleAct, closeReport, engage, interact, returnToCamp, takeExit } from '../../src/areas/adventure/logic/actions/run';
 import { stepNode } from '../../src/areas/adventure/logic/actions/growth';
-import { MAPS, TREES, ZONES, identityOf } from '../../src/areas/adventure/logic/config/content';
+import { MAPS, TREES, identityOf } from '../../src/areas/adventure/logic/config/content';
 import { classOf } from '../../src/areas/adventure/logic/fighters';
-import { foeOrder, optionalFoe } from '../../src/areas/adventure/logic/foes';
+import { foeOrder, isGuardian, optionalFoe } from '../../src/areas/adventure/logic/foes';
 import { reachableTiles, thingsOf, tileCenter, type Thing } from '../../src/areas/adventure/logic/maps';
 import { adventureOf } from '../../src/areas/adventure/logic/save/lens';
 import { whyNotStep } from '../../src/areas/adventure/logic/tree';
 import { AREAS } from '../../src/app/areas';
+import { current } from '../../src/systems/combat';
+import type { BattleAction } from '../../src/systems/combat/types';
+import { levelOf } from './adventureParty';
+import { TIME_COST, type Style } from './styles';
 import type { Bot } from './week';
 
 const run = (b: Bot) => adventureOf(b.world).run;
@@ -29,14 +34,24 @@ function standBy(b: Bot, mapId: string, t: Pick<Thing, 'x' | 'y' | 'w' | 'h' | '
   return null;
 }
 
-function fight(b: Bot) {
+/** The potion a player who drinks them would use now, or Auto. */
+function choose(b: Bot, boss: boolean): 'auto' | BattleAction {
+  const battle = run(b)?.battle;
+  const actor = battle ? current(battle) : null;
+  if (!battle || !actor) return 'auto';
+  const low = battle.combatants.filter((c) => c.side === 'ally' && c.hp > 0 && c.hp < c.stats.hp * 0.35)[0];
+  if (low && b.bag('item_potion_healing') > 0) return { kind: 'item', itemId: 'item_potion_healing', target: low.id };
+  if (boss && battle.round === 1 && b.bag('item_potion_battle') > 0 && !actor.statuses.some((s) => s.id === 'atkUp')) return { kind: 'item', itemId: 'item_potion_battle' };
+  return 'auto';
+}
+
+function fight(b: Bot, style: Style, boss: boolean) {
   for (let guard = 0; guard < 300; guard += 1) {
     const r = run(b);
     if (!r || r.phase !== 'battle') break;
-    if (!b.act('adventure', (w, c) => battleAct(w, { action: 'auto' }, c))) break;
+    const action = style.potions ? choose(b, boss) : 'auto';
+    if (!b.act('adv battles', (w, c) => battleAct(w, { action }, c)) && !b.act('adv battles', (w, c) => battleAct(w, { action: 'auto' }, c))) break;
   }
-  // The battle board is read and closed, as a player would.
-  if (run(b)?.report) b.act('adventure', (w, c) => closeReport(w, c));
 }
 
 const hurt = (b: Bot) => {
@@ -48,30 +63,57 @@ function use(b: Bot, mapId: string, kinds: Thing['kind'][]) {
   for (const t of thingsOf(MAPS[mapId]!)) {
     if (!kinds.includes(t.kind)) continue;
     const at = standBy(b, mapId, t);
-    if (at) b.act('adventure', (w, c) => interact(w, { ...at, id: t.id }, c));
+    if (at && b.act('adv chests', (w, c) => interact(w, { ...at, id: t.id }, c))) b.tripSec += TIME_COST.thing;
   }
 }
 
-/** Walks the trip that just started; returns when it is over. */
-export function walkTrip(b: Bot) {
-  const zone = ZONES[run(b)?.zoneId ?? '']!;
-  for (let i = zone.maps.indexOf(run(b)!.mapId); i < zone.maps.length && i >= 0; i += 1) {
-    const mapId = zone.maps[i]!;
-    if (run(b)?.mapId !== mapId || run(b)?.phase !== 'explore') return;
+/** One fight with a group, its time counted and the board read. */
+function meet(b: Bot, style: Style, mapId: string, groupId: string): void {
+  const map = MAPS[mapId]!;
+  const g = map.groups.find((x) => x.id === groupId)!;
+  if (!b.act('adv battles', (w, c) => engage(w, { ...tileCenter(map, g.x, g.y), groupId }, c))) return;
+  fight(b, style, g.kind === 'boss');
+  const report = run(b)?.report;
+  b.tripSec += report?.battle ? TIME_COST.battle + TIME_COST.battleRound * report.battle.round : report ? TIME_COST.quickBattle : TIME_COST.battle;
+  const zone = map.zoneId;
+  const won = run(b)?.result !== 'lose';
+  const tally = (b.adv.battles[zone] ??= { won: 0, lost: 0 });
+  tally[won ? 'won' : 'lost'] += 1;
+  if (!won) {
+    const team = run(b)?.team ?? [];
+    const level = team.reduce((n, m) => n + levelOf(b, m.key), 0) / Math.max(1, team.length);
+    b.adv.defeats.push({ map: mapId, kind: g.kind, level: Math.round(level), size: team.length });
+  }
+  if (g.kind === 'boss') b.adv.bossTries[zone] = (b.adv.bossTries[zone] ?? 0) + 1;
+  if (report) b.act('adventure', (w, c) => closeReport(w, c));
+}
+
+/**
+ * Walks the trip that just started along `route` (map ids joined by exits, the first one being where the party stands); returns when it
+ * is over. `subbosses`: whether this team takes the optional hard fights.
+ */
+export function walkTrip(b: Bot, style: Style, route: readonly string[], subbosses: boolean, guardians = true) {
+  for (let i = 0; i < route.length; i += 1) {
+    const mapId = route[i]!;
+    if (run(b)?.mapId !== mapId || run(b)?.phase !== 'explore') break;
+    b.tripSec += TIME_COST.area;
     use(b, mapId, ['gate']);
     use(b, mapId, ['chest', 'node', 'npc', 'lore', 'shrine']);
     const map = MAPS[mapId]!;
-    const order = [...map.groups].sort((a, c) => foeOrder(a.kind) - foeOrder(c.kind));
-    for (const g of order) {
+    let normals = 0;
+    for (const g of [...map.groups].sort((x, y) => foeOrder(x.kind) - foeOrder(y.kind))) {
       if (run(b)?.phase !== 'explore') return;
       if (hurt(b) < 0.5) use(b, mapId, ['spring']);
-      if ((g.kind === 'normal' || optionalFoe(g)) && hurt(b) < 0.3) continue;
-      const at = tileCenter(map, g.x, g.y);
-      if (b.act('adventure', (w, c) => engage(w, { ...at, groupId: g.id }, c))) fight(b);
+      if (optionalFoe(g) && !subbosses) continue;
+      if (!isGuardian(g)) {
+        if (normals >= style.normals || hurt(b) < style.retreat) continue;
+        normals += 1;
+      } else if (!guardians || hurt(b) < style.retreat) continue; // not up to it, or too hurt: it waits for another day
+      meet(b, style, mapId, g.id);
     }
     if (run(b)?.phase !== 'explore') return;
-    const exit = map.exits.find((e) => e.to === zone.maps[i + 1]);
-    if (!exit || hurt(b) < 0.25) break;
+    const exit = map.exits.find((e) => e.to === route[i + 1]);
+    if (!exit || hurt(b) < style.retreat) break;
     const at = standBy(b, mapId, { ...exit, kind: 'exit' });
     if (!at || !b.act('adventure', (w, c) => takeExit(w, { ...at, exitId: exit.id }, c))) break;
   }

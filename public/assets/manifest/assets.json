@@ -33657,9 +33657,9 @@
       "asset": "audio/music_farm.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.35,
-      "credit": "Sobi Farm — generated with Mureka AI",
-      "license": "Project-owned (Mureka AI output, per the account plan terms)"
+      "volume": 0.37,
+      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
+      "license": "Original work, project-owned"
     },
     {
       "id": "ui_click",
@@ -34190,16 +34190,6 @@
       "kind": "music",
       "loop": true,
       "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
-    },
-    {
-      "id": "music_farm_own",
-      "status": "production",
-      "asset": "audio/music_farm_own.mp3",
-      "kind": "music",
-      "loop": true,
-      "volume": 0.37,
       "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
       "license": "Original work, project-owned"
     },

@@ -65,7 +65,6 @@ export const AUDIO_KEYS = [
   'adv_whoosh',
   // Release 1.0, all synthesised by our own scripts: a loop per place, the work and news sounds, two weather loops.
   'music_plaza',
-  'music_farm_own',
   'music_garden',
   'music_aquarium',
   'music_cloud',

@@ -18,6 +18,11 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Phát hành 1.0: cân bằng theo bot, giấy phép (decision 110)
+- ✅ Bot chơi từ save mới qua đủ 8 khu (`npm run sim:full`, 3 kiểu người chơi). Mở Adventure và 4 khu cuối sớm hơn vì trước đó phải đứng chờ cấp: chơi 1 giờ mỗi ngày thì xong 8 khu sau 32–35 ngày, trước là 55–59.
+- ✅ Nhạc nông trại chưa rõ quyền đã thay bằng bài tự soạn. Bản cài kèm file giấy phép thư viện (`scripts/build/licences.ts`).
+- ⚠️ Bot đánh tự động, chưa có người thật chơi thử. Chưa ai nghe nhạc.
+
 ### 2026-12-25 — Phát hành 1.0: làm nhẹ, nhạc, phim đợt 2 (decision 109)
 - ✅ Bản game 976 → 497 MB: ảnh nén lúc đóng gói, ảnh gốc giữ nguyên. `assets:release` và `verify:build` xanh.
 - ✅ Không nạp hết ảnh từ đầu: bộ nhớ đồ họa ở Sảnh 1.773 → khoảng 930–1.100 MB.

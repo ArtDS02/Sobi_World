@@ -10,8 +10,10 @@ Mọi font, âm thanh, thư viện, ảnh không do dự án tự tạo phải c
 | `idb` | lưu trữ | ISC | |
 | `zod` | schema | MIT | |
 | `electron` (+ `electron-builder`) | bản desktop | MIT | |
-| `music_farm` (`asset/music/music-bg.mp3`) | nhạc nền | **Chưa xác minh** | Sinh bằng Mureka AI theo gói của chủ dự án; cần lưu điều khoản gói + xác nhận cho phép thương mại |
+| Nhạc `scripts/art/music*.ts` (10 bài) và nhạc phim `story_music_*` | âm thanh | Tự tạo | Soạn và tổng hợp bằng code. Bài Mureka cũ (`asset/music/music-bg.mp3`) không còn trong game |
 | SFX `scripts/art/sfx.ts` | âm thanh | Tự tạo | Tổng hợp bằng code |
 | Art trong `public/assets` | game | Tự tạo/AI do chủ dự án | Phải tuân §9: không IP bên thứ ba |
 
-TODO: chạy công cụ liệt kê license cho toàn bộ dependency (kể cả gián tiếp) trước phát hành; tra cứu nhãn hiệu "Sobi World".
+Bản cài kèm `THIRD_PARTY_LICENSES.txt` (tạo bằng `scripts/build/licences.ts`, tự dừng khi có license lạ, tính cả thư viện gián tiếp): Baloo 2 (OFL), eventemitter3, idb, phaser, three, zod.
+
+TODO chủ dự án: tra cứu nhãn hiệu "Sobi World".

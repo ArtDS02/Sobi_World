@@ -10,15 +10,12 @@ export interface Whereabouts {
   adventure?: { mode: 'camp' | 'explore' | 'battle'; zoneId: string; boss: boolean } | null;
 }
 
-/** Our own farm loop (`music_farm_own`) is ready; the old track plays until the owner switches (its rights are unconfirmed). */
-export const FARM_MUSIC: AudioKey = 'music_farm';
-
 /** The four late regions, where the dimmer exploring track plays. */
 const DARK_ZONES: ReadonlySet<string> = new Set(['zone_darklamp', 'zone_sleepless', 'zone_storm', 'zone_turtle']);
 
 const PLACE_MUSIC: Record<Exclude<SoundPlace, 'adventure'>, AudioKey> = {
   plaza: 'music_plaza',
-  farm: FARM_MUSIC,
+  farm: 'music_farm',
   garden: 'music_garden',
   aquarium: 'music_aquarium',
   cloud: 'music_cloud',

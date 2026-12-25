@@ -4,7 +4,7 @@
 // Usage: npm run art:generate && npm run art:cut && npm run art:buildings && npm run art:process
 // (art:cut / art:buildings overwrite the pigs, buildings and props that exist in asset/reference/ and
 // asset/building/ with cut-outs of the reference art).
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ICON_FILES, appIconSvg } from './art/icons';
 import { PIG_IDS, pigSvg } from './art/pigs';
@@ -14,11 +14,8 @@ import { WORLD } from './art/world';
 
 const INBOX = 'art_inbox';
 const AUDIO = join(INBOX, 'audio');
-const MUSIC_SOURCE = 'asset/music/music-bg.mp3';
 const CREDIT_SFX = 'Sobi Farm — synthesised in scripts/art/sfx.ts';
 const LICENSE_SFX = 'Original work, project-owned';
-const CREDIT_MUSIC = 'Sobi Farm — generated with Mureka AI';
-const LICENSE_MUSIC = 'Project-owned (Mureka AI output, per the account plan terms)';
 
 mkdirSync(AUDIO, { recursive: true });
 let count = 0;
@@ -39,10 +36,6 @@ for (const id of SFX_IDS) {
   writeFileSync(join(AUDIO, `${id}.mp3`), sfxMp3(id));
   credits.push(`${id} | ${CREDIT_SFX} | ${LICENSE_SFX}`);
 }
-if (existsSync(MUSIC_SOURCE)) {
-  copyFileSync(MUSIC_SOURCE, join(AUDIO, 'music_farm.mp3'));
-  credits.push(`music_farm | ${CREDIT_MUSIC} | ${LICENSE_MUSIC}`);
-}
 writeFileSync(join(AUDIO, 'credits.txt'), `${credits.join('\n')}\n`);
 
 // App icon (environment catalogue §4.4): 1024 master + a 256 PNG-in-ICO for the installer.
@@ -61,5 +54,5 @@ header.writeUInt32LE(22, 18);
 writeFileSync('build/icon.ico', Buffer.concat([header, ico256]));
 
 console.log(
-  `art:generate — ${count} images, ${SFX_IDS.length} effects${existsSync(MUSIC_SOURCE) ? ' + music' : ''} in ${INBOX}/, icon in build/`,
+  `art:generate — ${count} images, ${SFX_IDS.length} effects in ${INBOX}/, icon in build/`,
 );

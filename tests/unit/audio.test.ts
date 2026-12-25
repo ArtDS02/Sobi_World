@@ -83,7 +83,6 @@ describe('audio keys (spec §12)', () => {
       'adv_whale_song',
       'adv_whoosh',
       'music_plaza',
-      'music_farm_own',
       'music_garden',
       'music_aquarium',
       'music_cloud',
@@ -107,7 +106,7 @@ describe('audio keys (spec §12)', () => {
   it('every key resolves through manifest.audio with its volume and loop', () => {
     const tracks = audioTracks(reg);
     expect([...tracks.keys()].sort()).toEqual([...AUDIO_KEYS].sort());
-    expect(tracks.get('music_farm')).toMatchObject({ loop: true, volume: 0.35, kind: 'music' });
+    expect(tracks.get('music_farm')).toMatchObject({ loop: true, volume: 0.37, kind: 'music' });
     expect(tracks.get('ui_click')?.url).toMatch(/^assets\/audio\//);
   });
 

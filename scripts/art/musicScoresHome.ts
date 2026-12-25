@@ -15,7 +15,7 @@ export const HOME_SCORES: readonly Score[] = [
     drums: { kick: 'x...o...', shaker: 'oxoxoxox', tick: '..x...x.' }, drumGain: 0.8, lead: 0.24, room: 0.16,
   },
   {
-    id: 'music_farm_own', mood: 'farm (kept ready, off): rural, easy', keyName: 'G major', tonic: 67, mode: 'major', bpm: 88, bar: 8, seed: 23,
+    id: 'music_farm', mood: 'farm: rural, easy', keyName: 'G major', tonic: 67, mode: 'major', bpm: 88, bar: 8, seed: 23,
     chords: { A: '1 4 1 5 6 4 5 1', B: '6 3 4 1 2 4 5 5' },
     tunes: {
       A: ["5,:1 1:1 3:2 5:2 3:2", "4:2 6:2 1':2 6:2", "5:1 6:1 5:1 3:1 5:4", "2:2 4:1 3:1 2:4", "3:1 6:1 1':2 6:2 3:2", "4:1 6:1 4:1 1:1 4:2 6:2", "5:2 7:2 2':1 1':1 7:2", "1':4 5:2 -:2"],
