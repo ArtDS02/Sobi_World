@@ -19,8 +19,11 @@ export type TextSize = (typeof TEXT_SIZES)[number];
 export const COLOR_MODES = ['normal', 'easy'] as const;
 export type ColorMode = (typeof COLOR_MODES)[number];
 
-/** How an Adventure map is drawn: the Three.js diorama or the classic 2D, and how hard the diorama may work (`auto` measures the device). */
-export const MAP_VIEWS = ['diorama', 'classic'] as const;
+/**
+ * How an Adventure map is drawn: the painted layered 2D map, the Three.js relief (Forest only) or the classic 2D, and how hard the
+ * relief may work (`auto` measures the device).
+ */
+export const MAP_VIEWS = ['painted', 'relief', 'classic'] as const;
 export type MapView = (typeof MAP_VIEWS)[number];
 export const MAP_QUALITIES = ['auto', 'full', 'light'] as const;
 export type MapQuality = (typeof MAP_QUALITIES)[number];
@@ -40,7 +43,7 @@ export interface DisplayPrefs {
   hudScale: HudScale;
 }
 
-export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true, mapView: 'diorama', mapQuality: 'auto', hudScale: 100 };
+export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true, mapView: 'painted', mapQuality: 'auto', hudScale: 100 };
 
 export interface GameSettings extends DisplayPrefs {
   version: typeof SETTINGS_VERSION;
@@ -64,7 +67,8 @@ const fileSchema = z.object({
   textSize: z.enum(TEXT_SIZES).optional(),
   colorMode: z.enum(COLOR_MODES).optional(),
   screenShake: z.boolean().optional(),
-  mapView: z.enum(MAP_VIEWS).optional(),
+  // 'diorama' was the default before the painted maps, written to every file whether chosen or not: it reads as the new default.
+  mapView: z.preprocess((v) => (v === 'diorama' ? DEFAULT_DISPLAY.mapView : v), z.enum(MAP_VIEWS).optional()),
   mapQuality: z.enum(MAP_QUALITIES).optional(),
   // A file written before the HUD size existed has none: 100.
   hudScale: z.union([z.literal(80), z.literal(100), z.literal(120)]).default(100).catch(100),

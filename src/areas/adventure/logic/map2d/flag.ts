@@ -1,5 +1,5 @@
 // The dev flag of the layered 2D map in the game (`?dev&m2d`, optionally `m2d=<pack folder>`): what the address asks for. Pure;
-// the caller adds the `import.meta.env.DEV` check, so a build never draws a pack.
+// the caller adds the `import.meta.env.DEV` check, so a build only draws its own packs (assets/maps2d).
 
 /** Where the Deep Forest's pack lies when the flag names no folder (served by the dev server). */
 export const DEFAULT_PACK_BASE = '/art_inbox/.codex/map-2d/rung-sau-goi';

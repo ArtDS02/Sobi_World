@@ -2263,7 +2263,7 @@ export const vi = {
     screenShake: "Rung màn hình",
     shakeHint: "Tắt nếu rung làm bạn khó chịu. \"Giảm chuyển động\" tắt mọi chuyển động.",
     mapView: "Kiểu bản đồ",
-    mapViews: { diorama: "Diorama", classic: "2D cổ điển" },
+    mapViews: { painted: "Tranh vẽ (mới)", relief: "Mô hình nổi (khu Rừng)", classic: "2D cổ điển" },
     mapQuality: "Chất lượng bản đồ",
     mapQualities: { auto: "Tự động", full: "Đẹp", light: "Nhẹ" },
     mapSlow: "Đang dùng 2D vì máy chạy chậm",

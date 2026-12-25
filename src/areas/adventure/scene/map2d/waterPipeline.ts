@@ -33,7 +33,7 @@ function layerGlsl(l: RippleLayer, i: number): string {
   }`;
 }
 
-const FRAG = `#define SHADER_NAME M2D_WATER_FS
+export const WATER_FRAG = `#define SHADER_NAME M2D_WATER_FS
 #ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
@@ -144,7 +144,7 @@ export class WaterPipeline extends Phaser.Renderer.WebGL.Pipelines.SinglePipelin
   kind = 0;
 
   constructor(game: Phaser.Game) {
-    super({ game, fragShader: FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
+    super({ game, fragShader: WATER_FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
   }
 
   override onPreRender() {

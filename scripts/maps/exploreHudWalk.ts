@@ -137,8 +137,8 @@ async function dodge(t: Tools) {
   t.states['s-dodge'] = out;
   // The diorama's camera keeps the leader at the middle of the screen's height, so there no cluster is ever near it (INFO); the classic camera clamps at the map's edges.
   // The diorama's camera stands the leader too far in from the corners for any window the game takes (INFO there: the geometry check above still holds); the classic one does not.
-  t.check('dodge-engaged', engaged || t.env.view === 'diorama', { engaged, tried: out.length, view: t.env.view });
-  t.check('dodge-where-engaged', whereEngaged || t.env.view === 'diorama', { whereEngaged, view: t.env.view });
+  t.check('dodge-engaged', engaged || t.env.view === 'relief', { engaged, tried: out.length, view: t.env.view });
+  t.check('dodge-where-engaged', whereEngaged || t.env.view === 'relief', { whereEngaged, view: t.env.view });
 }
 
 async function hidden(t: Tools) {

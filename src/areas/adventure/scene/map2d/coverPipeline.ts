@@ -8,7 +8,7 @@ import type { Body } from '../../logic/map2d/layers';
 const COVER_PIPELINE = 'M2dCover';
 const BODIES = 6;
 
-const FRAG = `#define SHADER_NAME M2D_COVER_FS
+export const COVER_FRAG = `#define SHADER_NAME M2D_COVER_FS
 #ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
@@ -57,7 +57,7 @@ class CoverPipeline extends Phaser.Renderer.WebGL.Pipelines.SinglePipeline {
   private readonly data = new Float32Array(4 * BODIES);
 
   constructor(game: Phaser.Game) {
-    super({ game, fragShader: FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
+    super({ game, fragShader: COVER_FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
   }
 
   override onBind(gameObject?: Phaser.GameObjects.GameObject) {

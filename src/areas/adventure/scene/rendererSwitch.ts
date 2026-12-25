@@ -1,5 +1,5 @@
 // Picks how the map in front of the party is drawn and swaps it at once when the player changes the setting or the diorama gives up
-// (forest-diorama design A6). The diorama only draws a Forest area that has a scene contract, only when the setting says so, only with
+// (forest-diorama design A6). The painted map is the default (decision 106); the diorama only draws a Forest area that has a scene contract, only when the setting says so, only with
 // the pieces it needs (the picture resolver) and never after it failed in this session; everything else is the classic 2D drawing. The
 // party stays where it stands: the walker is never touched by a swap.
 import type * as Phaser from 'phaser';
@@ -28,8 +28,8 @@ export class RendererSwitch implements MapRenderer {
   private active: MapRenderer;
   private waiting = false;
   private map: AreaMap | null = null;
-  /** The layered 2D map (dev flag `?dev&m2d` only): wins over the diorama for the map its pack draws. */
-  private readonly layered = import.meta.env.DEV ? new Map2dGate() : null;
+  /** The painted layered 2D map. The dev flag `?dev&m2d` asks for it whatever the setting says. */
+  private readonly layered = new Map2dGate();
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -38,17 +38,23 @@ export class RendererSwitch implements MapRenderer {
   ) {
     this.classic = new ClassicRenderer(scene, walker, deps);
     this.active = this.classic;
+    if (this.paints()) this.layered.warm(scene.game);
+  }
+
+  /** Maps are drawn by the painted layered map (the setting, or the dev flag). */
+  private paints(): boolean {
+    return this.layered.flagged || this.deps.mapLook?.().view === 'painted';
   }
 
   /** A close request can arrive before the normal rest debounce. Send the stopped position to the store on this frame. */
   reportOnStop(): boolean {
-    return import.meta.env.DEV && this.active === this.layered?.current;
+    return this.active === this.layered.current;
   }
 
   /** Whether `map` is drawn as a diorama now. */
   private wants(map: AreaMap): boolean {
     const look = this.deps.mapLook?.();
-    return !!look && !!this.deps.art && look.view === 'diorama' && map.zoneId === 'zone_forest' && !!CONTRACTS[map.id] && sessionLimit() !== 'classic';
+    return !!look && !!this.deps.art && look.view === 'relief' && map.zoneId === 'zone_forest' && !!CONTRACTS[map.id] && sessionLimit() !== 'classic';
   }
 
   private pick(wantDiorama: boolean): MapRenderer {
@@ -59,9 +65,9 @@ export class RendererSwitch implements MapRenderer {
 
   /** The drawing `map` wants now. */
   private want(map: AreaMap): MapRenderer {
-    // While a dev pack loads, keep the classic fallback. Starting a diorama here leaves
+    // While a pack loads, keep the classic fallback. Starting a diorama here leaves
     // its asynchronous normal-map generation running after the layered map takes over.
-    if (this.layered?.enabled) {
+    if (this.paints()) {
       return this.layered.wants(map) ? this.layered.draw(this.scene, this.walker, this.deps) : this.classic;
     }
     return this.pick(this.wants(map));
@@ -77,7 +83,7 @@ export class RendererSwitch implements MapRenderer {
       this.active = next;
       next.snapCamera();
     }
-    this.waiting = next === this.classic && !!this.layered?.pendingReview;
+    this.waiting = next === this.classic && this.layered.pending;
     if (this.waiting) this.classic.hide();
     else next.enter(map, s);
   }
@@ -95,7 +101,7 @@ export class RendererSwitch implements MapRenderer {
 
   frame(s: AdventureSceneState, walker: Walker, time: number, delta: number) {
     const map = this.map;
-    if (map && (this.want(map) !== this.active || (this.waiting && !this.layered?.pendingReview) || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
+    if (map && (this.want(map) !== this.active || (this.waiting && !this.layered.pending) || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
     this.active.frame(s, walker, time, delta);
   }
 
@@ -138,6 +144,6 @@ export class RendererSwitch implements MapRenderer {
   dispose() {
     this.classic.dispose();
     this.diorama?.dispose();
-    this.layered?.current?.dispose();
+    this.layered.current?.dispose();
   }
 }

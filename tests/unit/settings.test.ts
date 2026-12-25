@@ -173,8 +173,11 @@ describe('display settings (GĐ13)', () => {
   });
 
   it('map style and quality default to the diorama on auto; an old file reads as the defaults, a bad value too', () => {
-    expect(parseSettings(null)).toMatchObject({ mapView: 'diorama', mapQuality: 'auto' });
-    expect(parseSettings(JSON.stringify({ language: 'en' }))).toMatchObject({ mapView: 'diorama', mapQuality: 'auto' });
+    expect(parseSettings(null)).toMatchObject({ mapView: 'painted', mapQuality: 'auto' });
+    expect(parseSettings(JSON.stringify({ language: 'en' }))).toMatchObject({ mapView: 'painted', mapQuality: 'auto' });
+    // The old default was written to every file: it moves to the painted maps and keeps the rest of the file.
+    expect(parseSettings(JSON.stringify({ mapView: 'diorama', textSize: 'large' }))).toMatchObject({ mapView: 'painted', textSize: 'large' });
+    expect(parseSettings(JSON.stringify({ mapView: 'relief' }))).toMatchObject({ mapView: 'relief' });
     expect(parseSettings(JSON.stringify({ mapView: 'classic', mapQuality: 'light' }))).toMatchObject({ mapView: 'classic', mapQuality: 'light' });
     expect(parseSettings(JSON.stringify({ mapView: 'hologram' }))).toEqual(defaultGameSettings());
   });

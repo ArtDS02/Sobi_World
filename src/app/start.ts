@@ -12,7 +12,7 @@ import { createFarmView, type FarmView } from '../areas/farm/scene/farmView';
 import { noEffects } from '../areas/farm/scene/feedback/effects';
 import { createFeedbackDirector, type FeedbackDirector } from '../areas/farm/scene/feedback/FeedbackDirector';
 import { PLAZA_ID } from '../core/player/player';
-import { createDisplay, mapLookOf } from './display';
+import { createDisplay, mapLookOf, warmPaintedMaps } from './display';
 import { createSettingsStore } from '../core/settings/settings';
 import type { PanelId } from '../ui/components/popup';
 import { renderWorldPrompt } from '../ui/components/worldPrompt';
@@ -259,7 +259,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         [plaza, garden, aquarium, cloud, adventure, new BattleScene({ read: () => overlays.adventureUi.battleStage(), image: manifestImages(assets.registry) })],
         trial?.reviewFps,
       );
-      const view = farmView;
+      const view = warmPaintedMaps(settings, farmView);
       loadingFlow.watchPlaza(view);
       map2dDev?.attach(view.game(), { read: () => overlays.adventureUi.sceneState(), input, paused: () => host.paused(), reduceMotion: () => host.reduceMotion() });
       bindGardenStage({ enter: () => view.showScene(GARDEN_SCENE_KEY), exit: () => view.sleepScene(GARDEN_SCENE_KEY) });

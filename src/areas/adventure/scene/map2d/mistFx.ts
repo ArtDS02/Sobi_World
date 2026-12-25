@@ -6,7 +6,7 @@ import { FX_KEYS } from './fxTextures';
 
 const MIST_PIPELINE = 'M2dMist';
 
-const FRAG = `#define SHADER_NAME M2D_MIST_FS
+export const MIST_FRAG = `#define SHADER_NAME M2D_MIST_FS
 #ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
@@ -56,7 +56,7 @@ interface MistData {
 
 class MistPipeline extends Phaser.Renderer.WebGL.Pipelines.SinglePipeline {
   constructor(game: Phaser.Game) {
-    super({ game, fragShader: FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
+    super({ game, fragShader: MIST_FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
   }
 
   override onBind(gameObject?: Phaser.GameObjects.GameObject) {

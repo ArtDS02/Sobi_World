@@ -26,6 +26,7 @@ import { ObjectFx } from './objectFx';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
+import { precompileShaders } from './shaderPrecompile';
 import { StateLayer, type ThingReport } from './stateLayer';
 import { WATER_DEPTH, WaterLayer, type WaterMode } from './waterLayer';
 
@@ -139,7 +140,7 @@ export class Map2dRenderer implements MapRenderer {
     const generation = this.generation;
     const t0 = performance.now();
     this.loading = true;
-    void this.pictures.decodeAll().then(({ pictures, missing }) => {
+    void Promise.all([this.pictures.decodeAll(), precompileShaders(this.scene.game)]).then(([{ pictures, missing }]) => {
       if (generation !== this.generation) {
         // Left while decoding: none of it reached Phaser.
         for (const bitmap of pictures.values()) bitmap.close();

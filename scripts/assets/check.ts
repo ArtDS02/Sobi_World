@@ -271,6 +271,8 @@ export function checkAssets(
   // No orphan files (dotfiles such as .gitkeep are ignored).
   for (const file of walk(root)) {
     if (file.split(/[\\/]/).pop()!.startsWith('.')) continue;
+    // The painted maps come as packs, not as manifest rows (tests/unit/map2dShipped.test.ts checks them).
+    if (/[\\/]maps2d[\\/]map_\w+[\\/](scene\.json|pictures\.bin)$/.test(file)) continue;
     if (!referenced.has(file))
       errors.push(`orphan file: ${relative(root, file).replace(/\\/g, '/')}`);
   }

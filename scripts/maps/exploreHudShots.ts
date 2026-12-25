@@ -1,5 +1,5 @@
 // `npx tsx scripts/maps/exploreHudShots.ts --base http://localhost:5197 --userData <temp dir the dev server runs on> --out <dir> [--states s-idle,s-coin,...]
-// [--view classic|diorama] [--m2d] [--baseline] [--gpu] [--size 1024x640]`: takes the REAL game's exploration HUD pictures (1600 x 900 unless --size) for the explore-hud-minimal task
+// [--view classic|relief] [--m2d] [--baseline] [--gpu] [--size 1024x640]`: takes the REAL game's exploration HUD pictures (1600 x 900 unless --size) for the explore-hud-minimal task
 // (docs/agent-loop/explore-hud-minimal/design.md §A) and writes `<out>/report.json`. Start the dev server with
 // `UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort` (the dir must lie inside the temp folder: the script edits its save).
 // Each state starts from the same normalised save (coins, level, chests, one pig), so two runs are comparable.
@@ -34,7 +34,7 @@ const has = (name: string) => process.argv.includes(`--${name}`);
 const BASELINE = has('baseline');
 const OUT = arg('out', join(process.cwd(), 'art_inbox', 'explore_hud', BASELINE ? 'baseline' : 'run'));
 const BASELINE_DIR = arg('baselineDir', join(process.cwd(), 'art_inbox', 'explore_hud', 'baseline'));
-const VIEW = arg('view', 'diorama');
+const VIEW = arg('view', 'relief');
 const ROOT = arg('base', 'http://localhost:5197');
 const BASE = ROOT + (has('m2d') ? '/?dev&m2d' : '');
 const MAP = 'map_forest_edge';

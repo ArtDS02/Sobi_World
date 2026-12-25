@@ -23,7 +23,7 @@ const arg = (name: string, fallback: string) => {
 const has = (name: string) => process.argv.includes(`--${name}`);
 const BASE = arg('base', 'http://localhost:5197');
 const USER = arg('userData', '');
-const VIEW = arg('view', 'diorama');
+const VIEW = arg('view', 'relief');
 const OUT = arg('out', join(process.cwd(), 'art_inbox', 'game_forest'));
 /** `--at 23,11`: puts the trip's party on that tile first; `--battle`: then walks (`--key`, default KeyA = west) into the group there, flees and looks at the map again. */
 const AT = arg('at', '');

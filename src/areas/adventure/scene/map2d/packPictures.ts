@@ -1,4 +1,4 @@
-// The pack's picture files, fetched once per session as compressed bytes (34 MB for the Deep Forest, not the decoded
+// The pack's picture files, fetched once per session as compressed bytes (up to 5 MB a map, not the decoded
 // pixels), starting as soon as the pack is known (Map2dGate, when the Adventure opens), so entering the map does not
 // wait for 789 requests. On entering, `decodeAll` decodes them with createImageBitmap (off the main thread, in parallel)
 // and the renderer hands the bitmaps to Phaser. The bytes stay for the next entry; the textures still go on `leave`.
@@ -24,9 +24,16 @@ async function pool<T>(items: readonly T[], atOnce: number, job: (item: T) => Pr
   await Promise.all(Array.from({ length: Math.min(atOnce, items.length) }, lane));
 }
 
-async function mapBundle(id: string): Promise<Map<string, Blob> | null> {
+/** Where every picture of a pack comes in one file: beside the scene of a shipped pack; from the dev server for one under review. */
+function bundleUrl(folder: string): string | null {
+  if (/(^|\/)assets\/maps2d\/map_[a-z0-9_]+\/$/.test(folder)) return `${folder}pictures.bin`;
+  const id = import.meta.env.DEV ? /\/dot-codex-20261220-09\/(map_[a-z0-9_]+)\/web\/$/.exec(folder)?.[1] : undefined;
+  return id ? '/__adventure/pack/' + id : null;
+}
+
+async function mapBundle(url: string): Promise<Map<string, Blob> | null> {
   try {
-    const response = await fetch('/__adventure/pack/' + id);
+    const response = await fetch(url);
     if (!response.ok || !response.headers.get('content-type')?.startsWith('application/octet-stream')) return null;
     const bundle = await response.blob();
     // Only read the index into JS. Keep the compressed pictures as slices of one backing blob.
@@ -66,9 +73,9 @@ export class PackPictures {
     // All entries in a bundle arrive together. Only allocate individual
     // promises for legacy servers and missing files fetched independently.
     const folder = urls[0]?.slice(0, urls[0].lastIndexOf('/') + 1);
-    const id = folder && /\/dot-codex-20261220-09\/(map_[a-z0-9_]+)\/web\/$/.exec(folder)?.[1];
-    const bundle = id && urls.every(url => url.slice(0, url.lastIndexOf('/') + 1) === folder)
-      ? mapBundle(id) : Promise.resolve(null);
+    const at = folder ? bundleUrl(folder) : null;
+    const bundle = at && urls.every(url => url.slice(0, url.lastIndexOf('/') + 1) === folder)
+      ? mapBundle(at) : Promise.resolve(null);
     let fallback: Promise<void> | undefined;
     this.prepared = bundle.then(files => {
       const resolvers = new Map<string, (b: Blob | null) => void>();

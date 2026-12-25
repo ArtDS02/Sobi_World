@@ -18,6 +18,14 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Map 2D nhiều lớp vào game thật (decision 106)
+- ✅ 18 map đã phát hành vẽ bằng tranh 2D nhiều lớp, là mặc định; Cài đặt → Kiểu bản đồ đổi về mô hình nổi (Rừng) hoặc 2D cổ điển. Gói ở `public/assets/maps2d/` (~57 MB), tạo bằng `scripts/maps/shipMap2d.ts`.
+- ✅ Hết khựng 2,3–5,8 giây khi vào map lần đầu: shader biên dịch trước ở nền từ Sảnh.
+- 🧪 Chrome ngầm: 18/18 map đủ vật thể, không lỗi trang; đổi ba kiểu bản đồ ngay trong map; qua lại hai map 24 lượt, bộ nhớ không tăng.
+- ⚠️ Chưa kiểm: máy có card đồ họa yếu, bản cài Electron. 23 map của khu mới vẫn ẩn (decision 101).
+- ⚠️ **Lỗi sập chưa rõ nguyên nhân** khi thử bằng Chrome ngầm (5 lần): `docs/maps/LOI_SAP_MAP_2D.md`. Chưa đóng bản phát hành trước khi rõ.
+- 👉 Chủ dự án quyết có mở 23 map khu mới không (cần kiểm cân bằng và save trước).
+
 ### 2026-12-25 — Đưa các hình còn thiếu vào game (batch missing-01)
 - ✅ Nối đủ hình ở mục 2, 3 của `ASSET_TODO.md`: icon kỹ năng, NPC, thương nhân, thời tiết, lễ hội, biến thể quái, tính trạng, công nghệ, drone Aquarium, vòi tưới cấp 6–7, công trình Tinh Tú, chuông, cài đặt, con trỏ hái, nền Vết Nứt (bản tối chủ dự án chọn thêm). Viền dày được làm mảnh trước khi nhập.
 - 🧪 Chụp Chrome ngầm: Sảnh, Garden, Aquarium, Cloud, Farm, trại Adventure, Vết Nứt và các bảng.

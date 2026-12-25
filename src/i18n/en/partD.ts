@@ -144,7 +144,7 @@ export const partD = {
     screenShake: "Screen shake",
     shakeHint: "Turn off if shaking makes you uncomfortable. \"Reduce motion\" turns off all movement.",
     mapView: "Map style",
-    mapViews: { diorama: "Diorama", classic: "Classic 2D" },
+    mapViews: { painted: "Painted (new)", relief: "Diorama (Forest only)", classic: "Classic 2D" },
     mapQuality: "Map quality",
     mapQualities: { auto: "Auto", full: "High", light: "Light" },
     mapSlow: "Using 2D: this device is too slow",

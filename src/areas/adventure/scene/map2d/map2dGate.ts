@@ -1,9 +1,9 @@
-// Whether a content map is drawn by the layered 2D map in the game, and which renderer does it (dev flag only: `?dev&m2d`,
-// logic/map2d/flag.ts). The default pack follows the current map; a map is drawn this way once the pack is checked, names that map
+// Whether a content map is drawn by the layered 2D map in the game, and which renderer does it. The packs of the game lie in
+// assets/maps2d/<map id> (written by scripts/maps/shipMap2d.ts); the dev flag `?dev&m2d` (logic/map2d/flag.ts) reads the ones under
+// review instead. The pack follows the current map; a map is drawn this way once the pack is checked, names that map
 // and has a picture for every state of its objects. The pack's picture files start loading right then (PackPictures), so the
-// first entry into the map does not wait for them all. Anything else (no flag, a pack that is still loading, a wrong pack, pictures
-// that did not load) is the classic drawing, with a console.warn on the first refusal. A build has none of this: the dynamic
-// import sits behind import.meta.env.DEV.
+// first entry into the map does not wait for them all. Anything else (a pack that is still loading, a wrong pack, pictures
+// that did not load) is the classic drawing, with a console.warn on the first refusal.
 import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { trialMap } from '../../logic/config/reviewScope';
@@ -15,6 +15,9 @@ import type { MapRenderer } from '../mapRenderer';
 import type { Walker } from '../walker';
 import type { Map2dDeps, Map2dRenderer } from './map2dRenderer';
 import { PackPictures } from './packPictures';
+
+/** How long the first look at a map waits for its pack before the classic drawing stands in. */
+const WAIT_MS = 2500;
 
 type Ctor = new (scene: Phaser.Scene, walker: Walker, deps: Map2dDeps, pack: Pack, pictures: PackPictures) => Map2dRenderer;
 
@@ -30,35 +33,45 @@ export class Map2dGate {
   private requested = '';
   private waitUntil = 0;
 
-  // Review only. Avoid baking the full classic ground just to discard it
-  // a frame later. A slow server still gets the usual playable fallback.
-  get pendingReview(): boolean {
+  // Avoid baking the full classic ground just to discard it a frame
+  // later. A slow disk still gets the usual playable fallback.
+  get pending(): boolean {
     return this.waitUntil > 0 && performance.now() < this.waitUntil;
   }
 
-  get enabled(): boolean {
+  /** The dev flag asks for the packs under review. */
+  get flagged(): boolean {
     return this.base !== null;
   }
 
+  /** The Adventure opens: the drawing code and its shaders get ready while the player is still at the camp. */
+  warm(game: Phaser.Game) {
+    void import('./shaderPrecompile').then((m) => m.precompileShaders(game)).catch(() => undefined);
+  }
+
   private select(map: AreaMap) {
-    if (!import.meta.env.DEV || !this.base || this.selectedId === map.id) return;
+    if (this.selectedId === map.id) return;
     this.selectedId = map.id;
+    if (!import.meta.env.DEV || !this.base) return this.request(`assets/maps2d/${map.id}`, 'scene.json', WAIT_MS);
     const base = this.base === DEFAULT_PACK_BASE
       ? '/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/' + map.id + '/web'
       : this.base;
+    const own = trialMap() && this.base === DEFAULT_PACK_BASE;
+    this.request(base, own && Object.hasOwn(scope.connections, map.id) ? 'scene-review.json' : 'scene.json', own ? 500 : 0);
+  }
+
+  private request(base: string, filename: string, waitMs: number) {
     if (base === this.requested) return;
     this.requested = base;
     this.pack = null;
     this.renderer = null;
     this.pictures = null;
     this.refused.clear();
-    const review = trialMap() && this.base === DEFAULT_PACK_BASE && Object.hasOwn(scope.connections, map.id);
-    this.waitUntil = trialMap() && this.base === DEFAULT_PACK_BASE ? performance.now() + 500 : 0;
-    void this.prepare(base, review ? 'scene-review.json' : 'scene.json');
+    this.waitUntil = waitMs ? performance.now() + waitMs : 0;
+    void this.prepare(base, filename);
   }
 
   private async prepare(base: string, filename: string) {
-    if (!import.meta.env.DEV) return;
     try {
       const raw: unknown = JSON.parse(await (await fetch(`${base}/${filename}`)).text());
       const result = parsePack(raw);
@@ -78,7 +91,7 @@ export class Map2dGate {
 
   /** True when `map` is drawn by the layered 2D map now. */
   wants(map: AreaMap): boolean {
-    if (import.meta.env.DEV) this.select(map);
+    this.select(map);
     if (!this.pack || !this.Renderer || this.renderer?.failedIds.has(map.id)) return false;
     let fits = this.refused.get(map.id);
     if (fits === undefined) {
