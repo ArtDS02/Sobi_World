@@ -54,6 +54,8 @@ Xếp theo mức người chơi dễ thấy.
 - Dòng khác: `skill_nh_whirlpool`, `skill_nh_rising_tide`, `skill_tg_spike_barrage`, `skill_tg_iron_oath`, `skill_qs_boulder_roll`, `skill_qs_dust_cloud`, `skill_qt_prism`, `skill_qt_dawn_spear`
 - Quái: `skill_e_glare`, `skill_e_halo_burst`, `skill_e_prism_lance`, `skill_e_void_touch`, `skill_e_rift_pulse`, `skill_e_null_gaze`, `skill_e_tide_slap`, `skill_e_whirlpool`, `skill_e_shield_bash`, `skill_e_spike_volley`, `skill_e_boulder_toss`, `skill_e_sand_veil`
 
+**Prompt đã viết cho mọi ảnh ở mục 2 và 3** (2026-12-25): batch `missing-01`, 18 ảnh Gemini = 88 hình, trang có nút chép `asset/batches/missing-01.html`, sửa ở `scripts/art/prompts/missing_art.py`. Riêng `fx_water_ripple` không cần vẽ: vòng sóng do `aquariumFxTextures.ts` vẽ luôn.
+
 8 icon đầu của hai nhóm trên cùng (sheet K5, CP2) đã có prompt nhưng lượt vẽ cũ hỏng: vẽ lại, không vẽ dải cỏ, không lặp hàng.
 
 ## 3. Icon bổ sung (18)
