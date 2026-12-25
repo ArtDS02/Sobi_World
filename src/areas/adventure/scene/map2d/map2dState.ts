@@ -1,5 +1,12 @@
 // What `window.map2dGame.state()` tells a script (map2dRenderer.ts fills it).
 
+export interface Map2dDeps {
+  reduceMotion(): boolean;
+}
+
+/** The middle of the party's feet (the leader and those behind). */
+export const middleOf = (a: { x: number; y: number }, rest: readonly { x: number; y: number }[]) => rest.reduce((m, f) => ({ x: m.x + f.x / (rest.length + 1), y: m.y + f.y / (rest.length + 1) }), { x: a.x / (rest.length + 1), y: a.y / (rest.length + 1) });
+
 /** What `window.map2dGame.state()` tells a script. */
 export interface Map2dState {
   active: boolean;

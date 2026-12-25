@@ -189,7 +189,9 @@ export function stepScript(p: Readonly<PlayingStep>, sides: ReadonlyMap<string, 
         continue;
       }
     }
-    run(c, actionScript(id), r.at, k, r.unit, [], look);
+    // A monster's fall is drawn by the cleansing (battlePlan `purify`); the knock-out script keeps only its sound for it.
+    const acts = actionScript(id);
+    run(c, id === 'ko' && sides.get(r.unit) === 'enemy' ? acts.filter((a) => a.do === 'sound') : acts, r.at, k, r.unit, [], look);
   }
   for (const mk of m.marks) {
     if (mk.kind === 'reaction') run(c, BATTLE_FX.elementReactions[mk.id] ?? [], mk.at, k, mk.unit, [], neutral);

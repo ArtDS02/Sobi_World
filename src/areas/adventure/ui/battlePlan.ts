@@ -7,6 +7,7 @@
 import { spellGlyph } from './spellClock';
 import type { BattleLook, ReactionFx } from '../../../../content/schemas/adventure/battleFx';
 import { BATTLE_FX } from '../logic/config/content';
+import { PURIFY_MS } from '../scene/battle/purifyPlan';
 import { ENTER_MS, type PlayingStep } from './battleFxView';
 import { stepScript, type ScriptCue } from './battleScript';
 import { lookOf, skillFx } from './motionProfiles';
@@ -36,6 +37,8 @@ export type FxCue = { at: number } & (
   | { kind: 'afterimage'; unit: string }
   /** An act of a script (decision 044). */
   | { kind: 'act'; cue: ScriptCue }
+  /** A monster's cleansing as it falls (decision 104), `dur` ms. */
+  | { kind: 'purify'; unit: string; dur: number }
   /** Reduced motion (ANIM-111): a steady ring on the ground for `dur` ms marks who acts (`actor`) and who the blow is for (`target`). */
   | { kind: 'still'; unit: string; look: BattleLook; dur: number; role: 'actor' | 'target' }
 );
@@ -118,7 +121,9 @@ export function stepPlan(p: Readonly<PlayingStep>, sides: ReadonlyMap<string, 'a
           add({ at: r.at, kind: 'fx', unit: r.unit, refs: reactionFx(r.kind), tint: null });
           break;
         case 'ko':
-          add({ at: r.at, kind: 'fx', unit: r.unit, refs: reactionFx('ko'), tint: null });
+          // A beaten monster is cleansed instead of puffing away (decision 104 §1); reduced motion has neither (ANIM-111).
+          if (sides.get(r.unit) === 'enemy') add({ at: r.at, kind: 'purify', unit: r.unit, dur: PURIFY_MS * p.motion.speed });
+          else add({ at: r.at, kind: 'fx', unit: r.unit, refs: reactionFx('ko'), tint: null });
           break;
         default:
           break;

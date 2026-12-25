@@ -183,7 +183,7 @@ export class BattleScene extends Phaser.Scene {
       this.holdUntil = 0;
     }
     // Slow motion (screenFx.slowMo) stretches the stage's clock: cues, poses, tweens, particles all read it; reduced motion has none.
-    this.fx.stage3d?.setMode(s.effects ?? 'full');
+    this.fx.setEffects(s.effects ?? 'full');
     const scale = s.reduce ? 1 : this.fx.screen.timeScale(now);
     this.lost += Math.min(50, now - (this.stageLast || now)) * (1 - scale);
     this.stageLast = now;
@@ -244,6 +244,7 @@ export class BattleScene extends Phaser.Scene {
         u.id,
         {
           side: u.side,
+          boss: u.boss,
           width: u.width,
           height: u.height,
           feet: u.feet,

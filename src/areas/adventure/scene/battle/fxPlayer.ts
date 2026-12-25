@@ -11,6 +11,8 @@ import { ActPlayer } from './fxActs';
 import { ghostImages, type Ghost } from './fxGhosts';
 import { AIR_DEPTH, GROUND_DEPTH, Bursts, type BurstSpot } from './fxBursts';
 import { playStroke } from './fxStrokes';
+import { purifyFx } from './fxPurify';
+import { purifyPlan, type EffectsLevel } from './purifyPlan';
 import { ScreenFx } from './screenFx';
 import { Stage3d } from './vfx3d/stage3d';
 import { CIRCLE_KEY, PILLAR_KEY, shapeKey } from './fxTextures';
@@ -29,6 +31,7 @@ export interface FxAnchor extends BurstSpot {
   ghosts?: () => Ghost[];
   /** Where a named part of its puppet is now (`mouth`, `tail`: the rig's anchors), null when it has none. */
   part?: (name: string) => { x: number; y: number } | null;
+  boss?: boolean | undefined;
 }
 export interface Timed {
   age: number;
@@ -56,6 +59,7 @@ export class FxPlayer {
   private dim: Phaser.GameObjects.Rectangle;
   private flashRect: Phaser.GameObjects.Rectangle;
   private dimTo = 0;
+  private effects: EffectsLevel = 'full';
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -88,6 +92,12 @@ export class FxPlayer {
     this.dimTo = 0;
     this.dim.setAlpha(0);
     this.flashRect.setAlpha(0);
+  }
+
+  /** The player's effects setting: how much the 3D layer and the cleansing draw. */
+  setEffects(level: EffectsLevel) {
+    this.effects = level;
+    this.stage3d?.setMode(level);
   }
 
   private add(dur: number, step: Timed['step'], done?: () => void) {
@@ -172,6 +182,14 @@ export class FxPlayer {
         const a = unitOf(cue.unit);
         if (!a) return;
         for (const ref of cue.refs) this.bursts.play(ref, a, { mirror: a.side === 'enemy', tint: cue.tint });
+        return;
+      }
+      case 'purify': {
+        const a = unitOf(cue.unit);
+        const plan = a && purifyPlan(this.effects, a.boss);
+        if (!a || !plan) return;
+        const fx = purifyFx(this.scene, a, plan);
+        this.add(cue.dur, (t) => fx.step(t), () => fx.destroy());
         return;
       }
       case 'act':
