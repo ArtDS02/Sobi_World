@@ -1,19 +1,21 @@
 // Preload shared scene art and report the file loader's progress to the app. Failed files use fallbacks.
 import * as Phaser from 'phaser';
-import { BREEDS } from '../../logic/config/breeds';
 import { SCENE_KEYS } from '../config/phaser';
-import { farmLoadList, fxAnimKey, type LoadList, type SheetItem } from '../view/textureKeys';
+import { registerLateArt } from '../../../../ui/world/lateArt';
+import { farmLoadList, fxAnimKey, lateArtUrls, type LoadList, type SheetItem } from '../view/textureKeys';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { farmSeason } from '../state/seasonClock';
 
 /** Queue a load list; returns how many files were queued. */
 export function queueLoadList(load: Phaser.Loader.LoaderPlugin, list: LoadList): number {
-  for (const i of list.images) load.image(i.key, i.url);
+  // A pig may be in already: it walks in the Adventure's party (ui/world/lateArt.ts).
+  const images = list.images.filter((i) => !load.textureManager.exists(i.key));
+  for (const i of images) load.image(i.key, i.url);
   for (const j of list.json) load.json(j.key, j.url);
   for (const sh of list.sheets) {
     load.spritesheet(sh.key, sh.url, { frameWidth: sh.frameWidth, frameHeight: sh.frameHeight });
   }
-  return list.images.length + list.json.length + list.sheets.length;
+  return images.length + list.json.length + list.sheets.length;
 }
 
 /** One looping animation per multi-frame fx that loaded (missing files keep the fallback). */
@@ -51,8 +53,9 @@ export class PreloadScene extends Phaser.Scene {
     const season = farmSeason(this.deps.now(), this.bridge.seasonPreview);
     warnLoadErrors(this.load);
 
-    const artIds = Object.values(BREEDS).map((b) => b.artId);
-    this.list = farmLoadList(this.deps.assets, artIds, season); // only this season's variants (SE-1)
+    registerLateArt(this.game, lateArtUrls(this.deps.assets));
+    // The pigs' pictures (about 1 MB each in memory, three per species) are loaded by the farm, for the species it has (PigArt).
+    this.list = farmLoadList(this.deps.assets, [], season); // only this season's variants (SE-1)
     queueLoadList(this.load, this.list);
     this.load.on(Phaser.Loader.Events.PROGRESS, this.deps.onLoadProgress);
     this.load.once(Phaser.Loader.Events.COMPLETE, () =>

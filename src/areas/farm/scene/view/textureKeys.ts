@@ -8,6 +8,7 @@ import type { SeasonId } from '../../../../core/config/seasons';
 import { isSeasonFile, seasonFile } from '../../../../core/engine/season';
 
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
+import { isLateArt } from '../../../../ui/world/lateArt';
 
 export { FALLBACK_PROP_KEY, textureKey };
 
@@ -59,6 +60,10 @@ const BATTLE_ONLY = [
 ];
 const battleOnly = (url: string) => BATTLE_ONLY.some((dir) => url.startsWith(dir));
 
+/** Where the pictures loaded late are (id → url, see lateArt.ts). */
+export const lateArtUrls = (assets: AssetRegistry): Map<string, string> =>
+  new Map(assets.entries().flatMap((e) => (isLateArt(e.id) ? [[e.id, assets.url(e.id) ?? ''] as const] : [])));
+
 /** Files of a species art row the farm draws: idle, optional sleep and wake frames (PS-1). */
 export const PIG_FRAMES = ['asset', 'sleep', 'wake'] as const;
 
@@ -96,7 +101,7 @@ export function seasonLoadList(assets: AssetRegistry, season: SeasonId): LoadLis
 }
 
 /**
- * Environment, structures, props (all trough states), fx, ui icons, plus the given pig art rows.
+ * Environment (not the areas' paintings, see lateArt.ts), structures, props (all trough states), fx, ui icons, plus the given pig art rows.
  * Of the seasonal variants only `season`'s are loaded (none when omitted).
  */
 export function farmLoadList(
@@ -111,6 +116,7 @@ export function farmLoadList(
   for (const entry of assets.entries()) {
     if (!FARM_SECTIONS.has(entry.section)) continue;
     if (entry.id === 'bg_loading_world') continue; // decoded by the DOM loading screen
+    if (isLateArt(entry.id)) continue;
     for (const file of Object.keys(entry.files)) {
       if (SKIPPED_FILES.has(file)) continue;
       if (isSeasonFile(file) && (!season || file !== seasonFile(season))) continue;

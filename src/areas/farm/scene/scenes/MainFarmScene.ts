@@ -71,10 +71,15 @@ export class MainFarmScene extends Phaser.Scene {
     super(SCENE_KEYS.farm);
   }
 
-  create() {
-    if (this.deps.deferPigFallbacks) ensurePigFallbacks(this);
+  preload() {
     this.layout = visibleLayout(FARM_LAYOUT);
     this.art = new PigArt(this, this.deps.assets, () => this.bridge.refresh());
+    const now = this.deps.now();
+    this.art.queue((this.deps.store.getSnapshot().save?.pigs ?? []).map((p) => pigView(p, now, this.layout, this.deps.assets).artId));
+  }
+
+  create() {
+    if (this.deps.deferPigFallbacks) ensurePigFallbacks(this);
     this.pigEnv = {
       layout: this.layout,
       troughX: () => this.trough?.x ?? null,

@@ -20,7 +20,7 @@ if (process.argv.includes('--release')) {
     Array.isArray(v) ? (v as { id: string; status: string; kind?: string; credit?: string }[]) : [],
   );
   const placeholders = rows.filter((r) => r.status === 'placeholder').map((r) => r.id);
-  const uncredited = rows.filter((r) => r.kind && !r.credit).map((r) => r.id); // audio rows
+  const uncredited = rows.filter((r) => (r.kind === 'music' || r.kind === 'sfx') && !r.credit).map((r) => r.id);
   if (placeholders.length > 0 || uncredited.length > 0) {
     if (placeholders.length > 0) {
       console.error(`placeholder (${placeholders.length}): ${placeholders.join(', ')}`);

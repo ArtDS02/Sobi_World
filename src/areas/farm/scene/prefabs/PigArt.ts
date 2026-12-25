@@ -1,5 +1,5 @@
-// Pig art that is not in the preload list (R12A): loaded on demand, its anchors parsed once, and freed again
-// once no pig wears it. Preloaded breed defaults are never freed.
+// The pictures of the species on the farm: those of the save are queued before the scene opens, a newcomer's when it arrives. The
+// anchors are parsed once, and all of it is freed again once no pig wears it (R12A).
 import * as Phaser from 'phaser';
 import { parseAnchors, type Anchors } from '../../../../core/assets/anchors';
 import type { AssetRegistry } from '../../../../core/assets/registry';
@@ -8,7 +8,7 @@ import { anchorsKey, artLoadList, artTextureKeys } from '../view/textureKeys';
 
 export class PigArt {
   private readonly anchors = new Map<string, Anchors>();
-  /** Pig art rows whose files were requested after preload (loaded once, failures fall back). */
+  /** Pig art rows whose files were requested (loaded once, failures fall back). */
   private readonly requested = new Set<string>();
 
   constructor(
@@ -17,6 +17,14 @@ export class PigArt {
     /** Called when a late load finishes: the scene re-syncs to show it. */
     private readonly loaded: () => void,
   ) {}
+
+  /** Called from the scene's preload(): the loader starts by itself, and the scene opens with these ready. */
+  queue(artIds: Iterable<string>) {
+    for (const artId of new Set(artIds)) {
+      this.requested.add(artId);
+      queueLoadList(this.scene.load, artLoadList(this.assets, artId));
+    }
+  }
 
   /** Pig art missing after preload: load it once, then `loaded`. */
   request(artId: string) {

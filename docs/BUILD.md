@@ -10,7 +10,7 @@ Node.js 22+ và `npm ci` đã chạy. Build cần mạng **một lần** để `
 | Lệnh | Làm gì |
 |---|---|
 | `npm run check` | Cổng chất lượng: typecheck, lint, guard kiến trúc, asset, toàn bộ unit test. Phải xanh trước khi build. |
-| `npm run build` | Typecheck + build game (`dist/`) + build tiến trình chính Electron (`dist-electron/`). |
+| `npm run build` | Typecheck + build game (`dist/`) + build tiến trình chính Electron (`dist-electron/`) + nén ảnh trong `dist/` sang WebP (`scripts/build/shrinkArt.py`, cần Python + Pillow; ảnh gốc ở `public/` giữ nguyên). |
 | `npm run dist:win` | `build` → đóng gói installer NSIS → `verify:build` → `verify:installer`. Một lệnh ra bản cài đã kiểm. |
 | `npm run verify:build` | Chỉ kiểm `dist/`, `dist-electron/`: không Admin, không dấu vết dev, không URL ngoài. |
 | `npm run verify:installer` | Kiểm `release/win-unpacked` (cần `dist:win` trước): nội dung `app.asar` + chạy `SobiWorld.exe` trên thư mục dữ liệu tạm. |

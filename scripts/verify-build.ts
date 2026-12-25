@@ -2,6 +2,7 @@
 // the packed app.asar of release/win-unpacked. Part of `npm run dist:win`.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import { parseManifest } from '../src/core/assets/manifestSchema';
 import { checkPackage, isTextPath, type BuildFile } from './build/checks';
 
 const walk = (root: string, dir = root): BuildFile[] =>
@@ -25,6 +26,14 @@ const files = [
   { path: 'package.json', text: readFileSync('package.json', 'utf8') },
 ];
 problems.push(...checkPackage(files));
+
+// The build rewrites the picture list (shrinkArt.py): the game must still read it, and every file it names must be there.
+const list = JSON.parse(readFileSync('dist/assets/manifest/assets.json', 'utf8')) as unknown;
+const parsed = parseManifest(list);
+if (!parsed.ok) problems.push(`the game refuses the built manifest: ${parsed.message.slice(0, 300)}`);
+const packed = new Set(files.map((f) => f.path));
+for (const [, name] of JSON.stringify(list).matchAll(/"([\w./-]+\.(?:png|webp|mp3|ogg|json))"/g))
+  if (!packed.has(`dist/assets/${name}`)) problems.push(`the manifest names a missing file: ${name}`);
 
 if (problems.length > 0) {
   for (const p of problems) console.error(`  ${p}`);

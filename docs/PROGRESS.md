@@ -18,6 +18,14 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Phát hành 1.0: làm nhẹ, nhạc, phim đợt 2 (decision 109)
+- ✅ Bản game 976 → 497 MB: ảnh nén lúc đóng gói, ảnh gốc giữ nguyên. `assets:release` và `verify:build` xanh.
+- ✅ Không nạp hết ảnh từ đầu: bộ nhớ đồ họa ở Sảnh 1.773 → khoảng 930–1.100 MB.
+- ✅ 10 bài nhạc, 9 tiếng mới; 7 phim B02–B04, D01–D04 cùng luật chiếu theo khu, theo trùm.
+- 🧪 Chrome ngầm: đủ 5 khu, đi map, vào trận; bản đóng gói mở được. Phim chiếu trong game, khớp video gốc.
+- ⚠️ Chưa ai nghe nhạc. Chưa kiểm Electron. Tranh 2 của phim D04 hỏng từ nguồn, sửa ở đợt sau.
+- 👉 `docs/agent-loop/release-1-0/STATE.md`.
+
 ### 2026-12-25 — Phim kể chuyện đợt 1 (decision 108)
 - ✅ Trình phát phim trong game và ba phim đầu: A01 (thế giới mới, ở Sảnh), B01 (lần đầu cho heo ăn, ở Farm), C01 (lần đầu vào Adventure). Phụ đề Việt và Anh; tạm dừng, tranh sau, bật tắt tiếng, bỏ qua có tóm tắt.
 - ✅ Save v14 (`story`): phim chưa xem hết thì mở game lại chiếu lại; save cũ không bị chiếu dồn.
