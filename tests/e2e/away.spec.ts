@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { enterFarm, expectQuietLaunch, openDock } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const DAY = 86_400_000;
@@ -20,7 +21,7 @@ test('a farm left for 3 days: quiet launch, hungry pig, the trough opens', async
   const file = join(userData, 'saves', 'save.json');
   try {
     let app = await launch(userData);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await enterFarm(page);
     await page.getByRole('button', { name: 'Bỏ qua' }).click();
     await openDock(page);
@@ -37,7 +38,7 @@ test('a farm left for 3 days: quiet launch, hungry pig, the trough opens', async
     writeFileSync(file, JSON.stringify(save));
 
     app = await launch(userData);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expectQuietLaunch(page);
     await enterFarm(page);
     await page.locator('.c-gauge').click();

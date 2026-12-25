@@ -4,6 +4,9 @@
 # tiles is reported and counted by the metrics, which must find none). Pure and deterministic.
 from newmaps_paint import WALK, put
 
+# The travellers of the new areas (decision 107), by the area's short name.
+NPC_EVENT = {"l1": "event_clock_winder", "l2": "event_fountain_keeper", "v4": "event_dream_mender", "s4": "event_cloud_herder", "t1": "event_shell_guide"}
+
 SIDES = {"W": (1, 0), "E": (-1, 0), "N": (0, 1), "S": (0, -1)}  # inward direction of an edge
 FACING = {"E": "right", "W": "left", "N": "up", "S": "down"}
 EXIT_W = 4  # exit rect width (design §G1)
@@ -132,7 +135,7 @@ def place_objects(plan, g, tables, avoid, moves):
                                                                   "gate": f"gate_{sh}_{q['gate']}"}) for q in ob.get("puzzles", [])]
     out["springs"] = [put_point("spring", q, lambda x, y, q=q: {"id": f"spring_{sh}" + (f"_{q['id']}" if "id" in q else ""), "x": x, "y": y})
                       for q in ob.get("springs", [])]
-    out["npcs"] = [put_point("npc", q, lambda x, y, q=q: {"id": f"npc_{sh}_{q['id']}", "x": x, "y": y, "event": f"event_draft_{sh}"})
+    out["npcs"] = [put_point("npc", q, lambda x, y, q=q: {"id": f"npc_{sh}_{q['id']}", "x": x, "y": y, "event": NPC_EVENT[sh]})
                    for q in ob.get("npcs", [])]
     out["lore"] = [put_point("lore", q, lambda x, y, q=q: {"id": f"lore_{sh}_{q['id']}", "x": x, "y": y, "textVi": q["text"]})
                    for q in ob.get("lore", [])]

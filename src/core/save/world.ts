@@ -5,8 +5,9 @@ import { CONTENT } from '../config/content';
 import { goalsSchema, initialGoals, type GoalsState } from '../goals/state';
 import { initialLive, liveSchema, type LiveState } from '../live/state';
 import { newPlayer, playerSchema, type PlayerSave } from '../player/player';
+import { emptyStory, storySchema, type StoryState } from '../story/state';
 
-export const WORLD_SAVE_VERSION = 13;
+export const WORLD_SAVE_VERSION = 14;
 
 export const CURRENCY_VALUES = ['coins', 'gems', 'eventTokens'] as const;
 export type Currency = (typeof CURRENCY_VALUES)[number];
@@ -67,6 +68,8 @@ export interface WorldSave {
   live: LiveState;
   /** Cosmetic unlocks that belong to the player, not to an Area (v13, decision 056): the plot skins forged so far. */
   cosmetics: { plotSkins: string[] };
+  /** The story films waiting to play and already told (v14, decision 108). */
+  story: StoryState;
   settings: WorldSettings;
   /** Area id -> that Area's state; validated by the Area's save spec. */
   areas: Record<string, unknown>;
@@ -104,6 +107,7 @@ export const worldSaveSchema = z.object({
   goals: goalsSchema,
   live: liveSchema,
   cosmetics: z.object({ plotSkins: z.array(z.string().min(1)) }),
+  story: storySchema,
   settings: z.object({
     musicOn: z.boolean(),
     sfxOn: z.boolean(),
@@ -130,6 +134,7 @@ export function emptyWorld(now: number, settings: WorldSettings, firstArea: stri
     goals: initialGoals(now),
     live: initialLive(),
     cosmetics: { plotSkins: [] },
+    story: emptyStory(),
     settings,
     areas: {},
   };

@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { clickPlaza, hoverPlaza } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const launch = (userData: string) => {
@@ -29,7 +30,7 @@ const withTemp = async (run: (dir: string) => Promise<void>) => {
 test('plaza → barn → farm → way out → plaza: a click on a door goes in (decision 025: nobody walks)', async () => {
   await withTemp(async (dir) => {
     const app = await launch(dir);
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.app.is-plaza')).toBeVisible(); // the game opens in the plaza
     await expect(page.locator('.world-prompt')).toHaveCount(0); // no hint until a door is hovered
@@ -58,7 +59,7 @@ test('plaza → barn → farm → way out → plaza: a click on a door goes in (
 test('key settings: only the keys that do something are listed; a rebound key is saved and obeyed after a restart', async () => {
   await withTemp(async (dir) => {
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await page.keyboard.press('Escape'); // the menu key opens the settings
     await expect(page.locator('[data-section="keys"]')).toBeVisible();
@@ -76,7 +77,7 @@ test('key settings: only the keys that do something are listed; a rebound key is
     await app.close();
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await page.waitForTimeout(1000);
     await page.keyboard.press('KeyI'); // the old key does nothing now
@@ -91,7 +92,7 @@ test('key settings: only the keys that do something are listed; a rebound key is
 test('the plaza dock (decision 024): an open Area in one click, a closed one says why', async () => {
   await withTemp(async (dir) => {
     const app = await launch(dir);
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 });
     // A new world: the Cloud is still closed (aria-disabled, yet a click still tells why).
     await page.locator('.plazabar__area--cloud').click({ force: true });

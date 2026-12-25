@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { clickPlaza, expectQuietLaunch, openDock } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const HOUR = 3_600_000;
@@ -21,7 +22,7 @@ test('the aquarium: it opens, feed the fish, leave it for a day, come back and c
   try {
     // A first launch writes a new world; then the world is made level 6+ (farm XP) and the wallet stocked.
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await app.close();
     const seeded = read(dir);
@@ -32,7 +33,7 @@ test('the aquarium: it opens, feed the fish, leave it for a day, come back and c
 
     // The aquarium opens by itself; a click on the tank goes in; feed the whole tank.
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 }); // the plaza scene is up
     await clickPlaza(page, 575, 470);
@@ -70,7 +71,7 @@ test('the aquarium: it opens, feed the fish, leave it for a day, come back and c
     writeFileSync(file(dir), JSON.stringify(away));
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expectQuietLaunch(page);
     await clickPlaza(page, 575, 470);
     await expect(page.locator('.app.is-aquarium')).toBeVisible({ timeout: 20_000 });

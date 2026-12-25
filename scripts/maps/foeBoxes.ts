@@ -110,7 +110,6 @@ export function thingPics(map: AreaMap): ThingPic[] {
   return Object.entries(things[map.id] ?? {}).flatMap(([id, t]) => {
     if (t.mask === null) return [];
     const chest = t.kind === 'chest' ? map.chests.find((c) => c.id === id) : undefined;
-    // The released world has not every exit of the picture.
     if (t.kind === 'exit' && !map.exits.some((e) => e.id === id)) return [];
     const [x, y] = chest ? [chest.x * Q + Q / 2, (chest.y + 1) * Q] : t.at;
     return [{ id, kind: t.kind, mask: masks[t.mask]!, x: x!, y: y! }];

@@ -4,21 +4,22 @@
 // and the others only while it is fit. Since decision 091 nobody has to beat every group, and since decision 103 an area shows as many
 // creatures as its ground has room for, so the first table also falls when an area merely gets fuller.
 // ADVENTURE_MAPS=<maps.json> reads the areas from a copy, to compare before and after an edit.
-// (zone_forest | zone_mountain | zone_ruins, gear none | common | uncommon | rare | epic; the default is the Forest in common gear).
+// (any zone id, gear none | common | uncommon | rare | epic; the default is the Forest in common gear).
 import { readFileSync } from 'node:fs';
 import { mapsFileSchema } from '../content/schemas/adventure/maps';
-import { CLASS_LIST, LINEAGE_LIST, type ClassId, type LineageId } from '../src/areas/adventure/logic/config/content';
+import { CLASS_LIST, LEVEL_RULES, LINEAGE_LIST, ZONES, type ClassId, type LineageId } from '../src/areas/adventure/logic/config/content';
 import { FIT, simulateRuns, type GearTier, type SimMember } from '../src/areas/adventure/logic/battleSim';
-import { mapsForGame } from '../src/areas/adventure/logic/config/reviewScope';
 import { simulateTrips, type Policy } from './economy/tripSim';
 
 const samples = Number(process.argv[2] ?? 80);
 const seed = Number(process.argv[3] ?? 11);
 const zone = process.argv[4] ?? 'zone_forest';
 const gearTier = (process.argv[5] ?? 'common') as GearTier;
-const LEVELS = zone === 'zone_forest' ? [1, 3, 5, 7, 9, 12] : zone === 'zone_mountain' ? [7, 9, 11, 13, 16, 20] : [12, 14, 16, 18, 20, 24];
+const [low, high] = ZONES[zone]!.levels;
+/** From the first level of the zone to a little past its last, never over the cap. */
+const LEVELS = [...new Set([0, 0.2, 0.4, 0.6, 0.8, 1.2].map((k) => Math.min(LEVEL_RULES.maxLevel, Math.round(low + (high - low) * k))))];
 const copy = process.env.ADVENTURE_MAPS;
-const maps = copy ? Object.fromEntries(mapsForGame(mapsFileSchema.parse(JSON.parse(readFileSync(copy, 'utf8')))).maps.map((x) => [x.id, x])) : undefined;
+const maps = copy ? Object.fromEntries(mapsFileSchema.parse(JSON.parse(readFileSync(copy, 'utf8'))).maps.map((x) => [x.id, x])) : undefined;
 const walk = (kind: 'all' | 'sensible', at: number, team: SimMember[], n = samples) => {
   const policy: Policy = { kind };
   return simulateTrips({ zoneId: zone, level: at, team, gear: gearTier, samples: n, seed, policy, ...(maps ? { maps } : {}) });
@@ -47,7 +48,7 @@ for (const [kind, title] of [['all', 'every group on the map'], ['sensible', `th
   }
 }
 
-const level = LEVELS[3]!;
+const level = LEVELS[Math.min(3, LEVELS.length - 1)]!;
 console.log(`\nEvery line × class alone in a mixed team at level ${level} (with a Thiết Giáp tanker and a Nam Hải support):`);
 for (const l of LINEAGE_LIST) {
   const cells = CLASS_LIST.map((c) => walk('all', level, [m('thiet_giap', 'tanker'), m(l.id, c.id), m('nam_hai', 'support')], Math.max(20, samples / 2)).winPercent);

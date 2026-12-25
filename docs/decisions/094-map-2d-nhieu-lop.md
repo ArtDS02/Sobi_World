@@ -1,5 +1,7 @@
 # 094 — Map Adventure chuyển sang 2D nhiều lớp (làm Rừng Sâu trước)
 
+> Từ 2026-12-25 map 2D nhiều lớp là mặc định trong game: xem decision 106.
+
 Ngày: 2026-11-28 · Trạng thái: **hướng đã duyệt** — chủ dự án đi thử góc Rừng Sâu trên `tools/map2d/trial.html`, trả lời
 "Đủ tốt, làm tiếp" cho câu hỏi viết decision và đưa vào map thật. Phạm vi từng bước ở mục "Còn chờ".
 

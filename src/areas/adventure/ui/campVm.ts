@@ -53,6 +53,8 @@ export interface ZoneCardVm {
   /** Discovery in percent (the bar on the card). */
   explorePct: number;
   cleared: string | null;
+  /** The team levels it is made for. */
+  levels: string;
   foes: string;
   /** The elements of its enemies (for the team warning). */
   foeElements: Element[];
@@ -83,6 +85,7 @@ export function zoneCards(world: WorldSave): ZoneCardVm[] {
       explored: t(vi.adventure.camp.explored, { pct: zoneDiscovery(a, z.id).percent }),
       explorePct: zoneDiscovery(a, z.id).percent,
       cleared: a.cleared[z.id] ? t(vi.adventure.camp.cleared, { count: a.cleared[z.id]! }) : null,
+      levels: t(vi.adventure.camp.levels, { from: z.levels[0], to: z.levels[1] }),
       foes: t(vi.adventure.camp.foes, { elements: foeElements.map(elementLabel).join(' ') }),
       foeElements,
       starts: z.maps

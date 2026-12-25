@@ -11,6 +11,8 @@ import { cliffFaces } from '../../src/areas/adventure/scene/mapCliffs';
 import { PROPS } from '../../src/areas/adventure/logic/config/content';
 import { foeBadgeArt, reactionArt, skillArt, statusArt } from '../../src/areas/adventure/ui/vmKit';
 
+/** The areas that have a classic drawing (decision 107: the others are only ever painted). */
+const CLASSIC = MAP_LIST.filter((m) => m.scene);
 const zoneOfMapId = (map: (typeof MAP_LIST)[number]) => map.zoneId.replace(/^zone_/, '');
 const manifest = JSON.parse(readFileSync('public/assets/manifest/assets.json', 'utf8')) as Record<string, { id: string }[] | number>;
 const ids = new Set(Object.values(manifest).flatMap((rows) => (Array.isArray(rows) ? rows.map((r) => r.id) : [])));
@@ -23,7 +25,7 @@ describe('adventure decals', () => {
   });
 
   it('dress every area, never on a wall, a prop or a thing, and only with art the manifest has', () => {
-    for (const map of MAP_LIST) {
+    for (const map of CLASSIC) {
       const decals = decalsOf(map, zoneOfMapId(map));
       expect(decals.length, map.id).toBeGreaterThan(10);
       const blocked = blockedTiles(map);
@@ -93,7 +95,7 @@ describe('the map kit (decision 045)', () => {
     expect(exitArt('ruins', 'stairs', false)).toBe('adv_map_ruins_exit_gate');
     expect(crackArt('forest', 'gate_f2_boulder', false)).toBe('adv_map_mountain_exit_boulder');
     expect(crackArt('ruins', 'gate_r1_wall', true)).toBe('adv_map_ruins_exit_runewall_open');
-    for (const map of MAP_LIST) for (const e of map.exits) for (const open of [true, false]) expect(ids.has(exitArt(zoneOfMapId(map), e.kind, open)!), `${map.id} ${e.id}`).toBe(true);
+    for (const map of CLASSIC) for (const e of map.exits) for (const open of [true, false]) expect(ids.has(exitArt(zoneOfMapId(map), e.kind, open)!), `${map.id} ${e.id}`).toBe(true);
   });
 
   it('the corrupted dressing grows with the corruption, never blocks, and only uses art the manifest has', () => {
@@ -144,7 +146,7 @@ describe('cliff faces (decision 045)', () => {
 
 describe('props along the way (decision 045)', () => {
   it('stand only on wall tiles that touch the way, with art the manifest has', () => {
-    for (const map of MAP_LIST) {
+    for (const map of CLASSIC) {
       const props = wallPropsOf(map, zoneOfMapId(map));
       expect(props.length, map.id).toBeGreaterThan(0);
       for (const p of props) {

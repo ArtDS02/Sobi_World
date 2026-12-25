@@ -2,7 +2,6 @@
 // Only the dev review uses these quads. Keep Phaser in charge of culling, depth,
 // texture units, blending and flushing. No global changes to Image or its pipeline.
 import * as Phaser from 'phaser';
-import { trialMap } from '../../logic/config/reviewScope';
 
 type Matrix = Phaser.GameObjects.Components.TransformMatrix;
 // Phaser's JS renderer uses the camera's matrix and rotation, omitted from its public typings.
@@ -131,7 +130,7 @@ class PackImage extends Phaser.GameObjects.Image {
 }
 
 export function packImage(scene: Phaser.Scene, x: number, y: number, key: string, frame?: string): Phaser.GameObjects.Image {
-  if (import.meta.env.DEV && trialMap() && scene.game.renderer instanceof Phaser.Renderer.WebGL.WebGLRenderer) {
+  if (scene.game.renderer instanceof Phaser.Renderer.WebGL.WebGLRenderer) {
     return scene.add.existing(new PackImage(scene, x, y, key, frame));
   }
   return scene.add.image(x, y, key, frame);

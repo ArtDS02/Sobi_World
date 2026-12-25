@@ -26,9 +26,11 @@ import {
 import { requiredSize } from './sizes';
 import { layoutFileSchema } from '../../content/schemas/farm/layout';
 import { plazaLayoutSchema } from '../../content/schemas/plaza/layout';
+import { CUTSCENES } from '../../src/core/story/content';
 import characterRaw from '../../content/shared/character.json';
 
 import { arenaIssue, battleFrameIssue } from './adventureWebp';
+import { storyPictureIssue } from './storyWebp';
 
 const FEET_TOLERANCE = 0.02;
 const OPAQUE = 16; // alpha above this counts as painted
@@ -170,6 +172,14 @@ export function checkAssets(
     const section = id.startsWith('ui_') ? 'ui' : id.startsWith('bg_') ? 'environment' : 'props';
     need(id, section, 'Sobi Adventure art (GĐ10)');
   }
+  for (const scene of CUTSCENES) {
+    need(scene.music, 'story', `music of film ${scene.id}`);
+    for (const ref of Object.values(scene.art)) {
+      const [id, key = 'asset'] = ref.split(':') as [string, string?];
+      const row = MANIFEST_SECTIONS.flatMap((s) => manifest[s] as Row[]).find((r) => r.id === id);
+      if (!row || !rowFiles(row).some(([k]) => k === key)) errors.push(`film ${scene.id}: no picture "${ref}" in the manifest`);
+    }
+  }
   need(ORDER_BOARD_PROP_ID, 'props', 'order board');
   need(GIFT_PROP_ID, 'props', 'gift box (U06)');
   need(TROUGH_PROP_ID, 'props', 'trough');
@@ -219,15 +229,16 @@ export function checkAssets(
         const name = path.split('/').pop()!;
         const battleFrame = section === 'props' && path.startsWith('props/combat/adventure/') && path.endsWith('.webp');
         const arena = section === 'environment' && path.endsWith('.webp');
+        const story = section === 'story' && path.endsWith('.webp');
         // The manifest schema restricts WebP to these rows and requires an exact id match.
-        if (!FILE_NAME.test(name) && !battleFrame && !arena)
+        if (!FILE_NAME.test(name) && !battleFrame && !arena && !story)
           errors.push(`${row.id}: file name "${name}" is not lowercase snake_case`);
         if (!existsSync(full)) {
           errors.push(`${row.id}: missing file ${path}`);
           continue;
         }
-        if (battleFrame || arena) {
-          const issue = (arena ? arenaIssue : battleFrameIssue)(readFileSync(full));
+        if (battleFrame || arena || story) {
+          const issue = (story ? storyPictureIssue : arena ? arenaIssue : battleFrameIssue)(readFileSync(full));
           if (issue) errors.push(`${row.id}: ${path} ${issue}`);
           continue;
         }
@@ -271,6 +282,8 @@ export function checkAssets(
   // No orphan files (dotfiles such as .gitkeep are ignored).
   for (const file of walk(root)) {
     if (file.split(/[\\/]/).pop()!.startsWith('.')) continue;
+    // The painted maps come as packs, not as manifest rows (tests/unit/map2dShipped.test.ts checks them).
+    if (/[\\/]maps2d[\\/]map_\w+[\\/](scene\.json|pictures\.bin)$/.test(file)) continue;
     if (!referenced.has(file))
       errors.push(`orphan file: ${relative(root, file).replace(/\\/g, '/')}`);
   }

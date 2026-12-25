@@ -5,7 +5,6 @@
 // Tags, Zzz and the glint are the classic map's own (foeMarks.ts); the corruption marks are foeGrowth.ts. Phaser only.
 import { bakedShadow, placeShadow, softShadow, type FoeShadow } from './foeBody';
 import { packImage } from './packImage';
-import { trialMap } from '../../logic/config/reviewScope';
 import * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
 import { hasHalos } from '../../logic/map2d/foeContrast';
@@ -118,7 +117,7 @@ export class ObjectLayer {
       sy: img.scaleY,
       breath: breathOf(g.id, g.kind, g.asleep, g.art),
       shadow,
-      label: foeLabel(scene, g.name, trialMap() ? packKey : undefined),
+      label: foeLabel(scene, g.name, packKey),
       title,
       aura,
       halo: g.disguised || !hasHalos(this.map.zoneId) ? null : foeHalo(scene, img, at, this.pack.width),

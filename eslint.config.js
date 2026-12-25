@@ -38,6 +38,8 @@ export default tseslint.config(
       'coverage',
       'node_modules',
       '.claude',
+      // git-ignored files another tool puts there at run time
+      '.github/modernize',
       // git-ignored art workspace (pilot scripts of the art tools live there)
       'art_inbox',
     ],

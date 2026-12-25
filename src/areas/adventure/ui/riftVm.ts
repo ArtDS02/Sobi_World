@@ -34,6 +34,7 @@ export function riftCard(world: WorldSave, now: number, dayOffsetMs = 0): ZoneCa
     locked: riftOpen(a) ? null : t(vi.adventure.engage.rift.locked, { zone: ZONES[RIFT.requiresCleared]?.nameVi ?? '' }),
     explored: t(vi.adventure.engage.rift.best, { floor: a.rift.best }),
     explorePct: Math.min(100, pctOf(a.rift.best, top)),
+    levels: '',
     cleared: a.rift.day === day && a.rift.dayBest > 0 ? t(vi.adventure.engage.rift.today, { floor: a.rift.dayBest }) : null,
     foes: '',
     foeElements: [...new Set(riftEnemies.filter((e) => !e.tags.includes('boss')).map((e) => e.element))],

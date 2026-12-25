@@ -57,14 +57,14 @@ describe('creatures on guard (decision 103)', () => {
     expect(mapIssues(m)).toEqual([expect.objectContaining({ code: 'guardOffGround', subject: { kind: 'group', id: g.id }, x, y })]);
   });
 
-  it('tells a guard of something that is not there, but not of an exit the released world leaves out', () => {
+  it('tells a guard of something that is not there, an exit of another area too', () => {
     const { m, g } = guarded();
     g.guard!.of = ['chest_gone'];
     expect(found(m)).toEqual(['guardOfNothing']);
-    const hidden = structuredClone(MAP_LIST.find((x) => x.id === 'map_coast_cove')!);
-    expect(hidden.exits.some((e) => e.id === 'exit_n9_east')).toBe(false);
-    expect(hidden.groups.some((x) => x.guard?.of.includes('exit_n9_east'))).toBe(true);
-    expect(found(hidden)).toEqual([]);
+    const cove = structuredClone(MAP_LIST.find((x) => x.id === 'map_coast_cove')!);
+    expect(cove.exits.some((e) => e.id === 'exit_n9_east')).toBe(true);
+    expect(cove.groups.some((x) => x.guard?.of.includes('exit_n9_east'))).toBe(true);
+    expect(found(cove)).toEqual([]);
     m.groups.find((x) => x.guard)!.guard!.of = ['exit_n9_east'];
     expect(found(m), 'the exit of another area').toEqual(['guardOfNothing']);
   });

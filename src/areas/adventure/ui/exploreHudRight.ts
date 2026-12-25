@@ -41,7 +41,7 @@ export interface WhereActions {
   pick(id: HudMenuId): void;
 }
 
-const MENU_ART: Record<HudMenuId, string> = { items: AREA_HUD_ART.items, plaza: AREA_HUD_ART.plaza, settings: AREA_HUD_ART.menu };
+const MENU_ART: Record<HudMenuId, string> = { items: AREA_HUD_ART.items, plaza: AREA_HUD_ART.plaza, settings: 'ui_hud_settings' };
 
 const icon = (id: string, label: string, cls: string): HTMLElement => art(id, cls, '') ?? el('span', { class: `${cls} is-missing`, text: label.slice(0, 1), attrs: { 'aria-hidden': 'true' } });
 

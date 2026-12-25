@@ -94,17 +94,6 @@ def renewed(old, new):
     return {**new, "walk": old["walk"], "walkOpen": old["walkOpen"], "files": {k: Path(v).stem + ".webp" for k, v in new["files"].items()}}
 
 
-def released(name, pack):
-    """The scene of the released game: without the exits that lead to maps still under review (reviewScope.json)."""
-    hidden = set(load(profiles.ROOT / "src/areas/adventure/logic/config/reviewScope.json")["maps"])
-    if name in hidden:
-        return pack
-    gone = {e["id"] for e in objects.content_map(name)["exits"] if e["to"] in hidden}
-    kept = [o for o in pack["objects"] if not (o["kind"] == "exit" and o["id"] in gone)]
-    lost = {o["file"] for o in pack["objects"]} - {o["file"] for o in kept} - {p.get("pic", p["key"]) for p in pack["pieces"]} - {p["key"] for p in pack["pieces"]}
-    return {**pack, "objects": kept, "files": {k: v for k, v in pack["files"].items() if k not in lost}}
-
-
 def swap_in(path, write):
     """`write(temp)` makes the new file beside `path`, then it takes its place. Windows refuses while another program (Git) reads the old
     one, so it is tried again: a pack must never stay half copied."""
@@ -163,7 +152,7 @@ def apply(name, packs, out, new, whole=False):
     names = [n for n in ("scene.json", "scene-review.json") if (web / n).exists()]
     packs_out = {n: (renewed if whole else merged)(load(web / n), new) for n in names}
     if whole and len(packs_out) == 2:
-        packs_out["scene.json"] = released(name, packs_out["scene.json"])
+        packs_out["scene.json"] = packs_out["scene-review.json"]  # one world since decision 107
     before = {v for n in names for v in load(web / n)["files"].values()}
     made = {p.get("pic", p["key"]) for p in new["pieces"] if not p.get("monster")}
     sources = {key: out / "vat" / f"{key}.png" for key in made}

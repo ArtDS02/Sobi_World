@@ -11,6 +11,8 @@ import { unlockGaps, worldDevelopment, worldLevel, type LevelTable, type UnlockG
 import { mulberry32, type Rng } from '../rng';
 import type { AreaSaveSpec, LegacyResult, Raw, SaveCodec } from '../save/migrate';
 import { emptyWorld, type WorldSave, type WorldSettings } from '../save/world';
+import { CUTSCENES } from '../story/content';
+import { newlyDue } from '../story/rules';
 import type { ActionContext } from '../types';
 
 export type { AreaManifest };
@@ -158,7 +160,8 @@ export function createAreaRegistry(
     const first = starting[0] ?? modules[0]!;
     const shell = emptyWorld(ctx.now, settings, first.manifest.id);
     const world = starting.reduce((w, m) => m.init(w, ctx), shell);
-    return { ...world, world: { ...world.world, unlockedAreas: starting.map((m) => m.manifest.id) } };
+    const story = { ...world.story, due: newlyDue(world.story, CUTSCENES, { kind: 'newWorld' }) }; // the opening film (decision 108)
+    return { ...world, story, world: { ...world.world, unlockedAreas: starting.map((m) => m.manifest.id) } };
   }
 
   /** Opens every built Area that is closed and meets its conditions: its first state, its id in `unlockedAreas`. */

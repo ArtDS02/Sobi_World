@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { openFromMenu } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const launch = (userData: string) => {
@@ -17,7 +18,7 @@ test('display settings: large text, easy colors and English survive a restart', 
   const dir = mkdtempSync(join(tmpdir(), 'unin-e2e-display-'));
   try {
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await openFromMenu(page, 'Cài đặt');
     const group = (key: string) => page.locator(`[data-setting="${key}"]`);
@@ -39,7 +40,7 @@ test('display settings: large text, easy colors and English survive a restart', 
     expect(save.settings.language).toBeUndefined(); // a device choice, never part of the world save
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar__btn', { hasText: 'Items' })).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('html')).toHaveAttribute('data-text-size', 'xlarge');
     await expect(page.locator('html')).toHaveAttribute('data-color-mode', 'easy');

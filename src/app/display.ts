@@ -1,5 +1,6 @@
 // The display settings of GĐ13 (text size, colors, language) wired to the settings store: <html> attributes for the
 // stylesheet, and the choice object the settings screen uses.
+import type * as Phaser from 'phaser';
 import type { SettingsStore } from '../core/settings/settings';
 import type { MapLook } from '../areas/adventure/scene/mapLook';
 import type { DisplayChoice } from '../ui/components/displaySettings';
@@ -10,6 +11,18 @@ export const mapLookOf = (settings: SettingsStore, effects: () => MapLook['effec
   quality: settings.getSnapshot().settings.mapQuality,
   effects: effects(),
 });
+
+/** How long the game may settle on the plaza before the painted maps' shaders are made ready in the background. */
+const WARM_AFTER_MS = 2500;
+
+/** Makes the painted maps' shaders ready while the player is still at the plaza, so the first expedition opens at once (decision 106). */
+export function warmPaintedMaps<V extends { game(): Phaser.Game }>(settings: SettingsStore, view: V): V {
+  setTimeout(() => {
+    if (settings.getSnapshot().settings.mapView !== 'painted') return;
+    void import('../areas/adventure/scene/map2d/shaderPrecompile').then((m) => m.precompileShaders(view.game())).catch(() => undefined);
+  }, WARM_AFTER_MS);
+  return view;
+}
 
 export function createDisplay(settings: SettingsStore, flushSave: () => Promise<void>, reload: () => void, mapSlow?: () => boolean): DisplayChoice {
   const show = () => {

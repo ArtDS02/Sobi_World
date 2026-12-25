@@ -98,7 +98,7 @@ export const GARDEN_VIEW = {
   spray: { everyMs: 1500, drops: 7, reach: [60, 120], headY: 0.93, mistEveryMs: 3200, mistPlots: 2 },
   /** The sprinkler grows with its level: its art per level when painted, else the base art drawn a little bigger. */
   sprinklerGrow: 0.07,
-  // Tier 2–5 sprites stand inside the right-hand fence, clear of the Garden menu button.
+  // Tier 2–7 sprites stand inside the right-hand fence, clear of the Garden menu button.
   sprinklerTierInset: 40,
   // The weathered skins put the stake on the grass below the fence and the upper bushes.
   sprinklerSkinDrop: 45,
@@ -108,6 +108,8 @@ export const GARDEN_VIEW = {
     3: { x: 70 / 140, y: 39 / 220 },
     4: { x: 70 / 140, y: 36 / 220 },
     5: { x: 70 / 140, y: 104 / 220 },
+    6: { x: 70 / 140, y: 104 / 220 },
+    7: { x: 70 / 140, y: 74 / 220 },
   } as Partial<Record<number, { x: number; y: number }>>,
   /** A soft colour over the backdrop per zone, so each zone feels its own (index = zone). */
   zoneTints: [0xffffff, 0xfff1d2, 0xffe6d2, 0xe4f5e0, 0xfff6b8, 0xe0d4a8, 0xffd3dc, 0xffddb0, 0xe0e3f8, 0xc4e8f0],
@@ -175,8 +177,8 @@ export function cropStageOf(view: Pick<PlotView, 'stage' | 'share'>): CropStage 
   return view.share < 0.5 ? 'sprout' : 'grow';
 }
 
-/** The landmark picture of zone `z`: the four painted ones repeat round (zones 5–10 have no scene of their own yet, decision 088). */
-export const sceneryForZone = (z: number): string => `scn_garden_landmark_${String((z % 4) + 1).padStart(2, '0')}`;
+/** The landmark picture of zone `z`: one of its own per zone (decision 088). */
+export const sceneryForZone = (z: number): string => `scn_garden_landmark_${String(z + 1).padStart(2, '0')}`;
 
 /**
  * Rank scenery of a garden zone (decision 056), over the backdrop and under the plots: a fence and stepping stones (rank 2),

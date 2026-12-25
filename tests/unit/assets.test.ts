@@ -10,7 +10,7 @@ import manifestJson from '../../public/assets/manifest/assets.json';
 import { parseManifest, type AssetManifest } from '../../src/core/assets/manifestSchema';
 import { createAssetRegistry } from '../../src/core/assets/registry';
 import { pigTexture, troughState, troughUrl } from '../../src/areas/farm/scene/view/farmArt';
-import { AUDIO_KEYS, FX_IDS } from '../../src/core/config/assetIds';
+import { AUDIO_KEYS, FX_IDS, FX_SPRITE_IDS } from '../../src/core/config/assetIds';
 import { SEASON_FX_ART_IDS } from '../../src/areas/farm/scene/config/seasonFx';
 import { BREED_IDS, BREEDS } from '../../src/areas/farm/logic/config/breeds';
 import { loadAssetRegistry, MANIFEST_URL } from '../../src/platform/assetSource';
@@ -53,7 +53,7 @@ describe('manifest v2 (art standard §7.2)', () => {
     expect(m.pigs.length).toBeGreaterThanOrEqual(BREED_IDS.length);
     // Battle VFX (fx/battle/, decision 044) are drawn by the battle scene only; the map overlays (fx/adventure/, decision 045) by the Adventure.
     const shared = m.fx.filter((f) => !f.asset.startsWith('fx/battle/') && !f.asset.startsWith('fx/adventure/'));
-    expect(shared.map((f) => f.id).sort()).toEqual([...FX_IDS, ...SEASON_FX_ART_IDS].sort());
+    expect(shared.map((f) => f.id).sort()).toEqual([...FX_IDS, ...FX_SPRITE_IDS, ...SEASON_FX_ART_IDS].sort());
     expect(m.audio.map((a) => a.id)).toEqual([...AUDIO_KEYS]);
     expect(FARM_LAYOUT.designSize).toEqual({ width: 1600, height: 900 });
   });

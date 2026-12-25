@@ -48,13 +48,9 @@
 }
 
 .notices__icon {
-  width: 1.35rem;
-  height: 1.35rem;
-  fill: #fff6d6;
-  stroke: #5b4590;
-  stroke-width: 1.6;
-  stroke-linejoin: round;
-  stroke-linecap: round;
+  width: 1.9rem;
+  height: 1.9rem;
+  object-fit: contain;
 }
 
 .notices__badge {

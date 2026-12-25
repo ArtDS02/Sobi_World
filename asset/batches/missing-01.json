@@ -1,0 +1,623 @@
+{
+  "id": "missing-01",
+  "area": "world",
+  "title": "Ảnh còn thiếu trong game (ASSET_TODO mục 2, 3)",
+  "decisions": "Prompts stand alone, without a style board: the owner only copies text. Written by scripts/art/prompts/missing_art.py; do not run batch.mjs prep on it.",
+  "sheets": [
+    {
+      "name": "K1",
+      "title": "Icon kỹ năng Hư Không",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_skill_hk_pure_impact",
+          "desc": "a solid round orb hitting from the left with one crisp ring-shaped shock wave and four short impact wedges"
+        },
+        {
+          "stem": "ui_skill_hk_void_veil",
+          "desc": "a hanging curtain of thin cloth with soft folds, its lower half dissolving into small round holes"
+        },
+        {
+          "stem": "ui_skill_hk_phase_shift",
+          "desc": "a simple running rabbit silhouette with two paler shifted copies of itself behind it"
+        },
+        {
+          "stem": "ui_skill_hk_void_vortex",
+          "desc": "a spiral whirlpool with three thick arms turning around a small black hole"
+        },
+        {
+          "stem": "ui_skill_hk_star_fall",
+          "desc": "four small four-pointed stars falling diagonally with short tails"
+        },
+        {
+          "stem": "ui_skill_hk_null_ward",
+          "desc": "a dome-shaped barrier made of one thick empty ring with a small hollow diamond at its centre"
+        }
+      ]
+    },
+    {
+      "name": "K2",
+      "title": "Icon kỹ năng Class và Nước",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_skill_cl_rally",
+          "desc": "warm orange tile: a small triangular war banner on a pole with one bold upward arrow beside it"
+        },
+        {
+          "stem": "ui_skill_cl_channel",
+          "desc": "soft blue tile: two simple paws reaching toward each other, passing a round glowing blue energy drop"
+        },
+        {
+          "stem": "ui_skill_cl_undying",
+          "desc": "golden yellow tile: a red heart with a stitched crack, rising up between two small cream wings"
+        },
+        {
+          "stem": "ui_skill_cl_aura",
+          "desc": "fresh green tile: a small cream shield with a leaf on it, surrounded by two thick golden rings"
+        },
+        {
+          "stem": "ui_skill_nh_whirlpool",
+          "desc": "deep blue tile: a round whirlpool seen from above with three foamy arms and an ancient spiral shell in its centre"
+        },
+        {
+          "stem": "ui_skill_nh_rising_tide",
+          "desc": "sea-green tile: one gentle rising wave lifting a small pink heart on its crest"
+        }
+      ]
+    },
+    {
+      "name": "K3",
+      "title": "Icon kỹ năng Thép, Đá, Ánh Sáng",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_skill_tg_spike_barrage",
+          "desc": "steel-grey tile: four thick steel spikes flying side by side toward the lower right"
+        },
+        {
+          "stem": "ui_skill_tg_iron_oath",
+          "desc": "steel-blue tile: an armoured gauntlet fist held upright in front of a round iron shield"
+        },
+        {
+          "stem": "ui_skill_qs_boulder_roll",
+          "desc": "ochre yellow tile: a big round boulder rolling to the right, with two curved motion lines and small pebbles behind it"
+        },
+        {
+          "stem": "ui_skill_qs_dust_cloud",
+          "desc": "sandy tan tile: a puffy brown dust cloud made of three round swirls with a few pebbles"
+        },
+        {
+          "stem": "ui_skill_qt_prism",
+          "desc": "cream tile: a triangular glass prism, one white ray entering on the left and a fan of seven pastel rainbow bands leaving on the right"
+        },
+        {
+          "stem": "ui_skill_qt_dawn_spear",
+          "desc": "pale gold tile: three golden light spears side by side pointing up in front of a rising half sun"
+        }
+      ]
+    },
+    {
+      "name": "K4",
+      "title": "Icon kỹ năng quái: Ánh Sáng và Hư Không",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_skill_e_glare",
+          "desc": "pale gold tile: one wide-open eye with a blinding eight-pointed flash in its pupil"
+        },
+        {
+          "stem": "ui_skill_e_halo_burst",
+          "desc": "pale gold tile: a thick golden halo ring bursting outward into short wedge-shaped rays"
+        },
+        {
+          "stem": "ui_skill_e_prism_lance",
+          "desc": "pale gold tile: one long faceted crystal lance pointing diagonally to the upper right, with a thin pastel rainbow edge"
+        },
+        {
+          "stem": "ui_skill_e_void_touch",
+          "desc": "dark tile: a pale open paw whose fingertips touch a small star that is crumbling into dots"
+        },
+        {
+          "stem": "ui_skill_e_rift_pulse",
+          "desc": "dark tile: a jagged vertical crack in space with two thick curved pulse waves on each side"
+        },
+        {
+          "stem": "ui_skill_e_null_gaze",
+          "desc": "dark tile: one half-closed eye with an empty hollow ring instead of a pupil"
+        }
+      ]
+    },
+    {
+      "name": "K5",
+      "title": "Icon kỹ năng quái: Nước, Thép, Đất",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_skill_e_tide_slap",
+          "desc": "sky-blue tile: a wave curled into the shape of a slapping flipper, with three water drops"
+        },
+        {
+          "stem": "ui_skill_e_whirlpool",
+          "desc": "deep blue tile: a tall funnel-shaped water spout seen from the side, wide at the top and narrow at the bottom"
+        },
+        {
+          "stem": "ui_skill_e_shield_bash",
+          "desc": "steel-grey tile: a sturdy metal shield tilted and pushing to the right, with three impact wedges at its front edge"
+        },
+        {
+          "stem": "ui_skill_e_spike_volley",
+          "desc": "steel-blue tile: five short steel spikes raining straight down at different heights"
+        },
+        {
+          "stem": "ui_skill_e_boulder_toss",
+          "desc": "ochre yellow tile: a rough angular rock flying in a high arc, with one curved dotted arc line behind it"
+        },
+        {
+          "stem": "ui_skill_e_sand_veil",
+          "desc": "sandy tan tile: three wide wavy ribbons of blowing sand crossing the tile, one above the other"
+        }
+      ]
+    },
+    {
+      "name": "N1",
+      "title": "Chân dung 4 NPC",
+      "board": "item",
+      "grid": [
+        2,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "prop_npc_breeder",
+          "desc": "a kind plump grandmother Muscovy duck: white and dark-brown feathers, a bumpy red face patch around the eyes, small round glasses, a knitted lilac shawl, holding a little straw basket with two speckled eggs"
+        },
+        {
+          "stem": "prop_npc_fisher",
+          "desc": "a dreamy young cream-coloured hen with a small red comb and sleepy half-closed eyes, a wide straw hat with a blue ribbon, a small fishing rod resting on her shoulder"
+        },
+        {
+          "stem": "prop_npc_knight",
+          "desc": "a brave chubby pink pig standing on four legs, a rounded silver breastplate, a short royal-blue cape, a simple open helmet with a small yellow feather, determined happy face, the whole face visible"
+        },
+        {
+          "stem": "prop_npc_merchant",
+          "desc": "a cheerful sandy-brown camel with one hump and long eyelashes, a patterned red and teal travel blanket on the back carrying two rolled carpets and a small copper kettle, a little purple cap"
+        }
+      ]
+    },
+    {
+      "name": "G1",
+      "title": "Cảnh Garden khu 5–10",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "scn_garden_landmark_05",
+          "desc": "a little wooden beehive house on legs surrounded by blooming yellow mustard flowers"
+        },
+        {
+          "stem": "scn_garden_landmark_06",
+          "desc": "a tiny hill of three stacked rice terraces with water and green rice shoots, and a small bamboo water wheel at its side"
+        },
+        {
+          "stem": "scn_garden_landmark_07",
+          "desc": "a small mound covered with strawberry plants full of red berries, with one woven basket of strawberries on top"
+        },
+        {
+          "stem": "scn_garden_landmark_08",
+          "desc": "a pile of three big orange pumpkins with curly vines, leaning on a short wooden wheelbarrow"
+        },
+        {
+          "stem": "scn_garden_landmark_09",
+          "desc": "a wooden post with a large pinwheel of four pastel cloth sails and a small wind chime, tall grass bending at its foot"
+        },
+        {
+          "stem": "scn_garden_landmark_10",
+          "desc": "a stone sundial on a round base with three tall sunflowers growing behind it"
+        }
+      ]
+    },
+    {
+      "name": "S1",
+      "title": "Vòi tưới cấp 6 và 7",
+      "board": "item",
+      "grid": [
+        1,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "bld_sprinkler_l6",
+          "desc": "a lantern-shaped sprinkler tower: four blue pipes around a glass water tank, two rings of small brass nozzles, a domed brass roof with a tiny weather vane shaped like a leaf"
+        },
+        {
+          "stem": "bld_sprinkler_l7",
+          "desc": "the grandest one: a taller two-storey sprinkler tower with two glass tanks one above the other, three rings of small brass nozzles, blue enamel panels with a golden leaf ornament, a crown-shaped brass top holding a round aquamarine crystal"
+        }
+      ]
+    },
+    {
+      "name": "ST",
+      "title": "Garden skin Tinh Tú: máy xay, thùng ủ, vòi tưới",
+      "board": "item",
+      "grid": [
+        1,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "bld_feed_mill_starry",
+          "desc": "a small chubby barn-like feed-mill hut (not a tower): the front wall with a closed plank door and a crescent-shaped window faces the lower left; a steep roof of big rounded violet shingles that continues on the right as a lower lean-to roof; under it a round silver grinding wheel pours golden grain down a short chute into an open sack; three plump cream sacks are stacked at the left corner"
+        },
+        {
+          "stem": "bld_composter_starry",
+          "desc": "a chubby square slatted compost box with its indigo lid open and tilted back, full of soft brown compost with a few green leaves, a small light-blue garden fork leaning on its right side"
+        },
+        {
+          "stem": "bld_sprinkler_starry",
+          "desc": "a slim, perfectly straight, upright indigo water pipe with two golden rings and a round flat sprinkler head on top, standing on a short wooden peg, no tap, no water spraying"
+        }
+      ]
+    },
+    {
+      "name": "R1",
+      "title": "Nền trận Vết Nứt Umbraflux",
+      "board": "item",
+      "grid": [
+        1,
+        1
+      ],
+      "fit": "backdrop",
+      "views": [],
+      "cells": [
+        {
+          "stem": "bg_adventure_rift",
+          "desc": "a battle arena inside a rift between worlds. Far back in the centre a tall jagged crack in the sky glows pale mint and turquoise; around it float broken pieces of forest, mountain and ancient stone ruins on small drifting islands. The sky is a dreamy painted dusk blending lilac, soft pink and light teal, with puffy clouds. Plants with small pastel flowers and curling vines grow at the far left and right edges. In front lies a wide, flat, open floor of pale cream stone slabs with two or three thin glowing turquoise cracks"
+        }
+      ]
+    },
+    {
+      "name": "W1",
+      "title": "Icon thời tiết và icon Cài đặt",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_icon_weather_sunny",
+          "desc": "a round golden sun disc without a face, with eight short chunky rays"
+        },
+        {
+          "stem": "ui_icon_weather_rainy",
+          "desc": "a plump blue-grey rain cloud with three big blue raindrops attached right under it"
+        },
+        {
+          "stem": "ui_icon_weather_foggy",
+          "desc": "a pale lavender-white cloud crossed by two thick rounded wavy fog bands"
+        },
+        {
+          "stem": "ui_icon_weather_snowy",
+          "desc": "a plump pale-blue cloud with one large six-armed snowflake in front of its lower half"
+        },
+        {
+          "stem": "ui_icon_weather_rainbow",
+          "desc": "a thick five-band pastel rainbow arch with a small white cloud at each end, the space under the arch filled with a soft light-blue half circle"
+        },
+        {
+          "stem": "ui_hud_settings",
+          "desc": "a chunky golden-brown gear with eight rounded teeth and a solid cream hub in its centre (no hole)"
+        }
+      ]
+    },
+    {
+      "name": "F1",
+      "title": "Lễ hội, Vé Lễ Hội và chuông",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_fest_harvest",
+          "desc": "a woven cornucopia basket overflowing with a pumpkin, a carrot, corn and a sheaf of wheat, tied with an orange ribbon"
+        },
+        {
+          "stem": "ui_fest_fish",
+          "desc": "a round paper lantern shaped like a chubby orange fish with fins of blue paper ribbons"
+        },
+        {
+          "stem": "ui_fest_flower",
+          "desc": "a round wreath of pink, yellow and lilac flowers with green leaves, its centre filled with one large open pink blossom"
+        },
+        {
+          "stem": "ui_fest_pig",
+          "desc": "a happy pink pig face wearing a small striped party hat and a flower garland"
+        },
+        {
+          "stem": "ui_icon_festival_ticket",
+          "desc": "a cream and coral paper ticket with notched ends, a big golden star in its centre, tilted slightly"
+        },
+        {
+          "stem": "ui_hud_bell",
+          "desc": "a golden hand bell seen from the front, with a small coral bow on top and its clapper showing at the bottom"
+        }
+      ]
+    },
+    {
+      "name": "H1",
+      "title": "Huy hiệu 6 biến thể quái",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_icon_affix_bloodlust",
+          "desc": "crimson red disc: an open fanged mouth with two big fangs"
+        },
+        {
+          "stem": "ui_icon_affix_armored",
+          "desc": "steel-blue disc: a chest armour plate with two rivets"
+        },
+        {
+          "stem": "ui_icon_affix_swift",
+          "desc": "fresh green disc: a winged boot with two short speed lines"
+        },
+        {
+          "stem": "ui_icon_affix_soaked",
+          "desc": "bright blue disc: three water drops of different sizes over one small wave"
+        },
+        {
+          "stem": "ui_icon_affix_corrupted",
+          "desc": "dark violet disc: a jagged crystal shard with thin branching cracks, in light magenta"
+        },
+        {
+          "stem": "ui_icon_affix_golden",
+          "desc": "shining gold disc: a paw print with a small crown above it"
+        }
+      ]
+    },
+    {
+      "name": "D1",
+      "title": "Nút tròn mở thanh chức năng",
+      "board": "item",
+      "grid": [
+        2,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_dock_open_garden",
+          "desc": "leaf-green rim: a small watering can with a green sprout beside it"
+        },
+        {
+          "stem": "ui_dock_open_cloud",
+          "desc": "lilac rim: a fluffy white cloud with one pink flower growing on it"
+        },
+        {
+          "stem": "ui_dock_open_aquarium",
+          "desc": "aqua-blue rim: a chubby orange fish facing right above one small wave"
+        },
+        {
+          "stem": "ui_dock_open_farm",
+          "desc": "warm orange rim: a friendly pink pig head seen three-quarters, facing right"
+        }
+      ]
+    },
+    {
+      "name": "A1",
+      "title": "Aquarium: 2 drone, thức ăn cá và mũi tiêm",
+      "board": "item",
+      "grid": [
+        2,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "prop_drone_aquarium",
+          "desc": "a small friendly delivery drone, aqua-blue body with coral trim and a tiny fish emblem, carrying a round woven basket full of small brown fish-food pellets"
+        },
+        {
+          "stem": "prop_drone_water",
+          "desc": "the same drone, deep-blue body with white trim and a water-drop emblem, carrying a round clear glass flask full of light-blue water"
+        },
+        {
+          "stem": "fx_fish_pellet",
+          "desc": "one single round fish-food pellet, warm brown with a lighter top and tiny green specks, drawn large"
+        },
+        {
+          "stem": "fx_syringe",
+          "desc": "a cute chunky toy-like syringe lying diagonally, needle pointing to the lower left, clear barrel filled with mint-green medicine, coral plunger, a small white heart on the barrel"
+        }
+      ]
+    },
+    {
+      "name": "T1",
+      "title": "Icon tính trạng (1/2)",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_icon_trait_quick_grower",
+          "desc": "green disc: a small sprout with one bold upward arrow"
+        },
+        {
+          "stem": "ui_icon_trait_sweet",
+          "desc": "green disc: a pink heart with a drop of golden honey running down it"
+        },
+        {
+          "stem": "ui_icon_trait_plump",
+          "desc": "green disc: a round chubby pink pig body seen from behind with a curly tail"
+        },
+        {
+          "stem": "ui_icon_trait_cheerful",
+          "desc": "green disc: a laughing round yellow face with closed happy eyes and one music note"
+        },
+        {
+          "stem": "ui_icon_trait_golden_hoof",
+          "desc": "blue disc: one shiny golden pig hoof with a small sparkle shape"
+        },
+        {
+          "stem": "ui_icon_trait_swift_growth",
+          "desc": "blue disc: a tall leafy plant bent by a curl of wind, with two upward arrows"
+        }
+      ]
+    },
+    {
+      "name": "T2",
+      "title": "Icon tính trạng (2/2) và con trỏ thu hoạch",
+      "board": "item",
+      "grid": [
+        2,
+        3
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_icon_trait_lucky_star",
+          "desc": "sky-blue disc: a golden five-pointed star with a four-leaf clover in front of it"
+        },
+        {
+          "stem": "ui_icon_trait_cuddly",
+          "desc": "sky-blue disc: two arms of soft pink fur hugging a red heart"
+        },
+        {
+          "stem": "ui_icon_trait_ancient_blood",
+          "desc": "royal-purple disc: a red blood drop with a golden spiral fossil pattern inside"
+        },
+        {
+          "stem": "ui_icon_trait_spirit_touch",
+          "desc": "royal-purple disc: a pale-blue spirit flame with two gentle closed eyes"
+        },
+        {
+          "stem": "ui_icon_trait_star_born",
+          "desc": "royal-purple disc: a cracked cream egg with a bright golden star rising out of it"
+        },
+        {
+          "stem": "ui_cursor_harvest",
+          "desc": "no disc: a small harvest sickle with a curved silver blade and a short wooden handle, the tip of the blade pointing to the upper left, very simple and bold"
+        }
+      ]
+    },
+    {
+      "name": "C1",
+      "title": "Icon công nghệ",
+      "board": "item",
+      "grid": [
+        2,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "ui_icon_tech_workshop",
+          "desc": "a small chubby honey-wood workbench with a solid front panel (no gaps under it), one big shiny golden gear and one toy-like hammer with a red handle on top"
+        },
+        {
+          "stem": "ui_icon_tech_batch",
+          "desc": "a plump round coral-brick oven like a beehive, made of only a few big rounded bricks, a cheerful orange glow in its arched opening, a short chimney"
+        },
+        {
+          "stem": "ui_icon_tech_kitchen",
+          "desc": "a round light blue-grey cooking pot with creamy orange stew and a wooden ladle, standing on three short honey-coloured logs with one small cute flame"
+        },
+        {
+          "stem": "ui_icon_tech_camp",
+          "desc": "a puffy orange and cream striped tent with its entrance open and a small yellow flag on top, no ropes, no pegs"
+        }
+      ]
+    },
+    {
+      "name": "G0",
+      "title": "Vẽ lại cảnh Garden khu 1–4",
+      "board": "item",
+      "grid": [
+        2,
+        2
+      ],
+      "fit": "each",
+      "views": [],
+      "cells": [
+        {
+          "stem": "scn_garden_landmark_01",
+          "desc": "a cosy stone and wood garden shed with a red tiled roof and a watering can by the door"
+        },
+        {
+          "stem": "scn_garden_landmark_02",
+          "desc": "a friendly scarecrow with a straw hat among three wheat sheaves"
+        },
+        {
+          "stem": "scn_garden_landmark_03",
+          "desc": "a wooden crate full of corn cobs with a tiny windmill on top"
+        },
+        {
+          "stem": "scn_garden_landmark_04",
+          "desc": "a wooden vegetable cart with a green and white striped awning, full of tomatoes and pumpkins"
+        }
+      ]
+    }
+  ]
+}

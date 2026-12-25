@@ -9,7 +9,7 @@
       "nameVi": "Lễ hội thu hoạch",
       "descVi": "Mùa màng bội thu! Thu hoạch cây trồng và giao đơn hàng để nhận Vé Lễ Hội.",
       "area": "sobi_garden",
-      "artId": "prop_animal_duck",
+      "artId": "ui_fest_harvest",
       "startDay": 0,
       "earn": [
         { "event": "crop.harvested", "per": 6, "tokens": 1 },
@@ -21,7 +21,7 @@
       "nameVi": "Lễ hội cá",
       "descVi": "Cả bến cùng ra khơi! Câu cá và thay nước bể để nhận Vé Lễ Hội.",
       "area": "sobi_aquarium",
-      "artId": "prop_animal_hen_cream",
+      "artId": "ui_fest_fish",
       "startDay": 7,
       "earn": [
         { "event": "fish.caught", "per": 2, "tokens": 1 },
@@ -33,7 +33,7 @@
       "nameVi": "Lễ hội hoa",
       "descVi": "Mây trời nở rộ! Hái hoa và nấu potion để nhận Vé Lễ Hội.",
       "area": "sobi_cloud",
-      "artId": "prop_animal_hen_cream",
+      "artId": "ui_fest_flower",
       "startDay": 14,
       "earn": [
         { "event": "flower.harvested", "per": 3, "tokens": 1 },
@@ -45,7 +45,7 @@
       "nameVi": "Lễ hội heo",
       "descVi": "Cả chuồng rộn ràng! Vuốt ve heo, ấp trứng và xuất chuồng để nhận Vé Lễ Hội.",
       "area": "sobi_farm",
-      "artId": "prop_animal_sheep",
+      "artId": "ui_fest_pig",
       "startDay": 21,
       "earn": [
         { "event": "creature.petted", "per": 3, "tokens": 1 },

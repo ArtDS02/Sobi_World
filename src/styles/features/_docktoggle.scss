@@ -42,7 +42,7 @@ $_slide: calc(100% + 16px);
     &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 2px; }
   }
 
-  &__icon { width: 62%; height: 62%; object-fit: contain; filter: drop-shadow(0 2px 0 rgba(50, 40, 120, 0.35)); }
+  &__icon { width: 96%; height: 96%; object-fit: contain; filter: drop-shadow(0 2px 0 rgba(50, 40, 120, 0.35)); }
 
   // The red dot sits on the button's top right corner (the shared `.c-dot` is placed for a card).
   // Kept wholly inside the round button's rim (it used to hang 1px outside): 12% in puts its far edge within the circle.

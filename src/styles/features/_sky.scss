@@ -98,6 +98,8 @@
   @include mq(lg) { max-width: 14rem; }
 }
 
+.sky__picture { flex: none; width: 1.4rem; height: 1.4rem; object-fit: contain; }
+
 .sky__chip { gap: 0; @include mq(lg) { gap: $sp-1; } }
 .sky__chip:hover, .sky__chip:focus-visible { gap: $sp-1; }
 
@@ -151,9 +153,28 @@
     }
   }
 
-  .live__glyph {
-    font-size: 2.4rem;
-    line-height: 1;
+  .live__picture {
+    flex: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: contain;
+  }
+
+  .live__banner {
+    display: block;
+    width: 6rem;
+    height: 6rem;
+    object-fit: contain;
+  }
+
+  .live__head .live__banner { margin: 0 auto; }
+
+  .live__ticket {
+    width: 1.8rem;
+    height: 1.8rem;
+    margin-right: $sp-1;
+    vertical-align: middle;
+    object-fit: contain;
   }
 
   .live__label {

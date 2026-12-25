@@ -18,6 +18,34 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Phim kể chuyện đợt 1 (decision 108)
+- ✅ Trình phát phim trong game và ba phim đầu: A01 (thế giới mới, ở Sảnh), B01 (lần đầu cho heo ăn, ở Farm), C01 (lần đầu vào Adventure). Phụ đề Việt và Anh; tạm dừng, tranh sau, bật tắt tiếng, bỏ qua có tóm tắt.
+- ✅ Save v14 (`story`): phim chưa xem hết thì mở game lại chiếu lại; save cũ không bị chiếu dồn.
+- 🧪 Chrome ngầm, save tạm: cả ba phim tự chiếu đúng lúc và trả lại game; khung hình khớp video v2 (lệch 1,4–3,4/255); tranh lỗi thì hiện tóm tắt rồi vào chơi.
+- ⚠️ Chưa kiểm: Electron, máy yếu, e2e (cần mở cửa sổ game). Thế giới mới mặc định tắt nhạc nên phim mở đầu im lặng tới khi bấm "Bật tiếng".
+- ➡️ Đợt 2 và 3: `docs/CUTSCENE_PLAN.md` §5.
+
+### 2026-12-25 — Mở đủ 8 khu Adventure cho bản 1.0 (decision 107)
+- ✅ 41 bản đồ, 8 khu, 69 loài trong game thật: thêm Thành Đèn Tắt, Thung Lũng Không Ngủ, Đỉnh Giông Trôi, Đảo Mai Rùa và ba nhánh phụ. Bỏ bộ lọc nội dung thử; khu mới luôn vẽ bằng tranh. Gói tranh 108 MB.
+- ✅ Tàn Tích dễ hơn bản cũ (quái yếu hơn, nhóm nhỏ hơn). Save cũ nạp nguyên vẹn, đội đứng ở ô nay là tường được đưa ra chỗ đứng được.
+- ✅ Hết khựng 1,5–3 giây khi mở map Đỉnh Giông (vẽ tia sét). Thẻ khu ở trại ghi cấp đội, không còn tràn chữ khi có nhiều khu. `npm run sim:rift` chạy lại được.
+- 🧪 Mô phỏng: khu nào cũng có ít nhất hai đội cân bằng qua được, Vết Nứt không đổi. Chrome ngầm: 23 map mới và 5 map cũ có lối nối mới đều đủ vật thể, không lỗi trang; bốn trùm cuối vào trận đúng nền; trại hiện đủ 8 khu tiếng Việt và tiếng Anh.
+- ⚠️ Chưa kiểm: cảm giác chơi thật, máy có card đồ họa yếu, bản cài Electron. Lỗi sập vẫn chưa rõ, thêm manh mối thiếu bộ nhớ (`docs/maps/LOI_SAP_MAP_2D.md`).
+- 👉 Tìm lỗi sập rồi mới đóng bản phát hành.
+
+### 2026-12-25 — Map 2D nhiều lớp vào game thật (decision 106)
+- ✅ 18 map đã phát hành vẽ bằng tranh 2D nhiều lớp, là mặc định; Cài đặt → Kiểu bản đồ đổi về mô hình nổi (Rừng) hoặc 2D cổ điển. Gói ở `public/assets/maps2d/` (~57 MB), tạo bằng `scripts/maps/shipMap2d.ts`.
+- ✅ Hết khựng 2,3–5,8 giây khi vào map lần đầu: shader biên dịch trước ở nền từ Sảnh.
+- 🧪 Chrome ngầm: 18/18 map đủ vật thể, không lỗi trang; đổi ba kiểu bản đồ ngay trong map; qua lại hai map 24 lượt, bộ nhớ không tăng.
+- ⚠️ Chưa kiểm: máy có card đồ họa yếu, bản cài Electron. 23 map của khu mới vẫn ẩn (decision 101).
+- ⚠️ **Lỗi sập chưa rõ nguyên nhân** khi thử bằng Chrome ngầm (5 lần): `docs/maps/LOI_SAP_MAP_2D.md`. Chưa đóng bản phát hành trước khi rõ.
+- 👉 Chủ dự án quyết có mở 23 map khu mới không (đã mở, decision 107).
+
+### 2026-12-25 — Đưa các hình còn thiếu vào game (batch missing-01)
+- ✅ Nối đủ hình ở mục 2, 3 của `ASSET_TODO.md`: icon kỹ năng, NPC, thương nhân, thời tiết, lễ hội, biến thể quái, tính trạng, công nghệ, drone Aquarium, vòi tưới cấp 6–7, công trình Tinh Tú, chuông, cài đặt, con trỏ hái, nền Vết Nứt (bản tối chủ dự án chọn thêm). Viền dày được làm mảnh trước khi nhập.
+- 🧪 Chụp Chrome ngầm: Sảnh, Garden, Aquarium, Cloud, Farm, trại Adventure, Vết Nứt và các bảng.
+- ⚠️ 10 cảnh trang trí Garden chưa hiện vì `RANK_SPRITES_ON` tắt. Chưa xem tận mắt mũi tiêm, con trỏ hái, huy hiệu biến thể lúc chơi, bản Electron.
+
 ### 2026-12-25 — Map 2D: bố cục bản trước, cảnh vật rõ, đội thú đi trên mặt đất (decision 105)
 - ✅ 30 map ở Núi, Tàn Tích, Bờ Biển, Thành Đèn Tắt, Thung Lũng Không Ngủ, Đỉnh Giông Trời trở về bố cục trước decision 103; Rừng và Mai Rùa ghim bố cục đang có (`scripts/art/map2d/layouts/`). Cảnh vật cả 41 map bỏ sương phủ, đủ màu và tương phản.
 - ✅ Bỏ vệt gió, cát; thêm bóng mây trôi, sét phân nhánh ở Đỉnh Giông Trời. Quái chỉ hiện tên, hiện dần.

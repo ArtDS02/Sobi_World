@@ -769,6 +769,13 @@
       }
     }
 
+    &__art {
+      width: 4rem;
+      height: 4rem;
+      margin: 0 auto;
+      object-fit: contain;
+    }
+
     &__name {
       font-size: 1.15rem;
     }

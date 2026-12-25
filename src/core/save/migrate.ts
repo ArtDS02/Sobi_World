@@ -6,6 +6,7 @@ import type { ActionContext } from '../types';
 import { initialGoals, initialWeekly } from '../goals/state';
 import { initialLive } from '../live/state';
 import { newPlayer } from '../player/player';
+import { storyOfOldSave } from '../story/state';
 import { renameRetiredIds } from './retiredIds';
 import { WORLD_SAVE_VERSION, worldSaveSchema, type WorldSave } from './world';
 
@@ -94,6 +95,12 @@ const WORLD_MIGRATIONS: Record<number, (raw: Raw) => Raw> = {
       // Plot skins (decision 056): none forged yet.
       cosmetics: { ...cosmetics, plotSkins: Array.isArray(cosmetics.plotSkins) ? cosmetics.plotSkins : [] },
     };
+  },
+  // v14 (decision 108): the story films. What this player already lived through is written down as past, so nothing plays in a row.
+  13: (raw) => {
+    const meta = isObject(raw.meta) ? raw.meta : {};
+    const at = typeof meta.lastSavedAt === 'number' ? meta.lastSavedAt : typeof meta.updatedAt === 'number' ? meta.updatedAt : 0;
+    return { ...raw, schemaVersion: 14, story: storyOfOldSave(isObject(raw.areas) ? raw.areas : {}, at) };
   },
 };
 

@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { clickPlaza } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const launch = (userData: string) => {
@@ -19,7 +20,7 @@ test('the adventure: it opens, the knight gives a pig, the party walks the fores
   const dir = mkdtempSync(join(tmpdir(), 'unin-e2e-adventure-'));
   try {
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await app.close();
     const seeded = read(dir);
@@ -29,7 +30,7 @@ test('the adventure: it opens, the knight gives a pig, the party walks the fores
     writeFileSync(file(dir), JSON.stringify(seeded));
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 }); // the plaza scene is up
     await clickPlaza(page, 300, 380);
@@ -52,7 +53,7 @@ test('the adventure: it opens, the knight gives a pig, the party walks the fores
     expect(walked.y).toBeGreaterThan(spawnY);
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza, .app.is-adventure')).toBeVisible({ timeout: 30_000 });
     if (await page.locator('.app.is-plaza').isVisible()) {
       await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 });
@@ -87,7 +88,7 @@ test('technologies: the Menu has them, the field kitchen lets the party carry a 
   const dir = mkdtempSync(join(tmpdir(), 'unin-e2e-tech-'));
   try {
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await app.close();
     const seeded = read(dir);
@@ -98,7 +99,7 @@ test('technologies: the Menu has them, the field kitchen lets the party carry a 
     writeFileSync(file(dir), JSON.stringify(seeded));
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 }); // the plaza scene is up
     await clickPlaza(page, 300, 380);

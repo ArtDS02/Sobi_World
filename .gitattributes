@@ -8,3 +8,5 @@
 *.woff binary
 *.woff2 binary
 *.exe binary
+*.webp binary
+*.bin binary

@@ -7,6 +7,7 @@ import { _electron as electron, type Page } from '@playwright/test';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { passFilms } from '../lib/passFilms';
 
 const arg = (n: string, d: string) => {
   const i = process.argv.indexOf(`--${n}`);
@@ -179,7 +180,7 @@ async function main() {
   let error: string | null = null;
   let live: Page | null = null;
   try {
-    const page = await app.firstWindow({ timeout: 90_000 });
+    const page = await passFilms(await app.firstWindow({ timeout: 90_000 }));
     live = page;
     metrics = await run(page);
   } catch (e) {

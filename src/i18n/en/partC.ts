@@ -202,6 +202,7 @@ export const partC = {
       zoneNotCleared: "Beat the {zone} boss first",
       explored: "Explored {pct}%",
       cleared: "Boss beaten {count}×",
+      levels: "Lv. {from}–{to}",
       startAt: "Start from",
       entrance: "{map} (entrance)",
       portal: "{map} (lit portal)",

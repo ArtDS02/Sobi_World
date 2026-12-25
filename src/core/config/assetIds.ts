@@ -79,6 +79,8 @@ export const FX_IDS = [
   'fx_smoke',
 ] as const;
 export type FxId = (typeof FX_IDS)[number];
+/** Single sprites a care effect draws by itself (no burst recipe): the Aquarium's pellet and the shot. */
+export const FX_SPRITE_IDS = ['fx_fish_pellet', 'fx_syringe'] as const;
 
 
 export const TROUGH_PROP_ID = 'prop_feed_trough';
@@ -134,13 +136,13 @@ export const AREA_HUD_ART = {
 
 /**
  * The round button that opens an Area's fold-away dock (ui-update-01). Stand-ins: ids that already exist, one per Area and all
- * different, until `ui_dock_open_*` is drawn (docs/ASSET_TODO.md).
+ * different.
  */
 export const DOCK_OPEN_ART = {
-  garden: 'ui_btn_breed',
-  cloud: 'ui_item_flower_cloud_daisy',
-  aquarium: 'ui_aqua_fish',
-  farm: 'ui_btn_feed',
+  garden: 'ui_dock_open_garden',
+  cloud: 'ui_dock_open_cloud',
+  aquarium: 'ui_dock_open_aquarium',
+  farm: 'ui_dock_open_farm',
 } as const;
 
 /** Ambient life (spec §11.1 "clouds may drift slowly"): placements that drift or sway. */

@@ -12,14 +12,13 @@ import { createFarmView, type FarmView } from '../areas/farm/scene/farmView';
 import { noEffects } from '../areas/farm/scene/feedback/effects';
 import { createFeedbackDirector, type FeedbackDirector } from '../areas/farm/scene/feedback/FeedbackDirector';
 import { PLAZA_ID } from '../core/player/player';
-import { createDisplay, mapLookOf } from './display';
+import { createDisplay, mapLookOf, warmPaintedMaps } from './display';
 import { createSettingsStore } from '../core/settings/settings';
 import type { PanelId } from '../ui/components/popup';
-import { renderWorldPrompt } from '../ui/components/worldPrompt';
-import { el, patch } from '../ui/dom';
 import { createControlInput } from '../ui/world/controlInput';
-import type { WorldHost, WorldPrompt } from '../ui/world/host';
+import type { WorldHost } from '../ui/world/host';
 import { createKeySettings } from '../ui/world/keySettings';
+import { createPromptHost } from './promptHost';
 import { createPlatform } from '../platform';
 import { loadAssetRegistry } from '../platform/assetSource';
 import { AREAS } from './areas';
@@ -38,6 +37,7 @@ import { GardenScene, GARDEN_SCENE_KEY } from '../areas/garden/scene/GardenScene
 import { bindGardenStage } from '../areas/garden/stage';
 import { createAreaOverlays } from './areaOverlays';
 import { createWorldSky } from './worldSky';
+import { createStoryFlow, filmsWanted } from './storyFlow';
 import { vi } from '../i18n/vi';
 import { t } from '../i18n/format';
 import { goalsPresentation } from '../ui/goals/feedback';
@@ -102,20 +102,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   const input = createControlInput(document, keys);
   const loadingFlow = createWorldLoadingFlow(loading, input, store);
   const keySettings = createKeySettings(settings, input);
-  // The key hint over the world: scenes report it, the DOM shows it with the player's own keys.
-  const promptHost = el('div', { class: 'world-prompt-host' });
-  let prompt: WorldPrompt | null = null;
-  /** An anchored hint never rises above this (px of the page): it stays under the HUD's top bar, fully on screen. */
-  const PROMPT_MIN_TOP = 190;
-  const showPrompt = () => {
-    // An anchored hint sits over its thing: canvas px + where the canvas is on the page.
-    const canvas = prompt?.anchor ? document.querySelector('.app__stage canvas')?.getBoundingClientRect() : undefined;
-    promptHost.classList.toggle('is-anchored', canvas !== undefined);
-    if (canvas && prompt?.anchor) promptHost.style.cssText = `left: ${canvas.left + prompt.anchor.x}px; top: ${Math.max(canvas.top + prompt.anchor.y, PROMPT_MIN_TOP)}px`;
-    else promptHost.style.cssText = '';
-    patch(promptHost, renderWorldPrompt(prompt, keys()));
-  };
-  settings.subscribe(showPrompt);
+  const prompt = createPromptHost(settings);
   // The plaza's doors from the save; the same object while nothing about them changed.
   let doors: { signature: string; views: ReadonlyMap<string, PortalView> } = { signature: '', views: new Map() };
   const portals = (): ReadonlyMap<string, PortalView> => {
@@ -145,10 +132,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   });
   let director: FeedbackDirector | null = null; const vfxScenes: Pick<AdventureScene, 'playVfx'>[] = []; // each scene plays only its own effects
   const host: WorldHost = {
-    setPrompt(next) {
-      prompt = next;
-      showPrompt();
-    },
+    setPrompt: prompt.set,
     // A station leads to a panel (`panel:orders`), a door to a place.
     go: (place) => (place.startsWith('panel:') ? app?.openPanel(place.slice(6) as PanelId) : void flow.go(place)),
     now: () => (fxDev && fxParams ? fxDev.shiftNow(clock.now(), fxParams) : clock.now()),
@@ -164,12 +148,11 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     },
     area: (id) => AREAS.get(id),
     changed: (to) => {
-      prompt = null;
-      showPrompt();
+      prompt.set(null);
       place = overlays.enter(to);
       app?.setPlace(place);
       sky.show();
-      loadingFlow.travel(farmView, place, AREAS.get(to)?.manifest.name.vi ?? '');
+      loadingFlow.travel(farmView, place, AREAS.get(to)?.manifest.name.vi ?? ''); story.arrived(to);
     },
   });
   // §12: the desktop shell allows autoplay; the browser build waits for the first gesture.
@@ -182,7 +165,13 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   store.subscribe(() => {
     sky.show();
     audio.sync();
-    showDevFps?.();
+    showDevFps?.(); story.wake();
+  });
+  const story = createStoryFlow({
+    game: root, world, place: () => flow.current(), assetUrl: (id, key) => assets.registry.url(id, key), logError: platform.logError,
+    calm: () => launched && plazaUp && !host.paused() && !overlays.adventureUi.battleStage()?.active,
+    quiet: () => { const resume = input.suspend(); audio.hush(true); return () => (resume(), audio.hush(false)); },
+    enabled: !trial && filmsWanted(location.search, navigator.webdriver),
   });
   if (platform.kind !== 'desktop') {
     const unlock = () => audio.unlock();
@@ -259,7 +248,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         [plaza, garden, aquarium, cloud, adventure, new BattleScene({ read: () => overlays.adventureUi.battleStage(), image: manifestImages(assets.registry) })],
         trial?.reviewFps,
       );
-      const view = farmView;
+      const view = warmPaintedMaps(settings, farmView);
       loadingFlow.watchPlaza(view);
       map2dDev?.attach(view.game(), { read: () => overlays.adventureUi.sceneState(), input, paused: () => host.paused(), reduceMotion: () => host.reduceMotion() });
       bindGardenStage({ enter: () => view.showScene(GARDEN_SCENE_KEY), exit: () => view.sleepScene(GARDEN_SCENE_KEY) });
@@ -272,7 +261,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     },
   });
   app = mounted;
-  mounted.setPlace('plaza'); root.append(promptHost);
+  mounted.setPlace('plaza'); root.append(prompt.root);
   // §11.3: every event and rejection becomes presentation here, and only here.
   director = createFeedbackDirector({
     store,
@@ -282,6 +271,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     away: (events, awayMs) => launched && mounted.showAway(events, awayMs), // silent on launch; shown when the window returns
     shake: () => settings.getSnapshot().settings.screenShake, areaVfx: (vfx, still) => vfxScenes.forEach((s) => s.playVfx(vfx, still)),
     other: (event, origin) => {
+      if (story.present(event)) return null;
       if (event.type === 'AREA_UNLOCKED' && origin !== 'catchup') {
         const name = AREAS.get((event as unknown as { areaId: string }).areaId)?.manifest.name.vi ?? '';
         return { sound: 'level_up', toast: t(vi.plaza.opened, { name }) };

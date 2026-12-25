@@ -89,7 +89,7 @@ export function createGuideLayer(d: GuideDeps) {
           attrs: { type: 'button', title: label, 'aria-label': label, 'aria-expanded': String(open), 'aria-haspopup': 'true' },
           on: { click: () => toggle(!open) },
         },
-        bellIcon(),
+        art('ui_hud_bell', 'notices__icon'),
         tasks.length > 0 ? el('span', { class: 'notices__badge', text: tasks.length > 9 ? '9+' : String(tasks.length) }) : null,
       ),
       open
@@ -148,20 +148,4 @@ export function npcButton(npc: Npc, shape: 'compact' | 'hidden' | false, news: b
     return el('button', { class: 'npc-button is-compact', attrs: { type: 'button', title: npc.nameVi, 'aria-label': label }, on: { click } }, art(npc.artId, 'npc-button__art', ''), news ? el('i', { class: 'npc-button__news', text: '!', attrs: { 'aria-hidden': 'true' } }) : null);
   }
   return el('button', { class: 'npc-button', attrs: { type: 'button', title: npc.nameVi, 'aria-label': npc.nameVi }, on: { click } }, art(npc.artId, 'npc-button__art', npc.nameVi), el('span', { class: 'npc-button__name', text: npc.nameVi }));
-}
-
-const SVG = 'http://www.w3.org/2000/svg';
-
-/** A bell drawn in line (no painted icon yet, docs/ASSET_TODO.md): body, rim and clapper in the button's colour. */
-function bellIcon(): SVGElement {
-  const svg = document.createElementNS(SVG, 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
-  svg.setAttribute('class', 'notices__icon');
-  svg.setAttribute('aria-hidden', 'true');
-  for (const d of ['M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6z', 'M9.5 18.5a2.5 2.5 0 0 0 5 0']) {
-    const path = document.createElementNS(SVG, 'path');
-    path.setAttribute('d', d);
-    svg.append(path);
-  }
-  return svg;
 }

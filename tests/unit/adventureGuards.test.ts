@@ -1,6 +1,6 @@
 // Creatures on guard (decision 103, docs/agent-loop/map2d-song-dong/design.md §B1): the rule itself, and where the content puts the
-// guards, the other creatures and the way they look, in the released world (18 areas) and the review world (41).
-import { beforeAll, describe, expect, it, vi } from 'vitest';
+// guards, the other creatures and the way they look.
+import { beforeAll, describe, expect, it } from 'vitest';
 import type { AreaMap, MapGroup } from '../../src/areas/adventure/logic/config/content';
 
 /** The halls of the bosses that hold no way out (moved there they stood in a far corner, or lost their head to the map's edge). */
@@ -12,9 +12,7 @@ interface Spot {
   y: number;
 }
 
-async function load(review: boolean) {
-  vi.resetModules();
-  if (review) (await import('../../src/areas/adventure/logic/config/reviewScope')).selectTrial('map_forest_edge');
+async function load() {
   const content = await import('../../src/areas/adventure/logic/config/content');
   return {
     ...content,
@@ -189,19 +187,15 @@ const facing: Check = (w, map) => {
 
 const failures = (w: World, check: Check) => w.MAP_LIST.flatMap((map) => check(w, map).map((t) => `${map.id}: ${t}`));
 
-describe.each([
-  ['released', false, 18],
-  ['review', true, 41],
-] as const)('guards and places, %s world', (_name, review, count) => {
+describe('guards and places', () => {
   let w: World;
   beforeAll(async () => {
-    w = await load(review);
+    w = await load();
   }, 60_000);
 
-  it(`has its ${count} areas`, () => expect(w.MAP_LIST).toHaveLength(count));
+  it('has its 41 areas', () => expect(w.MAP_LIST).toHaveLength(41));
   for (const [name, check] of Object.entries(CHECKS)) it(name, () => expect(failures(w, check)).toEqual([]));
-  // The way a picture looks is one value per area, judged on the whole (review) ground it was set on.
-  it.runIf(review)('#7 every creature and chest looks the right way', () => expect(failures(w, facing)).toEqual([]));
+  it('#7 every creature and chest looks the right way', () => expect(failures(w, facing)).toEqual([]));
 });
 
 describe('a creature on guard', () => {
@@ -209,7 +203,7 @@ describe('a creature on guard', () => {
   let map: AreaMap;
   let g: MapGroup;
   beforeAll(async () => {
-    w = await load(false);
+    w = await load();
     map = w.MAPS.map_forest_edge!;
     g = map.groups.find((x) => x.guard)!;
   }, 60_000);

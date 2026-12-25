@@ -1,7 +1,7 @@
 // The "harvest hand" pointer (decision 057, B3): over a flower (Cloud) or a crop (Garden) that can be picked now — ripe, or
-// wilted — the pointer becomes a small picking hand; anywhere else it is whatever it was. It never shows while a dialog or panel
-// covers the world or while the tier / zone is changing. The picture is an inline SVG (a data URI: no file, no network), so it
-// works the same in Electron and in the browser; final art is listed in docs/ASSET_TODO.md.
+// wilted — the pointer becomes a small sickle; anywhere else it is whatever it was. It never shows while a dialog or panel
+// covers the world or while the tier / zone is changing. The picture is an inline PNG (a data URI: no file, no network), so it
+// works the same in Electron and in the browser.
 import type * as Phaser from 'phaser';
 
 /** A crop can be picked when it is ripe, and still when it has wilted (it gives less). */
@@ -11,19 +11,15 @@ export const canHarvest = (stage: string | null | undefined): boolean => stage =
 export const harvestHandShown = (v: { over: boolean; blocked: boolean }): boolean => v.over && !v.blocked;
 
 export const HARVEST_CURSOR_SIZE = 32;
-/** The point of the picture that picks: between the thumb and the forefinger. */
-export const HARVEST_CURSOR_HOTSPOT = { x: 10, y: 5 } as const;
+/** The point of the picture that picks: the tip of the blade. */
+export const HARVEST_CURSOR_HOTSPOT = { x: 6, y: 3 } as const;
 
-// An open hand reaching up, with a small leaf between thumb and forefinger. Original drawing; brown outline like the game's art.
-const SVG = [
-  `<svg xmlns="http://www.w3.org/2000/svg" width="${HARVEST_CURSOR_SIZE}" height="${HARVEST_CURSOR_SIZE}" viewBox="0 0 32 32">`,
-  '<path d="M10 4c2 0 3 1.4 3 3.2V14l1-8.5C14.2 3.8 15.3 3 16.6 3s2.400 1 2.400 2.600V14l1.200-6.500c.3-1.400 1.300-2.200 2.500-2s2 1.300 1.800 2.800L23.400 16l1.700-3.500c.6-1.200 1.800-1.700 2.900-1.200s1.500 1.800 1 3.100L25.600 23c-1.300 4-4.300 6.500-8.800 6.500-5 0-8.300-2.800-9.300-7.200L5.300 12.400c-.3-1.500.4-2.700 1.700-3s2.500.4 3 1.800L11 14V7.200" fill="#ffe6c8" stroke="#6b4226" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round"/>',
-  '<path d="M10 5c-3.500-3-7-2-8 1 3 2.500 6 2 8-1z" fill="#7ac74f" stroke="#3d6b1f" stroke-width="1.200" stroke-linejoin="round"/>',
-  '</svg>',
-].join('');
+// A small sickle, its tip up-left (batch missing-01, `ui_cursor_harvest`): a 32 × 32 PNG kept inline, no file and no network.
+const PNG =
+  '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';
 
 /** A CSS `cursor` value: the picture with its hotspot, and the plain pointer for a browser that refuses it. */
-export const HARVEST_CURSOR = `url("data:image/svg+xml,${encodeURIComponent(SVG)}") ${HARVEST_CURSOR_HOTSPOT.x} ${HARVEST_CURSOR_HOTSPOT.y}, pointer`;
+export const HARVEST_CURSOR = `url("data:image/png;base64,${PNG}") ${HARVEST_CURSOR_HOTSPOT.x} ${HARVEST_CURSOR_HOTSPOT.y}, pointer`;
 
 type Img = Phaser.GameObjects.Image;
 

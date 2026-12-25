@@ -6,6 +6,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { enterFarm, openDock, openFromMenu } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 
@@ -92,7 +93,7 @@ test('v4 save with outfits: refunded, robot body becomes a species, written back
       collection: { discoveredBreeds: ['PIG_EARTH_PINK'], discoveredSkins: ['pig_classic'] },
     });
     const app = await launch(dir);
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar, .topbar__nav').first()).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.topbar')).toContainText('9.000'); // 1000 + 2000 + 6000 refunded
     await openFromMenu(page, 'Cửa hàng');
@@ -129,7 +130,7 @@ test('new species render on the farm, fill the collection and survive a restart'
       collection: { discoveredBreeds: breeds },
     });
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     const errors: string[] = [];
     page.on('console', (m) => {
       if (m.type() === 'error') errors.push(m.text());
@@ -146,7 +147,7 @@ test('new species render on the farm, fill the collection and survive a restart'
     expect(errors).toEqual([]);
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar, .topbar__nav').first()).toBeVisible({ timeout: 30_000 });
     await app.close();
     expect(readSave(dir).areas.sobi_farm.pigs.map((p: { breed: string }) => p.breed)).toEqual(breeds);
