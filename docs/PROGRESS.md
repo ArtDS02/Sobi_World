@@ -24,7 +24,8 @@
 - ✅ Nhân vật không nghiêng khi đi; đội thú chạm đất, nhún nhẹ, chỉ đứng trên ô đi được (`partyGround.ts`: 41/41 map).
 - ✅ Soát 33 cổng, 96 lối ra lúc khóa và mở (`gateLook.ts`): sửa quầng đèn bị cắt cạnh ở khu Núi, đá che cột đèn ở Đèo Núi.
 - ✅ Công cụ chép gói map không còn bỏ dở khi Git đang đọc file (`repack.py`).
-- ⚠️ Chưa đo trên card đồ họa tích hợp và bản cài Electron. Lối nam Rừng Sâu lúc mở có khúc gỗ rỗng trong lối, giữ nguyên vì map đã duyệt.
+- ✅ Sửa thêm 3 lỗi hình: quầng sáng sau quái trùng màu nền ở Thung Lũng Không Ngủ, Tàn Tích (`foeHalo.ts`, `foeContrast.ts`); bỏ khúc gỗ giữa lối nam Rừng Sâu; mặt cầu đá Thành Đèn Tắt cùng tông nền gạch.
+- ⚠️ Chưa đo trên card đồ họa tích hợp và bản cài Electron.
 - 👉 Chờ chủ dự án duyệt trang `art_inbox/agent-loop/map2d-song-dong/duyet/trang-duyet.html`.
 
 ### 2026-12-24 — Soát 126 vật bản đồ 2D "chưa đạt", sửa bằng code

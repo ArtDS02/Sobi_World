@@ -8,6 +8,7 @@ import { packImage } from './packImage';
 import { trialMap } from '../../logic/config/reviewScope';
 import * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
+import { hasHalos } from '../../logic/map2d/foeContrast';
 import { mustFlip, type Facing } from '../../logic/map2d/foeFacing';
 import { packFoeFor } from '../../logic/map2d/foes';
 import { breathAt, breathOf, type Breath } from '../../logic/map2d/fxMotion';
@@ -17,6 +18,7 @@ import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
 import { foeInReach } from '../foeTouch';
 import { chestSparkle, fadeLabel, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from '../foeMarks';
 import { growthMarks, placeGrowth, pulseGrowth } from './foeGrowth';
+import { foeHalo, type FoeHalo } from './foeHalo';
 import { ensureBlob } from '../mapDepthKit';
 import { MIMIC_ART } from '../mapKit';
 import { CORRUPTION_TINT } from '../mapView';
@@ -36,6 +38,7 @@ interface FoeView {
   label: Phaser.GameObjects.Container;
   title: string | null;
   aura: Phaser.GameObjects.Image | null;
+  halo: FoeHalo | null;
   zzz: Phaser.GameObjects.Image | Phaser.GameObjects.Text | null;
   marks: CorruptionMarks;
   packed: boolean;
@@ -67,7 +70,7 @@ export class ObjectLayer {
   }
 
   private all(f: FoeView): Phaser.GameObjects.GameObject[] {
-    return f.parts ??= [f.img, f.shadow.img, f.label, ...(f.aura ? [f.aura] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
+    return f.parts ??= [f.img, f.shadow.img, f.label, ...(f.aura ? [f.aura] : []), ...(f.halo ? [f.halo.img] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
   }
 
   private drop(f: FoeView) {
@@ -118,6 +121,7 @@ export class ObjectLayer {
       label: foeLabel(scene, g.name, trialMap() ? packKey : undefined),
       title,
       aura,
+      halo: g.disguised || !hasHalos(this.map.zoneId) ? null : foeHalo(scene, img, at, this.pack.width),
       zzz: g.asleep ? sleepMark(scene, t) : null,
       marks: g.disguised ? NO_MARKS : growthMarks(scene, g.corruption, at, size * t, ratio, this.pack.width),
       packed: baked !== null,
@@ -146,6 +150,7 @@ export class ObjectLayer {
         // A group never moves. Reassigning a depth queues a sort of the entire scene.
         view.img.setDepth(at.y);
         view.aura?.setDepth(at.y - 2);
+        view.halo?.img.setDepth(at.y - 0.5);
         view.zzz?.setDepth(at.y + 1);
         view.shadow.img.setDepth(at.y - 1.6);
         placeGrowth(view.marks, at, view.img.displayWidth, view.img.displayHeight, view.face);
@@ -167,6 +172,7 @@ export class ObjectLayer {
     view.aura?.setPosition(at.x, at.y - img.displayHeight * 0.2).setAlpha(0.2 + 0.06 * g.corruption + (still ? 0 : 0.08 * Math.sin(time / 420 + phase)));
     view.zzz?.setPosition(at.x + img.displayWidth * 0.45, at.y - img.displayHeight * 0.7 - (still ? 0 : 6 + 6 * Math.sin(time / 600 + phase)));
     img.setPosition(at.x, at.y + 6 - body.rise).setScale(view.sx * body.sx, view.sy * body.sy);
+    view.halo?.img.setPosition(img.x, img.y).setScale(img.scaleX * view.halo.k, img.scaleY * view.halo.k);
     pulseGrowth(view.marks, still ? 0 : Math.sin(time / 420 + phase));
     placeShadow(view.shadow, at.x, at.y, body.shadow);
     const show = tag && !g.disguised && Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile;

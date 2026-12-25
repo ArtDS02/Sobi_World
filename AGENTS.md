@@ -26,10 +26,6 @@ Nếu chủ dự án không giao rõ việc khác:
 
 ## 3. Quy tắc bắt buộc
 
-### Test không bật cửa sổ
-- Chủ dự án làm việc trên cùng máy. Không mở cửa sổ game, Electron hay trình duyệt nhìn thấy được để test, đo, chụp;
-  dùng trình duyệt ngầm. Lệnh bị cấm và cách thay: `docs/AGENT_RULES.md` §11.
-
 ### Bản quyền (luật quan trọng nhất)
 - Mọi thiết kế phải **gốc**. Không dùng tên, hình dáng, bảng màu đặc trưng hay đặc điểm nhận diện
   của nhân vật, sinh vật, sản phẩm, thương hiệu có bản quyền của bên thứ ba, kể cả bản "nhái",

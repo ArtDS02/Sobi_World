@@ -2738,16 +2738,16 @@
     "stone__thanh_den_tat__cau_cong_c_doc_mat": {
      "contrast": 1.3,
      "balance": [
-      2.1,
-      1.95,
-      1.55
+      1.78,
+      1.71,
+      1.28
      ]
     },
     "stone__thanh_den_tat__cau_da_mat": {
      "balance": [
-      0.98,
-      0.86,
-      0.86
+      1.2,
+      1.13,
+      1.05
      ]
     }
    },

@@ -89,7 +89,7 @@ function drawVeins(c: CanvasRenderingContext2D, picture: CanvasImageSource) {
 }
 
 /** The colour of the painted ground round (x, y), 0..1 each. */
-function groundAt(scene: Phaser.Scene, x: number, y: number, width: number): [number, number, number] {
+export function groundAt(scene: Phaser.Scene, x: number, y: number, width: number): [number, number, number] {
   const image = scene.textures.get(textureKey('nen')).getSourceImage() as CanvasImageSource & { width: number };
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = 8;
