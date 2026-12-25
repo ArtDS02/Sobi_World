@@ -2,7 +2,7 @@
 pastes it into Gemini and saves the picture; nothing is attached. The list below is the only source; it writes, in asset/batches/:
   missing-01.json   the batch in the format of the image-to-asset skill (its `batch.mjs cut` and `deliver` read it)
   missing-01.md     the prompts as text
-  missing-01.html   the page with a copy button per prompt
+  missing-01.html   the page with a copy button per prompt; missing-01-ve-lai.html: only the sheets to draw again
 
   py scripts/art/prompts/missing_art.py
 """
@@ -16,6 +16,8 @@ OUT = ROOT / "asset/batches"
 ID = "missing-01"
 
 STYLE = """ART STYLE (very important): hand-painted 2D art for a cosy cute farm game. Rounded, chunky, friendly shapes. A clean smooth outline of even weight in dark warm brown (#6B3A32), never pure black. Soft cel shading with one shadow tone and one highlight tone, light from the top-left. Warm pastel colours of medium saturation, a very subtle painted texture, low-to-medium detail. It must read clearly at small size."""
+# Second round: the first pictures of these sheets came out dark, gritty or inked, away from the game's soft look.
+REDO_STYLE = """ART STYLE (very important): soft hand-painted 2D art for a bright, cosy, cute farm game for all ages. Simplified toy-like shapes: rounded, plump and chunky, with few big details instead of many small ones. The outline is THIN and SOFT, drawn in a darker shade of each object's own colour (a brown roof has a dark brown line, a blue wall a dark blue line); never black, never thick, never inked. Smooth soft shading in light, clean, cheerful colours with a gentle highlight from the top-left. Wood is honey-coloured and smooth. Not gritty, not realistic, not weathered, not dark, no scratches, no hatching, no comic-book ink lines."""
 NEVER = """DO NOT INCLUDE: text, letters, numbers, labels, captions, watermark, signature, logo. No glossy 3D render, no photo, no flat vector, no pixel art. No grid lines or dividing lines. Fully original designs, no resemblance to any existing game, film, cartoon or brand."""
 GREY = """BACKGROUND: one plain, perfectly flat light-grey colour (#C8C8C8) everywhere, up to every edge. No gradient, no texture, no floor, no cast shadow on the background, no glow around the objects."""
 COUNT = {1: "one", 2: "two", 3: "three", 4: "four", 6: "six"}
@@ -89,13 +91,13 @@ SHEETS = [
          note="Both share the same materials: sky-blue painted metal pipes and warm honey-coloured brass fittings.",
          cells=[("bld_sprinkler_l6", "Vòi tưới cấp 6", "a lantern-shaped sprinkler tower: four blue pipes around a glass water tank, two rings of small brass nozzles, a domed brass roof with a tiny weather vane shaped like a leaf"),
                 ("bld_sprinkler_l7", "Vòi tưới cấp 7", "the grandest one: a taller two-storey sprinkler tower with two glass tanks one above the other, three rings of small brass nozzles, blue enamel panels with a golden leaf ornament, a crown-shaped brass top holding a round aquamarine crystal")]),
-    dict(name="ST", group=15, title="Garden skin Tinh Tú: máy xay, thùng ủ, vòi tưới", grid=(1, 3), what="garden buildings in one starry-night theme", view="Three-quarter view from slightly above. Every object stands alone with only a very soft contact shadow directly under it. No clouds.",
-         note="Theme of all three: deep indigo and violet painted wood and metal, tiny golden stars painted on the surfaces, one golden crescent moon ornament each, small warm lamps.",
-         cells=[("bld_feed_mill_starry", "Máy xay Tinh Tú", "a small wooden feed-mill HUT (a low barn-like house, not a tower): a pitched shingle roof, a plank door, a side table with a round stone grinder pouring grain into a sack, two filled sacks on the other side"),
-                ("bld_composter_starry", "Thùng ủ Tinh Tú", "a square slatted wooden compost bin with its lid open and tilted back, dark compost with a few leaves inside, a small garden fork leaning on its side"),
-                ("bld_sprinkler_starry", "Vòi tưới Tinh Tú", "a slim upright garden water pipe on a short wooden post with a round sprinkler head, no water spraying")]),
-    dict(name="R1", group=5, title="Nền trận Vết Nứt Umbraflux", grid=(1, 1), what="", view="", note="", backdrop=True,
-         cells=[("bg_adventure_rift", "Nền Vết Nứt Umbraflux", "a battle arena inside a rift between worlds. Far back in the centre a tall jagged crack in the sky glows pale mint and turquoise; around it float broken pieces of forest, mountain and ancient stone ruins on small drifting islands. The sky is a soft dusk of deep teal and muted violet. In front lies a wide, flat, open floor of pale worn stone slabs with a few thin glowing turquoise cracks")]),
+    dict(name="ST", redo=True, group=15, title="Garden skin Tinh Tú: máy xay, thùng ủ, vòi tưới", grid=(1, 3), what="garden buildings in one starry-night theme", view="Three-quarter view from slightly above. Every object stands alone with only a very soft contact shadow directly under it. No clouds.",
+         note="Theme of all three: ALL wood and metal is painted in bright royal indigo and violet-blue (#4B4FB5 to #7A6FD6), like a clear night sky in a children's book, with small golden stars painted on it and one golden crescent moon ornament each. No brown walls, no black, no lanterns.",
+         cells=[("bld_feed_mill_starry", "Máy xay Tinh Tú", "a small chubby barn-like feed-mill hut (not a tower): the front wall with a closed plank door and a crescent-shaped window faces the lower left; a steep roof of big rounded violet shingles that continues on the right as a lower lean-to roof; under it a round silver grinding wheel pours golden grain down a short chute into an open sack; three plump cream sacks are stacked at the left corner"),
+                ("bld_composter_starry", "Thùng ủ Tinh Tú", "a chubby square slatted compost box with its indigo lid open and tilted back, full of soft brown compost with a few green leaves, a small light-blue garden fork leaning on its right side"),
+                ("bld_sprinkler_starry", "Vòi tưới Tinh Tú", "a slim, perfectly straight, upright indigo water pipe with two golden rings and a round flat sprinkler head on top, standing on a short wooden peg, no tap, no water spraying")]),
+    dict(name="R1", redo=True, group=5, title="Nền trận Vết Nứt Umbraflux", grid=(1, 1), what="", view="", note="", backdrop=True,
+         cells=[("bg_adventure_rift", "Nền Vết Nứt Umbraflux", "a battle arena inside a rift between worlds. Far back in the centre a tall jagged crack in the sky glows pale mint and turquoise; around it float broken pieces of forest, mountain and ancient stone ruins on small drifting islands. The sky is a dreamy painted dusk blending lilac, soft pink and light teal, with puffy clouds. Plants with small pastel flowers and curling vines grow at the far left and right edges. In front lies a wide, flat, open floor of pale cream stone slabs with two or three thin glowing turquoise cracks")]),
     dict(name="W1", group="6 + 12", title="Icon thời tiết và icon Cài đặt", grid=(2, 3), what="weather and menu icons", view=ITEM, note="Simple solid shapes with a closed outline.",
          cells=[("ui_icon_weather_sunny", "Nắng", "a round golden sun disc without a face, with eight short chunky rays"),
                 ("ui_icon_weather_rainy", "Mưa", "a plump blue-grey rain cloud with three big blue raindrops attached right under it"),
@@ -144,12 +146,12 @@ SHEETS = [
                 ("ui_icon_trait_spirit_touch", "Linh tính", "royal-purple disc: a pale-blue spirit flame with two gentle closed eyes"),
                 ("ui_icon_trait_star_born", "Sinh ra từ sao", "royal-purple disc: a cracked cream egg with a bright golden star rising out of it"),
                 ("ui_cursor_harvest", "Con trỏ thu hoạch", "no disc: a small harvest sickle with a curved silver blade and a short wooden handle, the tip of the blade pointing to the upper left, very simple and bold")]),
-    dict(name="C1", group=14, title="Icon công nghệ", grid=(2, 2), what="technology icons for a village workshop", view=ITEM, note="All four are small compact buildings or machines drawn at the same scale, in three-quarter view.",
-         cells=[("ui_icon_tech_workshop", "Xưởng Cải Tiến", "a wooden workbench with a vice, a hammer and one big brass gear standing on it"),
-                ("ui_icon_tech_batch", "Lò Lớn", "a big rounded brick furnace with a glowing orange opening and a short chimney"),
-                ("ui_icon_tech_kitchen", "Bếp Dã Chiến", "an iron cooking pot full of stew over a small campfire of three logs, a wooden ladle inside"),
-                ("ui_icon_tech_camp", "Lều Trại", "a cosy orange and cream canvas tent with its entrance open, a rolled sleeping mat in front")]),
-    dict(name="G0", group="thêm", title="Vẽ lại cảnh Garden khu 1–4", optional=True, grid=(2, 2), what="small garden scenery landmarks", view=GRASS, note="All four are drawn at the same scale, each compact, about as wide as it is tall.",
+    dict(name="C1", redo=True, group=14, title="Icon công nghệ", grid=(2, 2), what="technology icons for a village workshop", view=ITEM, note="All four are small compact buildings or machines drawn at the same scale, in three-quarter view.",
+         cells=[("ui_icon_tech_workshop", "Xưởng Cải Tiến", "a small chubby honey-wood workbench with a solid front panel (no gaps under it), one big shiny golden gear and one toy-like hammer with a red handle on top"),
+                ("ui_icon_tech_batch", "Lò Lớn", "a plump round coral-brick oven like a beehive, made of only a few big rounded bricks, a cheerful orange glow in its arched opening, a short chimney"),
+                ("ui_icon_tech_kitchen", "Bếp Dã Chiến", "a round light blue-grey cooking pot with creamy orange stew and a wooden ladle, standing on three short honey-coloured logs with one small cute flame"),
+                ("ui_icon_tech_camp", "Lều Trại", "a puffy orange and cream striped tent with its entrance open and a small yellow flag on top, no ropes, no pegs")]),
+    dict(name="G0", redo=True, group="thêm", title="Vẽ lại cảnh Garden khu 1–4", optional=True, grid=(2, 2), what="small garden scenery landmarks", view=GRASS, note="All four are drawn at the same scale, each compact, about as wide as it is tall. The grass patch is a thick, plump, bright lime-green cushion with a softly scalloped edge.",
          cells=[("scn_garden_landmark_01", "Khu 1", "a cosy stone and wood garden shed with a red tiled roof and a watering can by the door"),
                 ("scn_garden_landmark_02", "Khu 2", "a friendly scarecrow with a straw hat among three wheat sheaves"),
                 ("scn_garden_landmark_03", "Khu 3", "a wooden crate full of corn cobs with a tiny windmill on top"),
@@ -159,19 +161,20 @@ SHEETS = [
 
 def prompt(s):
     grid, n = s["grid"], len(s["cells"])
+    style = REDO_STYLE if s.get("redo") else STYLE
     if s.get("backdrop"):
         return "\n\n".join([
             "Generate one wide landscape image (aspect ratio 16:9): a background painting for a cosy cute fantasy game.",
             f"SCENE: {s['cells'][0][2]}.",
-            "COMPOSITION: seen from the side at eye level. The lower 60% of the image is the calm, empty floor where characters will stand later: low contrast, no objects, no holes. Interesting shapes stay in the upper 40% and at the far left and right edges. Mysterious but gentle, not scary. The painting fills the whole image up to every edge.",
-            STYLE, "DO NOT INCLUDE: characters, animals, people, text, letters, numbers, watermark, logo, frame or border. No glossy 3D render, no photo, no pixel art. Fully original design, no resemblance to any existing game, film or brand."])
+            "COMPOSITION: seen from the side at eye level. The lower 60% of the image is the calm, empty floor where characters will stand later: low contrast, only a few large slabs with faint joints, no objects, no holes. Interesting shapes stay in the upper 40% and at the far left and right edges. Mysterious but gentle, not scary. The painting fills the whole image up to every edge.",
+            style, "DO NOT INCLUDE: characters, animals, people, text, letters, numbers, watermark, logo, frame or border. No glossy 3D render, no photo, no pixel art. Fully original design, no resemblance to any existing game, film or brand."])
     where = PLACE[grid]
     rows = f"{COUNT[grid[0]]} row{'s' if grid[0] > 1 else ''} of {COUNT[grid[1]]}"
     listing = "\n".join(f"{i + 1}. {where[i]}: {d}." for i, (_, _, d) in enumerate(s["cells"]))
     return "\n\n".join([
         f"Generate one image: a sheet with exactly {COUNT[n]} separate {s['what']}. {SHAPE[grid]}",
         f"LAYOUT: {rows}, evenly spaced, wide empty gaps between them and an empty margin at every edge. Nothing touches, overlaps or is cut off. Exactly {COUNT[n]} in total: each one below appears once, never repeated, no extra objects or variations.",
-        listing, f"HOW THEY LOOK: {s['view']} {s['note']}", STYLE, GREY, NEVER])
+        listing, f"HOW THEY LOOK: {s['view']} {s['note']}", style, GREY, NEVER])
 
 
 def batch():
@@ -202,20 +205,22 @@ b.textContent=ok?'Đã chép':'Không chép được, mở prompt để chép ta
 a.querySelector('input').onchange=e=>{da[a.id]=e.target.checked;try{localStorage.setItem(luu,JSON.stringify(da))}catch{}ve()}}ve();"""
 
 
-def page():
+def page(redo=False):
     e = html.escape
     cards = ""
     for k, s in enumerate(SHEETS, 1):
+        if redo and not s.get("redo"):
+            continue
         names = ", ".join(n for _, n, _ in s["cells"])
         cards += (f'<article id="{s["name"]}"><div class="dau"><div><h2>{k}. {e(s["title"])}</h2><small>Nhóm {e(str(s["group"]))} · {len(s["cells"])} hình trong 1 ảnh'
                   f'{" · không bắt buộc" if s.get("optional") else ""}</small></div><button type="button">Chép prompt</button></div><p>{e(names)}</p>'
                   f'<label><input type="checkbox"> Đã tạo xong</label><details><summary>Xem prompt</summary><pre>{e(prompt(s))}</pre></details></article>\n')
     return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prompt ảnh còn thiếu</title><style>{CSS}</style></head><body><main>
-<h1>Prompt Gemini cho ảnh còn thiếu</h1>
+<h1>{"Prompt vẽ lại" if redo else "Prompt Gemini cho ảnh còn thiếu"}</h1>
 <ol class="cach"><li>Bấm <b>Chép prompt</b>, mở một cuộc trò chuyện mới trong Gemini, dán vào rồi gửi. Không cần đính kèm gì.</li>
-<li>Tải ảnh về, bỏ vào thư mục <b>art_inbox/gemini-con-thieu</b> của dự án. Không cần đổi tên.</li>
+<li>Tải ảnh về, bỏ vào thư mục <b>art_inbox/gemini-con-thieu</b> của dự án{", đặt tên theo số của ảnh thêm <b>-2</b>, ví dụ <b>9-2.png</b>" if redo else ". Không cần đổi tên"}.</li>
 <li>Đánh dấu <b>Đã tạo xong</b>. Trang nhớ dấu này trên máy đang dùng.</li></ol><div id="dem" role="status"></div>
-{cards}</main><script>{JS}</script></body></html>
+{cards}</main><script>{JS.replace("sobi-missing-01", "sobi-missing-01-redo") if redo else JS}</script></body></html>
 """
 
 
@@ -229,6 +234,7 @@ def main():
     save(f"{ID}.md", "# Prompt ảnh còn thiếu\n\nViết bởi `scripts/art/prompts/missing_art.py`, không sửa tay. Trang có nút chép: `missing-01.html`.\n\n" + "\n".join(
         f"## {s['name']} — {s['title']}\n\n{', '.join(f'`{i}`' for i, _, _ in s['cells'])}\n\n```text\n{prompt(s)}\n```\n" for s in SHEETS))
     save(f"{ID}.html", page())
+    save(f"{ID}-ve-lai.html", page(redo=True))
     main_ones = [s for s in SHEETS if not s.get("optional")]
     print(len(main_ones), "sheets,", sum(len(s["cells"]) for s in main_ones), "pictures; optional:", len(stems) - sum(len(s["cells"]) for s in main_ones))
 
