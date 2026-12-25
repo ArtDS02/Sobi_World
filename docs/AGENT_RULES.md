@@ -32,7 +32,7 @@
 ## 5. Chất lượng
 - Viết test cho logic mới trong `core`, `systems` và `areas/*/logic`.
 - Cổng chất lượng: `npm run check` (typecheck + lint + guard kiến trúc + asset + unit test) phải xanh sau mỗi commit.
-- Trước khi báo xong: chạy toàn bộ test, chạy game, thử các luồng chính, build bản desktop (từ GĐ4 trở đi).
+- Trước khi báo xong: chạy toàn bộ test, chạy game và thử các luồng chính **bằng trình duyệt ngầm (§11)**, build bản desktop (từ GĐ4 trở đi).
 - Cập nhật README của thư mục có thay đổi.
 
 ## 6. Khi phải tự quyết
@@ -71,3 +71,13 @@ Cuối mỗi bước lớn và cuối giai đoạn, báo theo mẫu:
 - Mọi animation skill mới hoặc sửa lại phải theo `docs/SKILL_ANIMATION_STANDARD.md`: hợp đồng nhìn thấy trước khi code, bộ phần của hệ, quy tắc hình §3, chụp sau lần sửa cuối, tự chấm ≥ 7, ghi `docs/animation/vfx3d/SCORES.md`.
 - Mức chủ dự án đã duyệt (2026-11-15, 134 skill) là chuẩn tối thiểu; không nhận skill thấp hơn mức skill cùng hệ, cùng loại đòn.
 - Thêm skill là đổi gameplay: cần decision trước khi sửa `content/` (mẫu decision 060) và bot cân bằng trước / sau.
+
+## 11. Test không bật cửa sổ game (chủ dự án yêu cầu 2026-12-25) — LUẬT
+Chủ dự án làm việc riêng trên cùng máy; cửa sổ game bật lên tắt xuống làm gián đoạn. Áp dụng cho mọi agent, mọi máy.
+- **Cấm** mở cửa sổ game, Electron hay trình duyệt nhìn thấy được để test, đo, chụp. Không hỏi xin mở: tìm cách khác.
+- **Đang bật cửa sổ thật, không chạy** cho tới khi có chế độ test ẩn: `npm run test:e2e`, `npm run verify:installer`, `npm run dist:win`
+  (bước cuối là `verify:installer`), `scripts/maps/map2dShipWalk.ts`, `scripts/maps/map2dElectron*.ts`, `npm run dev:desktop`.
+- **Dùng thay:** Chrome chạy ngầm (`openBrowser` trong `scripts/anim-review/lib/session.ts`) với máy chủ dev riêng trên thư mục tạm.
+- **Dựng bản cài:** `npm run build`, rồi `npx electron-builder --win nsis`, rồi `npm run verify:build`.
+- Phần không kiểm ngầm được (N5 đóng cửa sổ, N14 FPS Electron…): báo rõ là **chưa kiểm** để chủ dự án tự thử, không ghi là đạt.
+- Xong việc thì tắt mọi tiến trình test do mình mở.
