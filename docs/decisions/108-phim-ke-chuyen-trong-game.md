@@ -26,4 +26,4 @@ Tranh, nhạc vào `pack.py` → dòng trong `cutscenes.json` → lời ở `vi.
 
 ## Chưa kiểm
 FPS và âm thanh trong Electron, máy yếu, `npm run test:e2e` (mở cửa sổ game). Nguồn gốc cutscene ở `art_inbox/.codex/cutscene/` không
-nằm trong git và chưa có bản sao lưu.
+nằm trong git ; bản sao 25/12/2026 ở `D:\Sobi_World_Backup\cutscene-2026-12-25`.
