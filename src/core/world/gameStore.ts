@@ -119,15 +119,15 @@ export function createWorldStore(deps: StoreDeps) {
     emit(events, origin, origin === 'catchup' ? (world.capped ? { awayMs, capped: true } : { awayMs }) : undefined);
     return events;
   }
-
   const startLoop = () => {
-    if (interval === null) interval = deps.every(() => tick('tick'), SAVE.TICK_MS);
+    // A long gap: the PC slept with the game open. That is time away, not time played (nothing dies meanwhile).
+    const beat = () => tick(snapshot.save && deps.clock.now() - deps.lastSimulatedAt(snapshot.save) >= SAVE.AWAY_SUMMARY_MIN_MS ? 'catchup' : 'tick');
+    interval ??= deps.every(beat, SAVE.TICK_MS);
   };
   const stopLoop = () => {
     if (interval !== null) deps.cancel(interval);
     interval = null;
   };
-
   /** Read chain → ready / recovery / tooNew, or a new game on first launch. */
   async function load() {
     migratedFrom = null;

@@ -1387,7 +1387,8 @@ $adv-pink: #ef5a78;
     text-shadow: 0 2px 0 #a02a08;
   }
 
-  &__next { justify-self: center; min-width: 10rem; }
+  // Always in reach: a long board (a boss's gifts on a small window) scrolls behind it.
+  &__next { position: sticky; bottom: 0; z-index: 2; justify-self: center; min-width: 10rem; }
 }
 
 @keyframes adventure-board-in {

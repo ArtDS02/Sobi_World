@@ -18,6 +18,14 @@
 
 ## Nhật ký
 
+### 2026-12-26 — Bản cập nhật 1.1.0 theo góp ý của chủ dự án (nhánh `update-1-1`)
+- ✅ Adventure: phim chỉ chiếu theo việc vừa làm, mở và tan bằng sương; lưới đi 10 px khớp nét vẽ 41 map; quái chặn đường; cổng chỉ ở khu có trùm; chuyển khu bằng màn đen trượt; trận đấu, trại làm lại.
+- ✅ 122 kỹ năng mới từ `v6-r4` (decision 111). Menu, mọi bảng theo khung chung, 4 thanh âm lượng. Bộ ánh sáng và thời tiết chung `src/ui/world/env/` cho 5 khu.
+- ✅ Hai vòng chơi thử sửa 32 lỗi; nặng nhất: vắng hơn 30 ngày thì thú chết ngay khi mở. Máy ngủ khi game mở nay tính là đi vắng.
+- 🧪 `typecheck`, `lint`, `guard`, `assets:check` xanh, 3.299 test (chưa tính `assetsCheck`, chạy riêng).
+- ⚠️ Đội thiên đỡ đòn yếu hơn trước ở vài vùng cuối (mô phỏng). Biển hiệu vẽ sẵn vẫn là chữ Việt trong bản tiếng Anh. Chưa nghe tiếng, chưa thử máy yếu.
+- 👉 Chủ dự án thử bản cài 1.1.0. Báo cáo từng phần: `art_inbox/agent-loop/update-1-1/*/report.md`.
+
 ### 2026-12-26 — Đóng bản Sobi World 1.0.0 (tag `sobi-world-v1.0.0`)
 - ✅ Bản cài `release/SobiWorld-Setup-1.0.0.exe` (553 MB, cài xong 828 MB). Giới thiệu: `docs/RELEASE_NOTES_1.0.0.md`.
 - 🧪 Trên bản đóng gói: mở, lưu, không gọi mạng; e2e 14/14 (2 bài cũ sửa vì còn chờ save v11); cài và gỡ thử sạch, không đụng save. Chạy 9 phút, vào ra các khu 90 lần: không sập, 144 hình/giây (RTX 3050). Bộ nhớ khoảng 1,4 GB ở Sảnh lúc mở, 2,0–2,25 GB sau khi vào mọi khu; phần trang tăng chậm khoảng 1 MB mỗi lần đổi khu.

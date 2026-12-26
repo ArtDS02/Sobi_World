@@ -18,3 +18,4 @@ M map (A2 A3) · P cổng và chuyển map (A7) · F phim (A1 A8) · B trận (A
 
 ## Xong
 - A4: game không còn theo `prefers-reduced-motion` của Windows.
+- Mọi mục S1–S6, T1–T8, A1–A11 đã làm; ghép `merge-v6-r4`; hai vòng soi lỗi (hunt, hunt2). Còn: đóng bản cài 1.1.0.
