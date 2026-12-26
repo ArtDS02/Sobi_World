@@ -6,6 +6,8 @@ import type { WorldRect } from '../../../systems/layout/camera';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
 import { vi } from '../../../i18n/vi';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import type { Plate } from '../../../ui/world/env/envKit';
+import { CountPill } from '../../../ui/world/countPill';
 import { NameTip } from '../../../ui/world/nameTip';
 import { SPRINKLER_ART } from '../logic/art';
 import { GB, type BuildingId } from '../logic/config/content';
@@ -26,7 +28,7 @@ export interface WorkshopDeps {
 
 interface Workshop {
   img: Img;
-  badge: Phaser.GameObjects.Text;
+  badge: CountPill;
   scale: number;
   /** Its foot in a 16:9 window (design px). */
   home: { x: number; y: number };
@@ -49,6 +51,11 @@ export class GardenWorkshops {
 
   image(id: Place): Img {
     return this.list.get(id)!.img;
+  }
+
+  /** The counters and the name bubble as they stand now: the night does not dim them. */
+  plates(): (() => Plate | null)[] {
+    return [this.tip.plate, ...[...this.list.values()].map((w) => w.badge.plate)];
   }
 
   images(): Img[] {
@@ -76,11 +83,7 @@ export class GardenWorkshops {
       swell(false);
       this.tip.hide();
     });
-    const badge = this.scene.add
-      .text(0, 0, '', { fontFamily: v.label.fontFamily, fontSize: `${v.badge.fontPx}px`, fontStyle: 'bold', color: v.badge.color, backgroundColor: v.badge.background, padding: { x: 12, y: 2 } })
-      .setOrigin(0.5)
-      .setDepth(v.depth.badge)
-      .setVisible(false);
+    const badge = new CountPill(this.scene, v.depth.badge, v.badge);
     this.list.set(id, { img, badge, scale: at.scale, home: { x: at.x, y: at.y } });
   }
 
@@ -100,7 +103,7 @@ export class GardenWorkshops {
       const half = (img.width * img.scaleX) / 2.4;
       const x = width / 2 + (home.x - width / 2) * k;
       img.setPosition(Math.min(view.x + view.width - half, Math.max(view.x + half, x)), height / 2 + (home.y - height / 2) * k);
-      badge.setPosition(img.x + img.displayWidth * 0.36, img.y - img.displayHeight * 0.86);
+      badge.moveTo(img.x + img.displayWidth * 0.36, img.y - img.displayHeight * 0.86);
     }
     shadeBuildings(this.list.values());
   }
@@ -124,6 +127,6 @@ export class GardenWorkshops {
     const w = this.list.get(id)!;
     w.img.setTint(gardenBuildingTint(view.built));
     const text = view.ready > 0 ? `✓ ${view.ready}` : view.busy ? '…' : '';
-    w.badge.setText(text).setBackgroundColor(view.ready > 0 ? GARDEN_VIEW.badge.readyBackground : GARDEN_VIEW.badge.background).setVisible(text !== '');
+    w.badge.draw(text, view.ready > 0 ? GARDEN_VIEW.badge.readyBackground : GARDEN_VIEW.badge.background);
   }
 }

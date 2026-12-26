@@ -166,6 +166,14 @@ describe('the tank over time', () => {
     expect(away.state.graceUntil).toBeGreaterThan(T0 + 130 * H);
   });
 
+  it('an absence past the offline cap gives the grace period from the moment the player is back', () => {
+    const w = tankWorld([fish({ hunger: 0, cleanliness: 0, isSick: true, lastSickAt: T0 })], {}, 0, { water: 0 });
+    const now = T0 + 60 * 24 * H;
+    const back = aquariumArea.rebase(w, now);
+    expect(run(aquariumOf(back), now + 5 * MIN).state.fish).toHaveLength(1);
+    expect(run(aquariumOf(back), now + 13 * H).state.fish).toHaveLength(0);
+  });
+
   it('eggs hatch at their time when there is room, and wait when the tank is full', () => {
     const egg = { id: 'e1', species: 'fish_goldfish', startedAt: T0, hatchAt: T0 + 6 * H, gender: 'FEMALE' as const, generation: 2, traits: ['trait_sweet'] };
     const a = { ...aquariumOf(tankWorld([fish()])), eggs: [egg] };

@@ -13,11 +13,12 @@ import type { SceneState } from '../logic/derived';
 import { onViewedZone, viewedZone } from '../viewedZone';
 import { GardenDrone } from './gardenDrone';
 import { GardenField } from './gardenField';
-import { harvestFly, mist, ripenSparkle, sprayBurst } from './gardenFx';
+import { mist, ripenSparkle, sprayBurst } from './gardenFx';
 import { GardenLife } from './gardenLife';
 import { GardenEnv } from './gardenEnv';
 import type { EnvState } from '../../../ui/world/env/envState';
 import { watchHarvestCursor } from '../../../ui/world/harvestCursor';
+import { harvestFly } from '../../../ui/world/harvestFly';
 import { RankLook } from '../../../ui/world/rankLook';
 import { skinBackdropArt, skinTheme } from '../../../core/config/plotSkins';
 import { GardenWorkshops } from './gardenWorkshops';
@@ -42,6 +43,8 @@ export interface GardenSceneDeps {
 
 type Img = Phaser.GameObjects.Image;
 const KEY = (id: string, textures: Phaser.Textures.TextureManager) => (textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
+
+const HARVEST_FLY = { ...GARDEN_VIEW.harvestFly, fontFamily: GARDEN_VIEW.label.fontFamily, depth: GARDEN_VIEW.depth.badge - 3 };
 
 export class GardenScene extends Phaser.Scene {
   private field!: GardenField;
@@ -92,6 +95,7 @@ export class GardenScene extends Phaser.Scene {
       busy: () => this.moving,
       mill: this.workshops.image('mill'),
     });
+    this.env.kit.bright(...this.workshops.plates());
     this.workshops.place(this.backdrop, this.view);
     this.zone = Math.max(0, viewedZone());
     this.input.on(Phaser.Input.Events.POINTER_DOWN, (_p: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => void (!this.deps.paused() && over.length === 0 && this.deps.onPick({ kind: 'ground' })));
@@ -240,7 +244,7 @@ export class GardenScene extends Phaser.Scene {
   private celebrate(harvested: { slot: number; cropId: string; amount: number }[], ripened: number[]) {
     for (const h of harvested) {
       const produce = CROPS[h.cropId]?.produceItem;
-      if (produce) harvestFly(this, this.field.centre(h.slot), KEY(itemArtId(produce), this.textures), h.amount, this.deps.effects(), this.deps.reduceMotion());
+      if (produce) harvestFly(this, this.field.centre(h.slot), KEY(itemArtId(produce), this.textures), h.amount, HARVEST_FLY, this.deps.effects(), this.deps.reduceMotion());
     }
     for (const slot of ripened) {
       this.field.hop(slot);

@@ -279,6 +279,7 @@ export function mountApp(
       Object.assign(ui, { place, selectedPigId: null, panel: ui.panel === 'pig' || ui.panel === 'well' ? null : ui.panel });
       rerender();
     },
+    refresh: () => rerender(),
     openPanel: (panel) => go(panel),
     isModalOpen: () => ui.panel !== null || dialogs.childElementCount > 0 || !!opts.overlayModal?.(),
     dispose: () => {

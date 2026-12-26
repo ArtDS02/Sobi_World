@@ -29,6 +29,9 @@
 .aquarium-ui {
   &__hud, &__inner { display: contents; }
 
+  // The pills stop before the place's name.
+  .a-hud__pills { max-width: calc(50% - 9rem); @media (max-width: 1400px) { small { font-size: 0.6rem; } } }
+
   // The name of the place (one per tank level) at the top centre, like the Garden's zone switcher; it opens the tank card.
   &__place {
     position: absolute;

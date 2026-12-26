@@ -124,23 +124,6 @@ export function bubbles(scene: Phaser.Scene, x: number, y: number, scale: Effect
   playPieces({ scene, at: { x, y }, pieces: planBubbles(nextRng(2), n, 60, 0xa889e6, 0x8a64d6), depth: CLOUD_VIEW.depth.building + 20 });
 }
 
-/** A round counter over a building: a white-rimmed pill and its text. */
-export interface Badge {
-  box: Phaser.GameObjects.Graphics;
-  text: Phaser.GameObjects.Text;
-}
-
-/** Shows `text` in the pill (hidden when empty); `ready` paints it in the "come and take it" colour. */
-export function drawBadge(b: Badge, text: string, ready: boolean) {
-  const s = CLOUD_VIEW.badge;
-  b.text.setText(text).setVisible(text !== '');
-  b.box.clear().setVisible(text !== '');
-  if (!text) return;
-  const w = Math.max(s.minWidth, b.text.width + 22);
-  b.box.fillStyle(s.border, 1).fillRoundedRect(-w / 2 - 3, -s.height / 2 - 3, w + 6, s.height + 6, (s.height + 6) / 2);
-  b.box.fillStyle(ready ? s.readyBackground : s.background, 1).fillRoundedRect(-w / 2, -s.height / 2, w, s.height, s.height / 2);
-}
-
 /** A band of soft clouds that sweeps over the field while the tier changes (hidden otherwise). */
 export function makeVeil(make: (x: number, y: number, art: string) => Img): Img[] {
   const v = CLOUD_VIEW;

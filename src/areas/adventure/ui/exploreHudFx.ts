@@ -21,6 +21,8 @@ export interface ExploreHudFx {
    * (`kind:id`, null: none). Says which timed pieces are on; when a clock runs out it calls `onChange` so the screen is drawn again.
    */
   show(live: boolean, mapId: string, eventKey: string | null, team?: { hpPercent: number }[]): { keys: boolean; event: boolean; dodged: Record<ClusterId, boolean> };
+  /** The last event's card comes up once more (a lore stone read again). */
+  again(): void;
   /** What the interact key would do now (null: nothing); the bubble over the thing shows it once the scene says where the thing is. */
   prompt(p: BubbleText | null): void;
   /** The scene's marks (where the leader and the thing in reach are, shares of the canvas). */
@@ -91,6 +93,7 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
       if (timer !== null) clearTimeout(timer);
       timer = setTimeout(hide, CHIP_MS);
     },
+    again: () => ((event = { key: null, on: false }), onChange()),
     show(live, mapId, eventKey, team) {
       motion.team(live ? (team ?? null) : null);
       if (!live) return { keys: keysOn, event: event.on, dodged: motion.dodged() };

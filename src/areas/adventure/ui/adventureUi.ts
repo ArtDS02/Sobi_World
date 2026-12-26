@@ -226,6 +226,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       const map = adventureOf(w).run!.mapId;
       // A portal still asleep does nothing: the prompt already says which boss keeps it.
       if (thingId === map) return void (portalLit(w, adventureOf(w), map) && dialogs.openPortal());
+      if (adventureOf(w).loreFound.includes(thingId)) return hudFx.again(); // a stone already read is read again, not refused
       void dispatch((ww, c) => interact(ww, { ...pos, id: thingId }, c));
     },
     settled: (mapId) => (ways.settled(mapId), mapId && mist.whole(false)),

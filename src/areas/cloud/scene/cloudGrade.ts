@@ -11,7 +11,7 @@ export function cloudGrade(grade: Grade, env: EnvState, nightArt: boolean): Grad
   let g = { ...grade, moon: grade.moon * moonRise(grade.lamps) };
   if (env.weather === 'rainy' || env.weather === 'snowy') {
     const fair = gradeOf({ ...env, weather: 'sunny' });
-    g = { ...g, sky: toward(g.sky, fair.sky, 0.6), ground: toward(g.ground, fair.ground, 0.6), saturation: (g.saturation + fair.saturation) / 2, stars: fair.stars * 0.8, moon: fair.moon * 0.8 * moonRise(fair.lamps) };
+    g = { ...g, sky: toward(g.sky, fair.sky, 0.6), ground: toward(g.ground, fair.ground, 0.6), saturation: (g.saturation + fair.saturation) / 2, stars: fair.stars * 0.8, moon: env.weather === 'rainy' ? 0 : fair.moon * 0.8 * moonRise(fair.lamps) };
   }
   // White on cream burns out under a full sun: a touch less light, a touch more depth.
   const day = 1 - g.lamps;

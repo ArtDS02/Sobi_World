@@ -22,6 +22,8 @@
   @media (max-width: 1300px) { left: 65%; .a-hud__switch-title { min-width: 0; } }
 }
 
+@media (max-width: 1300px) { .cloud-ui .a-hud__pills { max-width: calc(65% - 8.5rem); } }
+
 // Bác Cú Giả Kim breathes in his portrait (the shared guide button; only his art moves). Off with reduceMotion.
 .npc-button__art[src*='npc_alchemist'] {
   transform-origin: 50% 100%;

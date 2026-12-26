@@ -18,6 +18,12 @@ $sign-edge: #8a5a2b;
 // Inside the farm the pills leave room for the square buttons at the top right (decision 031).
 .app:not(.is-plaza) .topbar__pills {
   right: 10.5rem;
+  // One row, always: a second one lay over the weather chips. The level and the alert give way first.
+  flex-wrap: nowrap;
+
+  > * { flex: none; }
+  > .a-hud__level { flex: 0 1 auto; min-width: 9.5rem; overflow: visible; }
+  > .topbar__alert { flex: 0 1 auto; min-width: 4rem; b { overflow: hidden; text-overflow: ellipsis; } }
 }
 
 // "[E] Vào Sobi Farm": a little wooden sign above the bottom dock, over the canvas, under the popups.

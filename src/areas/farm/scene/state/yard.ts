@@ -79,23 +79,39 @@ export function bareYard(layout: FarmLayout): Yard {
   return y;
 }
 
-/** Point `n` of an even, endless scatter over the free ground (R2 sequence): any run of numbers is spread out. */
+/** Point `n` of an even, endless sequence over the whole yard (R2): any run of numbers is spread out. */
+const spread = ({ bounds: b }: Yard, n: number): Point => ({
+  x: b.left + frac(0.5 + (n + 1) * 0.7548776662) * (b.right - b.left),
+  y: b.top + frac(0.5 + (n + 1) * 0.5698402909) * (b.bottom - b.top),
+});
+
+/** Free ground for number `n`; where a prop stands, another point far along the sequence. */
 export function scatter(yard: Yard, n: number, tries = 24): Point {
-  const b = yard.bounds;
   let p = { x: 0, y: 0 };
   for (let i = 0; i < tries; i += 1) {
-    const k = n + i * 1009 + 1;
-    p = { x: b.left + frac(0.5 + k * 0.7548776662) * (b.right - b.left), y: b.top + frac(0.5 + k * 0.5698402909) * (b.bottom - b.top) };
+    p = spread(yard, n + i * 1009);
     if (yard.free(p)) return p;
   }
   return yard.clamp(p);
+}
+
+const homes = new WeakMap<Yard, { at: Point[]; next: number }>();
+/** Home `n`: the n-th FREE point of the same sequence, so a prop in the way never sends two homes to one spot. */
+export function homeAt(yard: Yard, n: number): Point {
+  let h = homes.get(yard);
+  if (!h) homes.set(yard, (h = { at: [], next: 0 }));
+  for (let tries = 0; h.at.length <= n && tries < 4000; tries += 1) {
+    const p = spread(yard, h.next++);
+    if (yard.free(p)) h.at.push(p);
+  }
+  return h.at[n] ?? scatter(yard, n);
 }
 
 /** Distance as the eye sees it on the slanted ground: a row further back counts more than a step aside. */
 export const groundGap = (a: Point, b: Point): number => Math.hypot(a.x - b.x, (a.y - b.y) * Y.rowWeight);
 
 /** Room between pigs for a farm of `count`: wide for a few, closer for a crowd. */
-export const crowdGap = (count: number): number => Math.max(Y.gapPx[0], Math.min(Y.gapPx[1], Y.gapPx[1] * Math.sqrt(Y.roomFor / Math.max(1, count))));
+export const crowdGap = (count: number): number => Math.max(Y.gapPx[0], Math.min(Y.gapPx[1], Y.gapFull * Math.sqrt(Y.roomFor / Math.max(1, count))));
 
 /** Size of the pigs in a farm of `count`: full up to `roomFor`, then smaller so all of them stay in view. */
 export const crowdScale = (count: number): number => Math.max(Y.minScale, Math.min(1, Math.pow(Y.roomFor / Math.max(1, count), 0.3)));

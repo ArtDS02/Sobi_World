@@ -66,7 +66,7 @@ void main() {
       float lean = uWind * 1.15 + sin(uTime * 1.5 + m.z + p.x * 0.012) * (0.2 + 0.45 * uWind);
       vec2 rustle = vec2(noise(p / 17.0 + vec2(uTime * 1.1, m.z)), noise(p / 17.0 + vec2(m.z, uTime * 1.3))) - 0.5;
       d += w * (vec2(lean * m.y * high, 0.0) + rustle * (1.2 + 3.2 * uWind) * (0.35 + 0.65 * high));
-      leaf = max(leaf, w);
+      leaf = max(leaf, w * smoothstep(43.0, 56.0, g.w)); // tall plants wear the season's crown; round low flowers it is a red stain on the grass
     } else if (m.x < 1.5) {
       d += v * g.zw * m.y * 0.01 * sin(uTime * 0.55 + m.z) * smoothstep(0.0, 0.7, q) * (1.0 - 0.5 * q);
     } else {

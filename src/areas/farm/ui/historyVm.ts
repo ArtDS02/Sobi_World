@@ -5,8 +5,7 @@ import type { Currency } from '../../../core/save/world';
 import { itemArtId } from '../../../core/config/assetIds';
 import type { ItemId } from '../../../core/config/ids';
 import { itemPicture } from '../../../ui/components/popupParts';
-import { formatInt, formatTime, t } from '../../../i18n/format';
-import { currentLocale } from '../../../i18n/locale';
+import { formatInt, formatTime, inLocale, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import type { FarmGame } from '../logic/types';
 
@@ -106,12 +105,12 @@ export const signed = (n: number): string => `${n > 0 ? '+' : n < 0 ? '−' : ''
 
 const toneOf = (n: number): HistoryRowVm['tone'] => (n > 0 ? 'plus' : n < 0 ? 'minus' : 'zero');
 
-const dayFormat = new Intl.DateTimeFormat(currentLocale(), { weekday: 'long', day: '2-digit', month: '2-digit', timeZone: 'UTC' });
+const dayFormat = inLocale((l) => new Intl.DateTimeFormat(l, { weekday: 'long', day: '2-digit', month: '2-digit', timeZone: 'UTC' }));
 const capital = (s: string): string => s.charAt(0).toUpperCase() + s.slice(1);
 
 function dayTitle(day: number, today: number): string {
   if (day === today) return vi.history.todayLabel;
-  return day === today - 1 ? vi.history.yesterdayLabel : capital(dayFormat.format(day * DAY_MS));
+  return day === today - 1 ? vi.history.yesterdayLabel : capital(dayFormat().format(day * DAY_MS));
 }
 
 /** Changes that read as one: the same kind about the same thing, both in or both out. */

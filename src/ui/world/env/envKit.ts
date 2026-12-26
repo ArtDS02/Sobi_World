@@ -3,7 +3,7 @@
 // (EnvState), glides from one to the next and draws: one post pass (envPost), one quad on the ground (envGround), a few dozen
 // loose leaves (envLitter) and sheared plants (envSway).
 import * as Phaser from 'phaser';
-import { MAX_LAMPS } from './airGlsl';
+import { MAX_LAMPS, MAX_PLATES } from './airGlsl';
 import { EnvGround } from './envGround';
 import { EnvLitter } from './envLitter';
 import { ENV_POST, EnvPost } from './envPost';
@@ -58,6 +58,14 @@ export interface EnvKitSpec {
   seed?: number;
 }
 
+/** A counter or a name tag in the scene, a pill: its centre and size, world px. */
+export interface Plate {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
 interface Plant {
   img: Swaying;
   phase: number;
@@ -72,6 +80,7 @@ export class EnvKit {
   private readonly litter: EnvLitter | null;
   private readonly lamps: Required<LampSpec>[] = [];
   private readonly plants: Plant[] = [];
+  private readonly plates: (() => Plate | null)[] = [];
   private grade: Grade | null = null;
   private pieces: Pieces | null = null;
   private time = 0;
@@ -100,6 +109,11 @@ export class EnvKit {
   removeLamp(lamp: Required<LampSpec>) {
     const i = this.lamps.indexOf(lamp);
     if (i >= 0) this.lamps.splice(i, 1);
+  }
+
+  /** A counter or name tag that keeps its colours at night and in the rain; `read` answers null while it is hidden. At most 6 show. */
+  bright(...read: (() => Plate | null)[]) {
+    this.plates.push(...read);
   }
 
   /** The wind bends this plant from its foot (the bottom of the picture). `supple`: 0.4 a thick tree, 1 a shrub, 2 long grass. */
@@ -152,6 +166,9 @@ export class EnvKit {
       n.ownSky = this.spec.ownSky ? Math.min(1, env.look.stars * 1.2) : 0;
       n.flyFloor = this.spec.fireflyBottom?.() ?? 1e6;
       n.lampCount = Math.min(MAX_LAMPS, this.lamps.length);
+      const plates = this.plates.flatMap((read) => read() ?? []).slice(0, MAX_PLATES);
+      plates.forEach((p, i) => n.plates.set([p.x, p.y, p.w / 2, p.h / 2], i * 4));
+      n.plateCount = plates.length;
     }
     if (this.ground) {
       const g = this.ground.numbers;

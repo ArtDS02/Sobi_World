@@ -4,6 +4,7 @@
 import { NOISE, PRECISION } from './glslNoise';
 
 export const MAX_LAMPS = 16;
+export const MAX_PLATES = 6;
 
 export const AIR_FRAG = `#define SHADER_NAME ENV_AIR_FS
 ${PRECISION}
@@ -23,6 +24,8 @@ uniform vec3 uMoon;        // x, y, radius
 uniform vec4 uLamps[${MAX_LAMPS}];
 uniform vec4 uLampTints[${MAX_LAMPS}];
 uniform float uLampCount;
+uniform vec4 uPlates[${MAX_PLATES}]; // counters and name tags (centre, half size): they keep their own colours
+uniform float uPlateCount;
 uniform float uFlyFloor;   // fireflies stay above this y
 uniform float uOwnSky;     // 1: the scene paints its night sky itself, so the grade leaves the open sky alone
 varying vec2 outTexCoord;
@@ -91,6 +94,7 @@ void main() {
   // Open blue sky between the painted clouds: stars and the moon stand there and nowhere else.
   float ember = clamp((uSkyTint.r - uSkyTint.b) * 2.2, 0.0, 1.0) * (1.0 - uOwnSky);
   float gap = uTone.w > 0.0 || uMore.z > 0.0 || uOwnSky > 0.0 || ember > 0.0 ? smoothstep(0.25, 0.42, (raw.b - raw.r) / max(raw.b, 0.02)) * smoothstep(0.08, 0.15, (raw.b - raw.g) / max(raw.b, 0.02)) * (1.0 - smoothstep(uGround.x - 90.0, uGround.x, w.y)) : 0.0;
+  vec3 air = light; // what falls and drifts takes the light of the hour also where the painted sky keeps its own
   light = mix(light, vec3(1.0), gap * uOwnSky);
   // Moonlight lies in soft patches, so a wide lawn is not one flat blue.
   if (uShade.b > 0.0) light *= mix(1.0, 0.84 + 0.34 * noise(vec2(w.x, w.y * 1.8) / 330.0 + 5.0), min(1.0, uShade.b * 7.7) * land);
@@ -112,6 +116,7 @@ void main() {
       halo += uLampTints[i].rgb * glow * (0.03 + 0.26 * exp(-r2 * 34.0));
     }
   }
+  air = mix(light, air, gap * uOwnSky);
   if (ember > 0.0) c = mix(c, vec3(dot(raw, vec3(0.299, 0.587, 0.114))), 0.7 * ember * (1.0 - land) * smoothstep(0.0, 0.15, raw.b - raw.r));
   c *= light;
   // Lamp light on green grass would read as acid yellow-green: part of the paint takes the lamp's colour outright.
@@ -123,6 +128,13 @@ void main() {
   }
   float lum = dot(c, vec3(0.299, 0.587, 0.114));
   c = mix(vec3(lum), c, uTone.x);
+  // Blue light on cream, straw and grass gives a dull grey: at night such dull paint turns moonlit, bright colours stay.
+  if (uShade.b > 0.0) {
+    float top = max(c.r, max(c.g, c.b));
+    float dull = 1.0 - smoothstep(0.22, 0.6, (top - min(c.r, min(c.g, c.b))) / max(top, 0.02));
+    float leaf = smoothstep(0.0, 0.08, (c.g - c.r) / max(top, 0.02)); // grass goes teal, not steel
+    c = mix(c, lum * mix(vec3(0.66, 0.96, 1.62), vec3(0.38, 1.22, 0.98), leaf), mix(0.62, 0.5, leaf) * dull * min(1.0, uShade.b * 7.7) * land * (1.0 - min(1.0, warm.a * 1.6)));
+  }
   c = clamp(c, 0.0, 1.0);
   c = mix(c, c * c * (3.0 - 2.0 * c), uTone.y);
   c += uShade * (1.0 - lum) * (1.0 - lum);
@@ -140,7 +152,7 @@ void main() {
     vec2 v = (w - uMoon.xy) / uMoon.z;
     float d = length(v);
     float sea = smoothstep(0.45, 0.7, noise(v * 1.7 + 4.2)) * 0.16;
-    float disc = smoothstep(1.02, 0.96, d) * mix(gap, 1.0, 0.25);
+    float disc = smoothstep(1.02, 0.96, d) * mix(gap, 1.0, 0.7 * uMore.z * uMore.z);
     c = mix(c, vec3(1.0, 0.97, 0.86) * (1.0 - sea) * (0.92 + 0.08 * v.x), disc * uMore.z);
     c += vec3(0.6, 0.66, 0.95) * uMore.z * (0.3 * exp(-max(0.0, d - 1.0) * 1.1) + 0.1 * exp(-d * 0.2)) * (1.0 - disc) * (1.0 - land);
   }
@@ -155,7 +167,7 @@ void main() {
     float n = noise(q) * 0.55 + noise(mat2(0.6, 0.8, -0.8, 0.6) * q * 2.1 + bend) * 0.3 + noise(q * 4.4 + vec2(t * 0.05, 5.0)) * 0.15;
     float far = exp(-pow((w.y - uGround.x - 40.0) / 210.0, 2.0));
     float a = uFall.z * open * (smoothstep(0.34, 0.8, n) * mix(0.24, 0.72, max(far, 0.6 * smoothstep(0.8, 1.05, deep))) + 0.2 * far);
-    vec3 tone = mix(vec3(0.93, 0.95, 0.97), vec3(1.0), 0.3) * clamp(light + 0.1, 0.0, 1.0);
+    vec3 tone = mix(vec3(0.93, 0.95, 0.97), vec3(1.0), 0.3) * clamp(air + 0.1, 0.0, 1.0);
     c = mix(c, tone, clamp(a, 0.0, 0.82));
   }
   // Sun shafts leaning in from the upper left, breathing slowly.
@@ -173,7 +185,7 @@ void main() {
       + streaks(w, vec2(16.0, 210.0), 4.1, lean, vec2(1.0, 0.3), 0.55 * uFall.x, 2.0, uGround.x + h * 0.38) * 0.68
       + streaks(w, vec2(34.0, 330.0), 3.9, lean, vec2(1.35, 0.32), 0.42 * uFall.x, 3.0, uGround.x + h * 0.78) * 0.85
       + streaks(w, vec2(120.0, 620.0), 3.0, lean * 1.1, vec2(2.4, 0.34), 0.3 * uFall.x, 4.0, uGround.y + 400.0) * 0.46;
-    c = mix(c, vec3(0.9, 0.95, 1.0) * clamp(light + 0.3, 0.0, 1.0), clamp(a, 0.0, 0.8) * open);
+    c = mix(c, vec3(0.9, 0.95, 1.0) * clamp(air + 0.3, 0.0, 1.0), clamp(a, 0.0, 0.8) * open);
   }
   if (uFall.y > 0.0) {
     float h = uGround.y - uGround.x;
@@ -186,7 +198,7 @@ void main() {
       + crystals(w, k) * 0.9;
     // White on white ground would vanish: over bright paint a flake is a pale blue instead.
     vec3 tone = mix(vec3(1.0), vec3(0.7, 0.8, 0.95), smoothstep(0.78, 0.96, dot(c, vec3(0.333))));
-    c = mix(c, tone * clamp(light + 0.3, 0.0, 1.0), clamp(a, 0.0, 0.95) * open);
+    c = mix(c, tone * clamp(air + 0.3, 0.0, 1.0), clamp(a, 0.0, 0.95) * open);
   }
   if (uMore.y > 0.0) {
     for (int i = 0; i < 2; i++) {
@@ -204,6 +216,12 @@ void main() {
   }
   // Far lightning: the clouds light up from inside, softly.
   c += vec3(0.55, 0.62, 0.85) * uMore.w * (1.0 - land) * (0.35 + 0.65 * noise(w / 260.0 + 3.0));
+  for (int i = 0; i < ${MAX_PLATES}; i++) {
+    if (float(i) >= uPlateCount) break;
+    vec2 v = abs(w - uPlates[i].xy);
+    float r = min(uPlates[i].z, uPlates[i].w);
+    c = mix(c, raw, smoothstep(0.7, -0.7, length(max(v - uPlates[i].zw + r, 0.0)) - r));
+  }
   c += (hash(w + fract(uTime)) - 0.5) / 255.0;
   gl_FragColor = vec4(c, src.a);
 }

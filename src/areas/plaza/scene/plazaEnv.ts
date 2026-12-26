@@ -17,6 +17,8 @@ const LIGHTS: Record<string, readonly Light[]> = {
   prop_sea_dock: [{ u: 0.5, v: 0.5, r: 160, color: 0x8fe9ff, strength: 0.8, kind: 'steady' }],
   prop_garden_gate: [{ u: 0.5, v: 0.6, r: 190, color: 0xffd2a0, strength: 0.7 }],
   prop_sky_tree: [{ u: 0.45, v: 0.4, r: 210, color: 0xc4ffb0, strength: 0.6, kind: 'steady' }],
+  // A soft light on each door's name, so it stays easy to read.
+  prop_plaza_sign: [{ u: 0.5, v: 0.3, r: 84, color: 0xffe9c8, strength: 0.5, kind: 'steady' }],
   prop_order_board: [{ u: 0.5, v: 0.4, r: 95, strength: 0.6 }],
 };
 

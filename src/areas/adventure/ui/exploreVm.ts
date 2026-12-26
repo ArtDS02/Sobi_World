@@ -118,14 +118,15 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
   const a = adventureOf(world);
   const thing = focus ? thingsOf(map).find((x) => x.id === focus) : undefined;
   let event: ExploreVm['event'] = null;
-  if (run.lastEvent?.kind === 'npc') {
+  // A stone already read, in reach: its own words, whatever happened last (reading it again brings them back).
+  const stone = thing?.kind === 'lore' && a.loreFound.includes(thing.id) ? thing.id : run.lastEvent?.kind === 'lore' ? run.lastEvent.id : null;
+  if (stone === null && run.lastEvent?.kind === 'npc') {
     const npc = map.npcs.find((n) => n.id === run.lastEvent!.id);
     const ev = npc ? EVENTS[npc.event] : undefined;
     if (ev) event = { key: `npc:${run.lastEvent.id}`, title: ev.nameVi, text: ev.textVi };
-  } else if (run.lastEvent?.kind === 'lore' || (thing?.kind === 'lore' && a.loreFound.includes(thing.id))) {
-    const id = run.lastEvent?.kind === 'lore' ? run.lastEvent.id : thing!.id;
-    const lore = map.lore.find((l) => l.id === id);
-    if (lore) event = { key: `lore:${id}`, title: vi.adventure.explore.lore, text: lore.textVi };
+  } else if (stone !== null) {
+    const lore = map.lore.find((l) => l.id === stone);
+    if (lore) event = { key: `lore:${stone}`, title: vi.adventure.explore.lore, text: lore.textVi };
   }
   const tip = TIP_OF_MAP[map.id];
   return {

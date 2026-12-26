@@ -92,7 +92,7 @@ export class CloudEnv {
       tunePieces: (p) => ({ ...p, rain: p.rain * 0.22, wet: p.wet * 0.3, snow: p.snow * 0.45, frost: p.frost * 0.55, fog: p.fog * 0.75, shafts: p.shafts * 0.45, rainbow: p.rainbow * 0.8 }),
     });
     for (const l of LIGHTS) this.spots.push({ at: this.kit.lamp({ ...l }), x: l.x, y: l.y, r: l.r });
-    for (const p of FIELD_POOLS) this.kit.lamp({ ...p, r: 400, strength: 0.28, color: 0xffeede, kind: 'steady' });
+    for (const p of FIELD_POOLS) this.kit.lamp({ ...p, r: 400, strength: 0.28, color: 0xc6d8ff, kind: 'steady' });
     this.water = this.kit.lamp({ x: 0, y: 0, r: 165, strength: 0.7, color: 0x9beaff, kind: 'steady' });
     this.fire = this.kit.lamp({ x: 0, y: 0, r: 130, strength: 0.7, color: 0xffa050, kind: 'fire' });
     this.brew = this.kit.lamp({ x: 0, y: 0, r: 120, strength: 0.75, color: 0xd9a4ff, kind: 'steady' });

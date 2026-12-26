@@ -27,6 +27,7 @@ Options: `island` (an ellipse of land in the sky: wet and snow stay on it), `own
 Rules
 - Remove the scene's own multiply rectangle, glow sprites, rain / snow emitters and sway tweens: two of them look muddy.
 - Add the place's shell name to `KIT_WEATHER_PLACES` (`src/ui/live/skyLook.ts`): the DOM weather overlay stays off there.
+- Counters and name tags drawn in the scene: `env.bright(() => plate | null)`, or night and rain dim them (at most 6 at a time).
 - The grade is a post pass on the main camera: a sprite cannot shine through the night by being drawn on top. What glows is a `lamp`.
 - Effects "off" keeps the light, the wet and the snow lying on the ground; nothing falls or drifts. Reduced motion stops all movement.
 - Cost: one full-screen pass, one ground quad, at most a few dozen sprites. Pieces that are off are skipped in the shader.

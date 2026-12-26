@@ -1056,7 +1056,8 @@ $adv-pink: #ef5a78;
 .adventure-rift {
   &__floor { font-size: 1.2rem; font-weight: $fw-bold; color: $adv-ink; }
   &__rule { display: grid; gap: 2px; small { color: $c-text-muted; } }
-  &__team { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; }
+  // An empty bar on this cream card: the white number needs a dark ground.
+  &__team { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; .adventure-ui__hp .adventure-ui__meter { background: #7a6458; } }
   &__nightmare { padding: 2px $sp-3; font-weight: $fw-bold; color: #fff; background: linear-gradient(90deg, #8a1f3c, #4a1a6a); border-radius: 999px; }
   &__go { display: flex; flex-wrap: wrap; gap: $sp-2; justify-content: center; }
 }
@@ -1667,7 +1668,7 @@ $adv-pink: #ef5a78;
     display: inline-flex;
     gap: 6px;
     align-items: center;
-    max-width: 460px;
+    max-width: 40rem;
     padding: 4px 12px 4px 6px;
     font-size: 14px;
     color: var(--xhud-ink);

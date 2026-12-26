@@ -670,7 +670,7 @@
     "festivals/fest_pig/descVi": "The whole pen is buzzing! Pet pigs, hatch eggs and ship pigs out to earn Festival Tokens."
   },
   "shared/merchant.json": {
-    "nameVi": "Wandering Llama Merchant",
+    "nameVi": "Wandering Camel Merchant",
     "greetingVi": "Hello there! I roam everywhere trading goods. I'm stopping by the Plaza for a little while; do you have anything I need?",
     "linesVi/0": "The road is long, so I pay more generously than the order board, you know.",
     "linesVi/1": "I'm looking for goods for faraway customers; bring me whatever you have.",

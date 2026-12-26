@@ -98,6 +98,8 @@ export const CLOUD_VIEW = {
   buildingFx: { drops: 9, dropScale: 1.6, bubbles: 8, bubbleScale: [1.3, 2] },
   /** Depths: sky below everything, then plots, flowers, buildings, signs, badges. */
   depth: { sky: -2000, ground: -1000, drift: -990, plot: 10, building: 30, pest: 40, bird: 3000, veil: 3500, sign: 4000, badge: 5000 },
+  /** What is picked flies to the bag, as in the Garden: one look for the two Areas. */
+  harvestFly: { to: { x: 1450, y: 36 }, icon: 64, textPx: 30, color: '#ffffff', stroke: '#4a4a8a' },
   label: {
     fontPx: 30,
     fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
@@ -106,7 +108,7 @@ export const CLOUD_VIEW = {
     strokePx: 6,
   },
   lockedText: { fontPx: 28, color: '#5a4a8a', background: '#fdf4ffe6' },
-  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x7a62d8, border: 0xffffff, height: 40, minWidth: 44 },
+  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x7a62d8 },
 } as const;
 
 /** The backdrop's rect at scale 1 (design px): as tall as the design frame, centred on it. */
@@ -173,3 +175,13 @@ export const bedArt = (skin: string | null | undefined): string => (skin ? skinA
 
 /** The rank frame around a cloud tier's 5 x 3 plots (decision 056): it follows the field, 90 px beside and 70 px above / below the outer plots' centres. */
 export const CLOUD_FRAME: RankFrame = { x: FIELD.x - 90, y: FIELD.y - 70, width: 4 * FIELD.stepX + 180, height: 2 * FIELD.stepY + 140, depth: 7 };
+
+/** The slots of `tier` that lost a ripe (or wilted) flower between two looks at the plots, with what each gave. */
+export function pickedSlots(tier: number, before: readonly PickedPlot[], now: readonly PickedPlot[]): { slot: number; flowerId: string; amount: number }[] {
+  return Array.from({ length: PLOTS_PER_TIER }, (_, slot) => slot).flatMap((slot) => {
+    const was = before[plotIndex(tier, slot)];
+    const gone = was?.flowerId && (was.stage === 'ripe' || was.stage === 'wilted') && !now[plotIndex(tier, slot)]?.flowerId;
+    return gone ? [{ slot, flowerId: was.flowerId!, amount: was.yield }] : [];
+  });
+}
+type PickedPlot = { flowerId: string | null; stage: string; yield: number };

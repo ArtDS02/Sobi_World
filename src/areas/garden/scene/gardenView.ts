@@ -161,7 +161,7 @@ export const GARDEN_VIEW = {
     fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
     color: '#7a4f2a',
   },
-  badge: { fontPx: 28, color: '#ffffff', background: '#e0654f', readyBackground: '#4aa86b' },
+  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x4aa86b },
   /** Hover: buildings swell a touch (plots do not: owner's ask). */
   hover: { swell: 1.04, ms: 140 },
 } as const;

@@ -218,7 +218,8 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         assets: assets.registry,
         host,
         portals,
-        ready: () => { plazaUp = true; if (trial && farmView) void trial.enter(farmView.game(), flow); },
+        // Drawn at once: a save from a clock that ran ahead changes nothing for a while, and the dock would stay away.
+        ready: () => { plazaUp = true; app?.refresh(); if (trial && farmView) void trial.enter(farmView.game(), flow); },
       });
       const garden = new GardenScene({
         read: () => overlays.gardenUi.sceneState(),

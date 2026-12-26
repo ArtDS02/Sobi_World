@@ -78,11 +78,12 @@ export class AquariumWater {
       moon: this.moon,
       ownSky: true,
       weatherBottom: () => this.weatherBottom(),
+      fireflyBottom: () => this.weatherBottom(),
       tuneGrade: (g, env) => passGrade(g, waterLook(env, d.motion()).dark),
       tunePieces: (p) => {
         const deep = this.place.surface === null;
         const dry = this.place.dryGround !== null;
-        return { ...p, rainbow: 0, wet: dry ? p.wet : 0, frost: dry ? p.frost : 0, fog: deep ? 0 : p.fog, shafts: deep ? 0 : p.shafts * 0.6, shade: 0, fireflies: dry ? p.fireflies : 0 };
+        return { ...p, rainbow: 0, wet: dry ? p.wet : 0, frost: dry ? p.frost : 0, fog: deep ? 0 : p.fog, shafts: deep ? 0 : p.shafts * 0.6, shade: 0, fireflies: deep ? 0 : p.fireflies };
       },
       seed: 83,
     });

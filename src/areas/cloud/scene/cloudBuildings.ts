@@ -7,9 +7,11 @@ import * as Phaser from 'phaser';
 import { vi } from '../../../i18n/vi';
 import { CLOUD_BUILDING_ART } from '../logic/art';
 import type { SceneState } from '../logic/derived';
-import { bubbles, drawBadge, splash, type Badge } from './cloudFx';
+import { bubbles, splash } from './cloudFx';
 import type { EffectsScale } from '../../../systems/animation/rankAtmosphere';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import type { Plate } from '../../../ui/world/env/envKit';
+import { CountPill } from '../../../ui/world/countPill';
 import { NameTip } from '../../../ui/world/nameTip';
 import { followContactShadow } from '../../../ui/world/contactShadow';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
@@ -32,7 +34,7 @@ export interface BuildingsDeps {
 interface Building {
   img: Img;
   shadow: Img;
-  badge: Badge;
+  badge: CountPill;
   scale: number;
   /** Its foot in a 16:9 window (design px). */
   home: { x: number; y: number };
@@ -74,16 +76,21 @@ export class CloudBuildings {
     return this.list.get(id)!.img;
   }
 
+  /** The counters and the name bubble as they stand now: the night does not dim them. */
+  plates(): (() => Plate | null)[] {
+    return [this.tip.plate, ...[...this.list.values()].map((b) => b.badge.plate)];
+  }
+
   /** Counters, the unbuilt cauldron's grey, and the brewing swell. */
   draw(state: SceneState, skin?: string | null) {
     this.setSkin(skin);
     const spring = this.list.get('spring');
-    if (spring) drawBadge(spring.badge, state.water > 0 ? `${state.water}` : '', state.water >= state.waterCapacity);
+    if (spring) spring.badge.draw(state.water > 0 ? `${state.water}` : '', state.water >= state.waterCapacity ? CLOUD_VIEW.badge.readyBackground : CLOUD_VIEW.badge.background);
     const cauldron = this.list.get('cauldron');
     if (!cauldron) return;
     cauldron.img.setTint(state.cauldron.built ? 0xffffff : CLOUD_VIEW.unbuilt.tint);
     const text = state.cauldron.ready > 0 ? `✓ ${state.cauldron.ready}` : state.cauldron.busy ? '…' : '';
-    drawBadge(cauldron.badge, text, state.cauldron.ready > 0);
+    cauldron.badge.draw(text, state.cauldron.ready > 0 ? CLOUD_VIEW.badge.readyBackground : CLOUD_VIEW.badge.background);
     this.setBrewing(cauldron, state.cauldron.busy);
   }
 
@@ -93,14 +100,9 @@ export class CloudBuildings {
     img.setInteractive({ useHandCursor: true, pixelPerfect: true, alphaTolerance: 20 });
     img.on(Phaser.Input.Events.POINTER_DOWN, () => !this.d.paused() && this.d.onPick(id));
     this.hoverAnswer(img, id);
-    const side = id === 'cauldron' ? -0.34 : 0.34;
-    const box = this.scene.add.graphics().setDepth(v.depth.badge).setPosition(at.x + img.displayWidth * side, at.y - img.displayHeight * 0.8);
-    const text = this.scene.add
-      .text(box.x, box.y, '', { fontFamily: v.label.fontFamily, fontSize: `${v.badge.fontPx}px`, fontStyle: 'bold', color: v.badge.color })
-      .setOrigin(0.5)
-      .setDepth(v.depth.badge + 1);
+    const badge = new CountPill(this.scene, v.depth.badge, v.badge);
     const shadow = this.scene.add.image(at.x, at.y, FALLBACK_PROP_KEY).setDepth(img.depth - 0.001).setVisible(false);
-    this.list.set(id, { img, shadow, badge: { box, text }, scale: at.scale, home: { x: at.x, y: at.y } });
+    this.list.set(id, { img, shadow, badge, scale: at.scale, home: { x: at.x, y: at.y } });
   }
 
   /** Stands both on the grass banks painted for them: in a window that is not 16:9 the backdrop grows round the field. */
@@ -113,8 +115,7 @@ export class CloudBuildings {
       const x = Math.max(view.x + half, centre.x + (b.home.x - centre.x) * k);
       b.img.setPosition(x, centre.y + (b.home.y - centre.y) * k);
       const side = id === 'cauldron' ? -0.34 : 0.34;
-      b.badge.box.setPosition(x + b.img.displayWidth * side, b.img.y - b.img.displayHeight * 0.8);
-      b.badge.text.setPosition(b.badge.box.x, b.badge.box.y);
+      b.badge.moveTo(x + b.img.displayWidth * side, b.img.y - b.img.displayHeight * 0.8);
       if (b.shadow.visible) b.shadow.setPosition(b.img.x, b.img.y);
     }
   }

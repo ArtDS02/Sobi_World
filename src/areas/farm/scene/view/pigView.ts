@@ -1,6 +1,6 @@
 // (pig, now, layout) → what the farm canvas draws for one pig (spec §11, §11.2). Pure: Phaser
 // code only applies the result. Position is derived from the slot and id, never stored.
-import { bareYard, scatter } from '../state/yard';
+import { bareYard, homeAt } from '../state/yard';
 import { pigFrame, pigTexture } from './farmArt';
 import type { FarmLayout } from '../config/layout';
 import type { AssetRegistry } from '../../../../core/assets/registry';
@@ -55,7 +55,7 @@ const lerp = (a: number, b: number, t: number) => a + (b - a) * Math.min(1, Math
 /** Normalised feet position at home: free ground of the yard, spread by slot (state/yard.ts). */
 export function pigSpot(pig: Pick<Pig, 'id' | 'slotIndex'>, layout: FarmLayout) {
   const { width, height } = layout.designSize;
-  const p = scatter(bareYard(layout), pig.slotIndex);
+  const p = homeAt(bareYard(layout), pig.slotIndex);
   return { x: p.x / width, y: p.y / height };
 }
 

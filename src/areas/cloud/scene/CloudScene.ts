@@ -23,11 +23,13 @@ import { CloudEnv } from './cloudEnv';
 import type { EnvState } from '../../../ui/world/env/envState';
 import { CloudTierNote } from './cloudTierNote';
 import { canHarvest, watchHarvestCursor } from '../../../ui/world/harvestCursor';
+import { harvestFly } from '../../../ui/world/harvestFly';
+import { itemArtId } from '../../../core/config/assetIds';
 import { RankLook } from '../../../ui/world/rankLook';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
 import { fxScale } from '../../../ui/world/fxLevel';
 import type { AreaVfx } from '../../../core/events';
-import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_BACKDROP_REST, CLOUD_DESIGN, CLOUD_SAFE, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
+import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_BACKDROP_REST, CLOUD_DESIGN, CLOUD_SAFE, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, pickedSlots, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
 
 export const CLOUD_SCENE_KEY = 'cloud';
 
@@ -44,6 +46,8 @@ export interface CloudSceneDeps {
 }
 
 const KEY = (id: string, textures: Phaser.Textures.TextureManager) => (textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
+
+const HARVEST_FLY = { ...CLOUD_VIEW.harvestFly, fontFamily: CLOUD_VIEW.label.fontFamily, depth: CLOUD_VIEW.depth.sign };
 
 export class CloudScene extends Phaser.Scene {
   private plots: PlotSprites[] = [];
@@ -109,6 +113,7 @@ export class CloudScene extends Phaser.Scene {
       images: { backdrop: this.backdrop, spring: this.buildings.image('spring'), cauldron: this.buildings.image('cauldron') },
       flowers: () => this.plots,
     });
+    this.env.kit.bright(...this.buildings.plates());
     this.veil = makeVeil((x, y, art) => this.fixed(x, y, art));
     this.drone = new CloudDrone(this, {
       centre: (slot) => ({ x: plotCentre(slot).x + this.field.x, y: plotCentre(slot).y + this.field.y }),
@@ -219,6 +224,7 @@ export class CloudScene extends Phaser.Scene {
   private sync(force: boolean) {
     const state = this.deps.read();
     if (!state) return;
+    const before = this.last;
     this.last = state;
     const owned = state.plots.length;
     // First look: the highest owned tier. A newly opened tier: go there.
@@ -244,6 +250,7 @@ export class CloudScene extends Phaser.Scene {
     ]);
     if (!force && key === this.shown) return;
     this.shown = key;
+    if (before && !force && !this.moving) this.celebrate(pickedSlots(this.tier, before.plots, state.plots));
     this.drone.check(state, this.tier, this.moving);
     this.drawTier(owned, state);
     this.plots.forEach((sprites, slot) => {
@@ -266,6 +273,14 @@ export class CloudScene extends Phaser.Scene {
     });
     this.buildings.draw(state, state.skins[this.tier]);
     this.bird.keepOnly(new Set(this.plots.flatMap((p, slot) => (p.stage === 'grow' || p.stage === 'ripe' ? [slot] : []))));
+  }
+
+  /** Picked flowers fly to the bag. */
+  private celebrate(picked: ReturnType<typeof pickedSlots>) {
+    for (const p of picked) {
+      const produce = FLOWERS[p.flowerId]?.produceItem;
+      if (produce) harvestFly(this, plotCentre(p.slot), KEY(itemArtId(produce), this.textures), p.amount, HARVEST_FLY, this.deps.effects(), this.deps.reduceMotion());
+    }
   }
 
   /** The tier's scenery and notice, and its colour over the shared backdrop. */

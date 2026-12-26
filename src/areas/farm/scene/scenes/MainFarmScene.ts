@@ -131,8 +131,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.input.on(Phaser.Input.Events.GAMEOBJECT_OUT, (_p: Phaser.Input.Pointer, o: Phaser.GameObjects.GameObject) => {
       if (o.getData(PIG_ID_DATA) === this.hovered) this.hovered = null;
     });
-    // The numbers kept running while the scene slept (the player was in the plaza): draw them now.
-    this.events.on(Phaser.Scenes.Events.WAKE, () => this.sync(this.deps.store.getSnapshot()));
+    this.events.on(Phaser.Scenes.Events.WAKE, () => this.bridge.refresh()); // the numbers kept running while the scene slept
     const off = this.deps.store.subscribe((s) => this.sync(s));
     this.bridge.refresh = () => this.sync(this.deps.store.getSnapshot());
     this.bridge.effects = new SceneEffects(this, {
@@ -152,7 +151,8 @@ export class MainFarmScene extends Phaser.Scene {
       this.bridge.refresh = () => {};
       this.bridge.effects = noEffects;
     });
-    this.sync(this.deps.store.getSnapshot());
+    // Not yet: `sync` leaves a scene alone that is not running, and create is still part of the start (an empty yard until the next tick).
+    this.events.once(Phaser.Scenes.Events.CREATE, () => this.bridge.refresh());
   }
 
   private drawPlacements() {

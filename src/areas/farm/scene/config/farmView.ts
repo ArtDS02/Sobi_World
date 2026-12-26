@@ -37,7 +37,9 @@ export const FARM_VIEW = {
     fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
     offsetY: 4,
     color: '#7a4f2a',
-    background: '#fff6e6',
+    /** Text only, a cream outline round it: a plate would be the one flat box in the yard. */
+    stroke: '#fff6e6',
+    strokePx: 6,
     padX: 10,
     padY: 3,
     depthAbove: 0.1,
@@ -68,8 +70,9 @@ export const FARM_VIEW = {
     depth: 0.68,
     /** A px towards the back counts this much more than a px aside. */
     rowWeight: 1.65,
-    /** Room between pigs [crowd, few], how many still have the full room and size, the smallest size of a crowd. */
-    gapPx: [74, 150],
+    /** Room between pigs [crowd, few], the room at `roomFor` pigs (how many still have full size), the smallest size of a crowd. */
+    gapPx: [74, 172],
+    gapFull: 150,
     roomFor: 26,
     minScale: 0.66,
   },

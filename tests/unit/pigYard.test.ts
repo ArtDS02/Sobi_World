@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { FARM_LAYOUT } from '../../src/areas/farm/scene/config/layout';
 import { separation, steady, wanderTarget } from '../../src/areas/farm/scene/state/wander';
-import { bareYard, crowdGap, crowdScale, groundGap, makeYard, scatter, sleepPlaces, type Point } from '../../src/areas/farm/scene/state/yard';
+import { bareYard, crowdGap, crowdScale, groundGap, homeAt, makeYard, scatter, sleepPlaces, type Point } from '../../src/areas/farm/scene/state/yard';
 
 const yard = bareYard(FARM_LAYOUT);
 const { width } = FARM_LAYOUT.designSize;
@@ -24,10 +24,18 @@ describe('the pigs yard (T6: many pigs are no longer one heap)', () => {
   });
 
   it('94 homes use the whole yard and never share a spot', () => {
-    const at = Array.from({ length: 94 }, (_, i) => scatter(yard, i));
+    const at = Array.from({ length: 94 }, (_, i) => homeAt(yard, i));
     const xs = at.map((p) => p.x);
     expect(Math.max(...xs) - Math.min(...xs)).toBeGreaterThan(1200);
-    at.forEach((_, i) => expect(nearest(at, i)).toBeGreaterThan(18));
+    at.forEach((_, i) => expect(nearest(at, i)).toBeGreaterThan(55));
+  });
+
+  it('the first 20 homes leave a pig\'s width between them (they stood in heaps where a prop pushed them together)', () => {
+    const at = Array.from({ length: 20 }, (_, i) => homeAt(yard, i));
+    at.forEach((p, i) => {
+      expect(yard.free(p)).toBe(true);
+      expect(nearest(at, i)).toBeGreaterThan(140);
+    });
   });
 
   it('sleeping places are free and apart, near the house for few pigs', () => {

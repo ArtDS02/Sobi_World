@@ -112,6 +112,8 @@ export type Place = 'plaza' | 'area' | 'garden' | 'aquarium' | 'cloud' | 'advent
 export interface MountedApp {
   /** Tells the shell which place is on screen. */
   setPlace: (place: Place) => void;
+  /** Draws the shell again: something outside the save changed (the plaza's doors are ready). */
+  refresh: () => void;
   /** Opens a panel (the bag, the menu) from the app's own HUD. */
   openPanel: (panel: PanelId) => void;
   /** A panel or dialog covers the world (the character stands still then). */
