@@ -16,6 +16,7 @@ export interface Vfx3dHandle {
 
 /** What an effect is built from: where it stands in the 3D world and how big one unit's width is there. */
 export interface Vfx3dEnv {
+  durationMs?: number; // the act's time after fast mode and step compression
   /** The 3D scene to add objects to (an effect adds one group and removes it on dispose). */
   scene: THREE.Scene;
   /** The ground point under the spot the act names. */
@@ -235,7 +236,7 @@ export class Stage3d {
       emission.set(2 * spot.x / width - 1, 1 - 2 * spot.y / height, z).unproject(this.cam);
     };
     follow();
-    const handle = factory({ emission, scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
+    const handle = factory({ durationMs: dur, emission, scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
     // Additive materials of the effect become light: they brighten the picture and never cover it (see post3d.ts).
     for (const root of this.scene3.children.slice(before)) {
       root.traverse((c) => {
@@ -279,8 +280,7 @@ export class Stage3d {
     this.ctx.clearRect(0, 0, this.w, this.h * 2);
     this.ctx.drawImage(this.renderer.domElement, 0, 0, this.w, this.h * 2);
     this.tex.refresh();
-    const W = this.scene.scale.width;
-    const H = this.scene.scale.height;
+    const { width: W, height: H } = this.scene.scale;
     this.paint.setDisplaySize(W, H).setVisible(true);
     this.light.setDisplaySize(W, H).setVisible(true);
   }

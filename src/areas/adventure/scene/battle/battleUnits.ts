@@ -7,7 +7,8 @@ import type { PoseArt } from '../../../../../content/schemas/adventure/battleFx'
 import type { BodyPose } from '../../ui/battlePose';
 import type { Want } from '../../../../systems/animation';
 import { drawing } from '../../ui/battleFrames';
-import { poseArts } from '../../ui/motionProfiles';
+import { READY_LOOPS, poseArts, readyFrameAt } from '../../ui/motionProfiles';
+import { hash } from '../../ui/poseKit';
 import { VEINS_TINT } from '../foeMarks';
 import { BattlePuppets } from './battlePuppets';
 import type { Ghost } from './fxGhosts';
@@ -70,7 +71,7 @@ export class BattleUnits {
   constructor(
     private readonly scene: Phaser.Scene,
     /** Asks for a manifest image the scene does not have yet (it arrives later). */
-    private readonly want: (id: string) => void,
+    private readonly want: (id: string, frameSize?: number) => void,
   ) {
     this.puppets = new BattlePuppets(scene, want);
   }
@@ -80,7 +81,7 @@ export class BattleUnits {
     const parts = this.puppets.copies(id);
     if (parts) return parts.map((c) => ({ ...c, flipX: false }));
     const m = this.bodies.get(id)?.main;
-    return m && m.visible ? [{ key: m.texture.key, x: m.x, y: m.y, originX: m.originX, originY: m.originY, scaleX: m.scaleX, scaleY: m.scaleY, rotation: m.rotation, depth: m.depth, flipX: m.flipX }] : [];
+    return m && m.visible ? [{ key: m.texture.key, frame: m.frame.name, x: m.x, y: m.y, originX: m.originX, originY: m.originY, scaleX: m.scaleX, scaleY: m.scaleY, rotation: m.rotation, depth: m.depth, flipX: m.flipX }] : [];
   }
 
   /** The ghosts of every unit (a colour split copies the whole field). */
@@ -161,17 +162,28 @@ export class BattleUnits {
     b.art = u.art;
     if (frame && this.scene.textures.exists(frame.cell[0])) b.loaded = frame;
     const ready = b.loaded;
-    const key = ready?.cell[0] ?? this.texture(u.art, posture);
+    // An aquatic fighter plays its painted ready loop while nothing else moves it (decision 092).
+    const loop = READY_LOOPS[u.art];
+    if (loop && pose) for (const page of loop.pages) this.want(page.asset, loop.frameSize);
+    const sample = loop && pose?.ready && !u.down && want.action === 'idle' ? readyFrameAt(loop, clock + (hash(u.id) >>> 0) % 1000) : null;
+    const drawn = sample && this.scene.textures.exists(sample.key) ? sample : null;
+    const key = drawn?.key ?? ready?.cell[0] ?? this.texture(u.art, posture);
     if (!key) {
       for (const img of everyImage(b)) img.setVisible(false);
       return;
     }
-    for (const img of [b.main, b.light, b.glow]) if (img.texture.key !== key) img.setTexture(key);
+    for (const img of [b.main, b.light, b.glow]) {
+      if (img.texture.key !== key) img.setTexture(key, drawn?.frame);
+      else if (drawn && img.frame.name !== String(drawn.frame)) img.setFrame(drawn.frame);
+    }
+    const footY = drawn ? loop!.originY : loop && key === `cb_${u.art}_idle` ? loop.restOriginY : 1;
     const tw = b.main.width || 1;
     const th = b.main.height || 1;
     // Fitted into the box the DOM gave it, standing on its feet (object-fit: contain, bottom).
     const fit = Math.min(u.width / tw, u.height / th) * (ready?.scale ?? 1);
     const p = pose ?? { dx: 0, dy: 0, rot: 0, sx: 1, sy: 1, bright: 1, gray: 0, opacity: 1, glow: null, tint: null, posture, air: 0 };
+    const sx = loop ? Math.sqrt(p.sx * p.sy) : p.sx;
+    const sy = loop ? sx : p.sy;
     // A monster that fell is gone once the fall has played (ANIM-103); a friend stays down, faded, so it is clear it can be saved.
     const gone = u.down && u.side === 'enemy';
     const gray = u.down && !gone ? 1 : p.gray;
@@ -182,8 +194,8 @@ export class BattleUnits {
         .setVisible(true)
         .setPosition(u.feet.x + p.dx, u.feet.y + p.dy)
         .setAngle(p.rot)
-        .setScale(fit * p.sx, fit * p.sy)
-        .setOrigin(ready ? ready.foot[0] / tw : 0.5, ready ? ready.foot[1] / th : 1)
+        .setScale(fit * sx, fit * sy)
+        .setOrigin(ready ? ready.foot[0] / tw : 0.5, ready ? ready.foot[1] / th : footY)
         .setFlipX(ready ? true : u.mirrored);
     }
     if (ready && ready.cell.length === 3) {
@@ -215,7 +227,7 @@ export class BattleUnits {
     b.glow
       .setDepth(depth - 0.1)
       .setVisible(glow !== null && glowAlpha > 0.01)
-      .setScale(fit * p.sx * 1.08, fit * p.sy * 1.05)
+      .setScale(fit * sx * 1.08, fit * sy * 1.05)
       .setTintFill(glow ?? 0xffffff)
       .setAlpha(glowAlpha * opacity);
     this.marks(u, b, b.main.width * fit, b.main.height * fit, p.dx, opacity, depth);

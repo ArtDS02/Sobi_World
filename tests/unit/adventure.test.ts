@@ -67,7 +67,7 @@ describe('fighters', () => {
   });
   it('two Unique skills at level 1, a third at 10, a fourth at 20, then the class loadout (the starter node is open)', () => {
     const f = newFighter(T0);
-    expect(fighterSkills(f, id).map((s) => s.id)).toEqual(['skill_tg_steel_slash', 'skill_tg_bronze_wall', 'skill_cl_power_strike']);
+    expect(fighterSkills(f, id).map((s) => s.id)).toEqual(['skill_tg_steel_slash', 'skill_tg_twin_guard', 'skill_cl_power_strike']);
     expect(fighterSkills({ ...f, level: 20 }, id)).toHaveLength(5);
   });
   it('a fighter must be grown, set to Adventure, well, rested and charged', () => {

@@ -2,8 +2,7 @@
 // the battle (nameplates, turn bar, dock, target markers, numbers). It draws the fighters where the DOM laid them out, moves them by
 // their poses and plays the effects of the step on screen, all on the GPU; nothing of it lives in the DOM, so a redraw of the DOM never
 // restarts anything. It reads a plain state from the Adventure's UI every frame (ui/adventureUi.ts `battleStage`) and never reaches
-// the store. Its clock is the page clock (performance.now), the one the step's clock reads. A hit stop (decision 044) holds the stage
-// still for a moment: the bodies keep their pose, particles and effects wait, sounds go on.
+// the store. Its clock is the page clock (performance.now). A hit stop (decision 044) holds bodies and effects still; sounds go on.
 import * as Phaser from 'phaser';
 import type { AssetRegistry } from '../../../../core/assets/registry';
 import { ENTER_MS, type PlayingStep } from '../../ui/battleFxView';
@@ -96,7 +95,7 @@ export class BattleScene extends Phaser.Scene {
   create() {
     ensureFxTextures(this);
     for (const element of ELEMENTS) this.want(spellGlyph(element));
-    this.units = new BattleUnits(this, (id) => this.want(id));
+    this.units = new BattleUnits(this, (id, frameSize) => this.want(id, frameSize));
     this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, performance.now() + ms)), ghosts: () => this.units.allGhosts() });
     this.badges = new StatusBadges(this, (id) => this.want(id));
     this.turn = new TurnMarker(this);
@@ -112,13 +111,14 @@ export class BattleScene extends Phaser.Scene {
   }
 
   /** Loads a manifest image the first time it is wanted (one that has no file is asked once and never again). */
-  private want(id: string) {
+  private want(id: string, frameSize?: number) {
     if (this.asked.has(id) || this.textures.exists(id)) return;
     this.asked.add(id);
     const img = this.deps.image(id);
     if (!img) return;
-    if (id.startsWith('adv_enemy_')) this.resident.add(id);
-    if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
+    if (id.startsWith('adv_enemy_') || frameSize) this.resident.add(id);
+    const cell = frameSize ? { frameWidth: frameSize, frameHeight: frameSize } : img.frames && { frameWidth: img.frames.width, frameHeight: img.frames.height };
+    if (cell) this.load.spritesheet(id, img.url, cell);
     else this.load.image(id, img.url);
     if (!this.load.isLoading()) this.load.start();
   }

@@ -109,7 +109,7 @@ export class ScreenFx {
     this.bottom.setVisible(h > 0.5).setPosition(0, H).setSize(W, h);
     if (this.vigState) {
       const k = clamp01((now - this.vigState.start) / this.vigState.ms);
-      this.vig.setVisible(k < 1).setDisplaySize(W, H).setAlpha(this.vigState.alpha * (1 - k));
+      this.vig.setVisible(k < 1).setPosition(-W * 0.04, -H * 0.04).setDisplaySize(W * 1.08, H * 1.08).setAlpha(this.vigState.alpha * (1 - k));
       if (k >= 1) this.vigState = null;
     }
   }

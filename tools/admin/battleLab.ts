@@ -9,6 +9,7 @@ import battleFxRaw from '../../content/adventure/battle_fx.json';
 import { battleFxFileSchema } from '../../content/schemas/adventure/battleFx';
 import { BattleScene, type BattleStageState } from '../../src/areas/adventure/scene/battle/BattleScene';
 import { BATTLE_FX, CLASS_LIST, ELEMENT_LIST, ELEMENT_NAMES, ENEMY_LIST, REACTIONS as REACTION_ROWS, SKILL_LIST, SKILLS, TREES } from '../../src/areas/adventure/logic/config/content';
+import { FISH_LIST } from '../../src/areas/aquarium/logic/config/content';
 import { reactionArt } from '../../src/areas/adventure/ui/vmKit';
 import { stepMotion } from '../../src/areas/adventure/ui/battleMotion';
 import type { PlayingStep } from '../../src/areas/adventure/ui/battleFxView';
@@ -16,6 +17,7 @@ import { stepPlan } from '../../src/areas/adventure/ui/battlePlan';
 import { lookOf, mirrored } from '../../src/areas/adventure/ui/motionProfiles';
 import type { BattleEvent, BattleState } from '../../src/systems/combat/types';
 import { esc } from './labels';
+import { minimumPreviewUnits, previewControls, previewMotion } from './v6Lab';
 import { openModal } from './modal';
 import { optionHtml, type Visual } from './richSelect';
 import { json, post, state } from './store';
@@ -30,6 +32,7 @@ const battleOf = () => ({ combatants: [...ALLIES.slice(0, lab.allies).map((id) =
 type Row = { id: string; asset?: string; frames?: { width: number; height: number; count: number; fps: number } };
 const lab = {
   skill: '' as string,
+  v6: '',
   /** Filter of the skill dropdown by skill type ('' = every type). */
   skillType: '' as string,
   /** Filter of the skill dropdown by element ('' = every element, 'NONE' = skills without one). */
@@ -80,8 +83,9 @@ const lab = {
 const hook = {
   /** The stage is up: content loaded, the battle scene running and its pictures in. */
   ready: () => !!lab.raw && !!lab.game && lab.game.scene.isActive('adventure-battle') && lab.game.textures.exists('bg'),
-  configure: (o: Partial<Pick<typeof lab, 'skill' | 'attacker' | 'target' | 'fromEnemy' | 'crit' | 'ko' | 'fast' | 'reduce' | 'allies' | 'foes' | 'corruption' | 'reaction' | 'phase' | 'win' | 'status' | 'statusTo'>>) => {
+  configure: (o: Partial<Pick<typeof lab, 'skill' | 'v6' | 'attacker' | 'target' | 'fromEnemy' | 'crit' | 'ko' | 'fast' | 'reduce' | 'allies' | 'foes' | 'corruption' | 'reaction' | 'phase' | 'win' | 'status' | 'statusTo'>>) => {
     Object.assign(lab, o);
+    if (o.skill !== undefined && o.v6 === undefined) lab.v6 = '';
     if (lab.root) renderBattleLab(lab.root);
   },
   play: (enter = false) => play(enter),
@@ -109,7 +113,7 @@ const hook = {
 
 /** Opens the lab on a striker, a target and a skill (Admin "Dữ liệu chiến đấu" → ▶ Xem): set before navigating to #/battle-lab. */
 export function presetBattleLab(o: { attacker: string; target: string; skill: string; fromEnemy: boolean }) {
-  Object.assign(lab, o, { skillType: '', skillElem: '', status: '', reaction: '', phase: false, win: false, ko: false });
+  Object.assign(lab, o, { v6: '', skillType: '', skillElem: '', status: '', reaction: '', phase: false, win: false, ko: false });
 }
 
 /** The events a skill would make on the lab's field (enough for the motion to cut its beat): every target of an area skill, the statuses it puts on, the chosen reaction, phase change and victory. */
@@ -142,7 +146,8 @@ function play(enter = false) {
   if (lab.pausedAt) lab.game?.resume();
   lab.pausedAt = 0;
   lab.lastEnter = enter;
-  const motion = stepMotion(battleOf(), eventsOf(), lab.fast);
+  const allies = ALLIES.slice(0, lab.allies), enemies = FOES.slice(0, lab.foes);
+  const motion = previewMotion(lab.v6, lab.fromEnemy ? enemies : allies, lab.fromEnemy ? allies : enemies, lab.fast, lab.skillElem) ?? stepMotion(battleOf(), eventsOf(), lab.fast);
   lab.counter += 1;
   // Every play is a new scenario: the stage drops what the last one left (its statuses would otherwise expire, loop and burst over the
   // start of this one).
@@ -325,7 +330,7 @@ export function renderBattleLab(root: HTMLElement) {
     const row = lab.images.get(id);
     return row?.asset ? `/assets/${row.asset}` : null;
   };
-  const creatureName = (id: string) => ENEMY_LIST.find((e) => e.art === id)?.nameVi ?? state.pigs.find((p) => p.id === id)?.nameVi ?? (id.startsWith('fish_') ? 'Cá' : '');
+  const creatureName = (id: string) => ENEMY_LIST.find((e) => e.art === id)?.nameVi ?? state.pigs.find((p) => p.id === id)?.nameVi ?? FISH_LIST.find((f) => f.art === id)?.nameVi ?? (id.startsWith('fish_') ? 'Cá' : '');
   const skillPic = (id: string, element: string | null) => pic(`ui_${id}`) ?? (element && element !== 'SELF' ? pic(`ui_icon_elem_${element.toLowerCase()}`) : null) ?? pic('ui_icon_adv_skill');
   // Combat animals (pigs, fish) and monsters are listed apart: the side that strikes and the side that is struck each get their own kind.
   const animals = [...lab.images.values()].filter((r) => /^(pig_|fish_)/.test(r.id) && !/_(hurt|sleep|wake)$/.test(r.id)).map((r) => r.id);
@@ -381,6 +386,7 @@ export function renderBattleLab(root: HTMLElement) {
       </section>
       <section class="blab__card blab__col blab__col--stage">
         <div class="blab__cardhead"><h3>▶ Xem trước animation</h3></div>
+        ${previewControls(lab.v6)}
         <div class="blab__bar">
           <button class="btn btn-primary btn-small" data-play>▶ Chạy</button>
           <button class="btn btn-small" data-enter>Vào trận</button>
@@ -428,8 +434,20 @@ export function renderBattleLab(root: HTMLElement) {
   </div>`;
   const q = <T extends HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
   mountGame(q('[data-stage]'));
+  // Keep the live skill's JSON editor out of the preview to avoid accidental edits.
+  if (lab.v6) q('[data-own]').closest('section')?.setAttribute('hidden', '');
   // The redraw guard (tools/admin/redraw.ts) keeps the scroll, the focus and the page height of this rebuild.
   const redo = () => renderBattleLab(root);
+  for (const sel of root.querySelectorAll<HTMLSelectElement>('[data-v6], [data-v6-mode]')) {
+    sel.onchange = () => {
+      lab.v6 = sel.value;
+      const min = minimumPreviewUnits(lab.v6);
+      lab.allies = Math.max(lab.allies, lab.fromEnemy ? min.foes : min.mine);
+      lab.foes = Math.max(lab.foes, lab.fromEnemy ? min.mine : min.foes);
+      redo();
+      play();
+    };
+  }
   // Choosing a skill (or its type) in a block makes that side the one that strikes: the sides swap their remembered choices and arts.
   const strike = (side: Side) => {
     if (side === cur) return;
@@ -445,6 +463,7 @@ export function renderBattleLab(root: HTMLElement) {
     sel.onchange = () => {
       strike(sel.dataset.skill as Side);
       lab.skill = sel.value;
+      lab.v6 = '';
       lab.message = '';
       redo();
     };
@@ -474,7 +493,7 @@ export function renderBattleLab(root: HTMLElement) {
       redo();
     };
   }
-  q('[data-tree]').onclick = () => openTreeDialog(pic, skillPic, (id) => (strike('ally'), (lab.skill = id), (lab.skillType = ''), (lab.skillElem = ''),(lab.message = ''), redo()));
+  q('[data-tree]').onclick = () => openTreeDialog(pic, skillPic, (id) => (strike('ally'), (lab.v6 = ''), (lab.skill = id), (lab.skillType = ''), (lab.skillElem = ''),(lab.message = ''), redo()));
   for (const chip of root.querySelectorAll<HTMLButtonElement>('[data-team]')) {
     chip.onclick = () => {
       const [side, i] = chip.dataset.team!.split(':');

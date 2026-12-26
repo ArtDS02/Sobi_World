@@ -18,14 +18,18 @@ export const fishSchema = z.strictObject({
   tankGold: nonNeg,
   /** Share of the casts that bite it (relative; 0 = never caught, only bred). */
   catchWeight: nonNeg,
+  /** This species is obtained by fishing and has no breeding recipe. */
+  catchOnly: z.boolean().optional(),
   /** Bites only at night (the night period of the day cycle). */
   nightOnly: z.boolean(),
   /** A grown fish sheds one scale this many hours. */
   scaleHours: z.number().finite().positive(),
   /** Pairs of this species can have eggs. */
   breedable: z.boolean(),
-  /** Can be raised for the Adventure (GĐ10: its fighting style is content/adventure/archetypes.json). */
+  /** Can be raised for the Adventure (identity in content/adventure/lineages.json). */
   fighter: z.boolean().optional(),
+  /** Keep the approved silhouette while moving around the tank. */
+  rigidArt: z.boolean().optional(),
   /** Art id: the picture of the fish swimming (`<art>`). */
   art: assetId,
 });
@@ -39,6 +43,9 @@ export const fishFileSchema = z.strictObject({ fish: z.array(fishSchema).min(1) 
   const dupItem = items.find((id, i) => items.indexOf(id) !== i);
   if (dupItem) issue(`two fish share the item ${dupItem}`);
   if (!f.fish.some((x) => x.catchWeight > 0)) issue('no fish can be caught');
+  for (const fish of f.fish) {
+    if (fish.catchOnly && (fish.catchWeight <= 0 || fish.breedable)) issue(`${fish.id}: catch-only species must be catchable and cannot breed`);
+  }
 });
 
 export const fishNamesFileSchema = z.strictObject({ names: z.array(z.string().min(1).max(16)).min(1) });

@@ -74,7 +74,9 @@
   .adventure-tree__head { flex-direction: column; align-items: flex-start; gap: 0.35rem; small { font-size: 0.875rem; } }
   .adventure-tree__sp { font-size: 1rem; background: $pu-action-small; box-shadow: 0 2px 0 $pu-action-small-deep; }
   .adventure-tree__dot { width: 7rem; &.is-carried::after { right: 1.4rem; } > .adv-icon { width: 3.8rem; height: 3.8rem; } }
-  .adventure-tree__dot-name { font-size: 0.8rem; line-height: 1.2; }
+  .adventure-tree__dot-name { font-size: 0.8rem; line-height: 1.2; text-shadow: 0 0 3px #fffaf0, 0 0 3px #fffaf0, 0 0 5px #fffaf0, 0 0 5px #fffaf0; }
+  // Four tiers fit a short screen without scrolling.
+  @media (max-height: 760px) { .adventure-tree__graph { zoom: 0.9; } }
   .adventure-tree__node { @include pu-card; gap: 0.4rem; align-content: start; align-self: start; padding: 0.8rem; opacity: 1; small { font-size: 0.875rem; } }
   .adventure-tree__desc { line-height: 1.4; }
 }

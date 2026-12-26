@@ -26,7 +26,7 @@ export function playCutin(scene: Phaser.Scene, add: AddTimed, a: FxAnchor, color
   };
   const shade = rect(W / 2, H / 2, W, H, 0x0e0a1e, CUTIN_DEPTH - 1).setAlpha(0);
   const key = a.picture?.texture.key;
-  const face = key ? scene.add.image(0, H * 0.45, key).setDepth(CUTIN_DEPTH + 2) : null;
+  const face = key ? scene.add.image(0, H * 0.45, key, a.picture?.frame.name).setDepth(CUTIN_DEPTH + 2) : null;
   if (face) {
     made.push(face);
     const h = H * 0.42;

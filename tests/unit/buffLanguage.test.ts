@@ -62,8 +62,8 @@ describe('body plans and casts (ANIM-020, 021)', () => {
 
 describe('the Ultimate frame (ANIM-009)', () => {
   const ults = Object.entries(BATTLE_FX.skills).filter(([id]) => id.startsWith('skill_ult_'));
-  it('has twelve ultimates', () => {
-    expect(ults).toHaveLength(12);
+  it('has twenty-six ultimates', () => {
+    expect(ults).toHaveLength(26);
   });
   it.each(ults)('%s closes the bars at the start and opens them before the end, and a blow ends on the biggest hit stop', (id, fx) => {
     const script = fx!.script!;
@@ -78,7 +78,7 @@ describe('the Ultimate frame (ANIM-009)', () => {
   });
 });
 
-describe('the twelve Ultimates open their own way (ANIM-112)', () => {
+describe('the Ultimates open their own way (ANIM-112)', () => {
   const ults = Object.entries(BATTLE_FX.skills).filter(([id]) => id.startsWith('skill_ult_'));
   it('winds up for different lengths and sweeps in with more than one cut-in style', () => {
     const circles = new Set(ults.map(([, fx]) => fx!.circleMs));

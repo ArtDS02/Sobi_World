@@ -145,6 +145,33 @@
           "unlockCost": 6,
           "upgradeCost": [2, 3],
           "requires": [{ "node": "node_tk_stomp", "level": 1 }, { "node": "node_tk_armor_crush", "level": 1 }]
+        },
+        {
+          "id": "node_tk_riposte_vow",
+          "skill": "skill_cl_riposte_vow",
+          "tier": 3,
+          "branch": "core",
+          "unlockCost": 6,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_tk_taunt", "level": 2 }, { "node": "node_tk_hold_fast", "level": 2 }]
+        },
+        {
+          "id": "node_tk_rage_pedestal",
+          "skill": "skill_cl_rage_pedestal",
+          "tier": 4,
+          "branch": "left",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_tk_fortress", "level": 1 }]
+        },
+        {
+          "id": "node_tk_break_ranks",
+          "skill": "skill_cl_break_ranks",
+          "tier": 4,
+          "branch": "right",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_tk_tremor", "level": 1 }]
         }
       ]
     },
@@ -226,6 +253,33 @@
           "unlockCost": 6,
           "upgradeCost": [2, 3],
           "requires": [{ "node": "node_st_dash", "level": 1 }, { "node": "node_st_vital", "level": 1 }]
+        },
+        {
+          "id": "node_st_change_step",
+          "skill": "skill_cl_change_step",
+          "tier": 3,
+          "branch": "core",
+          "unlockCost": 6,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_st_power_strike", "level": 2 }, { "node": "node_st_aim", "level": 2 }]
+        },
+        {
+          "id": "node_st_rendezvous",
+          "skill": "skill_cl_rendezvous",
+          "tier": 4,
+          "branch": "left",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_st_finisher", "level": 1 }]
+        },
+        {
+          "id": "node_st_slip_through",
+          "skill": "skill_cl_slip_through",
+          "tier": 4,
+          "branch": "right",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_st_shadow_dance", "level": 1 }]
         }
       ]
     },
@@ -307,6 +361,33 @@
           "unlockCost": 6,
           "upgradeCost": [2, 3],
           "requires": [{ "node": "node_mg_seal", "level": 1 }, { "node": "node_mg_pierce", "level": 1 }]
+        },
+        {
+          "id": "node_mg_unpick",
+          "skill": "skill_cl_unpick",
+          "tier": 3,
+          "branch": "core",
+          "unlockCost": 6,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_mg_energy_orb", "level": 2 }, { "node": "node_mg_focus", "level": 2 }]
+        },
+        {
+          "id": "node_mg_colour_mirror",
+          "skill": "skill_cl_colour_mirror",
+          "tier": 4,
+          "branch": "left",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_mg_meteor", "level": 1 }]
+        },
+        {
+          "id": "node_mg_timed_seed",
+          "skill": "skill_cl_timed_seed",
+          "tier": 4,
+          "branch": "right",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_mg_spell_storm", "level": 1 }]
         }
       ]
     },
@@ -388,6 +469,33 @@
           "unlockCost": 6,
           "upgradeCost": [2, 3],
           "requires": [{ "node": "node_sp_rally", "level": 1 }, { "node": "node_sp_channel", "level": 1 }]
+        },
+        {
+          "id": "node_sp_share_meal",
+          "skill": "skill_cl_share_meal",
+          "tier": 3,
+          "branch": "core",
+          "unlockCost": 6,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_sp_mend", "level": 2 }, { "node": "node_sp_cheer", "level": 2 }]
+        },
+        {
+          "id": "node_sp_night_lamp",
+          "skill": "skill_cl_night_lamp",
+          "tier": 4,
+          "branch": "left",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_sp_undying", "level": 1 }]
+        },
+        {
+          "id": "node_sp_call_back",
+          "skill": "skill_cl_call_back",
+          "tier": 4,
+          "branch": "right",
+          "unlockCost": 8,
+          "upgradeCost": [2, 3],
+          "requires": [{ "node": "node_sp_aura", "level": 1 }]
         }
       ]
     }

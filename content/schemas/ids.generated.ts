@@ -227,6 +227,16 @@ export const ITEM_ID_VALUES = [
   'item_adv_core_forest',
   'item_adv_core_mountain',
   'item_adv_core_ruins',
+  'item_fish_ca_tran_de',
+  'item_fish_hai_quy_mien_da',
+  'item_fish_ha_da_hong_lo',
+  'item_fish_hai_cau_doi_trieu',
+  'item_fish_hai_sam_gu_gai',
+  'item_fish_rua_mai_bac',
+  'item_fish_ca_ngua_bom_chop',
+  'item_fish_bach_tuoc_mo_neo',
+  'item_fish_muc_nang_bong_ran',
+  'item_fish_sua_chuong_ho_phach',
 ] as const;
 
 export const DECOR_ID_VALUES = [

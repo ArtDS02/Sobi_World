@@ -3,6 +3,9 @@ import { AREA_HUD_ART, itemArtId, UI_ICON } from '../../../core/config/assetIds'
 import { ITEMS, ITEM_IDS } from '../../../core/config/items';
 import { FISH_LIST } from './config/content';
 
+/** Fish whose drawing is never bent: their silhouette is stiff (a shell, a crown of stone). */
+export const RIGID_FISH_ART = new Set(FISH_LIST.filter((fish) => fish.rigidArt).map((fish) => fish.art));
+
 /** The scene's own pictures (GĐ14, decision 030): one painted place per tank level, the rod, the sand. */
 export const TANK_ART = {
   places: ['bg_aquarium', 'bg_aquarium_t2', 'bg_aquarium_t3', 'bg_aquarium_t4', 'bg_aquarium_t5'],

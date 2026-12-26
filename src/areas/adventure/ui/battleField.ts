@@ -13,28 +13,25 @@ import { OrderTracker, slotMotions } from './turnBarMotion';
 import { plate } from './battlePlate';
 import { type Spot, sideSpots } from './battleSpots';
 import { type ViewCtx, iconOf } from './viewKit';
+import { raises } from './vmKit';
 import { act } from './battleCommand';
 import { frameAir } from './battleFrames';
 import { battleLook, towers } from '../logic/foeSizes';
 import { mirrored } from './motionProfiles';
-
 
 export const portrait = (u: { art: string; name: string }, cls: string) =>
   art(u.art, cls, u.name) ?? el('span', { class: cls });
 
 /** The units a marker can be put on for an action aimed at one unit (or at the actor itself). */
 function aimable(u: UnitVm, action: BattleActionVm, actor: string | null): boolean {
-  if (u.down) return false;
+  if (u.down !== raises(action.id)) return false;
   if (action.aim === 'enemy') return u.side === 'enemy';
   if (action.aim === 'ally') return u.side === 'ally';
   if (action.aim === 'self') return u.id === actor;
   return false;
 }
 
-/**
- * ANIM-002: while aiming, a unit that can be picked stands above the ones that cannot (its z-index is the spot's y + this), so its marker
- * and click area are never under another unit's body or name plate. The whole-side marker is above all of them (_adventure.scss).
- */
+// ANIM-002: keep target markers above other bodies and nameplates.
 const AIM_Z_LIFT = 100;
 
 /** The ring with an X that fires the action on what it marks. */

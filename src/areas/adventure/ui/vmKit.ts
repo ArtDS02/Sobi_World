@@ -8,7 +8,7 @@ import type { ActionContext, ActionResultOf } from '../../../core/types';
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import type { Element, StatKey, StatusId } from '../../../systems/combat/types';
-import { CLASSES, ELEMENT_NAMES, LINEAGES, STATUSES, type ClassId, type LineageId } from '../logic/config/content';
+import { CLASSES, ELEMENT_NAMES, LINEAGES, SKILLS, STATUSES, type ClassId, type LineageId } from '../logic/config/content';
 
 export type AdventureRun = (world: WorldSave, ctx: ActionContext) => ActionResultOf<WorldSave>;
 
@@ -79,3 +79,6 @@ export const bonusText = (stats: Partial<Record<StatKey, number>>): string =>
 export const pct = (share: number): string => `${Math.round(share * 100)}`;
 
 export { t };
+
+/** The action brings a fallen friend back: it is aimed at those who are down, not at those who stand. */
+export const raises = (id: string): boolean => !!SKILLS[id]?.effects.some((e) => e.kind === 'revive');

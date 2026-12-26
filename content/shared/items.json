@@ -218,6 +218,106 @@
       "curesSickness": false
     },
     {
+      "id": "item_fish_ca_tran_de",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 196,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_hai_quy_mien_da",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 770,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_ha_da_hong_lo",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 805,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_hai_cau_doi_trieu",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 234,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_hai_sam_gu_gai",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 182,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_rua_mai_bac",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 840,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_ca_ngua_bom_chop",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 217,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_bach_tuoc_mo_neo",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 875,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_muc_nang_bong_ran",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "RARE",
+      "priceGold": 0,
+      "sellGold": 273,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
+      "id": "item_fish_sua_chuong_ho_phach",
+      "category": "FISH",
+      "area": "sobi_aquarium",
+      "rarity": "EPIC",
+      "priceGold": 0,
+      "sellGold": 840,
+      "hungerRestore": 0,
+      "curesSickness": false
+    },
+    {
       "id": "item_fish_betta",
       "category": "FISH",
       "area": "sobi_aquarium",

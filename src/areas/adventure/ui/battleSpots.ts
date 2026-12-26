@@ -14,7 +14,7 @@ const s = (x: number, y: number): Spot => ({ x, y });
 const ALLIES: readonly (readonly Spot[])[] = [
   [s(28, 88)],
   [s(35, 92), s(16, 68)],
-  [s(37, 80), s(14, 58), s(20, 100)],
+  [s(37, 80), s(14, 57), s(21, 96)],
 ];
 const ENEMIES: readonly (readonly Spot[])[] = [
   [s(71, 90)],
