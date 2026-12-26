@@ -10,6 +10,7 @@ import { localizeRaw, type ContentTexts } from '../i18n/contentText';
 import { applyLanguage } from '../i18n/language';
 import { readSettingsText } from '../platform/earlySettings';
 import { installCrashHandlers } from '../ui/crashScreen';
+import { bindFocusTrap } from '../ui/focusTrap';
 import type { UninBridge } from '../platform/desktop/bridge';
 import { renderStartupError } from '../ui/startupError';
 import { mountWorldLoading } from '../ui/components/worldLoading';
@@ -40,6 +41,7 @@ installCrashHandlers(window, {
 
 const root = document.querySelector<HTMLDivElement>('#app');
 if (root) {
+  bindFocusTrap();
   const loading = mountWorldLoading(root);
   loading.describe(vi.app.worldLoading.boot);
   loading.progress(null);

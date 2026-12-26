@@ -1,4 +1,4 @@
-// The things standing in an Aquarium place (decision 030): the name plaque (opens the tank card), the rod at the
+// The things standing in an Aquarium place (decision 030): the rod at the
 // fishing spot (or a hit area over the spot the backdrop paints) — while a cast is ready a fish bites: the float is cut
 // out of the rod's picture and jerks down, the rod tugs (decision 033); where the backdrop paints the spot, the scene
 // rings the water by its float or makes the deep sea's lantern glow — the eggs and the pile of scales on the sand, and pearls for
@@ -6,7 +6,6 @@
 import * as Phaser from 'phaser';
 import { stallKey } from '../../../ui/world/codeStall';
 import { followContactShadow } from '../../../ui/world/contactShadow';
-import { setSignText } from '../../../ui/world/signText';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import type { SceneState } from '../logic/derived';
 import type { AquariumPick } from './AquariumScene';
@@ -19,11 +18,12 @@ export interface AquariumPropsDeps {
   reduceMotion: () => boolean;
 }
 
+/** -1 for a picture drawn mirrored. */
+const sideOf = (img: Img) => (img.getData('side') as number | undefined) ?? 1;
+
 export class AquariumProps {
-  private plaque: Img;
   private shop: Img;
   private shopShadow: Img;
-  private plaqueText: Phaser.GameObjects.Text;
   /** The rod's picture in three cuts of the same texture: the rod and line above the float, the handle beside it,
    *  and the float, which can move on its own. All three share position, origin, scale and rotation. */
   private rod: Img;
@@ -32,6 +32,7 @@ export class AquariumProps {
   private dock: Phaser.GameObjects.Zone;
   private pile: Img;
   private pileBadge: Phaser.GameObjects.Text;
+  private pilePill: Phaser.GameObjects.Graphics;
   private eggs: Img[] = [];
   private decor: Img[] = [];
   private place: AquariumPlace | null = null;
@@ -44,13 +45,8 @@ export class AquariumProps {
   ) {
     const v = AQUARIUM_VIEW;
     const t = v.text;
-    this.plaque = this.image(v.plaque.art, v.plaque.width).setDepth(v.depth.sign);
     this.shop = scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setDepth(v.depth.sign);
     this.shopShadow = scene.add.image(0, 0, FALLBACK_PROP_KEY).setDepth(v.depth.sign - 0.001).setVisible(false);
-    this.plaqueText = scene.add
-      .text(0, 0, '', { fontFamily: t.fontFamily, fontSize: `${t.plaquePx}px`, fontStyle: 'bold', color: t.color })
-      .setOrigin(0.5)
-      .setDepth(v.depth.sign + 1);
     this.rod = this.image(v.rod.art, 0).setOrigin(0.5, 1).setDepth(v.depth.dock);
     this.rodLow = this.image(v.rod.art, 0).setOrigin(0.5, 1).setDepth(v.depth.dock);
     this.rodFloat = this.image(v.rod.art, 0).setOrigin(0.5, 1).setDepth(v.depth.dock + 1);
@@ -58,33 +54,30 @@ export class AquariumProps {
     this.dock = scene.add.zone(0, 0, 1, 1).setDepth(v.depth.dock);
     this.pile = this.image(v.scalePile.art, v.scalePile.width).setOrigin(0.5, 1).setDepth(v.depth.egg).setVisible(false);
     this.pileBadge = scene.add
-      .text(0, 0, '', { fontFamily: t.fontFamily, fontSize: `${v.badge.fontPx}px`, fontStyle: 'bold', color: v.badge.color, backgroundColor: v.badge.background, padding: { x: 8, y: 0 } })
+      .text(0, 0, '', { fontFamily: t.fontFamily, fontSize: `${v.badge.fontPx}px`, fontStyle: 'bold', color: v.badge.color })
       .setOrigin(0.5)
-      .setDepth(v.depth.badge)
+      .setDepth(v.depth.badge + 1)
       .setVisible(false);
+    this.pilePill = scene.add.graphics().setDepth(v.depth.badge).setVisible(false);
 
-    const tank = () => deps.onPick({ kind: 'tank' });
-    this.clickable(this.plaque, tank, this.plaqueText);
     this.clickable(this.shop, () => deps.onPick({ kind: 'shop' }));
-    this.clickable(this.rod, () => deps.onPick({ kind: 'dock' }), undefined, [this.rodLow, this.rodFloat]);
+    this.clickable(this.rod, () => deps.onPick({ kind: 'dock' }), [this.rodLow, this.rodFloat]);
     this.dock.setInteractive({ useHandCursor: true }).on(Phaser.Input.Events.POINTER_DOWN, () => deps.onPick({ kind: 'dock' }));
     this.clickable(this.pile, () => deps.onPick({ kind: 'scales' }));
     this.pileBadge.setInteractive({ useHandCursor: true }).on(Phaser.Input.Events.POINTER_DOWN, () => deps.onPick({ kind: 'scales' }));
   }
 
-  /** Puts everything where `place` has it; `name` goes on the plaque. */
-  layout(place: AquariumPlace, name: string) {
+  /** Puts everything where `place` has it. */
+  layout(place: AquariumPlace) {
     this.place = place;
     const v = AQUARIUM_VIEW;
-    this.plaque.setPosition(place.plaque.x, place.plaque.y);
     this.shop.setPosition(place.shop.x, place.shop.y);
     this.dressShop();
-    const p = v.plaque;
-    setSignText(this.plaqueText, { x: place.plaque.x + ((p.face.from + p.face.to) / 2 - 0.5) * p.width, y: place.plaque.y, width: (p.face.to - p.face.from) * p.width, height: p.face.height * p.height }, name, { fontFamily: v.text.fontFamily, minPx: p.px[0], maxPx: p.px[1], look: 'carved' });
     const rod = place.rod;
     for (const part of this.rodParts()) {
       part.setVisible(Boolean(rod)).setRotation(0);
-      if (rod) part.setPosition(rod.x, rod.y).setScale(rod.scale).setData('scale', rod.scale);
+      // The rod leans over the water, away from the buttons in the corner: drawn mirrored.
+      if (rod) part.setPosition(rod.x, rod.y).setScale(-rod.scale, rod.scale).setData('scale', rod.scale).setData('side', -1);
     }
     this.cutRod();
     const d = place.dock;
@@ -105,6 +98,12 @@ export class AquariumProps {
     const v = AQUARIUM_VIEW;
     this.pile.setVisible(state.scales > 0);
     this.pileBadge.setText(String(state.scales)).setVisible(state.scales > 0);
+    // The number sits in a violet pill with a pale rim, as the counters of the Cloud do.
+    const w = Math.max(34, this.pileBadge.width + 20);
+    const { x, y } = this.pileBadge;
+    this.pilePill.clear().setVisible(state.scales > 0);
+    this.pilePill.fillStyle(v.badge.rim, 1).fillRoundedRect(x - w / 2 - 3, y - 20, w + 6, 40, 20);
+    this.pilePill.fillStyle(v.badge.fill, 1).fillRoundedRect(x - w / 2, y - 17, w, 34, 17);
     while (this.eggs.length < state.eggs) {
       const at = eggSpot(place, this.eggs.length);
       this.eggs.push(this.image(v.egg.art, v.egg.width).setOrigin(0.5, 1).setPosition(at.x, at.y).setDepth(v.depth.egg));
@@ -125,7 +124,7 @@ export class AquariumProps {
     const b = AQUARIUM_VIEW.bite;
     if (this.scene.tweens.isTweening(this.rodFloat)) return null;
     const parts = this.rodParts();
-    this.scene.tweens.add({ targets: parts, rotation: b.tugRad, duration: 90, yoyo: true, repeat: 1, ease: 'Sine.easeInOut', onComplete: () => parts.forEach((p) => p.setRotation(0)) });
+    this.scene.tweens.add({ targets: parts, rotation: -b.tugRad, duration: 90, yoyo: true, repeat: 1, ease: 'Sine.easeInOut', onComplete: () => parts.forEach((p) => p.setRotation(0)) });
     this.scene.tweens.add({ targets: this.rodFloat, y: rod.y + b.dipPx, duration: 110, yoyo: true, repeat: 1, ease: 'Quad.easeOut', onComplete: () => this.rodFloat.setY(rod.y) });
     return null;
   }
@@ -157,7 +156,8 @@ export class AquariumProps {
       if (textureKey(id) !== key) continue;
       img.setTexture(key);
       if (width > 0) img.setData('scale', width / img.width);
-      img.setScale((img.getData('scale') as number | undefined) ?? 1);
+      const s = (img.getData('scale') as number | undefined) ?? 1;
+      img.setScale(s * sideOf(img), s);
     }
     this.cutRod();
     if (this.place && key === textureKey(this.place.shop.art)) this.dressShop();
@@ -192,22 +192,20 @@ export class AquariumProps {
     return img;
   }
 
-  /** A click opens something; hover grows the image (and its label) a little. */
-  private clickable(img: Img, onClick: () => void, label?: Phaser.GameObjects.Text, also: Img[] = []) {
+  /** A click opens something; hover grows the image a little. */
+  private clickable(img: Img, onClick: () => void, also: Img[] = []) {
     for (const part of [img, ...also]) {
       part.setInteractive({ useHandCursor: true, pixelPerfect: true, alphaTolerance: 20 });
       part.on(Phaser.Input.Events.POINTER_DOWN, onClick);
     }
-    label?.setInteractive({ useHandCursor: true }).on(Phaser.Input.Events.POINTER_DOWN, onClick);
     const grow = (on: boolean) => {
       if (this.deps.reduceMotion()) return;
       const k = on ? AQUARIUM_VIEW.hoverScale : 1;
       const s = ((img.getData('scale') as number | undefined) ?? 1) * k;
       const onUpdate = img === this.shop ? () => this.updateShopShadow() : undefined;
-      this.scene.tweens.add({ targets: [img, ...also], scaleX: s, scaleY: s, duration: 120, ...(onUpdate ? { onUpdate } : {}) });
-      if (label) this.scene.tweens.add({ targets: label, scale: k, duration: 120 });
+      this.scene.tweens.add({ targets: [img, ...also], scaleX: s * sideOf(img), scaleY: s, duration: 120, ...(onUpdate ? { onUpdate } : {}) });
     };
-    for (const target of label ? [img, label] : [img, ...also]) {
+    for (const target of [img, ...also]) {
       target.on(Phaser.Input.Events.POINTER_OVER, () => grow(true));
       target.on(Phaser.Input.Events.POINTER_OUT, () => grow(false));
     }

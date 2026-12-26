@@ -167,4 +167,15 @@ describe('the words that stay as long as they take to read (B3)', () => {
     expect(fx.show(true, 'm', 'lore:a').event).toBe(false);
     expect(fx.show(true, 'm', 'npc:b').event).toBe(true);
   });
+
+  it('shows the last event once more when it is asked for again (a lore stone read twice)', () => {
+    const { fx } = live();
+    fx.show(true, 'm', 'lore:a');
+    spy.advanceTimersByTime(6001);
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(false);
+    fx.again();
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(true);
+    spy.advanceTimersByTime(6001);
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(false);
+  });
 });

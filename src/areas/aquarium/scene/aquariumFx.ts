@@ -162,9 +162,8 @@ export class AquariumFx {
     return this.pellets.eat(taker, x, y, reach);
   }
 
-  /** Fresh water (aquariumWaterFx.ts): a pour, rings and two kinds of bubbles, a glittering clear wave, sparkles. */
-  changeWater(box: Box, sea: Box, murk: Phaser.GameObjects.Rectangle, murkFrom: number, view: { x: number; y: number; width: number; height: number }, pourTop: number) {
-    const job: WaterChange = { box, sea, murk, murkFrom, view, pourTop };
+  /** Fresh water (aquariumWaterFx.ts): a pour, rings and two kinds of bubbles, a wave that carries the dirt off, sparkles. */
+  changeWater(job: WaterChange) {
     playWaterChange(this, this.scene, this.rng, job);
   }
 

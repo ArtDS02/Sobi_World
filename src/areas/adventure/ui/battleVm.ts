@@ -22,7 +22,7 @@ import type { Run } from '../logic/state';
 import type { ClassId } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
 import { phaseArt } from './motionProfiles';
-import { ACTION_ART, elementName, errorText, foeBadgeArt, nameOfItem, skillArt, statusArt, statusDesc, statusName } from './vmKit';
+import { ACTION_ART, elementName, errorText, foeBadgeArt, nameOfItem, raises, skillArt, statusArt, statusDesc, statusName } from './vmKit';
 
 export interface StatusVm {
   id: StatusId;
@@ -228,7 +228,7 @@ function actionsOf(world: WorldSave, battle: BattleState, cur: Combatant): Battl
     if (!s) continue;
     const cooldown = cur.cooldowns[s.id] ?? 0;
     const mp = skillMpCost(s, slot.level);
-    const reason = cooldown > 0 ? t(vi.adventure.battle.cooldown, { turns: cooldown }) : why({ kind: 'skill', skillId: s.id, target: undefined });
+    const reason = cooldown > 0 ? t(vi.adventure.battle.cooldown, { turns: cooldown }) : raises(s.id) && !battle.combatants.some((c) => c.side === 'ally' && c.hp <= 0) ? vi.adventure.battle.noneDown : why({ kind: 'skill', skillId: s.id, target: undefined });
     const element = skillElement(s, cur);
     out.push({
       kind: 'skill',

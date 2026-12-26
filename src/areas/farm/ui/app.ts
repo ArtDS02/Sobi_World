@@ -22,7 +22,8 @@ import { openPedigreeDialog } from './heredityViews';
 import type { FarmGoto } from '../logic/summary';
 import { AREA_PLACE, type AppOptions, type FarmPick, type MountedApp, type Place } from './appTypes';
 import { setIconSource } from '../../../ui/components/icon';
-import { el, patch } from '../../../ui/dom';
+import { quickSound } from '../../../ui/components/soundButton';
+import { el, patch, patchKeepFocus } from '../../../ui/dom';
 import { goalsDot } from '../../../ui/goals/goalsVm';
 import { createGuideLayer } from '../../../ui/goals/guideLayer';
 import type { OrdersTab } from '../../../ui/goals/panels';
@@ -45,6 +46,8 @@ interface UiState {
   shopTab: ShopTab;
   /** The orders panel: the plaza's board or the farm's pig orders. */
   ordersTab: OrdersTab;
+  /** The page of the Codex; null = the first. */
+  codexKind: string | null;
   /** The bag's Area tab, category chip, search and sort (decision 038). */
   inventory: InventoryView;
 }
@@ -58,8 +61,9 @@ export function mountApp(
   opts: AppOptions = {},
 ): MountedApp {
   document.title = vi.app.title;
-  setIconSource(opts.assets ? (id) => opts.assets?.url(id) ?? null : null);
-  const ui: UiState = { place: 'area', panel: null, selectedPigId: null, shopTab: 'pigs', ordersTab: 'board', inventory: defaultInventoryView() };
+  // `id@state` names one picture of a row that has several (So and Bi stand still as `chr_so@down_idle`).
+  setIconSource(opts.assets ? (id) => opts.assets?.url(...(id.split('@') as [string, string?])) ?? null : null);
+  const ui: UiState = { place: 'area', panel: null, selectedPigId: null, shopTab: 'pigs', ordersTab: 'board', codexKind: null, inventory: defaultInventoryView() };
   const topbar = el('header', { class: 'topbar' });
   const [banner, saveBanner] = [el('div', { class: 'app__banner' }), el('div', { class: 'app__banner' })];
   // Fixed host for the Phaser canvas: never passed to patch(), so it is never replaced.
@@ -68,7 +72,7 @@ export function mountApp(
   const coach = el('div', { class: 'app__coach-host' });
   const appEl = el('div', { class: 'app' });
   const dock = createFarmDock();
-  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, dock.host, hint, coach);
+  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, dock.host, hint, coach, quickSound(opts.sound, () => go('settings')));
   // Status screens (loading / recovery) only; the game itself is the canvas plus popups.
   const main = el('main', { class: 'app__main' });
   const popupHost = el('div', { class: 'app__popup' });
@@ -76,16 +80,7 @@ export function mountApp(
   const toasts = el('div', { class: 'c-toast-host', attrs: { 'aria-live': 'polite' } });
   const dialogs = el('div', { class: 'app__dialogs' });
   // The HUD floats over the farm (farm layout rework); banners stay above it in the flow.
-  appEl.append(
-    banner,
-    saveBanner,
-    opts.devTools ?? '',
-    worldEl,
-    main,
-    popupHost,
-    toasts,
-    dialogs,
-  );
+  appEl.append(banner, saveBanner, opts.devTools ?? '', worldEl, main, popupHost, toasts, dialogs);
   root.replaceChildren(appEl);
   const toast = createToaster(toasts);
 
@@ -184,7 +179,7 @@ export function mountApp(
     go,
     dock: () => ui.place === 'area' && dock.toggle.toggle(),
   });
-  const offSettings = [opts.keySettings, opts.displayChoice].map((c) => c?.subscribe(() => ui.panel === 'settings' && rerender()));
+  const offSettings = [opts.keySettings, opts.displayChoice, opts.sound].map((c) => c?.subscribe(() => ui.panel === 'settings' && rerender()));
 
   // The guide: the "next step" chip and the Area's NPC (absent in DOM tests of the farm alone).
   const guide = opts.world && createGuideLayer({
@@ -223,7 +218,7 @@ export function mountApp(
       popup = createPopupShell(ui.panel, label, () => go(null));
       popupHost.replaceChildren(popup.root);
     }
-    patch(popup.body, body);
+    patchKeepFocus(popup.body, body);
   }
 
   function render(snap: FarmSnapshot) {
@@ -284,6 +279,7 @@ export function mountApp(
       Object.assign(ui, { place, selectedPigId: null, panel: ui.panel === 'pig' || ui.panel === 'well' ? null : ui.panel });
       rerender();
     },
+    refresh: () => rerender(),
     openPanel: (panel) => go(panel),
     isModalOpen: () => ui.panel !== null || dialogs.childElementCount > 0 || !!opts.overlayModal?.(),
     dispose: () => {

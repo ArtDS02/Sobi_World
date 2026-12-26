@@ -1,4 +1,4 @@
-#app[inert] { visibility: hidden; }
+#app[inert]:not(.is-under-film) { visibility: hidden; } // under a film the game stays in sight while the mist closes over it
 
 .world-loading {
   --loading-accent: #f6d49b;
@@ -110,10 +110,7 @@
     animation: none;
     transform: translateX(95%);
   }
-  @media (prefers-reduced-motion: reduce) {
-    transition: none;
-    & &__meter:not([aria-valuenow]) &__fill { animation: none; transform: translateX(95%); }
-  }
+  &.is-reduced-motion { transition: none; }
   @media (max-width: 700px) {
     padding-left: 5vw;
     &__content { width: min(310px, 48vw); }

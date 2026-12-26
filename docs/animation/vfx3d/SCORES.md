@@ -252,3 +252,199 @@ Bộ phần dùng lại của hệ; file `glowExtra.ts`, `riftExtra.ts`, `waterE
 | `skill_qs_boulder_roll` Lăn Tảng | `boulder_roll` | 7,5 | — |
 | `skill_qs_dust_cloud` Mây Bụi | `dust_cloud` | 7 | — |
 Bài học: `lines.ts` vẽ lõi trắng, màu chỉ ở quầng, nên tia nhiều màu (cầu vồng) phải là chuỗi hạt sơn. FPS RTX 3050: Lăng Kính Tán Sắc, Xoáy Nước Cổ, Màn Cát, Mưa Chông đều 60 fps.
+
+## V6 R4 · Sáu skill mẫu dựng lại (vòng lặp v6-r4, 2026-12-18, chờ chủ dự án duyệt G1)
+
+Dựng lại trên bộ phần đã duyệt (`vfx3d/v6/r4/`), cộng lớp dàn dựng chung cho mọi khóa V6 (`content/schemas/adventure/v6Stage.ts`). Reviewer độc lập chấm theo §7 trên ảnh chụp sau lần sửa cuối (`docs/animation/vfx3d/v6/r4/*_sheet.jpg`, 7–10 mốc tuyệt đối mỗi khóa). FPS RTX 3050: 043 / 037 / 120 / 005 đều 60,2, khung chậm nhất ≤ 17 ms. Điểm chủ dự án là điểm cuối.
+
+| Khóa | Tự chấm | R3 | Thấy gì | Còn yếu |
+|---|---|---|---|---|
+| v6_043 / _plus | 8,0 / 8,0 | ~5 | Mây giông tụ tại chỗ trên hàng địch (shader riêng, bụng tối đỉnh bạc), vách nước hai bên từng đích, ba tia sét 1810/1930/2050, cú cuối lớn nhất + hai vòng xung kích; _plus vòng giọt Ướt + vành điện đích 1 | Mây lệch phải khi hàng địch sát mép; khung sau cú cuối sáng mạnh (hit-stop giữ); _plus khác cast ít |
+| v6_126 / _plus | 8,0 / 8,0 | ~5 | Lưỡi thép dài tụ sáng, cung thép bạc sơn ~400 px, nổ sao 8 tia lúc trúng, mảnh thép/đồng nảy; _plus rãnh nứt đỏ cam ở ngực + 2 clang | Lực sau cú trúng còn nhẹ; rãnh _plus hơi giống thanh dán |
+| v6_005 / _plus | 9,0 / 9,0 | ~5 | Tàn lửa xoáy tụ, thảm lửa liền một dải quét hàng, mép lửa lệch 90 ms mỗi đích, không che đích, đuôi cuộn bay + khói mảnh; _plus than âm ỉ đỏ lại | Lưỡi lửa còn cùng kiểu; dư âm cuối hơi mỏng |
+| v6_120_tell / v6_120 / _plus | 8,0 / 8,5 / 9,0 | ~5 | Chuông đồng tiện tròn nhô từ đất sau hàng, hai chốt 3D + dây sét qua vết nứt, ngả – vung – rung, vòng thép torus phóng xuống từng đích, chốt bật văng, chuông vỡ mảnh đồng; _plus chuông khàn, điện thoát khe | Vòng cảnh báo _tell mảnh; mảnh vỡ nhỏ so với chuông |
+| v6_001 / _proc | 7,0 / 7,5 | ~5 | Bản in thú mực (tai nhọn, đuôi nét bút, vằn) mọc từ vũng cạnh người tung, dây mực đứt; _proc lỗ ngực, vỡ, nét bút cong 600 px quét tới đích, dòng mực chảy về vũng | Bản in còn phẳng; va chạm _proc chưa có "nổ" thị giác |
+| v6_037 / _plus | 8,0 / 8,0 | ~5 | Ba vòng đồng mức vàng tụ, đảo đá cát ba tầng nhô tại chỗ có rễ đá, mặt trời + chùm nắng ấm, vòm lục giác khép từng đồng đội lệch 110 ms, mũi tên DEF, chìm từng tầng; _plus cỏ + dấu cộng HEAL | Đảo ít chuyển động khi đứng; dấu cộng _plus phẳng như icon |
+
+## V6 R4 · L1 tuyệt kỹ (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm như mục trên (reviewer độc lập, §7, ảnh sau lần sửa cuối ở `docs/animation/vfx3d/v6/r4/*_sheet.jpg`). FPS RTX 3050 60,1, khung chậm nhất ≤ 17 ms.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_040 | 7,5 | ~4,5 | 3 | Dải mực sơn dày chảy tới chân đích, ba lưỡi liềm mực đầu dày đuôi thon quanh đích, bốn nhịp quật mỗi nhịp một vết mực + giọt văng (cú cuối ×2), ấn trăng khuyết có khối viền bạc dựng sau đích rồi nằm xuống sân | Khói mực cú cuối phủ thân đích 1; trăng còn trơn, ít loang mực |
+| v6_042 | 7,7 | ~5 | 3 | Bóng nước trong nảy trên vũng, sóng chở bóng qua vòng bọt, mỗi đích một con sóng cuộn đổ trước mặt viền bọt (lệch 108 ms, cú cuối lớn nhất), thấu kính nước phản quang sau-trên đồng đội + mũi tên ACC + giọt MP | Dải sóng 1200 cạnh còn thẳng; kính 2250 xa đồng đội |
+| v6_041 / _plus | 7,5 / 7,5 | ~5 | 3 | Dải lụa lửa xoắn lật mặt (cam-vàng / đỏ thẫm) tụ tại chỗ, bung thành cốc cánh lụa 3D 16 cánh nghiêng về camera, lửa chạy dọc mép cánh, cánh đỏ đáp cạnh từng đích + fireBurst (đích 3 ×1,35), tan so le thành mảnh cháy + khói; _plus than dưới đích 1–2, nụ xanh 3 cánh khép trên vai người tung rồi nở + dấu cộng HEAL | Vòng lụa đầu chỉ ~1 vòng; đóa còn hơi dẹt; khói 2700 đặc; cú 1740 nhỏ |
+| v6_038 / _plus | 7,5 / **7,4** | ~5 | 3b | Dải trời đêm chàm viền lam/hồng đầu tròn tụ tại chỗ trên hàng địch, sáu hốc sao quầng mềm (cast 3 sáng / plus 6 sáng), chòm sao nối, mỗi địch một phễu dày mũi tròn rót xuống, vòng không gian mảnh trong suốt, sao bay về giọt MP lam trên đội | _plus thiếu 0,1: giọt to che đầu trái dải; đầu dải dưới giọt thô; một khung chậm 66,6 ms chưa rõ nguồn |
+| v6_039 | **7,2** | ~5,5 | 3b | Giọt mưa tụ thành cung sáng lõi kem viền lam/hồng mảnh dệt từ giọt, chân cầu sau từng đồng đội, cột quét lệch 110 ms nâng vảy mực, dấu HEAL + mũi tên SPD nhỏ bám thân, mưa bay ngược | CHƯA ĐẠT 7,5 sau 3 vòng + 3b: cung 2900 nhạt lẫn mưa, viền mảnh kém đọc ở cỡ nhỏ — chờ chủ dự án quyết |
+
+## V6 R4 · L2 phối hợp (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm; skill phối hợp phải đọc rõ hai hệ. FPS RTX 3050 60,1.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_044 / _plus | 7,5 / 7,7 | ~4 | 1 | Rễ cây mọc từ đất dưới hàng địch, đốm lửa leo thân, mỗi đích một đóa 7 cánh cam sơn (SDF mép nhiễu) bung với lưỡi lửa mọc từ lòng hoa, hoa cuối 1,26×; _plus 3 lá độc tím, hoa 1,3×, tàn gấp đôi | Lửa trên rễ chỉ là quầng; rễ thẳng cứng; hoa không rũ trước khi tắt; hoa to chồng nhau ở _plus |
+| v6_047 / _plus | 7,8 / 7,8 | ~4 | 2 | Mạch nước phun thành cột nước trong viền trắng sát người tung, ba dòng rót mảnh rơi vào ba chén hoa lathe trắng-hồng treo cạnh từng đồng đội (lệch 110 ms), dây leo nâng chén, dấu HEAL, cột hạ và vũng thấm; _plus cả 3 chén cùng tràn, màn nước ngắn trên từng đồng đội, chồi xanh | Dây leo còn thẳng, cắt chéo thân; dòng rót 1200 nhạt; chồi nằm trên đỉnh đầu |
+| v6_048 | 7,6 | ~4,5 | 1 | Giọt dung nham vỏ nứt bay cung lên trên đích rồi nở tại chỗ, tia sét trắng-vàng nhiều nhánh cắt giọt thành ba mảnh (mặt cắt nóng chảy), hai mảnh nhỏ rơi trúng 1640/1850, mảnh nặng rơi 2060 thành quạt lửa sơn + vết cháy + vòng chấn (1,9× nhịp đầu), mưa lửa và tàn bay ngược | Lưỡi lửa trên giọt như vương miện gai; mưa lửa mảnh như kim; quạt cuối thấp dẹt; nền đêm khó thấy |
+
+Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
+
+## V6 R3 · Chờ duyệt chuyển động
+
+Chủ dự án đánh giá R2 khoảng **5/10**. Mây đi ngang từ phía đồng đội, các hiệu ứng thiếu thời gian để phân biệt tụ lực, thi triển, bùng nổ và giảm dần. [Bản R3](v6/README.md) đã thay nhịp và cách đặt mây. Chưa chấm lại.
+
+## V6 R2 · Điểm tự chấm cũ trong Xưởng ngày 17/12/2026
+
+Các mẫu dưới đây đang chờ duyệt, tách khỏi 134 chiêu đã duyệt. Chấm theo §7 của [chuẩn animation](../../SKILL_ANIMATION_STANDARD.md). Dãy điểm lần lượt là đúng mô tả, dễ đọc, chuyển động, vật liệu và hiệu năng/an toàn. Chấm chuyển động qua các khung tĩnh nên tối đa 1,5. FPS trung bình trên RTX 3050 sau một lượt làm nóng, ba lượt đo. Chi tiết và giới hạn mô phỏng ở [hồ sơ V6](v6/README.md).
+
+| Chiêu · ảnh gốc | Tự chấm | Năm tiêu chí | FPS | Thấy gì | Còn yếu |
+|---|---:|---|---:|---|---|
+| [039 · Cầu Vồng Qua Mưa](v6/r2/v6_039_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,1 | Cung tách bảy màu, chân cầu nhấc lên từng ô, mưa rút ngược. Dấu cộng và mũi tên cách nhau 280 ms. | Các dấu sáng chồng nhau khi đội đứng gần. Chưa có thông tin về từng trạng thái bị gỡ. |
+| [043 · Bão Điện Đại Dương](v6/r2/v6_043_sheet.jpg) · [tiêu Ướt](v6/r2/v6_043_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,2 | Mây tối, nước dựng hai mép để hở lõi, sét từ bụng mây vào từng ô cách 111 ms. Một vòng điện chỉ xuất hiện ở ô đầu của bản tiêu Ướt. | Các vũng sát nhau, điểm trúng thứ hai khá sáng. Xưởng quy ước ô đầu có Ướt ở nhánh thử. FPS đo nhánh này. |
+| [049 · Đại Thụ Hộ Mệnh](v6/r2/v6_049_sheet.jpg) · [gãy rễ](v6/r2/v6_049_proc_sheet.jpg) · [hết hạn](v6/r2/v6_049_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 / 60,1 | Cây mọc sau đội, ba rễ bám ba cung. Một lần chắn tách cung, hết hạn mới rải lá hồi. FPS đo triệu hồi và hết hạn. | Gốc đá còn thô. Các lượt độc lập chưa diễn được số rễ còn lại giữa hai lượt. |
+| [075 · Mưa Ngược Đáy Giếng](v6/r2/v6_075_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,4 | Gợn co vào tâm giếng, giọt vọt lên riêng ở ba ô, cặn tối rơi trễ. | Màu mực lấn sắc nước, giọt hơi dày ở chân giếng. |
+| [117 · Biển Treo Ngược](v6/r2/v6_117_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,0 | Mép biển chảy ngược phía trên, cặn đen và bọt trắng, cột đổ từng ô rồi rút. | Cột đặc khi đi qua mặt. Khung chậm nhất 33,3 ms. Nhánh có khiên mới giả lập theo cả hàng. |
+| [128 · Mưa Chông Thép](v6/r2/v6_128_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,2 | Bốn lần nhả theo thứ tự A, B, C, A. Tấm ảnh giữ đủ bốn cú chạm. | Điểm lóe còn gắt, chông trên ray sát nhau. Chưa kiểm trường hợp một ô gục giữa chuỗi trong trận thật. |
+| [035 · Chia Bữa](v6/r2/v6_035_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,4 | Lá võng theo sức nặng của giọt, giọt chính tách trước rồi mới đến các ô khác. | Khó phân biệt hai giọt nhỏ khi chúng đi cùng hướng. |
+| [038 · Chòm Sao Lạc Nhịp](v6/r2/v6_038_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Sáu sao rỗng nổi trên mép khe. Nhánh mẫu thắp ba sao, thu về giọt đầu dải. | Mảnh vụn ở điểm chia đường còn tụ dày. Số huy hiệu được mô phỏng. |
+| [041 · Lụa Lửa Khai Hoa](v6/r2/v6_041_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,1 | Mười nếp lụa có lõi nóng, từng đầu cánh bén lửa lệch pha, nhánh than quay về ô nguồn. | Đuôi lửa dễ nhập vào cánh hoa trên ô sát nhất. |
+| [042 · Rạp Xiếc Thủy Triều](v6/r2/v6_042_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Bóng có phản quang, ba vòng bọt, ba điểm đổ nước. Thấu kính và vạch ngắm xuất hiện cuối lượt. | Vòng bọt xa bị chìm trước nền sáng. Xem thấu kính rõ hơn ở 2.852 ms trong bản chạy. |
+| [071 · Vườn Chuông Trái Mùa](v6/r2/v6_071_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Ba cuống cong, nụ rủ có gân, phấn tách khỏi mỗi miệng chuông. | Mép các nụ sát nhau. Mới có trường hợp còn cả ba hoặc mất hết. |
+| [088 · Kim Chỉ Bão](v6/r2/v6_088_sheet.jpg) | 7 | 1 / 1,5 / 1,5 / 1,5 / 1,5 | 58,7–60,3 | Kim kim loại quay theo nấc trong vòng có vạch, phóng khỏi trục cùng điện phân nhánh. | Một khung 133,4 ms ở lượt đo đầu, đo lại chậm nhất 16,8 ms. Tia dò hiện quanh trục, chưa lần lượt quét hết đội hình. |
+| [102 · Thánh Đường Không Bóng](v6/r2/v6_102_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,3 | Mười một ô kính ghép thành mái, ba mảnh tối rời vòm đến các ô theo thứ tự. | Vệt phản chiếu mờ sớm, chưa kiểm đủ các cách sắp đội hình. |
+
+Kinh nghiệm kiểm hình R2
+
+- Mặt phẳng của cột sáng và tia sáng có thể hiện thành mảng trắng chữ nhật khi khử răng cưa lấy mẫu ngoài mép UV. Giới hạn đầu vào của phép lũy thừa phân số trước khi cộng sáng.
+- Giữ khung trúng cuối khi lịch có bốn nhịp. Ưu tiên bỏ khung dư âm trung gian.
+- So ảnh cùng mốc và xem vùng trúng ở tỉ lệ gốc trước khi chấm. Bảng thu nhỏ chỉ giúp phát hiện chiêu mất hình hoặc che sai ô.
+
+## V6 vào game (quyết định 111, 2026-12-26)
+
+Agent tự chấm trên bảng ảnh 6 khung mỗi chiêu sau lần chỉnh cuối; chưa có reviewer độc lập, chưa có điểm của chủ dự án. Các khóa R4 giữ điểm đã chấm ở trên. 36 chiêu từng 6,5 đã vẽ lại (`v6/refined*.ts`) hoặc làm đòn mạnh hơn (050), chấm lại trên bảng 4 khung; điểm 7 là đạt mức thường, chưa phải điểm đẹp.
+
+| Skill | Khóa | Điểm | Còn yếu |
+|---|---|---|---|
+| `skill_dm_shadow_double` Phân Thân Bóng Đêm | `v6_001` | 7 | — |
+| `skill_dm_night_feast` Dạ Yến | `v6_002` | 7 | — |
+| `skill_ld_triple_seal` Ấn Tam Lôi | `v6_003` | 7,5 | — |
+| `skill_ld_stored_charge` Tích Điện | `v6_004` | 7 | — |
+| `skill_hg_fire_carpet` Thảm Lửa Cuộn | `v6_005` | 9 | — |
+| `skill_tg_overdrive` Quá Tải | `v6_006` | 7 | — |
+| `skill_tg_spiked_mail` Giáp Gai | `v6_007` | 7,5 | — |
+| `skill_mm_photosynthesis` Quang Hợp | `v6_008` | 7 | cánh hai màu nâu vàng |
+| `skill_mm_thorn_bed` Luống Gai Ngầm | `v6_009` | 7,5 | — |
+| `skill_hg_sleeping_ember` Hạt Lửa Ngủ | `v6_010` | 7 | — |
+| `skill_tg_twin_guard` Ấn Chắn Đôi | `v6_011` | 7 | — |
+| `skill_nh_treasure_hook` Vớt Kho Báu | `v6_012` | 7,5 | — |
+| `skill_hg_silk_dance` Vũ Điệu Lụa Lửa | `v6_013` | 7,5 | — |
+| `skill_mm_spike_ball` Cầu Gai Độc | `v6_014` | 7,5 | — |
+| `skill_nh_wave_wall` Vách Sóng | `v6_015` | 7,5 | — |
+| `skill_qs_reef_ring` Vành Rạn Giữ Chân | `v6_016` | 7,5 | — |
+| `skill_hg_tiny_furnace` Miệng Lò Tí Hon | `v6_017` | 7 | — |
+| `skill_nh_double_wave` Vỗ Sóng Đôi | `v6_018` | 7,5 | — |
+| `skill_mm_thorn_picker` Nhặt Gai Độc | `v6_019` | 7 | — |
+| `skill_qs_stepped_dome` Vòm Đá Xếp Bậc | `v6_020` | 7 | — |
+| `skill_ld_pass_spark` Chuyền Chớp | `v6_021` | 7 | — |
+| `skill_tg_anchor_lock` Khóa Neo | `v6_022` | 7,5 | — |
+| `skill_dm_ink_print` Bản In Mực | `v6_023` | 7,5 | — |
+| `skill_qt_dawn_bell` Chuông Báo Bình Minh | `v6_024` | 7,5 | — |
+| `skill_cl_rage_pedestal` Đế Khiên Tích Nộ | `v6_025` | 7 | — |
+| `skill_cl_riposte_vow` Thế Thủ Phản Công | `v6_026` | 7 | — |
+| `skill_cl_break_ranks` Phá Vòng Vây | `v6_027` | 7 | — |
+| `skill_cl_rendezvous` Điểm Hẹn | `v6_028` | 7 | — |
+| `skill_cl_change_step` Đổi Đà | `v6_029` | 7 | — |
+| `skill_cl_slip_through` Lách Qua Kẽ Hở | `v6_030` | 7 | — |
+| `skill_cl_timed_seed` Hạt Phép Hẹn Giờ | `v6_031` | 7 | — |
+| `skill_cl_colour_mirror` Gương Đổi Sắc | `v6_032` | 7 | — |
+| `skill_cl_unpick` Rút Chỉ Phép | `v6_033` | 7 | — |
+| `skill_cl_call_back` Gọi Bạn Trở Về | `v6_034` | 7 | — |
+| `skill_cl_share_meal` Chia Bữa | `v6_035` | 7 | — |
+| `skill_cl_night_lamp` Đèn Trông Đêm | `v6_036` | 7 | lồng đèn cam còn trơn |
+| `skill_ult_dawn_island` Đảo Đón Bình Minh | `v6_037` | 8 | — |
+| `skill_ult_offbeat_stars` Chòm Sao Lạc Nhịp | `v6_038` | 7,5 | — |
+| `skill_ult_rain_rainbow` Cầu Vồng Qua Mưa | `v6_039` | 7,2 | — |
+| `skill_ult_night_ink` Ấn Mực Đêm | `v6_040` | 7,5 | — |
+| `skill_ult_silk_bloom` Lụa Lửa Khai Hoa | `v6_041` | 7,5 | — |
+| `skill_ult_tide_circus` Rạp Xiếc Thủy Triều | `v6_042` | 7,7 | — |
+| `skill_ult_ocean_storm` Bão Điện Đại Dương | `v6_043` | 8 | — |
+| `skill_ult_burning_garden` Rừng Hoa Rực Cháy | `v6_044` | 7,5 | — |
+| `skill_ult_bronze_citadel` Thành Đồng Bất Diệt | `v6_045` | 7 | — |
+| `skill_ult_sun_moon` Nhật Nguyệt Giao Hòa | `v6_046` | 7 | — |
+| `skill_ult_life_spring` Suối Nguồn Sự Sống | `v6_047` | 7,8 | — |
+| `skill_ult_thunder_rain` Thiên Lôi Hỏa Vũ | `v6_048` | 7,6 | — |
+| `skill_ult_guardian_tree` Đại Thụ Hộ Mệnh | `v6_049` | 7 | — |
+| `skill_ult_waking_galaxy` Ngân Hà Thức Giấc | `v6_050` | 7 | dải thiên hà ở xa mục tiêu |
+| `skill_e_echo_wave` Sóng Hồi Âm | `v6_051` | 7,5 | — |
+| `skill_e_ash_path` Tàn Tro Mở Lối | `v6_052` | 7 | — |
+| `skill_e_split_chestnut` Hạt Dẻ Chia Đôi | `v6_053` | 7 | — |
+| `skill_e_slack_thunder` Dây Sấm Chùng | `v6_054` | 7,5 | — |
+| `skill_e_paving_stone` Đá Lót Đường | `v6_055` | 7 | — |
+| `skill_e_offbeat_clamp` Kẹp Đồng Lệch Nhịp | `v6_056` | 7 | — |
+| `skill_e_gap_lamp` Đèn Soi Khe Hở | `v6_057` | 7 | — |
+| `skill_e_ink_smother` Mực Che Tàn Lửa | `v6_058` | 7 | — |
+| `skill_e_small_void` Khoảng Trống Nhỏ | `v6_059` | 7 | — |
+| `skill_e_rain_bubble` Bong Bóng Giữ Mưa | `v6_060` | 7,5 | — |
+| `skill_e_twin_wick` Bấc Lửa Hai Đầu | `v6_061` | 7 | — |
+| `skill_e_sweet_roots` Rễ Chia Ngọt | `v6_062` | 7 | — |
+| `skill_e_lightning_rod` Cột Thu Lôi | `v6_063` | 7 | — |
+| `skill_e_thin_strata` Địa Tầng Mỏng | `v6_064` | 7 | — |
+| `skill_e_hollow_bell` Chuông Đồng Rỗng | `v6_065` | 7,5 | — |
+| `skill_e_dawn_glass` Kính Hứng Ban Mai | `v6_066` | 7 | mặt đồng hồ sát mép trên |
+| `skill_e_fading_lamp` Đèn Mực Tắt Dần | `v6_067` | 7 | — |
+| `skill_e_broken_ring` Vòng Khuyết Năng Lượng | `v6_068` | 7 | — |
+| `skill_e_three_gates` Đập Nước Ba Cửa | `v6_069` | 7,5 | — |
+| `skill_e_star_kiln` Lò Sao Rạn Vỏ | `v6_070` | 7,5 | — |
+| `skill_e_bell_garden` Vườn Chuông Trái Mùa | `v6_071` | 7 | — |
+| `skill_e_lightning_scales` Bàn Cân Sét | `v6_072` | 7 | — |
+| `skill_e_skewed_eclipse` Nhật Thực Lệch Pha | `v6_073` | 7,5 | — |
+| `skill_e_paired_rift` Khe Nứt Ghép Đôi | `v6_074` | 7 | — |
+| `skill_e_rising_well` Mưa Ngược Đáy Giếng | `v6_075` | 7,5 | — |
+| `skill_e_salt_crack` Muối Trong Vết Nứt | `v6_076` | 7,5 | — |
+| `skill_e_puddle_face` Vũng Nước Mượn Mặt | `v6_077` | 7 | — |
+| `skill_e_buried_sound` Triều Chôn Tiếng | `v6_078` | 7,5 | — |
+| `skill_e_hungry_coal` Than Đói | `v6_079` | 7,5 | — |
+| `skill_e_ash_choke` Tro Bít Lò | `v6_080` | 7 | — |
+| `skill_e_fire_debt` Nợ Lửa | `v6_081` | 7,5 | — |
+| `skill_e_dying_lantern` Lồng Đèn Tàn Bấc | `v6_082` | 7,5 | — |
+| `skill_e_buried_bloom` Hoa Nở Dưới Đất | `v6_083` | 7 | — |
+| `skill_e_shield_thorns` Gai Mọc Trong Khiên | `v6_084` | 7 | — |
+| `skill_e_faded_mushrooms` Rừng Nấm Tắt Màu | `v6_085` | 7 | mũ nấm che bạn một lúc |
+| `skill_e_hollow_cocoon` Kén Rỗng | `v6_086` | 7 | — |
+| `skill_e_silent_thunder` Sấm Mất Tiếng | `v6_087` | 7,5 | — |
+| `skill_e_storm_needle` Kim Chỉ Bão | `v6_088` | 7,5 | — |
+| `skill_e_leaking_net` Lưới Điện Rò | `v6_089` | 7,5 | — |
+| `skill_e_stolen_thunder` Đánh Cắp Tiếng Sấm | `v6_090` | 7,5 | — |
+| `skill_e_bottomless_sink` Hố Sụt Không Đáy | `v6_091` | 7 | — |
+| `skill_e_fossil_dust` Bụi Hóa Thạch | `v6_092` | 7,5 | — |
+| `skill_e_stone_tomb` Nấm Mồ Của Đá | `v6_093` | 7 | — |
+| `skill_e_retreating_steps` Bậc Đá Lùi | `v6_094` | 7 | — |
+| `skill_e_rust_nail` Đinh Rỉ Nở Hoa | `v6_095` | 7 | — |
+| `skill_e_broken_saw` Lưỡi Cưa Mất Răng | `v6_096` | 7 | — |
+| `skill_e_rust_mail` Giáp Khâu Chỉ Gỉ | `v6_097` | 7,5 | — |
+| `skill_e_oath_chain` Xích Giữ Lời Thề | `v6_098` | 7 | — |
+| `skill_e_hollow_sunbeam` Tia Nắng Rỗng Lõi | `v6_099` | 7,5 | — |
+| `skill_e_late_dawn` Bình Minh Sai Hẹn | `v6_100` | 7,5 | — |
+| `skill_e_chipped_halo` Hào Quang Sứt Mép | `v6_101` | 7,5 | — |
+| `skill_e_shadowless_hall` Thánh Đường Không Bóng | `v6_102` | 7 | — |
+| `skill_e_late_shadow` Bóng Đổ Muộn | `v6_103` | 7 | — |
+| `skill_e_borrowed_dream` Mộng Đen Mượn Chỗ | `v6_104` | 7 | — |
+| `skill_e_lamp_eating_night` Màn Đêm Ăn Đèn | `v6_105` | 7 | — |
+| `skill_e_ownerless_veil` Tấm Màn Không Chủ | `v6_106` | 7 | — |
+| `skill_e_space_knot` Nút Thắt Không Gian | `v6_107` | 7,5 | — |
+| `skill_e_forgotten_echo` Tiếng Vọng Bỏ Quên | `v6_108` | 7 | — |
+| `skill_e_empty_beat` Chỗ Trống Giữa Hai Nhịp | `v6_109` | 7 | — |
+| `skill_e_bottomless_jar` Đáy Bình Không Đầy | `v6_110` | 7 | — |
+| `skill_e_salt_reef` Rạn Muối Trổ Gai | `v6_111` | 7 | — |
+| `skill_e_iron_rain` Mưa Sắt Hóa Than | `v6_112` | 7,5 | — |
+| `skill_e_fog_lightning` Đèn Sét Trong Sương | `v6_113` | 7,5 | — |
+| `skill_e_gem_mud` Bùn Nuốt Ánh Ngọc | `v6_114` | 7 | — |
+| `skill_e_void_vine` Dây Leo Cắm Vào Hư Vô | `v6_115` | 7 | — |
+| `skill_e_moon_mirror` Gương Sắt Mặt Trăng | `v6_116` | 7 | — |
+| `skill_e_hanging_sea` Biển Treo Ngược | `v6_117` | 7,5 | — |
+| `skill_e_cold_fire` Đêm Cháy Lạnh | `v6_118` | 7,5 | — |
+| `skill_e_upturned_roots` Rừng Rễ Ngược | `v6_119` | 7,5 | — |
+| `skill_e_cracked_bell` Đại Hồng Chung Rạn Vỡ | `v6_120` | 8 | — |
+| `skill_e_shadow_chapel` Nhà Nguyện Của Bóng Rỗng | `v6_121` | 7 | — |
+| `skill_e_sky_rift` Khe Trời Nuốt Tên | `v6_122` | 7 | — |

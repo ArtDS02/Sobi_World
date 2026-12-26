@@ -1,7 +1,7 @@
 // The battle screen (spec §15.4–15.5, §17; adventure-big-update-1): the zone's painting behind, our team on the left facing right and the
-// enemies on the right facing left, each with a small nameplate (element, name, level, health, statuses; the enemies' intent). The turn
-// bar sits at the very top: the one acting slides into the lit slot at its head. The command dock at the bottom keeps the screen quiet:
-// the team on the left, three tabs (main skills, class skills, items) whose list opens only when a tab is clicked, Defend / Flee, and
+// enemies on the right facing left, each with a small nameplate. The top row holds the turn bar in the middle (the one acting slides into
+// the lit slot at its head) and the tools (Auto, x2, log) on the right. The field ends where the bottom row begins, so nobody ever stands
+// behind a panel: the team on the left (always on: health, MP, Rage, statuses), the commands beside it, with three tabs (main skills, class skills, items) whose list opens only when a tab is clicked, Defend / Flee, and
 // the round Attack button. Choosing an action puts a target marker (a ring with an X) on everything it can reach — one big marker over
 // a whole side for a skill that hits a side — and the action runs only when a marker is clicked. The last step plays over the field
 // (battleStage.ts draws the magic circles, effects and reactions on a canvas; the numbers and the banner are DOM, battleFxView.ts).
@@ -9,13 +9,14 @@ import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
 import { adventureOf } from '../logic/save/lens';
 import type { Run } from '../logic/state';
-import { ENTER_MS, FX_MS, bannerEl, stepEffects } from './battleFxView';
+import { FX_MS, bannerEl, stepEffects } from './battleFxView';
 import { type UnitVm, battleVm } from './battleVm';
 import { type ViewCtx, iconOf, roundButton } from './viewKit';
 import { ACTION_ART } from './vmKit';
 import { choose } from './battleCommand';
 import { commands, party } from './battleDock';
 import { sideMarker, turnBar, unitOnField } from './battleField';
+import { sideSpots } from './battleSpots';
 import { HUD_LAYOUT, hudMoving, hudPhase, hudTracker } from './battleHud';
 
 const trackHud = hudTracker();
@@ -39,6 +40,7 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
   const attack = vm.actions.find((a) => a.kind === 'attack');
   const enemies = vm.units.filter((u) => u.side === 'enemy');
   const allies = vm.units.filter((u) => u.side === 'ally');
+  const [allySpots, enemySpots] = [sideSpots('ally', allies), sideSpots('enemy', enemies)];
   // Knocked out in this step: the stage plays its fall when the blow lands, so it is drawn standing while the step plays (not by
   // the clock: a markup that changed mid-step would rebuild the field and restart the numbers).
   const fallsLater = (u: UnitVm) =>
@@ -52,10 +54,13 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
   const hud = trackHud(phase, now);
   const layout = HUD_LAYOUT[hud.phase];
   const hudClass = replay ? '' : ` is-hud-${hud.phase} is-dock-${layout.dock} is-plates-${layout.plates}${hudMoving(hud.changedAt, now, reduce) ? ' is-hud-moving' : ''}`;
+  // Fighters still on their way in: their health bars come up as they arrive (a fixed delay, so the markup holds still).
+  const coming: Record<string, string> = live && step.shown < 0 ? { style: `--come:${Math.round(-step.shown - 420)}ms` } : {};
   return el(
     'div',
     {
-      class: `adventure-ui__battle${state.fast ? ' is-fast' : ''}${aim ? ' is-aiming' : ''}${replay ? ' is-replay' : ''}${hudClass}`,
+      class: `adventure-ui__battle${state.fast ? ' is-fast' : ''}${aim ? ' is-aiming' : ''}${replay ? ' is-replay' : ''}${'style' in coming ? ' is-coming' : ''}${hudClass}`,
+      attrs: coming,
     },
     replay ? null : turnBar(vm),
     replay
@@ -86,10 +91,10 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
       'div',
       { class: 'adventure-ui__field' },
       ...allies.map((u, i) =>
-        unitOnField(u, i, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u)),
+        unitOnField(u, allySpots[i]!, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u)),
       ),
       ...enemies.map((u, i) =>
-        unitOnField(u, i, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u), thinkOf(u.id)),
+        unitOnField(u, enemySpots[i]!, vm, ctx, run, floatersOf(u.id), step.shown, fallsLater(u), thinkOf(u.id)),
       ),
       sideAim && (aim.aim === 'enemies' || aim.aim === 'all')
         ? sideMarker('enemy', enemies, aim, ctx)
@@ -98,8 +103,6 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
         ? sideMarker('ally', allies, aim, ctx)
         : null,
     ),
-    // Going into a battle (ANIM-105): two panels close over the field, the call sweeps across, the panels open on the fight.
-    step.elapsed < -250 && !reduce && !replay ? el('div', { class: 'adventure-ui__intro', attrs: { style: `--intro-skip:${-Math.round(step.elapsed + ENTER_MS)}ms`, 'aria-hidden': 'true' } }, el('b', { text: vi.adventure.battle.start })) : null,
     fxBanner
       ? bannerEl(fxBanner, vm.units.find((u) => u.id === fxBanner.unit)?.art ?? null, step.shown)
       : null,
@@ -107,7 +110,7 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
       ? el(
           'ol',
           { class: 'adventure-ui__log', attrs: { 'aria-live': 'polite' } },
-          ...vm.log.slice(-40).map((line) => el('li', { text: line })),
+          ...vm.log.slice(-40).reverse().map((line) => el('li', { text: line })),
         )
       : null,
     replay

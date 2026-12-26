@@ -11,6 +11,7 @@ Tài liệu liên quan (đọc khi cần, không lặp lại ở đây):
 - `docs/animation/SKILL_DESCRIPTION_STANDARD.md` — cách viết `descVi`, bảng động từ → hình, từ khóa trạng thái → ai vẽ.
 - `docs/animation/library/STANDARDS.md` — bậc lực T0–T4 (hit-stop, rung, chớp) và ngân sách thời gian.
 - `docs/animation/vfx3d/SCORES.md` — điểm và ghi chú từng skill đã duyệt; ảnh ở `docs/animation/vfx3d/<nhóm>/`.
+- `docs/animation/V6_R4_STANDARD.md` — chuẩn cụ thể cho skill V6 làm lại theo R4 (decision 094): kỹ thuật vẽ theo hệ, thước tự chấm có mốc, công cụ `v6Marks.ts` / `frameStats.py`.
 - `docs/decisions/059-vfx-3d-layer-prototype.md` (lớp 3D), `060-new-skills.md` (quy trình thêm skill), `021-gameplay-freeze.md`, `048-*` (bản quyền).
 
 ---

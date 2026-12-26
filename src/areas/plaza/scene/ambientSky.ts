@@ -31,11 +31,13 @@ export class Clouds {
     });
   }
 
-  update(dtMs: number, frameWidth: number) {
+  /** They wrap round at the edges of what the window shows. */
+  update(dtMs: number, view: { x: number; width: number }) {
+    const right = view.x + view.width;
     for (const { img, speed } of this.items) {
       img.x += (speed * dtMs) / 1000;
       const half = img.displayWidth / 2;
-      if (img.x - half > frameWidth) img.x = -half;
+      if (view.width > 0 && img.x - half > right) img.x = view.x - half;
     }
   }
 

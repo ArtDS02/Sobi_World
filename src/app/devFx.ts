@@ -12,7 +12,7 @@ import type { AreaVfx } from '../core/events';
 import type { GameStore, StoreSnapshot } from '../core/world/gameStore';
 import { ripenSparkle } from '../areas/garden/scene/gardenFx';
 import { bubbles, splash } from '../areas/cloud/scene/cloudFx';
-import { cloudBarRect, cloudParts, gardenMillRect, withCloudSkin } from './devFxCloud';
+import { cloudParts, gardenMillRect, withCloudSkin } from './devFxCloud';
 import { upgradeVfx } from '../systems/animation/upgradeFx';
 import { WEATHER_VALUES } from '../systems/weather/weather';
 import { FX_TEXTURE_KEYS, ensureFxTextures } from '../ui/world/fxTextures';
@@ -247,7 +247,7 @@ const uiHook = {
       close: rectOf('.a-docktgl__close'),
       pill: rectOf('.garden-ui__zones'),
       npc: rectOf('.npc-button'),
-      cloudBar: cloudBarRect(cloud),
+      cloudBar: rectOf('.cloud-ui__tiers'),
       cloud,
       mill: gameRef ? gardenMillRect(gameRef) : null,
       badge: rectOf('.a-docktgl__badge'),

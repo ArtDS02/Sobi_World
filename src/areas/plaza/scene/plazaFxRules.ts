@@ -161,22 +161,6 @@ export function doorSpark(rng: Rng, door: Box, delayMs = 0): Piece {
   return base({ tex: PLAZA_DOOR_SPARK, tint: H.color, x, y, vy, size: [size, size * 0.6], peakAlpha: 0.95, lifeMs, ageMs: -delayMs, swirl: { from: 14, to: 4, turns: 0.6 * (rng.next() < 0.5 ? -1 : 1), phase: rng.next() * Math.PI * 2 }, spin: (rng.next() - 0.5) * 70, angle: rng.next() * 45, twinkle: true });
 }
 
-/** A sunlit speck drifting over the square; every few, a small glint instead. */
-export function dustSpeck(rng: Rng, area: Box, n: number): Piece {
-  const D = PLAZA_AMBIENT.dust;
-  const x = area.x + rng.next() * area.width;
-  const y = area.y + rng.next() * area.height;
-  const lifeMs = between(rng, D.lifeMs);
-  const vx = (rng.next() - 0.5) * 12;
-  const vy = -3 - rng.next() * 6;
-  if (n % D.sparkEvery === D.sparkEvery - 1) {
-    const size = between(rng, D.sparkSize);
-    return base({ tex: FX_SPARK4, tint: D.sparkColor, x, y, vx, vy, size: [size * 0.7, size], peakAlpha: 0.92, lifeMs, spin: 12, angle: rng.next() * 45, twinkle: true });
-  }
-  const size = between(rng, D.moteSize);
-  return base({ tex: PLAZA_MOTE, tint: D.color, x, y, vx, vy, size: [size, size * 1.15], peakAlpha: D.moteAlpha, lifeMs, swirl: { from: 6, to: 10, turns: 0.4, phase: rng.next() * Math.PI * 2 } });
-}
-
 /** The ms between two pieces of an emitter at this effects level (light: half as many alive; off: none, Infinity). */
 export const spawnEvery = (fullMs: number, scale: Pick<EffectsScale, 'particles'>): number => (scale.particles > 0 ? fullMs / scale.particles : Infinity);
 

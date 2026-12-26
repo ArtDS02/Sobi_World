@@ -232,8 +232,8 @@ export class DioramaRenderer implements MapRenderer {
 
   chestHint = (id: string, k: number) => this.view?.hintChest(id, k);
 
-  warp() {
-    // Nothing: the screen flash of the teleport covers the party, so the 3D party is not dissolved.
+  settled() {
+    return this.ready();
   }
 
   snapCamera = () => void (this.snap = true);

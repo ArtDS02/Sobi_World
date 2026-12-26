@@ -110,38 +110,6 @@ export function pourBubbles(rng: Rng, scale: EffectsScale, designed: number, x: 
   return out;
 }
 
-export interface MoonStreak {
-  /** Offset of the streak's centre from the column's top (the surface). */
-  dx: number;
-  dy: number;
-  lengthPx: number;
-  alpha: number;
-  /** Shimmer: the streak slides side to side and breathes at its own pace. */
-  hz: number;
-  phase: number;
-}
-
-/** The moon's light on the water: short streaks stacked down from the surface, shorter and fainter the deeper they lie. */
-export function moonColumn(rng: Rng, scale: EffectsScale, n = 8): MoonStreak[] {
-  const count = levelCount(n, scale);
-  const out: MoonStreak[] = [];
-  for (let i = 0; i < count; i++) {
-    const k = count > 1 ? i / (count - 1) : 0;
-    // The top half lies on the far water above the surface line (wider towards the viewer); the rest sinks under it, fading.
-    const above = k < 0.5;
-    const dy = above ? -44 + k * 2 * 38 : 10 + (k - 0.5) * 2 * 80;
-    const lengthPx = (above ? 60 + k * 2 * 70 : 130 - (k - 0.5) * 2 * 70) * (0.85 + rng.next() * 0.3);
-    out.push({ dx: (rng.next() * 2 - 1) * (6 + 18 * k), dy, lengthPx, alpha: above ? 0.9 : 0.85 - (k - 0.5) * 0.9, hz: 0.25 + rng.next() * 0.3, phase: rng.next() * Math.PI * 2 });
-  }
-  return out;
-}
-
-/** A twinkle that lights up once per period (≤ 1 per `1 / hz` s): 0 most of the time, a soft rise and fall to 1. */
-export function twinkle(tSec: number, hz: number, phase: number): number {
-  const p = (tSec * hz + phase / (Math.PI * 2)) % 1;
-  return p < 0.3 ? Math.sin((p / 0.3) * Math.PI) : 0;
-}
-
 interface Run {
   ms: number;
   lifeMs: number;

@@ -188,11 +188,10 @@ describe('view-models', () => {
     const r = adventureOf(w).run!;
     const v = exploreVm(w, r, 'gate_f1_bramble')!;
     expect(v.prompt!.reason).toContain('Lửa');
-    expect(exploreVm(w, r, 'map_forest_edge')!.prompt!.reason).toBeNull(); // the entrance portal is lit
-    expect(v.portal.destinations.map((d) => d.mapId)).toEqual(['camp']);
+    expect(exploreVm(w, r, 'map_forest_edge')!.prompt).toBeNull(); // no boss, no portal here
     expect(minimapVm(w, r)!.tiles).toHaveLength(MAPS.map_forest_edge!.rows);
     const scene = sceneVm(w, T0, false, 'zone_forest')!;
-    expect(scene).toMatchObject({ mode: 'explore', mapId: 'map_forest_edge', portalLit: true });
+    expect(scene).toMatchObject({ mode: 'explore', mapId: 'map_forest_edge', portalLit: false });
     expect(scene.groups.length).toBe(MAPS.map_forest_edge!.groups.length);
     expect(sceneVm(world(), T0, false, 'zone_forest')!.mode).toBe('camp');
   });
@@ -244,9 +243,14 @@ describe('view-models', () => {
     const r = { ...adventureOf(base).run!, phase: 'done' as const, result: 'lose' as const, expGained: 30, spGained: 3, coins: 100, gems: 2, levelUps: [entry.key], loot: { item_forest_herb: 3 } };
     const vm = resultVm(r, new Map([[entry.key, 'Mập']]))!;
     expect(vm.lines.join('|')).toContain('30');
-    expect(vm.lines.join('|')).toContain('SP');
+    expect(vm.lines.join('|')).toContain('điểm kỹ năng');
     expect(vm.lines.join('|')).toContain('kiệt sức');
     expect(vm.loot).toEqual([expect.objectContaining({ itemId: 'item_forest_herb', count: 3 })]);
+    expect(vm.close).toBe('Nhận thưởng');
+    // A trip that brought nothing back: no lines of zeros, no reward to take.
+    const empty = resultVm({ ...r, result: 'retreat', expGained: 0, spGained: 0, coins: 0, gems: 0, levelUps: [], loot: {} }, new Map())!;
+    expect(empty.lines).toEqual([]);
+    expect(empty.close).toBe('Về Trại');
   });
 });
 

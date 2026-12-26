@@ -207,7 +207,7 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .topbar__alert.is-critical {
     animation: none;
   }

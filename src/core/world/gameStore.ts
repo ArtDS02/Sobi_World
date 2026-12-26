@@ -20,7 +20,7 @@ export type { PageLike, StoreDeps, WorldAdvance } from './storeDeps';
 
 /** Every dependency is injected (app/gameStore.ts fills the browser defaults). */
 export function createWorldStore(deps: StoreDeps) {
-  let snapshot: StoreSnapshot = { status: 'loading', save: null, readOnly: false, loadSource: null, saveError: false, clockRewound: false, repairedAreas: [] };
+  let snapshot: StoreSnapshot = { status: 'loading', save: null, readOnly: false, loadSource: null, saveError: false, clockRewound: false, repairedAreas: [], opened: 0 };
   const subscribers = new Set<(s: StoreSnapshot) => void>();
   const listen = <F>(set: Set<F>, fn: F) => (set.add(fn), () => void set.delete(fn));
   const eventListeners = new Set<EventListener>();
@@ -119,15 +119,15 @@ export function createWorldStore(deps: StoreDeps) {
     emit(events, origin, origin === 'catchup' ? (world.capped ? { awayMs, capped: true } : { awayMs }) : undefined);
     return events;
   }
-
   const startLoop = () => {
-    if (interval === null) interval = deps.every(() => tick('tick'), SAVE.TICK_MS);
+    // A long gap: the PC slept with the game open. That is time away, not time played (nothing dies meanwhile).
+    const beat = () => tick(snapshot.save && deps.clock.now() - deps.lastSimulatedAt(snapshot.save) >= SAVE.AWAY_SUMMARY_MIN_MS ? 'catchup' : 'tick');
+    interval ??= deps.every(beat, SAVE.TICK_MS);
   };
   const stopLoop = () => {
     if (interval !== null) deps.cancel(interval);
     interval = null;
   };
-
   /** Read chain → ready / recovery / tooNew, or a new game on first launch. */
   async function load() {
     migratedFrom = null;
@@ -160,7 +160,7 @@ export function createWorldStore(deps: StoreDeps) {
 
   function becomeReady(save: WorldSave, loadSource: LoadSource | null) {
     lastPersistAt = deps.clock.now();
-    set({ status: 'ready', save, loadSource });
+    set({ status: 'ready', save, loadSource, opened: snapshot.opened + 1 });
     tick('catchup'); // away catch-up; its events build the away summary (§9.5)
     if (!deps.page || deps.page.isVisible()) startLoop();
   }

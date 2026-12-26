@@ -3,6 +3,7 @@
 import { z } from 'zod';
 import { CONTROLS, DEFAULT_KEYS, DOCK_KEY_FALLBACKS, KEY_SLOTS, validKeys, type Control, type KeyBindings, type KeySlots } from './keys';
 import type { SettingsStorage } from './port';
+import { DEFAULT_SOUND, soundSchema, type SoundPrefs } from './sound';
 
 export const SETTINGS_VERSION = 1;
 
@@ -49,12 +50,15 @@ export interface GameSettings extends DisplayPrefs {
   version: typeof SETTINGS_VERSION;
   keys: KeyBindings;
   character: CharacterId;
+  /** Volume sliders and mutes, per machine like the display choices. */
+  sound: SoundPrefs;
 }
 
 export const defaultGameSettings = (): GameSettings => ({
   version: SETTINGS_VERSION,
   keys: DEFAULT_KEYS,
   character: DEFAULT_CHARACTER,
+  sound: DEFAULT_SOUND,
   ...DEFAULT_DISPLAY,
 });
 
@@ -72,6 +76,7 @@ const fileSchema = z.object({
   mapQuality: z.enum(MAP_QUALITIES).optional(),
   // A file written before the HUD size existed has none: 100.
   hudScale: z.union([z.literal(80), z.literal(100), z.literal(120)]).default(100).catch(100),
+  sound: soundSchema.default(DEFAULT_SOUND),
 });
 
 /**
@@ -110,10 +115,11 @@ export function parseSettings(text: string | null): GameSettings {
     mapQuality: file.data.mapQuality ?? DEFAULT_DISPLAY.mapQuality,
     hudScale: file.data.hudScale,
   };
-  // Clashing keys fall back to the defaults, but the player's character and display choices are kept.
+  const { sound } = file.data;
+  // Clashing keys fall back to the defaults, but the player's character, display and sound choices are kept.
   return validKeys(keys)
-    ? { version: SETTINGS_VERSION, keys, character, ...display }
-    : { ...defaultGameSettings(), character, ...display };
+    ? { version: SETTINGS_VERSION, keys, character, sound, ...display }
+    : { ...defaultGameSettings(), character, sound, ...display };
 }
 
 export const serializeSettings = (s: GameSettings): string => `${JSON.stringify(s, null, 2)}\n`;
@@ -176,6 +182,12 @@ export function createSettingsStore(storage: SettingsStorage) {
     setDisplay<K extends keyof DisplayPrefs>(key: K, value: DisplayPrefs[K]): Promise<void> {
       if (snap.settings[key] === value) return Promise.resolve();
       const settings = { ...snap.settings, [key]: value };
+      set({ ...snap, settings });
+      return persist(settings);
+    },
+    /** The volume sliders and mutes, written once a slider is let go (not for every step of a drag). */
+    setSound(sound: SoundPrefs): Promise<void> {
+      const settings = { ...snap.settings, sound };
       set({ ...snap, settings });
       return persist(settings);
     },

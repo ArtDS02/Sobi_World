@@ -125,7 +125,7 @@ export function fighterCardVm(world: WorldSave, entry: RosterEntry, now: number)
     sp: f.sp,
     hearts: '♥'.repeat(entry.hearts) + '♡'.repeat(Math.max(0, 5 - entry.hearts)),
     notReady: error ? reasonText(error, entry, f, now, boost) : null,
-    statusChip: error === 'FIGHTER_EXHAUSTED' || error === 'FIGHTER_SICK' || error === 'NO_ADVENTURE_ENERGY' ? reasonText(error, entry, f, now, boost) : null,
+    statusChip: error === 'FIGHTER_SICK' ? vi.adventure.card.sick : error === 'FIGHTER_EXHAUSTED' || error === 'NO_ADVENTURE_ENERGY' ? reasonText(error, entry, f, now, boost) : null,
     heals: healsBy(skills),
     tank: classId === 'tanker',
     cleansesDoom: cleansesDoomBy(skills),

@@ -6,12 +6,7 @@ import { PIG_FEET_Y, type AnchorName, type FxId } from '../../../../core/config/
 import { FARM_VIEW } from '../config/farmView';
 import { FEEDBACK } from '../config/feedback';
 import type { AnimationId } from '../feedback/feedbackTable';
-import {
-  FEEDBACK_STATE,
-  pigVisualState,
-  type ActiveFeedback,
-  type VisualState,
-} from '../state/pigVisualState';
+import { FEEDBACK_STATE, pigVisualState, type ActiveFeedback, type VisualState } from '../state/pigVisualState';
 import type { PigRestState } from '../state/sleepCycle';
 import { frameLook, pigScale, type PigView } from '../view/pigView';
 import { HOLD_MS, playPigAnimation, type Motion, type TweenablePig } from '../fx/pigAnimations';
@@ -37,7 +32,8 @@ export class PigSprite {
   private readonly image: Phaser.GameObjects.Image;
   private readonly marker: Phaser.GameObjects.Ellipse;
   private readonly shadow: FeetShadow;
-  private readonly bright: Phaser.FX.ColorMatrix | null;
+  /** Only while it is being washed: a filter costs a render target per pig. */
+  private bright: Phaser.FX.ColorMatrix | null = null;
   private readonly overlays: PigOverlays;
   private applied: Applied | null = null;
   private readonly motion: Motion = { dx: 0, dy: 0, scale: 1, angle: 0, alpha: 1, bright: 0 };
@@ -66,18 +62,13 @@ export class PigSprite {
       .image(view.x, view.y, this.textureFor(view))
       .setOrigin(0.5, PIG_FEET_Y)
       .setData(PIG_ID_DATA, pigId)
-      .setInteractive({
-        pixelPerfect: true,
-        alphaTolerance: FARM_VIEW.HIT_ALPHA,
-        useHandCursor: true,
-      });
+      .setInteractive({ pixelPerfect: true, alphaTolerance: FARM_VIEW.HIT_ALPHA, useHandCursor: true });
     this.overlays = new PigOverlays(scene);
     this.sick = new SickTint(scene, env.reduceMotion, () => this.layout());
-    this.bright = this.image.preFX?.addColorMatrix() ?? null; // WebGL only
     this.mover = new PigMover(
       scene,
       pigId,
-      env.layout,
+      env.yard,
       () => this.layout(),
       () => this.held() || this.interacting(),
       () => this.interacting(),
@@ -163,29 +154,27 @@ export class PigSprite {
     const m = this.motion;
     const pose = this.mover.pose;
     const { height } = this.env.layout.designSize;
-    const scale = pigScale(view.growth, pos.y / height, this.env.layout);
+    const scale = pigScale(view.growth, pos.y / height, this.env.layout) * this.env.crowd();
     const displayH = FARM_VIEW.PIG_DISPLAY_PX * scale * m.scale;
     const flipX = this.mover.facingLeft;
     const x = pos.x + m.dx;
-    const y = pos.y + m.dy;
+    const y = pos.y + m.dy - pose.hop;
     const base = displayH / this.image.height;
     this.image
       .setScale(base * pose.bx * pose.turn, base * pose.by)
       .setPosition(x, y)
       .setFlipX(flipX)
-      .setAngle(flipX ? -m.angle : m.angle)
+      .setAngle((flipX ? -m.angle : m.angle) + pose.rock)
       .setAlpha(m.alpha)
       .setDepth(pos.y); // Y-sort (spec §11, D23)
-    this.bright?.brightness(1 + m.bright * T.cleanBright.amount);
+    this.brighten(m.bright);
     const displayW = this.image.width * base;
 
     this.shadow.follow(x, pos.y, displayW, m.alpha);
     const sel = FARM_VIEW.SELECTION;
-    this.marker
-      .setPosition(x, pos.y + m.dy)
-      .setSize(displayW * sel.width, displayH * sel.height)
-      .setDepth(pos.y - 0.5)
-      .setVisible(selected && !this.leaving);
+    const marked = selected && !this.leaving;
+    this.marker.setVisible(marked);
+    if (marked) this.marker.setPosition(x, pos.y + m.dy).setSize(displayW * sel.width, displayH * sel.height).setDepth(pos.y - 0.5);
 
     this.overlays.sync({
       fx: look.overlays,
@@ -201,6 +190,14 @@ export class PigSprite {
       y,
       alpha: m.alpha,
     });
+  }
+
+  private brighten(amount: number) {
+    if (amount > 0) (this.bright ??= this.image.preFX?.addColorMatrix() ?? null)?.brightness(1 + amount * T.cleanBright.amount);
+    else if (this.bright) {
+      this.image.preFX?.remove(this.bright as unknown as Phaser.FX.Controller);
+      this.bright = null;
+    }
   }
 
   /** World position of an anchor right now (for particle bursts). */
@@ -229,7 +226,7 @@ export class PigSprite {
   plateAnchor(): PlateAnchor | null {
     const pos = this.mover.pos;
     if (!pos || !this.applied || this.leaving) return null;
-    return { x: this.image.x, feetY: this.image.y, depth: pos.y, alpha: this.motion.alpha };
+    return { x: this.image.x, feetY: pos.y + this.motion.dy, alpha: this.motion.alpha };
   }
 
   /** Feet position right now (start point for a newborn). */

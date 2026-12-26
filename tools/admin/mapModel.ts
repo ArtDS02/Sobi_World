@@ -122,7 +122,7 @@ export interface NewMapArgs {
   rows: number;
 }
 
-/** A blank area: blocked rim, open ground inside, the spawn in the middle and the portal beside it. */
+/** A blank area: blocked rim, open ground inside, the spawn in the middle; its portal comes with its boss. */
 export function blankMap(a: NewMapArgs): AreaMap {
   const cols = Math.min(MAP_SIZE.maxCols, Math.max(MAP_SIZE.minCols, Math.round(a.cols)));
   const rows = Math.min(MAP_SIZE.maxRows, Math.max(MAP_SIZE.minRows, Math.round(a.rows)));
@@ -140,7 +140,6 @@ export function blankMap(a: NewMapArgs): AreaMap {
     rows,
     terrain: Array.from({ length: rows }, (_, y) => (y === 0 || y === rows - 1 ? rim : inner)),
     spawn: { x: cx, y: cy },
-    portal: { x: cx + 2, y: cy - 1 },
     exits: [],
     props: [],
     groups: [],

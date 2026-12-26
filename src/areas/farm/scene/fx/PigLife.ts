@@ -13,12 +13,14 @@ import { msSinceDawn } from './DayNightDirector';
 import type { BrainCommand, BrainWorld, Point } from '../state/brainWorld';
 import { PigBrain } from '../state/pigBrain';
 import type { PigRestState } from '../state/sleepCycle';
-import { clampToEllipse, walkEllipse, wanderTarget } from '../state/wander';
+import { wanderTarget } from '../state/wander';
+import { crowdGap, sleepPlaces, type Yard } from '../state/yard';
 import type { Rect } from '../view/giftPlacement';
 import type { FarmLayout } from '../view/pigView';
 
 export interface LifeEnv {
   layout: FarmLayout;
+  yard(): Yard;
   now(): number;
   night(): boolean;
   reduceMotion(): boolean;
@@ -34,6 +36,8 @@ export class PigLife {
   private readonly brains = new Map<string, PigBrain>();
   /** Trough place index reserved by each eating pig (light reservation, PL-1). */
   private readonly feedSpots = new Map<string, number>();
+  /** Sleeping places for the current crowd and yard. */
+  private beds: { yard: Yard; at: Point[] } | null = null;
   private acc = 0;
   private night: boolean;
   private dayStartedAt = -Infinity;
@@ -132,7 +136,7 @@ export class PigLife {
       feedSpot: () => this.reserveFeed(id),
       releaseFeed: () => this.feedSpots.delete(id),
       sleepSpot: () => this.sleepSpot(index),
-      wanderTo: (step) => wanderTarget(id, step, this.env.layout, othersOf(this.env.pigs(), id)),
+      wanderTo: (step) => wanderTarget(id, step, this.env.yard(), pos, othersOf(this.env.pigs(), id), crowdGap(this.env.pigs().size)),
       friend: () => this.friendOf(id, pos),
     };
   }
@@ -191,20 +195,16 @@ export class PigLife {
     return { x: b.x + spot.u * b.width, y: b.y + spot.v * b.height - row * F.rowBackPx };
   }
 
-  /** Sleep place `index`: a spiral cluster in the walk area on the pig house's side. */
+  /** Sleep place `index`: side by side on the grass in front of the pig house, further out the more pigs there are. */
   private sleepSpot(index: number): Point {
-    const e = walkEllipse(this.env.layout);
-    const { width, height } = this.env.layout.designSize;
-    const p0 = this.env.layout.placements.find((p) => p.id === PIG_HOUSE_PROP_ID);
-    const house = p0 ? { x: p0.x * width, y: p0.y * height } : { x: e.cx - e.rx, y: e.cy - e.ry };
-    const nx = (house.x - e.cx) / e.rx;
-    const ny = (house.y - e.cy) / e.ry;
-    const d = Math.hypot(nx, ny) || 1;
-    const r = PIG_LIFE.sleepArea.radius;
-    const anchor = { x: e.cx + (nx / d) * r * e.rx, y: e.cy + (ny / d) * r * e.ry };
-    const angle = index * 2.39996; // golden angle: an even spiral
-    const dist = PIG_LIFE.sleepArea.spacingPx * Math.sqrt(index) * 0.8;
-    const p = { x: anchor.x + Math.cos(angle) * dist, y: anchor.y + Math.sin(angle) * dist * 0.6 };
-    return clampToEllipse(this.env.layout, p);
+    const yard = this.env.yard();
+    const count = this.env.pigs().size;
+    if (!this.beds || this.beds.yard !== yard || this.beds.at.length !== count) {
+      const { width, height } = this.env.layout.designSize;
+      const house = this.env.layout.placements.find((p) => p.id === PIG_HOUSE_PROP_ID);
+      const door = yard.clamp({ x: (house?.x ?? 0.2) * width + (house?.width ?? 0) * 0.85, y: (house?.y ?? 0.5) * height + 70 });
+      this.beds = { yard, at: sleepPlaces(yard, door, crowdGap(count) * PIG_LIFE.sleepArea.spacingPx / 100, count) };
+    }
+    return this.beds.at[index] ?? yard.clamp({ x: 0, y: 0 });
   }
 }

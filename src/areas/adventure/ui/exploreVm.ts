@@ -1,12 +1,13 @@
 // What the exploration screen shows over the map, as plain data (no DOM, spec §3, §17): the area and its discovery, the team's bars, the
 // shrine blessings, the key hint for the thing in reach (what Space does there, or why it cannot), the last thing that happened (a
-// traveller, a lore stone, a shrine), the small map, and the portal's destinations. Pure.
+// traveller, a lore stone, a shrine), and the small map. Pure.
 import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import type { Element } from '../../../systems/combat/types';
 import { vi } from '../../../i18n/vi';
 import { groupEnemies, portalLit } from '../logic/actions/trip';
-import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, ZONE_LIST, ZONES, type AreaMap } from '../logic/config/content';
+import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, type AreaMap } from '../logic/config/content';
+import { keeperOf } from '../logic/keeper';
 import { blockedTiles, thingsOf, type Thing } from '../logic/maps';
 import { revealWalk, tileSeen } from '../logic/fog';
 import { discovery } from '../logic/progress';
@@ -43,7 +44,7 @@ export interface MinimapVm {
 
 export interface ExploreVm {
   mapName: string;
-  zoneName: string;
+  placeName: string;
   explored: string;
   exploredPct: number;
   team: MemberBarVm[];
@@ -52,7 +53,6 @@ export interface ExploreVm {
   prompt: PromptVm | null;
   /** `key`: `kind:id` of what happened, so the HUD shows each new event for a while and not the same one again. */
   event: { key: string; title: string; text: string } | null;
-  portal: { lit: boolean; destinations: { mapId: string; label: string }[] };
   /** The area's tip the first time it is walked (decision 039 §5), until read. */
   tip: { id: string; title: string; text: string } | null;
 }
@@ -103,9 +103,9 @@ export function promptFor(world: WorldSave, run: Run, map: AreaMap, thing: Thing
     case 'shrine':
       return { ...base, label: t(E.shrine, { element: elementLabel(map.shrine!.element) }), reason: run.harvested.includes(key) ? E.shrineDone : null };
     case 'portal': {
-      const lit = portalLit(world, a, map.id);
-      const guard = map.groups.some((g) => g.kind === 'boss') ? E.portalBoss : E.portalGuard;
-      return { ...base, label: E.portal, reason: lit ? null : t(E.portalOff, { foe: guard }) };
+      const keeper = keeperOf(map);
+      const name = (keeper && ENEMIES[groupEnemies(run.seed, map.id, keeper)[0] ?? '']?.nameVi) ?? E.foeBoss;
+      return { ...base, label: E.portal, reason: portalLit(world, a, map.id) ? null : t(E.portalOff, { foe: name }) };
     }
     case 'exit':
       return { ...base, label: MAPS[map.exits.find((e) => e.id === thing.id)?.to ?? '']?.nameVi ?? '', reason: null };
@@ -116,29 +116,22 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
   const map = MAPS[run.mapId];
   if (!map) return null;
   const a = adventureOf(world);
-  const zone = ZONES[map.zoneId];
   const thing = focus ? thingsOf(map).find((x) => x.id === focus) : undefined;
   let event: ExploreVm['event'] = null;
-  if (run.lastEvent?.kind === 'npc') {
+  // A stone already read, in reach: its own words, whatever happened last (reading it again brings them back).
+  const stone = thing?.kind === 'lore' && a.loreFound.includes(thing.id) ? thing.id : run.lastEvent?.kind === 'lore' ? run.lastEvent.id : null;
+  if (stone === null && run.lastEvent?.kind === 'npc') {
     const npc = map.npcs.find((n) => n.id === run.lastEvent!.id);
     const ev = npc ? EVENTS[npc.event] : undefined;
     if (ev) event = { key: `npc:${run.lastEvent.id}`, title: ev.nameVi, text: ev.textVi };
-  } else if (run.lastEvent?.kind === 'lore' || (thing?.kind === 'lore' && a.loreFound.includes(thing.id))) {
-    const id = run.lastEvent?.kind === 'lore' ? run.lastEvent.id : thing!.id;
-    const lore = map.lore.find((l) => l.id === id);
-    if (lore) event = { key: `lore:${id}`, title: vi.adventure.explore.lore, text: lore.textVi };
+  } else if (stone !== null) {
+    const lore = map.lore.find((l) => l.id === stone);
+    if (lore) event = { key: `lore:${stone}`, title: vi.adventure.explore.lore, text: lore.textVi };
   }
   const tip = TIP_OF_MAP[map.id];
-  const lit = portalLit(world, a, map.id);
-  const destinations = lit
-    ? [
-        { mapId: 'camp', label: vi.adventure.explore.portalCamp },
-        ...ZONE_LIST.flatMap((z) => z.maps.filter((m) => m !== map.id && portalLit(world, a, m)).map((m) => ({ mapId: m, label: t(vi.adventure.explore.portalGo, { map: `${z.nameVi} · ${MAPS[m]!.nameVi}` }) }))),
-      ]
-    : [];
   return {
     mapName: map.nameVi,
-    zoneName: zone?.nameVi ?? '',
+    placeName: map.nameVi, // the percentage beside it is this area's, not the region's
     explored: t(vi.adventure.explore.mapTitle, { map: map.nameVi, pct: discovery(a, [map.id]).percent }),
     exploredPct: discovery(a, [map.id]).percent,
     team: run.team.map((m) => ({
@@ -154,7 +147,6 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
     blessings: Object.entries(run.blessings).map(([el, n]) => ({ element: el as Element, text: t(vi.adventure.explore.blessing, { element: elementLabel(el as Element), pct: pct(n) }) })),
     prompt: (foe ? foePrompt(run, map, foe) : null) ?? (thing ? promptFor(world, run, map, thing) : null),
     event,
-    portal: { lit, destinations },
     tip: tip && !a.tipsSeen.includes(tip.id) ? { id: tip.id, title: tip.titleVi, text: tip.textVi } : null,
   };
 }

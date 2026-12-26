@@ -3,7 +3,7 @@
 // through the store and acts through the Garden's actions; the canvas (GardenScene) only reports clicks to `pick`.
 // Mounted by the app into the shell's overlay; the dialogs are gardenDialogs.ts.
 import { AREA_HUD_ART, DOCK_OPEN_ART } from '../../../core/config/assetIds';
-import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
+import { areaDock, hudLevel, hudNav, hudPill, hudPills, hudSwitcher } from '../../../ui/components/areaHud';
 import { createDockToggle } from '../../../ui/components/dockToggle';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import { gardenDockAlert } from './gardenDockAlert';
@@ -103,20 +103,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
   function renderZones(w: WorldSave): HTMLElement {
     const z = zone();
     const v = zoneVm(w, z);
-    const arrow = (dir: -1 | 1) =>
-      el('button', {
-        class: `garden-ui__zone-arrow garden-ui__zone-arrow--${dir < 0 ? 'prev' : 'next'}`,
-        text: dir < 0 ? '‹' : '›',
-        attrs: { type: 'button', 'aria-label': dir < 0 ? vi.garden.zonePrev : vi.garden.zoneNext, ...(z + dir < 0 || z + dir >= v.viewable ? { disabled: '' } : {}) },
-        on: { click: () => setViewedZone(z + dir) },
-      });
-    return el(
-      'div',
-      { class: `garden-ui__zones${v.locked ? ' is-locked' : ''}`, attrs: { title: v.locked ?? v.title } },
-      arrow(-1),
-      el('span', { class: 'garden-ui__zone-title', text: v.title }),
-      arrow(1),
-    );
+    return hudSwitcher({ cls: 'garden-ui__zones', title: v.title, dimmed: Boolean(v.locked), prev: { label: vi.garden.zonePrev, on: z > 0 }, next: { label: vi.garden.zoneNext, on: z + 1 < v.viewable }, onStep: (dir) => setViewedZone(z + dir) });
   }
 
   function renderHud(w: WorldSave): HTMLElement {

@@ -101,10 +101,10 @@ const BASE_SECTIONS: GuideSection[] = [
   },
   {
     id: 'seasons', icon: '🍂', title: 'Mùa & hiệu ứng',
-    purpose: 'Bật / tắt, mật độ và tốc độ sinh của hiệu ứng môi trường theo mùa (cánh hoa, bướm, tia nắng, bụi nắng, đom đóm đêm hè, lá rơi, sương ấm, tuyết, gió xoáy) và bảng art công trình theo mùa (thiếu mùa → art mặc định).',
+    purpose: 'Bật / tắt, mật độ và tốc độ sinh của hiệu ứng môi trường theo mùa (bướm; mật độ chung cũng áp cho lá rơi, đom đóm, tia nắng của Farm) và bảng art công trình theo mùa (thiếu mùa → art mặc định).',
     steps: ['Chỉnh Bật / Mật độ × / Tốc độ sinh × từng hiệu ứng (hoặc mật độ chung).', '💾 Lưu hiệu ứng vào game.', 'Xem trước mùa: Bố cục nông trại → Mùa, hoặc game dev với ?season=winter; pha ngày/đêm: trang Ngày / Đêm.'],
-    example: ['Tuyết quá dày → winter_snow mật độ 0,6.'],
-    notes: ['Điều kiện ngày/đêm (đom đóm chỉ đêm hè) và chuyển động nằm trong src/core/config/seasonFxTable.ts (bật/tắt, mật độ: content/farm/season-fx.json).', 'Hiệu ứng không bấm được, không đổi vị trí / va chạm / camera; tắt khi "Giảm chuyển động".'],
+    example: ['Bướm quá nhiều → spring_butterflies mật độ 0,6.'],
+    notes: ['Điều kiện ngày/đêm và chuyển động của bướm nằm trong src/areas/farm/scene/config/seasonFxTable.ts; lá, tuyết, mưa, nắng, đom đóm, gió là bộ chung src/ui/world/env (bật/tắt, mật độ: content/farm/season-fx.json).', 'Hiệu ứng không bấm được, không đổi vị trí / va chạm / camera; tắt khi "Giảm chuyển động".'],
   },
   {
     id: 'desktop', icon: '🎮', title: 'Desktop Game',

@@ -60,6 +60,6 @@ export function skinForgeBody(v: SkinForgeView, h: SkinForgeHandlers): HTMLEleme
   return el(
     'div',
     { class: 'skin-forge' },
-    shopGrid(`${vi.plotSkin.intro} · ${formatInt(v.gems)} Gems`, v.cards, h.onForge, { label: vi.plotSkin.balanceCoins, value: formatInt(v.coins) }, [strips]),
+    shopGrid(`${vi.plotSkin.intro} · ${formatInt(v.gems)} ${vi.plazaBar.gems}`, v.cards, h.onForge, { label: vi.plotSkin.balanceCoins, value: formatInt(v.coins) }, [strips]),
   );
 }

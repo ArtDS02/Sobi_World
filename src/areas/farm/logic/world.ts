@@ -1,5 +1,6 @@
 // The farm's rules on the world save: its catch-up (the Area's `simulate` hook) and any farm action
 // lifted from the farm's working state (FarmGame) to the world (save/lens.ts).
+import { HEALTH } from '../../../core/config/health';
 import type { WorldSave } from '../../../core/save/world';
 import type { ActionContext, ActionResultOf } from '../../../core/types';
 import type { Rng } from '../../../core/rng';
@@ -28,11 +29,15 @@ export function advanceFarmWorld(world: WorldSave, now: number, rng: Rng, dayOff
 /** The trough is resolved on every farm tick: its stamp is when the farm last ran. */
 export const farmSimulatedAt = (world: WorldSave): number => farmArea(world).trough.lastResolvedAt;
 
-/** Moves the farm's clocks to `to` without simulating (the part of an absence past the offline cap). */
+/**
+ * Moves the farm's clocks to `to` without simulating (the part of an absence past the offline cap). An illness goes by the real
+ * clock, so the skipped time counts for it: the grace period starts at `to`, or a sick pig would be dead at the first tick (decision 004).
+ */
 export function rebaseFarm(world: WorldSave, to: number): WorldSave {
   const farm = farmOf(world);
   return withFarm(world, {
     ...farm,
+    graceUntil: Math.max(farm.graceUntil ?? 0, to + HEALTH.deathGraceMs),
     pigs: farm.pigs.map((p) => (p.lastTickedAt >= to ? p : { ...p, lastTickedAt: to })),
     trough: { ...farm.trough, lastResolvedAt: Math.max(farm.trough.lastResolvedAt, to) },
   });

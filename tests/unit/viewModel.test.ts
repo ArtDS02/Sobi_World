@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { formatDuration, t } from '../../src/i18n/format';
 import { vi } from '../../src/i18n/vi';
-import { historyVm, pigCardVm, pigPanelVm, signedGold, topBarVm } from '../../src/areas/farm/ui/viewModel';
+import { pigCardVm, pigPanelVm, signedGold, topBarVm } from '../../src/areas/farm/ui/viewModel';
 import { toastText as eventToast } from '../../src/areas/farm/scene/feedback/toastText';
 import { farm } from './actionKit';
 import { makePig } from './pigFactory';
@@ -54,7 +54,7 @@ describe('topBarVm (§10.1)', () => {
     const vm = topBarVm({ ...s, player: { ...s.player, xp: 9_999_999 } });
     expect(vm.trough).toBe('Máng ăn 12/30');
     expect(vm.level).toBe('Cấp 100');
-    expect(vm.xp).toBe('1.335.135/1.335.135 KN');
+    expect(vm.xp).toBe('Cấp cao nhất');
     expect(vm.xpProgress).toBe(100);
   });
 });
@@ -118,18 +118,6 @@ describe('history (DECISIONS Q7)', () => {
     expect(signedGold(0)).toBe('0 Sobi Coin');
   });
 
-  it('rows keep the save order (newest first) with type labels', () => {
-    const s = farm();
-    const transactions = [
-      { id: 'b', at: 2000, type: 'SLOT_PURCHASE' as const, amount: -2000 },
-      { id: 'a', at: 1000, type: 'PIG_SELL' as const, amount: 1200 },
-    ];
-    const rows = historyVm({ ...s, transactions });
-    expect(rows.map((r) => [r.id, r.label, r.amount, r.tone])).toEqual([
-      ['b', 'Mở chuồng', '-2.000 Sobi Coin', 'minus'],
-      ['a', 'Xuất chuồng', '+1.200 Sobi Coin', 'plus'],
-    ]);
-  });
 });
 
 describe('warnings for ill pigs (GĐ2)', () => {

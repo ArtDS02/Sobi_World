@@ -1,6 +1,7 @@
 // The name bubble over a hovered building (shared by the Garden and the Cloud scenes, ui-update-01 U3): a cream pill with a wooden
 // rim, centred over the top of the thing. It appears and goes at once, so it has no motion to reduce.
 import type * as Phaser from 'phaser';
+import type { Plate } from './env/envKit';
 
 export const NAME_TIP = { fontPx: 22, padX: 12, padY: 5, gap: 10, background: 0xfff6e6, border: 0x8a5a2b, color: '#6b4423', fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif' } as const;
 
@@ -34,6 +35,12 @@ export class NameTip {
     this.text.setVisible(false);
     this.box.setVisible(false);
   }
+
+  /** Where the bubble is (for `EnvKit.bright`); null while hidden. */
+  readonly plate = (): Plate | null => {
+    const t = NAME_TIP;
+    return this.shown ? { x: this.text.x, y: this.text.y, w: this.text.width + t.padX * 2 + 4, h: this.text.height + t.padY * 2 + 4 } : null;
+  };
 
   /** Whether the bubble is on screen. */
   get shown(): boolean {

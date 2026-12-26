@@ -1,7 +1,7 @@
 // Where the bot goes next: the first region still to clear that its team is fit for, a side area with something left in it, or a region
 // to train in — chosen by the world level, the regions cleared and the team's level, the way the game's own gates allow. Imports only src/.
 import { MAPS, ZONES, ZONE_LIST, type Zone } from '../../src/areas/adventure/logic/config/content';
-import { zoneOpen, portalLit } from '../../src/areas/adventure/logic/actions/trip';
+import { canStartAt, zoneOpen } from '../../src/areas/adventure/logic/actions/trip';
 import { optionalFoe, staysBeaten } from '../../src/areas/adventure/logic/foes';
 import { adventureOf } from '../../src/areas/adventure/logic/save/lens';
 import type { Style } from './styles';
@@ -34,7 +34,7 @@ function road(b: Bot, zone: Zone): string[] {
   const a = adventureOf(b.world);
   let from = 0;
   zone.maps.forEach((id, i) => {
-    if (portalLit(b.world, a, id)) from = i;
+    if (canStartAt(b.world, a, id)) from = i;
   });
   return zone.maps.slice(from);
 }

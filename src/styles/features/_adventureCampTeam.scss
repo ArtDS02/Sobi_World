@@ -1,0 +1,68 @@
+// The camp's third frame: the team, its level against the region, the rations, the saved teams and the one big button (ui/campTeam.ts).
+// Stands before `adventureCamp` in the index: the window sizes there adjust it.
+@use '../core/tokens' as *;
+@use '../core/popupKit' as *;
+@use './adventureCampKit' as *;
+
+.adv-camp {
+  // ---- 3 the team
+  &__team { display: flex; flex: 1 1 0; flex-direction: column; gap: 1.05rem; min-height: 0; padding: 0.95rem 0.6rem 0.5rem; overflow: hidden auto; }
+  &__slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
+  &__slot {
+    @include camp-press;
+    position: relative;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    min-width: 0;
+    height: 7.4rem;
+    padding: 0.3rem 0.25rem;
+    font: inherit;
+    color: $pu-ink;
+    background: $camp-card;
+    border: 2px solid $pu-line;
+    border-radius: 0.95rem;
+    b { @include one-line; max-width: 100%; font-size: 0.9rem; line-height: 1.25; }
+    small { font-size: 0.8rem; line-height: 1.2; color: $pu-ink-soft; }
+    &.is-free { gap: 0.3rem; background: rgba($pu-paper, 0.7); border-style: dashed; border-color: $pu-honey; small { font-weight: $fw-bold; } }
+    @each $name, $c in $camp-elements {
+      &.is-#{$name} { background: linear-gradient(rgba($c, 0.2), $camp-card 70%); border-color: $c; box-shadow: 0 3px 0 rgba($c, 0.55); }
+    }
+  }
+  &__slot-want { width: 2.4rem; height: 2.4rem; opacity: 0.45; object-fit: contain; }
+  &__slot-class { position: absolute; top: 0.25rem; left: 0.25rem; width: 1.5rem; height: 1.5rem; object-fit: contain; }
+  &__slot-x { position: absolute; top: 0.25rem; right: 0.25rem; display: grid; place-items: center; width: 1.35rem; height: 1.35rem; font-size: 0.75rem; font-weight: 800; color: #fff; background: $pu-close; border-radius: 50%; }
+  &__slot-face { width: 4.3rem; height: 4.3rem; object-fit: contain; }
+  &__help { display: flex; gap: 0.4rem; margin-top: 0.5rem; .is-suggest { flex: 1; border-color: $pu-honey; &:disabled { opacity: 0.55; } } }
+
+  &__match { display: grid; gap: 0.25rem; margin-top: 0.55rem; }
+  &__match-words { display: flex; gap: 0.5rem; align-items: center; font-size: 0.9rem; small { font-size: 0.8rem; color: $pu-ink-soft; } em { padding: 0 0.55rem; margin-left: auto; font-size: 0.8rem; font-style: normal; font-weight: $fw-bold; line-height: 1.4rem; color: #fff; background: $pu-good; border-radius: 999px; } }
+  &__match.is-hard em { background: #a85f00; }
+  &__match.is-over em { background: $pu-bad; }
+  &__match.is-easy em { background: #2f6fae; }
+  &__scale { position: relative; height: 0.6rem; margin: 0 0.4rem 0.15rem; background: rgba($pu-honey, 0.25); border-radius: 999px; }
+  &__scale-band { position: absolute; inset-block: 0; background: linear-gradient(#a8d86a, #78b43a); border-radius: 999px; }
+  &__scale-mark { position: absolute; top: 50%; width: 1.05rem; height: 1.05rem; background: $pu-action; border: 3px solid #fff; border-radius: 50%; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4); transform: translate(-50%, -50%); }
+  &__roles { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.45rem; }
+  &__role { @include pu-chip; gap: 0.25rem; color: $pu-bad; background: $pu-bad-soft; border-color: transparent; cursor: help; i { font-style: normal; font-weight: 800; } &.is-on { color: $pu-good; background: #e9f4d6; cursor: default; } }
+  &__bond { @include pu-chip(#f1e4ff); color: #5a2a8a; border-color: #cdb0ee; cursor: help; }
+  &__beware { display: grid; gap: 2px; margin-top: 0.4rem; font-size: 0.8rem; line-height: 1.3; color: $pu-bad; list-style: none; li { position: relative; padding-left: 0.8rem; &::before { position: absolute; left: 0; font-weight: 800; content: '!'; } } }
+
+  &__rations, &__saved { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; }
+  &__ration { @include camp-press; display: grid; justify-items: center; min-width: 0; padding: 0.2rem 0.15rem 0.25rem; font: inherit; color: $pu-ink; background: $camp-card; border: 2px solid $pu-line; border-radius: 0.8rem; box-shadow: 0 2px 0 $pu-line; > span { display: grid; min-width: 0; text-align: center; } b { @include one-line; font-size: 0.8rem; line-height: 1.2; } small { font-size: 0.75rem; line-height: 1.2; color: $pu-ink-soft; } &.is-on { background: #f4fbe6; border-color: $camp-green; box-shadow: 0 0 0 2px rgba($camp-green, 0.45); } &:disabled { opacity: 0.5; } }
+  &__ration-art { width: 2.1rem; height: 2.1rem; object-fit: contain; }
+  &__hint { font-size: 0.8rem; line-height: 1.35; color: $pu-ink-soft; }
+  &__formation { position: relative; display: flex; min-width: 0; overflow: hidden; background: $camp-card; border: 2px solid $pu-line; border-radius: 0.8rem; &.is-empty { background: rgba($pu-paper, 0.6); border-style: dashed; } }
+  &__formation-use { @include camp-press; display: grid; flex: 1; justify-items: center; min-width: 0; min-height: 2.7rem; padding: 0.1rem 0.2rem; font: inherit; font-size: 0.8rem; color: $pu-ink-soft; background: none; border: 0; small { font-size: 0.8rem; font-weight: $fw-bold; line-height: 1.2; color: $pu-ink; } }
+  &__formation-faces { display: flex; justify-content: center; }
+  &__mini { width: 1.55rem; height: 1.55rem; object-fit: contain; + .adv-camp__mini { margin-left: -0.3rem; } }
+  &__formation-save { @include camp-press; flex: none; width: 1.6rem; padding: 0; font: inherit; font-size: 1.1rem; font-weight: 800; color: #fff; background: $pu-wood-deep; border: 0; }
+
+  // Always in sight: where to, why not yet, and the one big button.
+  &__go { flex: none; padding: 0.4rem 0.6rem 0.7rem; background: $pu-paper; border-top: 2px solid $pu-line; }
+  &__why, &__where { display: flex; gap: 0.35rem; align-items: center; justify-content: center; min-height: 1.6rem; margin-bottom: 0.3rem; font-size: 0.875rem; font-weight: $fw-bold; line-height: 1.2; text-align: center; }
+  &__why { color: $pu-bad; }
+  &__go-row { display: flex; gap: 0.5rem; }
+  &__start { @include camp-press; @include pu-btn-primary; flex: 1; min-height: 3.4rem; font: inherit; font-size: 1.45rem; font-weight: 800; border: 3px solid #fff; border-radius: 999px; &:disabled { @include pu-btn-off; border-color: $pu-line; } }
+  &__sweep { @include camp-press; @include pu-btn-ghost; display: grid; flex: none; place-items: center; min-width: 5.2rem; padding: 0.1rem 0.6rem; font: inherit; font-size: 0.8rem; font-weight: $fw-bold; border-radius: 1.1rem; img { width: 1.6rem; height: 1.6rem; } &:disabled { @include pu-btn-off; border-color: $pu-line; img { opacity: 0.45; } } }
+}

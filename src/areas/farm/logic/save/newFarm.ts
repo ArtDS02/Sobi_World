@@ -6,7 +6,7 @@ import { FARM_DOC_VERSION } from './legacyConfig';
 import { changeGold } from '../gold';
 import type { ActionContext, FarmGame } from '../types';
 
-/** `reduceMotion`: the OS preference at first launch (prefers-reduced-motion, read by the store). */
+/** `reduceMotion`: what the store says at first launch (the game starts with full motion whatever Windows says). */
 export function newGame(ctx: ActionContext, opts: { reduceMotion?: boolean } = {}): FarmGame {
   const empty: FarmGame = {
     schemaVersion: FARM_DOC_VERSION,

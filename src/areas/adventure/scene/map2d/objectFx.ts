@@ -16,6 +16,7 @@ import type { AdventureSceneState } from '../sceneState';
 import { FX_MODE, fxImage, type FxData, type FxImage } from './fxPipeline';
 import { FX_KEYS } from './fxTextures';
 import { growthSpots, hasCracks, litMarks, softPillar } from './fxBake';
+import { wakeFrom, wakePortal } from './portalWake';
 import { inView, Sprites, tintOf } from './sprites';
 import { distanceToThing } from '../../logic/maps';
 
@@ -60,6 +61,7 @@ interface Fx {
   ring: FxImage | null;
   color: Rgb;
   seed: number;
+  wokeAt: number | null; // portalWake.ts
 }
 
 export class ObjectFx {
@@ -73,7 +75,7 @@ export class ObjectFx {
       if (!KINDS.has(o.kind) || pieces.has(o.file)) continue;
       const key = objectKey(o.kind, o.id);
       let item = byKey.get(key);
-      if (!item) byKey.set(key, (item = { id: o.id, kind: o.kind, states: new Map(), state: '', spent: false, quad: null, glow: null, motes: null, pool: null, leaves: null, ring: null, color: [255, 255, 255], seed: seedOf(o.id) }));
+      if (!item) byKey.set(key, (item = { id: o.id, kind: o.kind, states: new Map(), state: '', spent: false, quad: null, glow: null, motes: null, pool: null, leaves: null, ring: null, color: [255, 255, 255], seed: seedOf(o.id), wokeAt: null }));
       item.states.set(o.state, o);
     }
     this.items = [...byKey.values()];
@@ -105,6 +107,7 @@ export class ObjectFx {
       if (state === 'on') {
         glow(spot, a, 1.9);
         motes(16, b);
+        item.pool = scene.add.image(left + o.ax, top + o.ay - 8, FX_KEYS.soft).setBlendMode(Phaser.BlendModes.ADD).setTint(tintOf(a)).setDepth(RING_DEPTH);
       }
     } else if (item.kind === 'gate') {
       const def = map.gates.find((g) => g.id === item.id);
@@ -175,6 +178,7 @@ export class ObjectFx {
       const o = item.states.get(state);
       if (!o) continue;
       if (state !== item.state || spent !== item.spent) {
+        item.wokeAt = item.kind === 'portal' && item.state === 'off' && state === 'on' && time > 0 ? wakeFrom(time) : null;
         item.state = state;
         item.spent = spent;
         this.build(item, o, state, spent);
@@ -186,6 +190,7 @@ export class ObjectFx {
       if (!on) continue;
       this.move(item, o, left, top, time, pos);
       this.dim(item, solid?.see(objectKey(o.kind, item.id)) ?? 1);
+      if (item.kind === 'portal' && state === 'on') wakePortal(item, time, o.w * POOL_WIDE, FLAT);
     }
   }
 

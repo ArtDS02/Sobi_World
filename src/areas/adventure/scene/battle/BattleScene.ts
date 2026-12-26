@@ -2,11 +2,11 @@
 // the battle (nameplates, turn bar, dock, target markers, numbers). It draws the fighters where the DOM laid them out, moves them by
 // their poses and plays the effects of the step on screen, all on the GPU; nothing of it lives in the DOM, so a redraw of the DOM never
 // restarts anything. It reads a plain state from the Adventure's UI every frame (ui/adventureUi.ts `battleStage`) and never reaches
-// the store. Its clock is the page clock (performance.now), the one the step's clock reads. A hit stop (decision 044) holds the stage
-// still for a moment: the bodies keep their pose, particles and effects wait, sounds (and the DOM's numbers) go on.
+// the store. Its clock is the page clock (performance.now). A hit stop (decision 044) holds bodies and effects still; sounds go on.
 import * as Phaser from 'phaser';
 import type { AssetRegistry } from '../../../../core/assets/registry';
-import type { PlayingStep } from '../../ui/battleFxView';
+import { ENTER_MS, type PlayingStep } from '../../ui/battleFxView';
+import type { StageNeeds } from '../../ui/battleStageVm';
 import { actImages } from '../../../../../content/schemas/adventure/battleScript';
 import { BATTLE_FX } from '../../logic/config/content';
 import { stepPlan, type CueSound, type FxCue } from '../../ui/battlePlan';
@@ -22,6 +22,7 @@ import { FxPlayer, type FxAnchor } from './fxPlayer';
 import { spellGlyph } from '../../ui/spellClock';
 import { ELEMENTS } from '../../../../systems/combat/types';
 import { ensureFxTextures } from './fxTextures';
+import { FightPictures } from './stageNeeds';
 import { StatusBadges } from './statusBadges';
 import { TurnMarker } from './turnMarker';
 
@@ -43,6 +44,8 @@ export interface BattleStageState {
   /** The effects setting (decision 057, B8): the 3D layer draws less below `full`. Absent = full. */
   effects?: 'off' | 'light' | 'full' | undefined;
   sound?: ((key: CueSound) => void) | undefined;
+  needs?: StageNeeds | null | undefined; // what this fight will draw, fetched early
+  whole?: (() => void) | undefined; // told every frame once all of it stands
 }
 
 /** A manifest image: its url and, for a strip, its frames. */
@@ -74,8 +77,7 @@ export class BattleScene extends Phaser.Scene {
   private last = 0;
   private badges!: StatusBadges;
   private turn!: TurnMarker;
-  /** The stage holds still until then (hit stop, performance.now ms). */
-  private holdUntil = 0;
+  private holdUntil = 0; // the stage holds still until then (hit stop, performance.now ms)
   /** Real ms the stage has lost to slow motion so far; the step's clock is `now - lost` (ANIM-004, one clock for cues and poses). */
   private lost = 0;
   private lostAtStep = 0;
@@ -83,6 +85,7 @@ export class BattleScene extends Phaser.Scene {
   private held = new Map<string, BodyPose | null>();
   private poseAnchors = new Map<string, PoseAnchor>();
   private poseSides = new Map<string, 'ally' | 'enemy'>();
+  private pictures!: FightPictures;
   private loops: { at: number; cue: Extract<FxCue, { kind: 'act' }>['cue'] }[] = [];
 
   constructor(private readonly deps: BattleSceneDeps) {
@@ -92,10 +95,11 @@ export class BattleScene extends Phaser.Scene {
   create() {
     ensureFxTextures(this);
     for (const element of ELEMENTS) this.want(spellGlyph(element));
-    this.units = new BattleUnits(this, (id) => this.want(id));
+    this.units = new BattleUnits(this, (id, frameSize) => this.want(id, frameSize));
     this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, performance.now() + ms)), ghosts: () => this.units.allGhosts() });
     this.badges = new StatusBadges(this, (id) => this.want(id));
     this.turn = new TurnMarker(this);
+    this.pictures = new FightPictures(this, (id) => this.want(id));
     // The sprites of the particles and the status badges are small: loaded up front so a burst never starts with the drawn shape.
     for (const b of Object.values(BATTLE_FX.particles)) if (b.art) this.want(b.art);
     for (const st of Object.values(BATTLE_FX.statuses)) if (st) this.want(st.icon);
@@ -107,13 +111,14 @@ export class BattleScene extends Phaser.Scene {
   }
 
   /** Loads a manifest image the first time it is wanted (one that has no file is asked once and never again). */
-  private want(id: string) {
+  private want(id: string, frameSize?: number) {
     if (this.asked.has(id) || this.textures.exists(id)) return;
     this.asked.add(id);
     const img = this.deps.image(id);
     if (!img) return;
-    if (id.startsWith('adv_enemy_')) this.resident.add(id);
-    if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
+    if (id.startsWith('adv_enemy_') || frameSize) this.resident.add(id);
+    const cell = frameSize ? { frameWidth: frameSize, frameHeight: frameSize } : img.frames && { frameWidth: img.frames.width, frameHeight: img.frames.height };
+    if (cell) this.load.spritesheet(id, img.url, cell);
     else this.load.image(id, img.url);
     if (!this.load.isLoading()) this.load.start();
   }
@@ -155,6 +160,7 @@ export class BattleScene extends Phaser.Scene {
     const base = this.game.canvas.getBoundingClientRect();
     const units = s.units.map((u) => ({ ...u, feet: { x: u.feet.x - base.left, y: u.feet.y - base.top } }));
     this.units.sync(units);
+    if (this.pictures.fetch(s.needs)) this.fx.stage3d?.warm();
     const p = s.step;
     if (p.key !== this.key) {
       this.key = p.key;
@@ -193,7 +199,6 @@ export class BattleScene extends Phaser.Scene {
     this.tweens.timeScale = holding ? 0 : scale;
     this.time.timeScale = holding ? 0 : scale;
     this.fx.bursts.pause(holding);
-    // The puppets' clock (decision 050) holds with the hit stop and slows with slow motion.
     this.units.puppets.tick(dt * 1000, holding ? 0 : scale);
     // Maps reused between frames (ANIM-107): cleared and refilled instead of allocated per frame.
     const poseAnchors = this.poseAnchors;
@@ -229,7 +234,7 @@ export class BattleScene extends Phaser.Scene {
           const contact = cast.impact - cast.start;
           frameWant = { action: big ? 'ultimate' : 'cast', timing: { t: t - cast.start, marks: { release, contact, end: contact + (big ? 140 : 75) * p.motion.speed } } };
         }
-        if (p.enter && t < 0 && !u.down) frameWant = { action: 'intro', key: p.key };
+        if (p.enter && t < 0 && t >= -ENTER_MS && !u.down) frameWant = { action: 'intro', key: p.key };
         const ko = u.down && p.motion.reactions.find((r) => r.unit === u.id && r.kind === 'ko');
         if (ko) frameWant = t < ko.at ? perfOf(u.id, p, t, pose?.posture ?? 'idle', false) : { action: 'ko', timing: { t: t - ko.at, marks: { end: REACT_MS.ko } } };
         if (want.action === 'stunned' || want.action === 'guard') {
@@ -259,7 +264,6 @@ export class BattleScene extends Phaser.Scene {
         },
       ]),
     );
-    // The middle of each side, for the acts over a whole row (decision 044 `allyside` / `foeside`).
     for (const side of ['ally', 'enemy'] as const) {
       const row = units.filter((u) => u.side === side);
       if (row.length === 0) continue;
@@ -288,8 +292,8 @@ export class BattleScene extends Phaser.Scene {
     }
     this.fx.update(holding ? 0 : dt * scale, this.scale.width, this.scale.height);
     this.fx.screen.update(now);
+    if (s.whole && units.length > 0 && this.pictures.stand()) s.whole();
     // Whose turn it is, until a step starts playing (ANIM-011).
-    const playing = t >= 0 && t <= p.motion.total + 200;
-    this.turn.update(playing ? null : (units.find((u) => u.active) ?? null), fxAnchors, now, s.reduce);
+    this.turn.update(t >= 0 && t <= p.motion.total + 200 ? null : (units.find((u) => u.active) ?? null), fxAnchors, now, s.reduce);
   }
 }

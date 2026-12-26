@@ -36,7 +36,7 @@ function svgEl<K extends keyof SVGElementTagNameMap>(tag: K, attrs: Record<strin
 export function treeGraph(v: SheetVm, picked: string | null, onPick: (nodeId: string) => void, card: (n: NodeVm) => HTMLElement, scroll: HTMLElement | null): HTMLElement {
   const at = treeLayout(v.nodes);
   const rows = Math.max(1, ...[...at.values()].map((p) => p.row + 1));
-  const ROW = 104;
+  const ROW = 136;
   const height = rows * ROW;
   const lines = svgEl('svg', { class: 'adventure-tree__lines', viewBox: '0 0 100 ' + height, preserveAspectRatio: 'none', 'aria-hidden': 'true' });
   for (const n of v.nodes) {
@@ -45,7 +45,7 @@ export function treeGraph(v: SheetVm, picked: string | null, onPick: (nodeId: st
       const from = at.get(r.node);
       if (!from) continue;
       const met = (v.nodes.find((x) => x.id === r.node)?.level ?? 0) >= r.level;
-      const y1 = from.row * ROW + ROW / 2 + 30;
+      const y1 = from.row * ROW + ROW / 2 + 54; // under the node's name
       const y2 = to.row * ROW + ROW / 2 - 30;
       const mid = (y1 + y2) / 2;
       lines.append(

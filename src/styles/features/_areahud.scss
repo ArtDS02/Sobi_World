@@ -16,10 +16,13 @@ $_main-deep: #4f9a33;
     top: $sp-2;
     left: $sp-3;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     gap: $sp-2;
     max-width: calc(100% - 21rem); // clear of the square buttons
+
+    // One row, always: a second one lay over the weather chips. The level gives way first.
+    > * { flex: none; }
+    > .a-hud__level { flex: 0 1 auto; min-width: 8rem; }
 
     @include mq(lg) { gap: $sp-3; }
   }
@@ -83,11 +86,16 @@ $_main-deep: #4f9a33;
   &__star-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
   &__level-body { display: flex; flex: 1; flex-direction: column; gap: 0.2rem; min-width: 0; }
 
+  // The points stand beside the level, or not at all: with too little room they wrap to a second line, which is cut (never half a number).
   &__level-row {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: $sp-2;
+    gap: 0 $sp-2;
+    height: 1.25rem;
+    overflow: hidden;
+    line-height: 1.25rem;
     white-space: nowrap;
 
     b { font-size: $fs-sm; }
@@ -107,6 +115,61 @@ $_main-deep: #4f9a33;
     right: $sp-3;
     display: flex;
     gap: $sp-2;
+  }
+
+  // The switcher of an Area made of several places: ‹ name › at the top centre; one that is not open yet shows dimmed.
+  &__switch {
+    position: absolute;
+    top: $sp-2;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: $sp-1;
+    height: 2.6rem;
+    padding: 0 0.3rem;
+    color: #4a3a7a;
+    background: rgba(255, 255, 255, 0.94);
+    border: 3px solid $pz-violet-rim;
+    border-radius: 999px;
+    box-shadow: 0 3px 0 rgba(70, 72, 160, 0.2), 0 6px 14px rgba(70, 72, 160, 0.14);
+    pointer-events: auto;
+
+    &.is-locked .a-hud__switch-title { opacity: 0.7; }
+    @include mq(lg) { height: 2.9rem; gap: $sp-2; }
+  }
+
+  &__switch-title {
+    min-width: 9rem;
+    max-width: 16rem;
+    overflow: hidden;
+    font-size: $fs-sm;
+    font-weight: 700;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    @include mq(lg) { min-width: 12rem; font-size: $fs-md; }
+  }
+
+  &__switch-arrow {
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: $fs-lg;
+    font-weight: 700;
+    line-height: 1;
+    color: #ffffff;
+    cursor: pointer;
+    background: linear-gradient(180deg, #9599f2, $pz-violet 60%, $pz-violet-deep);
+    border: 0;
+    border-radius: 50%;
+    box-shadow: 0 2px 0 rgba(70, 72, 160, 0.35);
+    transition: transform $dur-fast ease-out, filter $dur-fast ease-out;
+
+    &:hover:not(:disabled) { filter: brightness(1.08); transform: scale(1.08); }
+    &:active:not(:disabled) { transform: scale(0.94); }
+    &:disabled { cursor: default; opacity: 0.35; }
+    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
   }
 
   &__btn {
@@ -261,12 +324,14 @@ $_main-deep: #4f9a33;
   &__seed-icon { max-width: 2.2rem; max-height: 2.2rem; object-fit: contain; @include mq(lg) { max-width: 2.6rem; max-height: 2.6rem; } }
 
   &__seed-name {
+    display: -webkit-box;
     max-width: 100%;
     overflow: hidden;
     font-size: 0.72rem;
-    line-height: 1.2;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    line-height: 1.1;
+    text-align: center;
+    -webkit-line-clamp: 2; // "Rain Hydrangea", "Comet Lavender"
+    -webkit-box-orient: vertical;
   }
 
   &__price {
@@ -375,6 +440,6 @@ $_main-deep: #4f9a33;
   .a-dock__act-reason { -webkit-line-clamp: 1; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .a-hud__btn, .a-dock__seed, .a-dock__act { transition: none; }
 }

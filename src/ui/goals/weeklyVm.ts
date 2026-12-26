@@ -19,6 +19,7 @@ export function weeklyGoalsVm(world: WorldSave, goals: Goals, now: number): Dail
       progress,
       percent: Math.round((done / g.target) * 100),
       reward: t(W.reward, { coins: formatInt(g.coins), gems: g.gems }),
+      pay: { coins: g.coins, gems: g.gems },
       status: g.claimed ? 'claimed' : g.reached ? 'ready' : 'working',
       claim: { label: vi.goals.daily.claim, reason: g.claimed ? vi.goals.daily.claimed : g.reached ? null : progress, run: goals.claimWeeklyGoal(index) },
     };
@@ -30,6 +31,7 @@ export function weeklyGoalsVm(world: WorldSave, goals: Goals, now: number): Dail
     bonus: {
       title: t(W.bonusTitle, { count: list.length || rules.count }),
       reward: t(W.bonusReward, { coins: formatInt(rules.bonus.coins), gems: rules.bonus.gems, tokens: rules.bonus.eventTokens, xp: rules.bonus.xp }),
+      pay: { coins: rules.bonus.coins, gems: rules.bonus.gems, tokens: rules.bonus.eventTokens, xp: rules.bonus.xp },
       claimed: weekly.bonusClaimed,
       claim: { label: vi.goals.daily.bonusClaim, reason: weekly.bonusClaimed ? W.bonusClaimed : error ? W.bonusHint : null, run },
     },

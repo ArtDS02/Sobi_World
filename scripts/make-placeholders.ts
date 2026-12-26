@@ -478,6 +478,9 @@ export function makePlaceholders(manifest: AssetManifest, root = ASSETS_DIR): st
       if (typeof r.assetFlip === 'string') files.push(['flip', r.assetFlip]);
       if (r.states && typeof r.states === 'object')
         files.push(...(Object.entries(r.states) as [string, string][]));
+      // A backdrop's seasonal pictures (the lobby's island); props and buildings get theirs from the art scripts only.
+      if (section === 'environment' && r.seasons && typeof r.seasons === 'object')
+        files.push(...(Object.entries(r.seasons) as [string, string][]));
       for (const [key, path] of files) {
         const out = join(root, path);
         mkdirSync(dirname(out), { recursive: true });
@@ -486,9 +489,11 @@ export function makePlaceholders(manifest: AssetManifest, root = ASSETS_DIR): st
         } else if (path.endsWith('.png')) {
           const frames =
             section === 'fx' ? ((row as AssetManifest['fx'][number]).frames?.count ?? 1) : 1;
+          // A backdrop's seasonal pictures have the canvas of the picture they stand in for.
+          const size = section === 'environment' ? placeholderSize(section, row, 'asset', row.asset as string) : placeholderSize(section, row, key, path);
           writeFileSync(
             out,
-            render(section, row.id, key, placeholderSize(section, row, key, path), frames),
+            render(section, row.id, key, size, frames),
           );
         } else {
           continue; // .ogg/.json placeholders are not generated; assets:check reports them

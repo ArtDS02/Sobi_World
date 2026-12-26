@@ -7,6 +7,7 @@
 // the frame that holds, a second strip bent the same way dissolves the next one in over it, and the coded bend is kept
 // small (DRAWN_BEND) since the drawings already move the tail. Holding still it shows its plain picture.
 import * as Phaser from 'phaser';
+import { RIGID_FISH_ART } from '../logic/art';
 import { bendAt, DRAWN_BEND, isTailProfile, SPECIES_SWIM, swimFrameAt, tailBeatAt, type BendMode } from './swimStyles';
 import { FishMesh } from './fishMesh';
 import { isSwimRigKind, SWIM_RIG_JOINTS } from './fishSwimRigMotion';
@@ -42,7 +43,7 @@ export class FishBody {
     art = '',
   ) {
     this.key = key;
-    const bendable = scene.renderer.type === Phaser.WEBGL;
+    const bendable = !RIGID_FISH_ART.has(art) && scene.renderer.type === Phaser.WEBGL;
     this.rope = bendable ? scene.add.rope(x, y, key) : null;
     this.obj = (this.rope ?? scene.add.image(x, y, key)).setDepth(depth);
     this.hit = scene.add.zone(x, y, 1, 1).setDepth(depth).setInteractive({ useHandCursor: true });

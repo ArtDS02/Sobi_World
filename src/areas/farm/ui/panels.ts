@@ -16,6 +16,7 @@ import type { InventoryView } from './screens/inventoryVm';
 import { renderInventoryScreen } from './screens/inventoryScreen';
 import { renderHistoryScreen } from './screens/historyScreen';
 import { renderBreederPanel } from './heredityViews';
+import { menuVm } from './menuVm';
 import { renderMenuScreen } from './screens/menuScreen';
 import { renderOrdersScreen } from './screens/ordersScreen';
 import { renderPigPopup, renderWellPopup } from './screens/farmScreen';
@@ -28,7 +29,7 @@ export interface PanelCtx {
   now: () => number;
   assets: AssetRegistry | null;
   opts: AppOptions;
-  ui: { selectedPigId: string | null; shopTab: ShopTab; ordersTab: OrdersTab; inventory: InventoryView };
+  ui: { selectedPigId: string | null; shopTab: ShopTab; ordersTab: OrdersTab; codexKind: string | null; inventory: InventoryView };
   pig: Parameters<typeof renderPigPopup>[3] & { act: (run: Parameters<Act>[0]) => void };
   shop: ShopHandlers;
   inventory: InventoryHandlers;
@@ -63,21 +64,21 @@ export function renderPanel(c: PanelCtx, save: FarmGame, panel: PanelId): HTMLEl
     case 'inventory':
       return renderInventoryScreen(save, c.inventory, c.ui.inventory, c.assets ?? undefined, now);
     case 'history':
-      return renderHistoryScreen(save);
+      return renderHistoryScreen(save, now, localOffsetMs(now));
     case 'orders': {
       const farmOrders = renderOrdersScreen(save, now, { deliver: (card) => openOrderDialog(c.dialogs, card, c.act) });
       return world ? renderOrdersPanel(world, c.ui.ordersTab, (tab) => { c.ui.ordersTab = tab; c.rerender(); }, farmOrders) : farmOrders;
     }
     case 'settings':
-      return renderSettingsScreen(save, c.session.settingsVm(save), c.settings, c.opts.keySettings, c.opts.displayChoice);
+      return renderSettingsScreen(save, c.session.settingsVm(save), c.settings, c.opts.keySettings, c.opts.displayChoice, c.opts.sound);
     case 'market':
       return renderMarketScreen(now, localOffsetMs(now));
     case 'breeder':
       return renderBreederPanel(save, now, localOffsetMs(now));
     case 'menu':
-      return renderMenuScreen(c.go);
+      return renderMenuScreen(c.go, world ? menuVm(save, world.world, world.goals, now, localOffsetMs(now)) : undefined);
     case 'collection':
-      return world ? renderCodexPanel(world) : null;
+      return world ? renderCodexPanel(world, c.ui.codexKind, (kind) => { c.ui.codexKind = kind; c.rerender(); }) : null;
     case 'achievements':
       return world ? renderGoalsPanel(world) : null;
     case 'tech':

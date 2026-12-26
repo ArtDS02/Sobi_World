@@ -64,20 +64,6 @@ export const CLOUD_VIEW = {
   /** Feet of the spring and the cauldron on the two grass banks at the left, and their drawing scale. */
   spring: scaled(need(SPOTS, 'spring')),
   cauldron: scaled(need(SPOTS, 'cauldron')),
-  /** Where the name goes on the tier banner (shares of the art, decision 035): right of the painted
-   *  cloud, inside the edges; `dy` moves the face down from the art's centre. */
-  titleFace: { from: 0.31, to: 0.82, dy: 0.1, height: 0.42 },
-  signPx: { title: [18, 30] } as const,
-  /**
-   * The tier's title banner (centre) on the green knoll under the field, and the arrows that change tier. Raised 26 px from
-   * the knoll's centre (decision 031) so the arrows stay clear of the HUD's bottom tray in the smallest window (1024 × 640).
-   */
-  title: { ...at(need(SPOTS, 'title')), width: 480, height: 183 },
-  tierUp: at(need(SPOTS, 'tierUp')),
-  tierDown: at(need(SPOTS, 'tierDown')),
-  /** Share of the banner's width the title may use (a long tier name shrinks to fit). */
-  titleFit: 0.6,
-  arrowSize: 78,
   /**
    * The cloud bird: rests (hovering in place) at its perch, now and then flies to a random spot over the island, and goes
    * after the caterpillars one by one. Flight is a smooth curve at `speed` design px per second. With its drawn wing frames
@@ -111,7 +97,9 @@ export const CLOUD_VIEW = {
   /** Building hover answers: spring droplets, cauldron bubbles (counts per hover). */
   buildingFx: { drops: 9, dropScale: 1.6, bubbles: 8, bubbleScale: [1.3, 2] },
   /** Depths: sky below everything, then plots, flowers, buildings, signs, badges. */
-  depth: { sky: -2000, ground: -1000, drift: -990, plot: 10, building: 30, pest: 40, bird: 3000, veil: 3500, sign: 4000, badge: 5000, night: 6000 },
+  depth: { sky: -2000, ground: -1000, drift: -990, plot: 10, building: 30, pest: 40, bird: 3000, veil: 3500, sign: 4000, badge: 5000 },
+  /** What is picked flies to the bag, as in the Garden: one look for the two Areas. */
+  harvestFly: { to: { x: 1450, y: 36 }, icon: 64, textPx: 30, color: '#ffffff', stroke: '#4a4a8a' },
   label: {
     fontPx: 30,
     fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
@@ -119,11 +107,8 @@ export const CLOUD_VIEW = {
     stroke: '#7a4a24',
     strokePx: 6,
   },
-  titleText: { fontPx: 32, color: '#7a4a24', stroke: '#fff4d6', strokePx: 6 },
   lockedText: { fontPx: 28, color: '#5a4a8a', background: '#fdf4ffe6' },
-  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x7a62d8, border: 0xffffff, height: 40, minWidth: 44 },
-  /** The night wash over the scene. */
-  nightAlpha: 0.35,
+  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x7a62d8 },
 } as const;
 
 /** The backdrop's rect at scale 1 (design px): as tall as the design frame, centred on it. */
@@ -161,8 +146,7 @@ export const plotIndex = (tier: number, slot: number): number => tier * PLOTS_PE
  * The tiers the player may look at: every tier with an owned plot, plus the next closed one (to see what opening it
  * gives), within the content's tier count.
  */
-export const viewableTiers = (owned: number, tierCount: number): number =>
-  Math.min(tierCount, Math.floor((owned - 1) / PLOTS_PER_TIER) + 1 + (owned % PLOTS_PER_TIER === 0 ? 1 : 0));
+export { viewableTiers } from '../logic/tiers';
 
 /** The picture of a flower at a stage of its growth. */
 export function flowerStageOf(view: Pick<PlotView, 'stage' | 'share'>): FlowerStage {
@@ -191,3 +175,13 @@ export const bedArt = (skin: string | null | undefined): string => (skin ? skinA
 
 /** The rank frame around a cloud tier's 5 x 3 plots (decision 056): it follows the field, 90 px beside and 70 px above / below the outer plots' centres. */
 export const CLOUD_FRAME: RankFrame = { x: FIELD.x - 90, y: FIELD.y - 70, width: 4 * FIELD.stepX + 180, height: 2 * FIELD.stepY + 140, depth: 7 };
+
+/** The slots of `tier` that lost a ripe (or wilted) flower between two looks at the plots, with what each gave. */
+export function pickedSlots(tier: number, before: readonly PickedPlot[], now: readonly PickedPlot[]): { slot: number; flowerId: string; amount: number }[] {
+  return Array.from({ length: PLOTS_PER_TIER }, (_, slot) => slot).flatMap((slot) => {
+    const was = before[plotIndex(tier, slot)];
+    const gone = was?.flowerId && (was.stage === 'ripe' || was.stage === 'wilted') && !now[plotIndex(tier, slot)]?.flowerId;
+    return gone ? [{ slot, flowerId: was.flowerId!, amount: was.yield }] : [];
+  });
+}
+type PickedPlot = { flowerId: string | null; stage: string; yield: number };

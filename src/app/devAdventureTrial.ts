@@ -2,6 +2,7 @@
 import { adventureArea } from '../areas/adventure';
 import { startRun } from '../areas/adventure/logic/actions/start';
 import { MAPS, ZONES } from '../areas/adventure/logic/config/content';
+import { tileCenter } from '../areas/adventure/logic/maps';
 import { newFighter } from '../areas/adventure/logic/fighters';
 import { adventureOf, withAdventure } from '../areas/adventure/logic/save/lens';
 import { trialProgress } from '../areas/adventure/logic/trialProgress';
@@ -43,11 +44,14 @@ export function trialWorld(mapId: string, now: number) {
   const loadout = { weapon: 'item_equip_iron_sword', armor: 'item_equip_bark_armor', charm: 'item_equip_wind_feather' };
   const fighters = Object.fromEntries(keys.map(key => [key, { ...newFighter(now), level, loadout }]));
   const ready = withAdventure(world, {
-    ...adventureOf(world), fighters, cleared, activePortals: [mapId], starterClaimed: true,
+    ...adventureOf(world), fighters, cleared, starterClaimed: true,
   });
-  const trip = startRun(ready, { zoneId: zone.id, mapId, keys, roster }, ctx);
+  const trip = startRun(ready, { zoneId: zone.id, keys, roster }, ctx);
   if (!trip.ok) throw new Error(trip.error);
-  return trip.state;
+  // The review looks at any area, one with no portal to start from too: the trip is set down on its spawn.
+  const at = tileCenter(map, map.spawn.x, map.spawn.y);
+  const a = adventureOf(trip.state);
+  return withAdventure(trip.state, { ...a, run: { ...a.run!, mapId, ...at } });
 }
 
 export function trialPlatform(mapId: string, now: number): Platform {

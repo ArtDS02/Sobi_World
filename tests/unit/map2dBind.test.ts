@@ -36,8 +36,8 @@ describe('mapObjects', () => {
   it('lists every object of Deep Forest but its enemy groups', () => {
     const kinds = mapObjects(map).map((o) => o.kind);
     const count = (kind: string) => kinds.filter((k) => k === kind).length;
-    expect(['chest', 'gate', 'exit', 'portal', 'spring', 'npc', 'lore', 'prop'].map(count)).toEqual([3, 2, 3, 1, 1, 1, 1, 1]);
-    expect(kinds).toHaveLength(13);
+    expect(['chest', 'gate', 'exit', 'portal', 'spring', 'npc', 'lore', 'prop'].map(count)).toEqual([3, 2, 3, 0, 1, 1, 1, 1]);
+    expect(kinds).toHaveLength(12);
     expect(mapObjects(map)).toContainEqual({ kind: 'prop', id: LANDMARK });
   });
 });
@@ -48,7 +48,7 @@ describe('bindPack', () => {
     const bound = bindPack(deep(), map);
     expect(bound.ok).toBe(true);
     if (!bound.ok) return;
-    expect(bound.objects.size).toBe(13);
+    expect(bound.objects.size).toBe(12);
     expect(bound.objects.get(objectKey('chest', 'chest_f2_vines'))?.get('open')?.file).toBe('obj-chest_f2_vines-open');
     expect([...bound.objects.get(objectKey('exit', 'exit_f2_east'))!.keys()]).toEqual(['locked', 'open']);
     expect(bound.pictures.get('obj-gate_f2_boulder-closed')).toEqual({ kind: 'gate', id: 'gate_f2_boulder', state: 'closed' });
@@ -68,10 +68,14 @@ describe('bindPack', () => {
   });
 
   it.each([
-    ['chest_f2_hidden', 'open'], ['gate_f2_vines', 'closed'], ['exit_f2_west', 'locked'], ['map_forest_deep', 'on'],
+    ['chest_f2_hidden', 'open'], ['gate_f2_vines', 'closed'],
     ['spring_f2', 'default'], ['npc_f2_shrine', 'default'], ['lore_f2_pond', 'default'], [LANDMARK, 'default'],
   ])('refuses a pack that misses %s %s', (id, state) => {
     expect(refused((p) => (p.objects = p.objects!.filter((o) => !(o.id === id && o.state === state))))).toContain(`'${id}' misses the state '${state}'`);
+  });
+
+  it('takes an exit without a picture: its path only goes on off the edge', () => {
+    expect(refused((p) => (p.objects = p.objects!.filter((o) => o.kind !== 'exit')))).toBe('');
   });
 
   it('refuses a state the kind does not have', () => {
@@ -88,7 +92,8 @@ describe("the Deep Forest scene profile's objects", () => {
 
   it('gives every object of the content map a picture for every state the binding asks for', () => {
     expect(spec.map).toBe(map.id);
-    expect(Object.keys(spec.use).sort()).toEqual(mapObjects(map).map((o) => o.id).sort());
+    // The painted scene still knows the portal it once had (1.1: scripts/maps/trimPack.ts takes it out).
+    expect(Object.keys(spec.use).sort()).toEqual([...mapObjects(map).map((o) => o.id), map.id].sort());
     for (const o of mapObjects(map)) {
       const use = spec.use[o.id]!;
       const states = typeof use === 'string' ? Object.keys(spec.looks[use]!.states) : ['default'];

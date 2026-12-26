@@ -1,6 +1,6 @@
-// The statuses of the fighters on the battle stage (decision 044 status_overlay): up to three badges (`st_…`) floating by the head
-// (more take turns), the body coloured while a status says so, a frame of a strip laid over it (the ice of Freeze), and the little
-// loop a status plays while it lasts (a spore rising from a poisoned unit…). With reduced motion the badges stay, still; nothing loops.
+// The statuses of the fighters on the battle stage (decision 044 status_overlay): the badge (`st_…`) of a status that has just come pops
+// by the head and is gone (the plate and the team panel keep the lasting badges, owner 1.1), the body coloured while a status says so, a frame of a strip laid over it (the ice of Freeze), and the little
+// loop a status plays while it lasts (a spore rising from a poisoned unit…). With reduced motion a badge fades in place; nothing loops.
 import type * as Phaser from 'phaser';
 import type { StatusId } from '../../../../systems/combat/types';
 import { BATTLE_FX } from '../../logic/config/content';
@@ -12,11 +12,14 @@ import { shapeKey } from './fxTextures';
 import type { FxAnchor } from './fxPlayer';
 import { stripStill } from './stripTiming';
 
+/** At most so many badges at once, each for this long. */
 const SHOWN = 3;
-const TURN_MS = 1600;
+const POP_MS = 1700;
 
 interface Held {
   badges: Phaser.GameObjects.Image[];
+  /** The statuses that came lately and when. */
+  fresh: { status: string; at: number }[];
   cover: Phaser.GameObjects.Image | null;
   /** When each status of the unit last played its loop. */
   looped: Map<string, number>;
@@ -110,23 +113,20 @@ export class StatusBadges {
     for (const u of units) {
       seen.add(u.id);
       const a = anchors.get(u.id);
-      const h: Held = this.held.get(u.id) ?? { badges: [], cover: null, looped: new Map(), seen: new Set(), layers: new Map() };
+      const h: Held = this.held.get(u.id) ?? { badges: [], fresh: [], cover: null, looped: new Map(), seen: new Set(), layers: new Map() };
       this.held.set(u.id, h);
-      const icons = u.down || !a ? [] : u.statuses.map((s) => BATTLE_FX.statuses[s as StatusId]?.icon).filter((x): x is string => !!x);
-      for (const icon of icons) this.want(icon);
-      const ready = icons.filter((i) => this.scene.textures.exists(i));
-      // More than three take turns, three at a time.
-      const turn = ready.length > SHOWN ? Math.floor(now / TURN_MS) % Math.ceil(ready.length / SHOWN) : 0;
-      const shown = ready.slice(turn * SHOWN, turn * SHOWN + SHOWN);
-      while (h.badges.length < shown.length) h.badges.push(this.scene.add.image(0, 0, shown[h.badges.length]!).setDepth(AIR_DEPTH - 5));
+      h.fresh = u.down ? [] : h.fresh.filter((f) => now - f.at < POP_MS);
+      const shown = h.fresh.slice(-SHOWN).map((f) => ({ at: f.at, icon: BATTLE_FX.statuses[f.status as StatusId]?.icon ?? '' })).filter((x) => this.scene.textures.exists(x.icon));
+      while (h.badges.length < shown.length) h.badges.push(this.scene.add.image(0, 0, shown[h.badges.length]!.icon).setDepth(AIR_DEPTH - 5));
       h.badges.forEach((b, i) => {
-        const key = shown[i];
-        if (!key || !a) return void b.setVisible(false);
-        if (b.texture.key !== key) b.setTexture(key);
-        const size = Math.max(22, a.width * 0.26);
+        const f = shown[i];
+        if (!f || !a) return void b.setVisible(false);
+        if (b.texture.key !== f.icon) b.setTexture(f.icon);
+        const k = (now - f.at) / POP_MS;
+        const size = Math.min(64, Math.max(26, a.width * 0.24)) * (reduce ? 1 : Math.min(1, 0.4 + k * 6));
         const dir = a.side === 'ally' ? 1 : -1;
-        const bob = reduce ? 0 : Math.sin(now / 420 + i * 1.3) * 3;
-        b.setVisible(true).setDisplaySize(size, size).setPosition(a.head.x + dir * (a.width * 0.3 + i * size * 0.9), a.feet.y - a.height * 0.98 + bob - i * 4);
+        b.setVisible(true).setDisplaySize(size, size).setAlpha(Math.min(1, k * 8, (1 - k) * 3))
+          .setPosition(a.head.x + dir * (a.width * 0.26 + i * size * 1.05), a.feet.y - a.height * 0.72 - (reduce ? 0 : k * 22));
       });
       this.drawLayers(h, u, a, now, reduce);
       // A strip frame laid over the body (Freeze).
@@ -145,6 +145,11 @@ export class StatusBadges {
       const delta = statusDelta(known ? h.seen : null, u.statuses, u.down);
       this.known.add(u.id);
       h.seen = new Set(u.statuses);
+      for (const status of delta.added) {
+        const icon = BATTLE_FX.statuses[status as StatusId]?.icon;
+        if (icon) this.want(icon);
+        h.fresh.push({ status, at: now });
+      }
       if (!reduce) {
         for (const s of delta.removed) {
           const expire = BATTLE_FX.statuses[s as StatusId]?.expire;

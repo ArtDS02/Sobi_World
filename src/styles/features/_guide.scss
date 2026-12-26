@@ -143,7 +143,7 @@
   from { opacity: 0; transform: translateY(-4px); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .notices__bell, .notices__panel { transition: none; animation: none; }
   .notices__icon { animation: none !important; }
 }
@@ -174,6 +174,9 @@
 }
 
 .npc-button__name {
+  max-width: 6rem; // a long name takes two lines instead of running under the dock
+  line-height: 1.1;
+  text-align: center;
   font-size: $fs-xs;
   font-weight: $fw-bold;
   color: $c-wood-dark;
@@ -220,42 +223,4 @@
   background: #f2c14e;
   border: 2px solid #fff3dc;
   border-radius: 50%;
-}
-
-.npc {
-  display: grid;
-  gap: $sp-3;
-}
-
-.npc__head {
-  display: flex;
-  gap: $sp-3;
-  align-items: center;
-}
-
-.npc__art {
-  width: 5rem;
-  height: 5rem;
-  object-fit: contain;
-}
-
-.npc__answer {
-  flex: 1;
-  padding: $sp-2 $sp-3;
-  background: #fff;
-  border: 2px solid $c-border;
-  border-radius: $radius-md;
-}
-
-.npc__next {
-  padding: $sp-2 $sp-3;
-  font-weight: $fw-bold;
-  background: #fff4cc;
-  border-radius: $radius-md;
-}
-
-.npc__topics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $sp-2;
 }

@@ -20,61 +20,6 @@
 // its zone switcher at the top centre.
 .garden-ui {
   &__hud, &__inner { display: contents; }
-
-  // The zone switcher (decision 028): ‹ Zone n · name › at the top centre; the next, unopened zone shows dimmed.
-  &__zones {
-    position: absolute;
-    top: $sp-2;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    align-items: center;
-    gap: $sp-1;
-    height: 2.6rem;
-    padding: 0 0.3rem;
-    color: #4a3a7a;
-    background: rgba(255, 255, 255, 0.94);
-    border: 3px solid $pz-violet-rim;
-    border-radius: 999px;
-    box-shadow: 0 3px 0 rgba(70, 72, 160, 0.2), 0 6px 14px rgba(70, 72, 160, 0.14);
-    pointer-events: auto;
-
-    &.is-locked .garden-ui__zone-title { opacity: 0.7; }
-    @include mq(lg) { height: 2.9rem; gap: $sp-2; }
-  }
-
-  &__zone-title {
-    min-width: 9rem;
-    max-width: 16rem;
-    overflow: hidden;
-    font-size: $fs-sm;
-    font-weight: 700;
-    text-align: center;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-
-    @include mq(lg) { min-width: 12rem; font-size: $fs-md; }
-  }
-
-  &__zone-arrow {
-    width: 1.9rem;
-    height: 1.9rem;
-    font-size: $fs-lg;
-    font-weight: 700;
-    line-height: 1;
-    color: #ffffff;
-    cursor: pointer;
-    background: linear-gradient(180deg, #9599f2, $pz-violet 60%, $pz-violet-deep);
-    border: 0;
-    border-radius: 50%;
-    box-shadow: 0 2px 0 rgba(70, 72, 160, 0.35);
-    transition: transform $dur-fast ease-out, filter $dur-fast ease-out;
-
-    &:hover:not(:disabled) { filter: brightness(1.08); transform: scale(1.08); }
-    &:active:not(:disabled) { transform: scale(0.94); }
-    &:disabled { cursor: default; opacity: 0.35; }
-    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
-  }
 }
 
 .garden-dialog {
@@ -110,4 +55,4 @@
 }
 
 // The pills leave the top centre to the zone switcher.
-.garden-ui .a-hud__pills { max-width: calc(50% - 8rem); }
+.garden-ui .a-hud__pills { max-width: calc(50% - 10rem); }

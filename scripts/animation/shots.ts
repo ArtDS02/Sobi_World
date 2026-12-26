@@ -12,6 +12,7 @@ import { PNG } from 'pngjs';
 import { decode, encode } from '../anim-review/lib/png';
 import { contactSheet, type Cell } from '../anim-review/lib/sheet';
 import { startServer } from '../anim-review/lib/server';
+import { V6_TRACKS, type V6Id } from '../../content/schemas/adventure/v6';
 import { frameAt, openBrowser, openLab, prepare } from '../anim-review/lib/session';
 
 const arg = (n: string, d = ''): string => {
@@ -38,16 +39,18 @@ const cut = (png: Buffer): Buffer => {
 const skills = new Map((JSON.parse(readFileSync('content/adventure/skills.json', 'utf8')) as { skills: { id: string; type: string; target: string }[] }).skills.map((s) => [s.id, s]));
 
 mkdirSync(out, { recursive: true });
-const srv = await startServer('shots', Number(arg('port', '5196')));
+const port = Number(arg('port', '5196'));
+const srv = await startServer('shots-' + port, port); // per-port cache: parallel runs must not wipe each other's Vite cache
 const { browser } = await openBrowser(process.argv.includes('--gpu'));
 try {
   for (const id of ids) {
     const sk = skills.get(id);
-    if (!sk) throw new Error(`unknown skill ${id}`);
-    const enemy = sk.type === 'enemy';
+    const track = V6_TRACKS.get(id as V6Id);
+    if (!sk && !track) throw new Error(`unknown skill ${id}`);
+    const enemy = track ? (track.n >= 51 && track.n <= 122) || !!track.card.original?.startsWith('skill_e_') : sk!.type === 'enemy';
     // Same shape as scripts/anim-review/lib/cases.ts: enough units on each side for single, row and ally targets.
     const config = {
-      skill: id, allies: 3, foes: enemy ? 2 : 3, crit: false, ko: false, fast: false, reduce: false, reaction: '', phase: false, win: false, corruption: 0, fromEnemy: enemy,
+      skill: track ? '' : id, v6: track ? id : '', allies: 3, foes: enemy ? 2 : 3, crit: false, ko: false, fast: false, reduce: false, reaction: '', phase: false, win: false, corruption: 0, fromEnemy: enemy,
       ...(enemy ? { attacker: 'enemy_forest_wolf', target: 'pig_knight' } : { attacker: 'pig_knight', target: 'enemy_forest_wolf' }),
     };
     const lab = await openLab(browser, srv.base, `shots-${id}`, mode ? `&vfx3d=${mode}` : '');

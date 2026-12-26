@@ -1,20 +1,27 @@
 // The plaza on screen (spec §3.1, decision 025): a painted sky island with the five doors. No character walks here: a
-// click on a door (its building or its name plank) goes in; hovering one swells it, wakes its plank and shows its name or
-// what it still needs. Draws only — the doors' state and the trip to an Area come from the app through WorldHost, so the
-// scene never reaches the store or another Area. What moves by itself lives in PlazaAmbient, the evening light in PlazaLight.
+// click on a door (its building or its name plank) goes in; hovering one lights its outline (DoorGlow);
+// a closed one says shortly why. Draws only — the doors' state and the trip to an Area come from the app through WorldHost, so the
+// scene never reaches the store or another Area. What moves by itself lives in PlazaAmbient and PlazaSea; light, weather and
+// wind are the environment kit's (ui/world/env), the season's art PlazaSeason's.
 import * as Phaser from 'phaser';
 import type { PlazaLayout, PlazaPlacement } from '../../../../content/schemas/plaza/layout';
 import type { AssetRegistry } from '../../../core/assets/registry';
 import { followContactShadow } from '../../../ui/world/contactShadow';
-import { fitCamera } from '../../../ui/world/fitCamera';
+import { EnvKit } from '../../../ui/world/env/envKit';
 import type { WorldHost } from '../../../ui/world/host';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { ensureSoftTextures } from '../../../ui/world/softTextures';
 import { areaIconId } from '../logic/art';
-import { portalPrompt, stationDoorId, type PortalView } from '../logic/portals';
+import { stationDoorId, type PortalView } from '../logic/portals';
+import { t } from '../../../i18n/format';
+import { vi } from '../../../i18n/vi';
+import { DoorGlow } from './DoorGlow';
 import { paintGround } from './GroundPainter';
 import { PlazaAmbient, type DrawnPlacement } from './PlazaAmbient';
-import { PlazaLight } from './PlazaLight';
+import { plazaCamera } from './plazaCamera';
+import { PlazaSea } from './PlazaSea';
+import { PlazaSeason } from './PlazaSeason';
+import { dressPlaza } from './plazaEnv';
 import { PLAZA_VIEW } from './plazaView';
 
 export const PLAZA_SCENE_KEY = 'plaza';
@@ -34,7 +41,10 @@ type Pointed = (pointer: Phaser.Input.Pointer, obj: Phaser.GameObjects.GameObjec
 
 export class PlazaScene extends Phaser.Scene {
   private ambient!: PlazaAmbient;
-  private light!: PlazaLight;
+  private env!: EnvKit;
+  private season!: PlazaSeason;
+  private sea: PlazaSea | null = null;
+  private glow!: DoorGlow;
   private readonly drawnAll: DrawnPlacement[] = [];
   private readonly doorArt = new Map<string, Phaser.GameObjects.Image>();
   private readonly doorShadows = new Map<string, { image: Phaser.GameObjects.Image; reach: number }>();
@@ -51,8 +61,10 @@ export class PlazaScene extends Phaser.Scene {
 
   create() {
     const { layout } = this.deps;
-    fitCamera(this, layout.designSize);
+    this.fit();
     ensureSoftTextures(this);
+    this.season = new PlazaSeason(this, this.deps.assets);
+    this.glow = new DoorGlow(this);
     this.painted = this.showBackdrop();
     if (!this.painted) paintGround(this, layout);
     layout.placements.forEach((p) => this.drawPlacement(p));
@@ -68,7 +80,8 @@ export class PlazaScene extends Phaser.Scene {
       },
       this.drawnAll,
     );
-    this.light = new PlazaLight(this, layout.designSize, () => this.deps.host.now(), (level) => this.ambient.setLampLevel(level.lights));
+    this.env = dressPlaza(this, this.deps.host, this.drawnAll);
+    this.season.set(this.deps.host.env().season);
     const over: Pointed = (_p, obj) => this.hover(this.doorOf(obj));
     const out: Pointed = (_p, obj) => {
       if (this.doorOf(obj) === this.hovered) this.hover(null);
@@ -80,15 +93,14 @@ export class PlazaScene extends Phaser.Scene {
     this.input.on(Phaser.Input.Events.GAMEOBJECT_OVER, over);
     this.input.on(Phaser.Input.Events.GAMEOBJECT_OUT, out);
     this.input.on(Phaser.Input.Events.GAMEOBJECT_DOWN, down);
-    this.events.on(Phaser.Scenes.Events.WAKE, () => {
-      this.syncDoors(true);
-      this.light.refresh(true);
-    });
+    this.events.on(Phaser.Scenes.Events.WAKE, () => this.syncDoors(true));
     this.events.on(Phaser.Scenes.Events.SLEEP, () => this.hover(null));
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.hover(null);
       this.ambient.destroy();
-      this.light.destroy();
+      this.env.destroy();
+      this.sea?.destroy();
+      this.glow.destroy();
     });
     this.syncDoors(true);
     this.deps.ready();
@@ -96,7 +108,28 @@ export class PlazaScene extends Phaser.Scene {
 
   override update(_time: number, delta: number) {
     this.syncDoors();
+    const { host } = this.deps;
+    const calm = host.reduceMotion();
     this.ambient.update(delta);
+    const env = host.env();
+    this.ambient.setButterflies(env.season !== 'winter' && env.weather !== 'rainy' && env.weather !== 'snowy');
+    this.season.set(env.season);
+    this.env.update(delta);
+    this.sea?.update(calm || host.effects() === 'off' ? 0 : delta, calm || host.effects() !== 'full' ? 0 : 1);
+    this.glow.update(delta, calm);
+  }
+
+  /** The painting fills the window, now and on every resize (plazaCamera.ts). */
+  private fit() {
+    const { backdrop, designSize } = this.deps.layout;
+    const art = backdrop?.at ?? { x: 0, y: 0, width: designSize.width, height: designSize.height };
+    const apply = () => {
+      const { zoom, view } = plazaCamera(this.scale.width, this.scale.height, art);
+      this.cameras.main.setZoom(zoom).centerOn(view.x + view.width / 2, view.y + view.height / 2);
+    };
+    apply();
+    this.scale.on(Phaser.Scale.Events.RESIZE, apply);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off(Phaser.Scale.Events.RESIZE, apply));
   }
 
   /** Final art of `id` is loaded (not a placeholder of the manifest). */
@@ -105,7 +138,7 @@ export class PlazaScene extends Phaser.Scene {
     return entry !== undefined && entry.status !== 'placeholder' && this.textures.exists(textureKey(id));
   }
 
-  /** The owner's painted island over the whole frame, and flat colours round it for a window of another shape. */
+  /** The owner's painted island; past its sheet (a window wider than 21:9) its mirror image on either side, then flat colours. */
   private showBackdrop(): boolean {
     const b = this.deps.layout.backdrop;
     if (!b || !this.hasArt(b.art)) return false;
@@ -117,7 +150,14 @@ export class PlazaScene extends Phaser.Scene {
     band(-far, height, width + far * 2, far, b.below);
     band(-far, 0, far, height, b.sides);
     band(width, 0, far, height, b.sides);
-    this.add.image(0, 0, textureKey(b.art)).setOrigin(0, 0).setDisplaySize(width, height).setDepth(PLAZA_VIEW.groundDepth);
+    const at = b.at ?? { x: 0, y: 0, width, height };
+    const sheets = [-1, 0, 1].map((side) =>
+      this.add.image(at.x + side * at.width, at.y, textureKey(b.art)).setOrigin(0, 0).setDisplaySize(at.width, at.height).setFlipX(side !== 0).setDepth(PLAZA_VIEW.groundDepth));
+    this.sea = b.at ? new PlazaSea(this, at, PLAZA_VIEW.groundDepth + 0.5) : null;
+    this.season.track(b.art, (key) => {
+      for (const s of sheets) s.setTexture(key).setDisplaySize(at.width, at.height);
+      this.sea?.setSheet(key);
+    });
     return true;
   }
 
@@ -148,8 +188,11 @@ export class PlazaScene extends Phaser.Scene {
       img.setScale(sx, sy ?? sx);
     }
     if (art !== p.id) img.setScale(img.scaleX * (PLAZA_VIEW.fallbackScale[art] ?? 1), img.scaleY * (PLAZA_VIEW.fallbackScale[art] ?? 1));
+    // Seasonal files have the same canvas: size, hit area and shadow stay.
+    this.season.track(art, (k) => void img.setTexture(this.textures.exists(k) ? k : FALLBACK_PROP_KEY));
     img.setFlipX(p.flipX ?? false).setAngle(p.rotation ?? 0);
     img.setDepth(p.y * height);
+    if (p.sign) img.setDepth(Math.max(img.depth, (this.doorArt.get(p.sign)?.depth ?? 0) + 0.5)); // a plank is never cut by its building
     const reach = PLAZA_VIEW.contact.reach[art];
     if (reach !== undefined && this.hasArt(art)) {
       const shadow = this.add.image(img.x, img.y, FALLBACK_PROP_KEY).setDepth(img.depth - 0.01).setFlipX(img.flipX).setAngle(img.angle);
@@ -187,7 +230,7 @@ export class PlazaScene extends Phaser.Scene {
       img.setTint(open ? 0xffffff : PLAZA_VIEW.closedTint);
       this.doorBadges.get(portal)?.setVisible(!open);
     }
-    if (this.hovered) this.showPrompt(this.hovered); // the hint follows the door's new state
+    if (this.hovered) this.showReason(this.hovered);
   }
 
   private doorOf(obj: Phaser.GameObjects.GameObject): string | null {
@@ -195,15 +238,15 @@ export class PlazaScene extends Phaser.Scene {
     return typeof door === 'string' ? door : null;
   }
 
-  /** The pointer is over a door (or left it): the building swells a little, its plank bounces, the hint shows. */
+  /** The pointer is over a door (or left it): the building's outline lights up, it swells a little, its plank bounces. */
   private hover(door: string | null) {
     if (door === this.hovered) return;
     this.swell(this.hovered, false);
     this.hovered = door;
     this.swell(door, !this.deps.host.reduceMotion());
     this.ambient?.setNear(door);
-    if (door) this.showPrompt(door);
-    else this.deps.host.setPrompt(null);
+    this.glow.show(door, door ? this.doorArt.get(door) : undefined, door !== null && this.isOpen(door));
+    this.showReason(door);
   }
 
   private swell(door: string | null, on: boolean) {
@@ -225,21 +268,27 @@ export class PlazaScene extends Phaser.Scene {
     });
   }
 
-  private showPrompt(door: string) {
-    const view = this.deps.portals().get(door);
-    if (!view) return this.deps.host.setPrompt(null);
-    const prompt = portalPrompt(view);
-    const img = this.doorArt.get(door);
+  private isOpen(door: string): boolean {
+    return this.deps.portals().get(door)?.status === 'open';
+  }
+
+  /** A closed door says in one line why; an open one says nothing (its glow is enough). */
+  private showReason(door: string | null) {
+    const view = door ? this.deps.portals().get(door) : undefined;
+    const img = door ? this.doorArt.get(door) : undefined;
+    if (!view || !img || view.status === 'open') return this.deps.host.setPrompt(null);
     const cam = this.cameras.main;
-    const anchor = img
-      ? { x: (img.x - cam.worldView.x) * cam.zoom, y: (img.getBounds().y - cam.worldView.y) * cam.zoom }
-      : undefined;
-    this.deps.host.setPrompt({ control: null, title: prompt.title, lines: prompt.lines, ...(prompt.action ? {} : { disabled: true }), ...(anchor ? { anchor } : {}) });
+    const anchor = { x: (img.x - cam.worldView.x) * cam.zoom, y: (img.getBounds().y - cam.worldView.y) * cam.zoom };
+    const title = view.status === 'soon' ? vi.plaza.soon : (view.conditions.join(' · ') || t(vi.plaza.locked, { name: view.name }));
+    this.deps.host.setPrompt({ control: null, title, lines: [], disabled: true, anchor });
   }
 
   private useDoor(portal: string) {
     const view = this.deps.portals().get(portal);
-    if (view?.status !== 'open') return this.deps.host.denied();
+    if (view?.status !== 'open') {
+      this.showReason(portal);
+      return this.deps.host.denied();
+    }
     this.hover(null);
     this.deps.host.go(view.areaId);
   }

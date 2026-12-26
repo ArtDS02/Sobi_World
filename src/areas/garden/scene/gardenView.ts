@@ -36,6 +36,8 @@ export const GARDEN_VIEW = {
   buildingShadowReach: 0.34,
   /** A watered bed of a skin: the same bed as the dry one, a little darker (one skin = one bed shape, owner review 2026-11-16). */
   skinWetTint: 0xc8bcb2,
+  /** Dry soil under the rain: darker, though not yet watered. */
+  rainSoilTint: 0xd6ccc6,
   /** The shared crop drawing scale. Crop art has no soil: the bed supplies it. */
   cropScale: 0.86,
   /**
@@ -115,6 +117,16 @@ export const GARDEN_VIEW = {
   zoneTints: [0xffffff, 0xfff1d2, 0xffe6d2, 0xe4f5e0, 0xfff6b8, 0xe0d4a8, 0xffd3dc, 0xffddb0, 0xe0e3f8, 0xc4e8f0],
   /** Garden life (decision 029): Farm animals strolling the path around the field. */
   life: {
+    /** Flowers painted on the backdrop that butterflies visit besides the crops. */
+    flowers: [
+      { x: 430, y: 548 },
+      { x: 794, y: 580 },
+      { x: 1016, y: 588 },
+      { x: 1278, y: 582 },
+      { x: 590, y: 690 },
+      { x: 1190, y: 690 },
+      { x: 150, y: 170 },
+    ],
     path: [
       { x: 385, y: 222 },
       { x: 1492, y: 222 },
@@ -149,7 +161,7 @@ export const GARDEN_VIEW = {
     fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
     color: '#7a4f2a',
   },
-  badge: { fontPx: 28, color: '#ffffff', background: '#e0654f', readyBackground: '#4aa86b' },
+  badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x4aa86b },
   /** Hover: buildings swell a touch (plots do not: owner's ask). */
   hover: { swell: 1.04, ms: 140 },
 } as const;

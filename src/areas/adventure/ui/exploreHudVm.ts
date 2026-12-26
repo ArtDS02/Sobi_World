@@ -10,9 +10,9 @@ export type HpTone = 'high' | 'mid' | 'low';
 /** The health ring: above 50% green, 25–50% orange, below 25% red. */
 export const hpTone = (percent: number): HpTone => (percent > 50 ? 'high' : percent >= 25 ? 'mid' : 'low');
 
-/** The shared Area HUD's pieces on each screen: the exploration screen has no wallet pill (the chip shows what comes in) and no nav (its Menu holds the way out), the fight has no nav. */
+/** The shared Area HUD's pieces on each screen: the exploration screen has no wallet pill (the chip shows what comes in) and no nav (its Menu holds the way out), the fight has neither: the top row is the turn bar's. */
 export function hudSections(exploring: boolean, inBattle: boolean): { pills: boolean; nav: boolean } {
-  return { pills: !exploring, nav: !inBattle && !exploring };
+  return { pills: !exploring && !inBattle, nav: !inBattle && !exploring };
 }
 
 export interface CoinTrack {

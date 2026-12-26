@@ -1,6 +1,6 @@
 // The Adventure on screen (spec §3): at the camp and in a battle, the zone's picture behind the DOM screens; on a trip, the area itself —
-// its ground, props, decorations and things dressed with depth (mapDepth.ts), the enemy groups standing and breathing, the teleport gates
-// (open, or locked behind the guardian; walking into an open one lands in the next area), and the party walking with the keys, the camera
+// its ground, props, decorations and things dressed with depth (mapDepth.ts), the enemy groups standing and breathing, the ways
+// out (open, or barred by the guardian; walking into an open one leads to the next area), and the party walking with the keys, the camera
 // easing after them (decision 045, 046, 047). The scene reads a plain state from the UI and reports what the walker does (stops, touches
 // a thing or a group in reach and presses the interact key, walks into an exit); it never reaches the store.
 import * as Phaser from 'phaser';
@@ -11,7 +11,8 @@ import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { isLateArt } from '../../../ui/world/lateArt';
 import { showArt, warmArena } from './arenaArt';
 import { AB, MAPS, type AreaMap } from '../logic/config/content';
-import { guardCells } from '../logic/guards';
+import { standingBodies } from '../logic/foeBody';
+import { exitAt } from '../logic/ground';
 import { distanceToThing, thingsOf, walkableOf } from '../logic/maps';
 import { BATTLE_SCENE_KEY } from './battle/BattleScene';
 
@@ -50,9 +51,8 @@ export interface AdventureSceneDeps {
 
 const MOVE_EVERY_MS = 3000;
 const REST_SAVE_MS = 600;
-/** The teleport through a gate: the party dissolves into light, the screen flashes, then the next area fades in (ms). */
-const WARP_MS = 520;
-const ARRIVE_MS = 520;
+/** Frames an area has been drawn whole before the scene says so. */
+const SETTLED_FRAMES = 3;
 
 export class AdventureScene extends Phaser.Scene {
   private backdrop!: Phaser.GameObjects.Image;
@@ -73,9 +73,8 @@ export class AdventureScene extends Phaser.Scene {
   private foe: string | null = null;
   private exitLock = false;
   private texturesChanged = false;
-  /** A teleport under way: when it started and the gate it goes through; the moment the party arrived somewhere. */
-  private warp: { at: number; exitId: string; pos: { x: number; y: number; facing: 'up' | 'down' | 'left' | 'right' } } | null = null;
-  private arrivedAt = -Infinity;
+  /** Frames in a row the area has been drawn whole. */
+  private whole = 0;
   /** The cover the party stands under (decision 045). */
   private coverIn: string | null = null;
   private builtCorruption = -1;
@@ -109,6 +108,10 @@ export class AdventureScene extends Phaser.Scene {
       // Asleep (the Adventure is left): a diorama gives its GPU share back and is built again on waking.
       if (this.mapRenderer.suspend()) this.map = null;
     };
+    // A window of another size: the painting behind the camp or a fight is fitted again (it left a bare strip at the side).
+    const refit = () => (this.backdropId = '\0');
+    this.scale.on(Phaser.Scale.Events.RESIZE, refit);
+    this.offs.push(() => this.scale.off(Phaser.Scale.Events.RESIZE, refit));
     runStage();
     this.events.on(Phaser.Scenes.Events.WAKE, runStage);
     this.events.on(Phaser.Scenes.Events.SLEEP, sleepStage);
@@ -136,7 +139,7 @@ export class AdventureScene extends Phaser.Scene {
 
   private useFocus() {
     const s = this.deps.read();
-    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || this.warp || !this.sys.isActive()) return;
+    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || !this.sys.isActive()) return;
     // A group comes before a thing: the party only reaches one when right against it.
     if (this.foe) this.deps.report.engage(this.foe, this.walker.position);
     else if (this.focus) this.deps.report.use(this.focus, this.walker.position);
@@ -145,6 +148,7 @@ export class AdventureScene extends Phaser.Scene {
   private showBackdrop(s: AdventureSceneState | null) {
     this.mapRenderer.hide();
     this.map = null;
+    this.whole = 0;
     const cam = this.cameras.main;
     cam.removeBounds();
     cam.setBackgroundColor('rgba(0,0,0,0)');
@@ -173,9 +177,9 @@ export class AdventureScene extends Phaser.Scene {
 
   private ground(s: AdventureSceneState, map: AreaMap): Walkable {
     const shut = map.exits.filter((e) => !s.exits.find((x) => x.id === e.id)?.open);
-    const guards = guardCells(map, s.groups, this.walker.position); // Blocks like a locked exit (decision 103).
-    const gates = `${s.openedGates.join(',')}|${shut.map((e) => e.id).join(',')}|${guards.map((c) => `${c.x}.${c.y}`).join(',')}`;
-    if (!this.walk || this.walk.gates !== gates) this.walk = { gates, ground: walkableOf(map, new Set(s.openedGates), [...shut, ...guards]) };
+    const foes = standingBodies(map, s.groups, this.walker.position);
+    const gates = `${s.openedGates.join(',')}|${shut.map((e) => e.id).join(',')}|${[...foes].map(([id, r]) => `${id}.${r.length}`).join(',')}`;
+    if (!this.walk || this.walk.gates !== gates) this.walk = { gates, ground: walkableOf(map, new Set(s.openedGates), shut, [...foes.values()].flat()) };
     return this.walk.ground;
   }
 
@@ -197,37 +201,25 @@ export class AdventureScene extends Phaser.Scene {
     if (this.map?.id !== map.id || this.texturesChanged || s.corruption !== this.builtCorruption) this.enterMap(s, map);
     this.texturesChanged = false;
     if (s.placeKey !== this.placeKey) {
-      const arrived = this.placeKey !== '';
       this.placeKey = s.placeKey;
       this.mapRenderer.snapCamera();
       this.walker.place(s.pos);
       this.saved = { x: s.pos.x, y: s.pos.y };
       this.exitLock = true;
-      this.warp = null;
-      // Arriving in another area (a gate or a portal): the area fades in out of the light.
-      if (arrived && !this.deps.reduceMotion()) {
-        this.arrivedAt = time;
-        this.cameras.main.fadeIn(ARRIVE_MS, 255, 255, 255);
-      }
+      this.whole = 0;
     }
     this.walker.setFollowers(s.followers);
-    const still = s.paused || this.deps.paused() || this.warp !== null || !this.mapRenderer.ready();
+    const still = s.paused || this.deps.paused() || !this.mapRenderer.ready();
     const dir = still ? { x: 0, y: 0 } : inputVector(this.deps.input.held());
     this.walker.update(dir, delta, this.ground(s, map), s.leader === 'bi' ? 'chr_bi' : 'chr_so', !this.deps.reduceMotion());
-    // The party dissolves into the gate's light, or comes out of it.
-    const warpK = this.warp ? Math.min(1, (time - this.warp.at) / WARP_MS) : Math.max(0, 1 - (time - this.arrivedAt) / ARRIVE_MS);
-    this.mapRenderer.warp(warpK);
-    if (this.warp && time - this.warp.at >= WARP_MS) {
-      const w = this.warp;
-      this.warp = null;
-      this.deps.report.exit(w.exitId, w.pos);
-    }
     const pos = this.walker.position;
     // Under a cover not found yet: save the spot now, so the hidden place counts at once.
     const under = coverUnder(map, pos);
     if (under && under !== this.coverIn && !s.foundSecrets.includes(under) && !s.paused) this.deps.report.move(pos);
     this.coverIn = under;
     this.mapRenderer.frame(s, this.walker, time, delta);
+    this.whole = this.mapRenderer.settled() ? this.whole + 1 : 0;
+    if (this.whole === SETTLED_FRAMES) this.deps.report.settled?.(map.id);
     this.updateFoe(s, map);
     this.updateFocus(s, map);
     // The DOM layer over the map learns where the leader and the thing in reach are (B4).
@@ -264,21 +256,15 @@ export class AdventureScene extends Phaser.Scene {
 
   private updateExit(s: AdventureSceneState, map: AreaMap) {
     const pos = this.walker.position;
-    const exit = map.exits.find((e) => distanceToThing(map, pos, e) < map.tile * 0.3 && s.exits.find((x) => x.id === e.id)?.open);
-    if (!exit) {
+    const exit = exitAt(map, pos);
+    if (!exit || !s.exits.find((x) => x.id === exit.id)?.open) {
       this.exitLock = false;
       return;
     }
-    if (this.exitLock || s.paused || this.warp) return;
+    if (this.exitLock || s.paused) return;
     this.exitLock = true;
-    if (this.deps.reduceMotion()) {
-      this.deps.report.exit(exit.id, pos);
-      return;
-    }
-    // Into the gate: the light takes the party, the screen flashes white, then the next area (the report goes when it is over).
-    this.warp = { at: this.time.now, exitId: exit.id, pos };
-    this.cameras.main.flash(WARP_MS, 255, 255, 255, true);
-    this.deps.report.warp?.(exit.id);
+    // The sheet between the areas (ui/mapCurtain.ts) comes in from that side; the party moves on behind it.
+    this.deps.report.exit(exit.id, pos);
   }
 
   private saveNow(s: AdventureSceneState, delta: number) {

@@ -16,7 +16,7 @@
         "eva": 5,
         "crit": 3
       },
-      "skills": ["skill_e_vine_lash"],
+      "skills": ["skill_e_vine_lash", "skill_e_split_chestnut"],
       "exp": 1.1,
       "coins": 2,
       "drops": [{ "itemId": "item_forest_herb", "chance": 0.2, "min": 1, "max": 2 }],
@@ -39,7 +39,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_poison_spore"],
+      "skills": ["skill_e_poison_spore", "skill_e_buried_bloom"],
       "exp": 1.6,
       "coins": 2,
       "drops": [{ "itemId": "item_forest_herb", "chance": 0.16, "min": 1, "max": 2 }],
@@ -62,7 +62,7 @@
         "eva": 12,
         "crit": 8
       },
-      "skills": ["skill_e_spark_peck"],
+      "skills": ["skill_e_spark_peck", "skill_e_silent_thunder"],
       "exp": 1.6,
       "coins": 2,
       "drops": [{ "itemId": "item_forest_herb", "chance": 0.1, "min": 1, "max": 1 }],
@@ -85,7 +85,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_ember_bite"],
+      "skills": ["skill_e_ember_bite", "skill_e_ash_path"],
       "exp": 1.9,
       "coins": 3,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.12, "min": 1, "max": 1 }],
@@ -108,7 +108,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_bubble", "skill_e_soothe"],
+      "skills": ["skill_e_bubble", "skill_e_soothe", "skill_e_echo_wave"],
       "exp": 1.6,
       "coins": 3,
       "drops": [{ "itemId": "item_forest_herb", "chance": 0.16, "min": 1, "max": 2 }],
@@ -131,7 +131,7 @@
         "eva": 8,
         "crit": 8
       },
-      "skills": ["skill_e_shadow_bite"],
+      "skills": ["skill_e_shadow_bite", "skill_e_late_shadow"],
       "exp": 2.7,
       "coins": 4,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.24, "min": 1, "max": 2 }],
@@ -155,7 +155,7 @@
         "eva": 5,
         "crit": 5
       },
-      "skills": ["skill_e_tusk_charge", "skill_e_bark_skin"],
+      "skills": ["skill_e_tusk_charge", "skill_e_bark_skin", "skill_e_paving_stone"],
       "exp": 3.5,
       "coins": 5,
       "drops": [
@@ -182,7 +182,7 @@
         "eva": 10,
         "crit": 10
       },
-      "skills": ["skill_e_shadow_bite", "skill_e_howl"],
+      "skills": ["skill_e_shadow_bite", "skill_e_howl", "skill_e_lamp_eating_night"],
       "exp": 4.9,
       "coins": 6,
       "drops": [
@@ -209,13 +209,13 @@
         "eva": 5,
         "crit": 5
       },
-      "skills": ["skill_e_vine_lash", "skill_e_root_quake", "skill_e_corrupt_bloom"],
+      "skills": ["skill_e_vine_lash", "skill_e_root_quake", "skill_e_corrupt_bloom", "skill_e_hollow_cocoon"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_thorn_storm"],
+          "addSkills": ["skill_e_thorn_storm", "skill_e_upturned_roots"],
           "statuses": [{ "status": "atkUp", "turns": 3 }]
         }
       ],
@@ -245,7 +245,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_offbeat_clamp"],
       "exp": 5.4,
       "coins": 4,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.12, "min": 1, "max": 2 }],
@@ -268,7 +268,7 @@
         "eva": 14,
         "crit": 10
       },
-      "skills": ["skill_e_dive", "skill_e_spark_peck"],
+      "skills": ["skill_e_dive", "skill_e_spark_peck", "skill_e_storm_needle"],
       "exp": 5.7,
       "coins": 4,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.08, "min": 1, "max": 1 }],
@@ -291,7 +291,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_lava_spit"],
+      "skills": ["skill_e_lava_spit", "skill_e_twin_wick"],
       "exp": 5.9,
       "coins": 4,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.16, "min": 1, "max": 2 }],
@@ -314,7 +314,7 @@
         "eva": 5,
         "crit": 5
       },
-      "skills": ["skill_e_frost_breath", "skill_e_soothe"],
+      "skills": ["skill_e_frost_breath", "skill_e_soothe", "skill_e_rising_well"],
       "exp": 5.7,
       "coins": 4,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.1, "min": 1, "max": 2 }],
@@ -338,7 +338,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_iron_shell", "skill_e_boulder_toss"],
+      "skills": ["skill_e_rock_slam", "skill_e_iron_shell", "skill_e_boulder_toss", "skill_e_bottomless_sink"],
       "exp": 10.5,
       "coins": 7,
       "drops": [
@@ -365,7 +365,7 @@
         "eva": 5,
         "crit": 8
       },
-      "skills": ["skill_e_thunder_charge", "skill_e_dive"],
+      "skills": ["skill_e_thunder_charge", "skill_e_dive", "skill_e_slack_thunder"],
       "exp": 12.2,
       "coins": 8,
       "drops": [
@@ -392,11 +392,15 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_ember_bite", "skill_e_magma_breath", "skill_e_dragon_roar"],
+      "skills": ["skill_e_ember_bite", "skill_e_magma_breath", "skill_e_dragon_roar", "skill_e_ash_choke"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
-        { "hpBelow": 0.5, "addSkills": ["skill_e_meteor"], "statuses": [{ "status": "matkUp", "turns": 3 }] }
+        {
+          "hpBelow": 0.5,
+          "addSkills": ["skill_e_meteor", "skill_e_star_kiln"],
+          "statuses": [{ "status": "matkUp", "turns": 3 }]
+        }
       ],
       "exp": 92.4,
       "coins": 72,
@@ -424,7 +428,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_stone_guard", "skill_e_sand_veil"],
+      "skills": ["skill_e_rock_slam", "skill_e_stone_guard", "skill_e_sand_veil", "skill_e_stone_tomb"],
       "exp": 15.9,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -447,7 +451,7 @@
         "eva": 12,
         "crit": 10
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_glare", "skill_e_gap_lamp"],
       "exp": 15.9,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -471,7 +475,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_curse"],
+      "skills": ["skill_e_wraith_touch", "skill_e_curse", "skill_e_ink_smother"],
       "exp": 17,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -494,7 +498,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_idol_flame", "skill_e_lava_spit"],
+      "skills": ["skill_e_idol_flame", "skill_e_lava_spit", "skill_e_fire_debt"],
       "exp": 18.1,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_rune", "chance": 0.012, "min": 1, "max": 1 }],
@@ -518,7 +522,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_curse", "skill_e_wraith_touch", "skill_e_doom_mark"],
+      "skills": ["skill_e_curse", "skill_e_wraith_touch", "skill_e_doom_mark", "skill_e_bottomless_jar"],
       "statusImmune": ["doom"],
       "exp": 24.3,
       "coins": 16,
@@ -546,13 +550,19 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_bronze_crush", "skill_e_stone_guard", "skill_e_doom_mark", "skill_e_spike_volley"],
+      "skills": [
+        "skill_e_bronze_crush",
+        "skill_e_stone_guard",
+        "skill_e_doom_mark",
+        "skill_e_spike_volley",
+        "skill_e_iron_rain"
+      ],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_seal_quake"],
+          "addSkills": ["skill_e_seal_quake", "skill_e_cracked_bell"],
           "statuses": [{ "status": "defUp", "turns": 3 }],
           "element": "EARTH"
         }
@@ -583,7 +593,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_bubble", "skill_e_iron_shell", "skill_e_tide_slap"],
+      "skills": ["skill_e_bubble", "skill_e_iron_shell", "skill_e_tide_slap", "skill_e_salt_crack"],
       "exp": 16.2,
       "coins": 10,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -606,7 +616,7 @@
         "eva": 14,
         "crit": 10
       },
-      "skills": ["skill_e_dive", "skill_e_spark_peck"],
+      "skills": ["skill_e_dive", "skill_e_spark_peck", "skill_e_lightning_rod"],
       "exp": 15.6,
       "coins": 10,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.2, "min": 1, "max": 1 }],
@@ -629,7 +639,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_bubble", "skill_e_frost_breath", "skill_e_whirlpool"],
+      "skills": ["skill_e_bubble", "skill_e_frost_breath", "skill_e_whirlpool", "skill_e_salt_reef"],
       "exp": 16.2,
       "coins": 10,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.2, "min": 1, "max": 1 }],
@@ -652,7 +662,7 @@
         "eva": 10,
         "crit": 5
       },
-      "skills": ["skill_e_rune_beam", "skill_e_soothe", "skill_e_halo_burst"],
+      "skills": ["skill_e_rune_beam", "skill_e_soothe", "skill_e_halo_burst", "skill_e_dawn_glass"],
       "exp": 15.6,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.15, "min": 1, "max": 1 }],
@@ -675,7 +685,12 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "skills": [
+        "skill_e_wraith_touch",
+        "skill_e_shadow_bite",
+        "skill_e_small_void",
+        "skill_e_forgotten_echo"
+      ],
       "exp": 16.8,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.15, "min": 1, "max": 1 }],
@@ -700,7 +715,13 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_bubble", "skill_e_shield_bash"],
+      "skills": [
+        "skill_e_metal_claw",
+        "skill_e_iron_shell",
+        "skill_e_bubble",
+        "skill_e_shield_bash",
+        "skill_e_rust_mail"
+      ],
       "exp": 26.4,
       "coins": 17,
       "drops": [
@@ -727,13 +748,13 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_bubble", "skill_e_frost_breath", "skill_e_curse"],
+      "skills": ["skill_e_bubble", "skill_e_frost_breath", "skill_e_curse", "skill_e_buried_sound"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_doom_mark"],
+          "addSkills": ["skill_e_doom_mark", "skill_e_hanging_sea"],
           "statuses": [{ "status": "atkUp", "turns": 3 }],
           "element": "DARK"
         }
@@ -765,7 +786,7 @@
         "eva": 5,
         "crit": 5
       },
-      "skills": ["skill_e_tusk_charge", "skill_e_bark_skin"],
+      "skills": ["skill_e_tusk_charge", "skill_e_bark_skin", "skill_e_gem_mud"],
       "exp": 3.5,
       "coins": 5,
       "drops": [
@@ -792,7 +813,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_iron_shell"],
+      "skills": ["skill_e_rock_slam", "skill_e_iron_shell", "skill_e_thin_strata"],
       "exp": 10.5,
       "coins": 7,
       "drops": [
@@ -818,7 +839,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_stone_guard"],
+      "skills": ["skill_e_rock_slam", "skill_e_stone_guard", "skill_e_stone_tomb"],
       "exp": 15.9,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -842,7 +863,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_bubble", "skill_e_iron_shell"],
+      "skills": ["skill_e_bubble", "skill_e_iron_shell", "skill_e_rain_bubble"],
       "exp": 16.2,
       "coins": 10,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -866,7 +887,12 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "skills": [
+        "skill_e_wraith_touch",
+        "skill_e_shadow_bite",
+        "skill_e_fading_lamp",
+        "skill_e_lamp_eating_night"
+      ],
       "exp": 16.2,
       "coins": 10,
       "drops": [{ "itemId": "item_beast_fang", "chance": 0.2, "min": 1, "max": 1 }],
@@ -890,7 +916,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_bubble", "skill_e_tide_slap", "skill_e_whirlpool"],
+      "skills": ["skill_e_bubble", "skill_e_tide_slap", "skill_e_whirlpool", "skill_e_three_gates"],
       "exp": 32.7,
       "coins": 21,
       "drops": [
@@ -916,7 +942,7 @@
         "eva": 14,
         "crit": 10
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_hollow_bell", "skill_e_oath_chain"],
       "exp": 14.8,
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -940,7 +966,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_shield_bash"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_shield_bash", "skill_e_moon_mirror"],
       "exp": 31.1,
       "coins": 20,
       "drops": [
@@ -966,7 +992,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_hollow_bell", "skill_e_bell_garden"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -990,7 +1016,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare", "skill_e_skewed_eclipse"],
       "exp": 52.4,
       "coins": 34,
       "drops": [
@@ -1017,7 +1043,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare", "skill_e_late_dawn"],
       "exp": 42.2,
       "coins": 27,
       "drops": [
@@ -1043,7 +1069,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_chipped_halo"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1067,13 +1093,13 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare", "skill_e_shadowless_hall"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_halo_burst"],
+          "addSkills": ["skill_e_halo_burst", "skill_e_shadow_chapel"],
           "statuses": [{ "status": "atkUp", "turns": 3 }]
         }
       ],
@@ -1103,7 +1129,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_hollow_sunbeam", "skill_e_late_dawn"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1126,7 +1152,7 @@
         "eva": 14,
         "crit": 10
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_ink_smother", "skill_e_late_shadow"],
       "exp": 25,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1149,7 +1175,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_ember_bite", "skill_e_lava_spit"],
+      "skills": ["skill_e_ember_bite", "skill_e_lava_spit", "skill_e_hungry_coal", "skill_e_dying_lantern"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1173,7 +1199,13 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "skills": [
+        "skill_e_wraith_touch",
+        "skill_e_shadow_bite",
+        "skill_e_curse",
+        "skill_e_cold_fire",
+        "skill_e_ownerless_veil"
+      ],
       "exp": 52.4,
       "coins": 34,
       "drops": [
@@ -1199,7 +1231,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_broken_ring", "skill_e_empty_beat"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1222,7 +1254,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_gap_lamp", "skill_e_shadowless_hall"],
       "exp": 26.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1246,7 +1278,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse", "skill_e_paired_rift"],
       "exp": 42.2,
       "coins": 27,
       "drops": [
@@ -1273,13 +1305,13 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse", "skill_e_borrowed_dream"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_doom_mark"],
+          "addSkills": ["skill_e_doom_mark", "skill_e_sky_rift"],
           "statuses": [{ "status": "atkUp", "turns": 3 }]
         }
       ],
@@ -1309,7 +1341,7 @@
         "eva": 10,
         "crit": 5
       },
-      "skills": ["skill_e_vine_lash", "skill_e_poison_spore"],
+      "skills": ["skill_e_vine_lash", "skill_e_poison_spore", "skill_e_shield_thorns"],
       "exp": 25,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1332,7 +1364,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_space_knot", "skill_e_void_vine"],
       "exp": 25.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1355,7 +1387,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_bubble", "skill_e_tide_slap"],
+      "skills": ["skill_e_bubble", "skill_e_tide_slap", "skill_e_puddle_face"],
       "exp": 26.9,
       "coins": 16,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
@@ -1379,11 +1411,15 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge", "skill_e_stolen_thunder"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
-        { "hpBelow": 0.5, "addSkills": ["skill_e_howl"], "statuses": [{ "status": "atkUp", "turns": 3 }] }
+        {
+          "hpBelow": 0.5,
+          "addSkills": ["skill_e_howl", "skill_e_fog_lightning"],
+          "statuses": [{ "status": "atkUp", "turns": 3 }]
+        }
       ],
       "exp": 225,
       "coins": 150,
@@ -1412,7 +1448,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge", "skill_e_lightning_scales"],
       "exp": 40.9,
       "coins": 26,
       "drops": [
@@ -1438,7 +1474,7 @@
         "eva": 8,
         "crit": 6
       },
-      "skills": ["skill_e_bubble", "skill_e_tide_slap"],
+      "skills": ["skill_e_bubble", "skill_e_tide_slap", "skill_e_rain_bubble", "skill_e_buried_sound"],
       "exp": 20.2,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1461,7 +1497,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_fossil_dust"],
       "exp": 20.2,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1484,7 +1520,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_spark_peck", "skill_e_dive"],
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_leaking_net", "skill_e_stolen_thunder"],
       "exp": 21,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1507,7 +1543,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_rust_nail", "skill_e_broken_saw"],
       "exp": 21,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1530,7 +1566,7 @@
         "eva": 10,
         "crit": 5
       },
-      "skills": ["skill_e_spark_peck", "skill_e_dive"],
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_slack_thunder", "skill_e_lightning_rod"],
       "exp": 19.5,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1554,7 +1590,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge", "skill_e_fog_lightning"],
       "exp": 33,
       "coins": 21,
       "drops": [
@@ -1580,7 +1616,7 @@
         "eva": 10,
         "crit": 5
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_dawn_glass", "skill_e_chipped_halo"],
       "exp": 19.5,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1604,7 +1640,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss", "skill_e_fossil_dust"],
       "exp": 40.9,
       "coins": 26,
       "drops": [
@@ -1631,7 +1667,12 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "skills": [
+        "skill_e_rock_slam",
+        "skill_e_tusk_charge",
+        "skill_e_boulder_toss",
+        "skill_e_bottomless_sink"
+      ],
       "exp": 33,
       "coins": 21,
       "drops": [
@@ -1657,7 +1698,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_rust_nail", "skill_e_rust_mail"],
       "exp": 21,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1680,7 +1721,7 @@
         "eva": 10,
         "crit": 5
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_paving_stone", "skill_e_gem_mud"],
       "exp": 19.5,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1703,7 +1744,12 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_vine_lash", "skill_e_poison_spore"],
+      "skills": [
+        "skill_e_vine_lash",
+        "skill_e_poison_spore",
+        "skill_e_sweet_roots",
+        "skill_e_faded_mushrooms"
+      ],
       "exp": 20.2,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
@@ -1727,13 +1773,18 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "skills": [
+        "skill_e_rock_slam",
+        "skill_e_tusk_charge",
+        "skill_e_boulder_toss",
+        "skill_e_retreating_steps"
+      ],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [
         {
           "hpBelow": 0.5,
-          "addSkills": ["skill_e_seal_quake"],
+          "addSkills": ["skill_e_seal_quake", "skill_e_fossil_dust"],
           "statuses": [{ "status": "atkUp", "turns": 3 }]
         }
       ],
@@ -1763,7 +1814,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_thin_strata"],
       "exp": 21,
       "coins": 12,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],

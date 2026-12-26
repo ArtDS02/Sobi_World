@@ -10,7 +10,9 @@ export const AQ_FX = {
   ring: 'aq_fx_ripple',
   /** The same ring with heavier lines, for small rings (rain, a nibble) so they stay readable when the screen is small. */
   ringSmall: 'aq_fx_ripple_s',
-  sweep: 'aq_fx_sweep',
+  /** The marks over a fish: ill, hungry. */
+  sick: 'aq_fx_mark_sick',
+  hungry: 'aq_fx_mark_hungry',
   bubble: 'aq_fx_bubble',
 } as const;
 
@@ -44,6 +46,22 @@ function ring(c: CanvasRenderingContext2D, w: number, h: number, line: number) {
   stroke('rgba(255,255,255,1)', line * 1.25, -line * 0.15, 1.08 * Math.PI, 1.62 * Math.PI);
 }
 
+/** The round body of a mark: a soft shadow, a white rim, a glossy face. */
+function disc(c: CanvasRenderingContext2D, light: string, deep: string) {
+  const dot = (r: number, style: string | CanvasGradient, dy = 0) => {
+    c.fillStyle = style;
+    c.beginPath();
+    c.arc(36, 35 + dy, r, 0, Math.PI * 2);
+    c.fill();
+  };
+  dot(32, 'rgba(20,30,70,0.28)', 3);
+  dot(31, '#ffffff');
+  const g = c.createLinearGradient(0, 8, 0, 62);
+  g.addColorStop(0, light);
+  g.addColorStop(1, deep);
+  dot(26, g);
+}
+
 /** The stand-in textures, drawn once. */
 export function ensureAquariumFxTextures(scene: Phaser.Scene) {
   canvas(scene, AQ_FX.pellet, 32, 32, (c) => {
@@ -72,13 +90,32 @@ export function ensureAquariumFxTextures(scene: Phaser.Scene) {
     c.fillRect(22, 0, 4, 256);
     c.fillRect(38, 0, 3, 256);
   });
-  canvas(scene, AQ_FX.sweep, 128, 8, (c) => {
-    const g = c.createLinearGradient(0, 0, 128, 0);
-    g.addColorStop(0, 'rgba(255,255,255,0)');
-    g.addColorStop(0.5, 'rgba(235,250,255,1)');
-    g.addColorStop(1, 'rgba(255,255,255,0)');
-    c.fillStyle = g;
-    c.fillRect(0, 0, 128, 8);
+  canvas(scene, AQ_FX.sick, 72, 72, (c) => {
+    disc(c, '#ff8f9c', '#e2506a');
+    // A white cross with soft ends.
+    c.strokeStyle = '#ffffff';
+    c.lineCap = 'round';
+    c.lineWidth = 12;
+    c.beginPath();
+    c.moveTo(36, 23);
+    c.lineTo(36, 47);
+    c.moveTo(24, 35);
+    c.lineTo(48, 35);
+    c.stroke();
+  });
+  canvas(scene, AQ_FX.hungry, 72, 72, (c) => {
+    disc(c, '#ffd27a', '#f0982f');
+    // Three pellets of food.
+    for (const [x, y, r] of [[27, 41, 8.5], [45, 41, 8.5], [36, 26, 8.5]] as const) {
+      c.fillStyle = '#8a4b1c';
+      c.beginPath();
+      c.arc(x, y, r, 0, Math.PI * 2);
+      c.fill();
+      c.fillStyle = 'rgba(255,226,170,0.9)';
+      c.beginPath();
+      c.arc(x - 2.6, y - 2.8, 2.6, 0, Math.PI * 2);
+      c.fill();
+    }
   });
   canvas(scene, AQ_FX.bubble, 32, 32, (c) => {
     c.fillStyle = 'rgba(220,240,255,0.35)';

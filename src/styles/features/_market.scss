@@ -1,69 +1,59 @@
-// The market of the day (GĐ6). Owns `.market*` inside [data-screen="market"].
+// The market of the day (GĐ6): a group per kind of goods, a tile per item. Owns `.market*` inside [data-screen="market"].
 @use '../core' as *;
 
 [data-screen='market'] {
   display: grid;
   gap: $sp-3;
 
-  .market__hint {
-    font-size: $fs-sm;
-    color: $c-text-muted;
+  .market__goods {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+    gap: $sp-2;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .market__good {
+    @include pu-card;
+
+    display: grid;
+    grid-template-rows: 3rem 1fr auto;
+    gap: $sp-1;
+    justify-items: center;
+    padding: $sp-2 $sp-1;
+    line-height: 1.2;
     text-align: center;
   }
 
-  .market__list {
-    display: grid;
-    gap: $sp-2;
-    list-style: none;
-  }
+  .market__art { width: 3rem; height: 3rem; object-fit: contain; }
+  .market__name { align-self: center; font-size: 0.85rem; font-weight: $fw-bold; }
 
-  .market__group {
-    display: grid;
+  .market__price {
+    display: inline-flex;
     gap: $sp-1;
-    padding: $sp-2 $sp-3;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-radius: $radius-md;
+    align-items: center;
+    font-size: 1.05rem;
+    font-variant-numeric: tabular-nums;
 
-    &.is-up {
-      background: #effbe3;
-      border-color: $c-leaf;
-    }
-
-    &.is-down {
-      background: #fff1ee;
-      border-color: $c-danger;
-    }
+    .c-icon { width: 1.25rem; height: 1.25rem; }
   }
 
-  .market__head {
-    display: flex;
+  .market__note { font-size: $fs-sm; color: $pu-ink-soft; text-align: center; }
+
+  // How the group does today: an arrow, a word and the factor, so colour is not the only sign.
+  .market__trend {
     gap: $sp-2;
-    align-items: baseline;
+
+    b { font-size: 1rem; }
+    &.is-normal { background: $pu-line; }
+    &.is-up { color: #fff; background: $pu-go; }
+    &.is-down { color: #fff; background: #b93232; }
   }
 
-  .market__factor {
-    font-weight: $fw-bold;
-    color: $c-wood-dark;
-  }
+  .market__buyer { display: inline-flex; gap: $sp-1; align-items: center; }
+  .market__buyer-art { width: 1.4rem; height: 1.4rem; object-fit: contain; }
 
-  .market__label {
-    margin-left: auto;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-  }
-
-  .market__goods {
-    display: flex;
-    flex-wrap: wrap;
-    gap: $sp-1 $sp-3;
-    font-size: $fs-sm;
-    color: $c-text-muted;
-    list-style: none;
-  }
-}
-
-// GĐ12: the group the visiting merchant pays extra for today.
-[data-screen='market'] .market__group.is-merchant {
-  border-style: dashed;
+  .market__group.is-up .market__price { color: $pu-good; }
+  .market__group.is-down .market__price { color: $pu-bad; }
 }

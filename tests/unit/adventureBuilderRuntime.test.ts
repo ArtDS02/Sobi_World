@@ -3,7 +3,7 @@
 // graph check, and a trip walks into it through the real exit (`takeExit`), lands on the spawn the exit names, walks in it, and
 // walks back the same way — then a save holding that trip still loads and stands where it stood.
 import { describe, expect, it, vi } from 'vitest';
-import { moveTo, startRun, takeExit, travel } from '../../src/areas/adventure/logic/actions/run';
+import { moveTo, startRun, takeExit } from '../../src/areas/adventure/logic/actions/run';
 import { MAPS, MAP_LIST, ZONE_LIST, zoneAreas, ZONES } from '../../src/areas/adventure/logic/config/content';
 import { mapGraphProblems } from '../../src/areas/adventure/logic/mapGraph';
 import { mapProblems, tileCenter } from '../../src/areas/adventure/logic/maps';
@@ -25,14 +25,14 @@ vi.mock('../../content/adventure/zones.json', async (original) => {
   return { default: builderZones(real.default) };
 });
 
-/** A trip in Rừng Sâu: the forest walked once (its guardians down, its portals lit), then a new trip from Lõi Rừng's portal. */
+/** A trip in Rừng Sâu: the forest walked once (its guardians down), then a new trip through Bìa Rừng. */
 function inDeepWoods(): WorldSave {
   let w = ok(startRun(strong(adventureWorld(), 14), { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
   w = walkTrip(w);
   w = withAdventure(w, { ...adventureOf(w), run: null });
-  w = ok(startRun(w, { zoneId: 'zone_forest', keys, roster: squad, mapId: 'map_forest_heart' }, ctxAt(T0)));
-  const heart = MAPS.map_forest_heart!;
-  return ok(travel(w, { ...tileCenter(heart, heart.spawn.x, heart.spawn.y), to: DEEP }, ctxAt(T0)));
+  w = ok(startRun(w, { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
+  const east = MAPS.map_forest_edge!.exits.find((e) => e.to === DEEP)!.id;
+  return ok(takeExit(w, { ...standBy(w, 'map_forest_edge', east), exitId: east }, ctxAt(T0)));
 }
 
 describe('an area published by the Map Builder', () => {

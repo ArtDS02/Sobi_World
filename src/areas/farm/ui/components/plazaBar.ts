@@ -1,5 +1,5 @@
 // The plaza's HUD (spec §3.1, decision 024 — the owner's mock-up): a profile card with the coins, the gems, the world
-// level with its star; Hub / Collection / Menu / Items on the right; a dock of the five Areas at the bottom and the
+// level with its star; Collection / Menu / Items on the right (no Hub button: this is the hub); a dock of the five Areas at the bottom and the
 // Sobi World logo in the corner. Real values only. New art (batch world-01-scene) is used once it is no longer a
 // placeholder; until then the older icons and a plain text logo stand in.
 import { vi } from '../../../../i18n/vi';
@@ -31,19 +31,10 @@ const AREA_GLYPH: Record<string, string> = { adventure: '⚔️', garden: '🌱'
 const pick = (d: PlazaBarDeps, id: string, cls: string, old?: UiIcon) =>
   d.hasArt(id) ? art(id, cls) : old ? icon(old) : null;
 
-function button(d: PlazaBarDeps, id: string, old: UiIcon, label: string, on: { click?: () => void; why?: string }) {
-  const disabled = !on.click;
+function button(d: PlazaBarDeps, id: string, old: UiIcon, label: string, click: () => void) {
   return el(
     'button',
-    {
-      class: `plazabar__btn${disabled ? ' is-disabled' : ''}`,
-      attrs: {
-        type: 'button',
-        ...(disabled ? { 'aria-disabled': 'true' } : {}),
-        ...(on.why ? { title: on.why } : {}),
-      },
-      on: { click: () => on.click?.() },
-    },
+    { class: 'plazabar__btn', attrs: { type: 'button' }, on: { click } },
     el('span', { class: 'plazabar__btn-icon' }, pick(d, id, 'c-icon', old)),
     el('span', { class: 'plazabar__btn-label', text: label }),
   );
@@ -144,10 +135,9 @@ export function renderPlazaBar(save: FarmGame, d: PlazaBarDeps): HTMLElement {
     el(
       'nav',
       { class: 'plazabar__buttons', attrs: { 'aria-label': vi.app.title } },
-      button(d, 'ui_hud_hub', 'hub', P.hub, { why: P.hubHere }),
-      button(d, 'ui_hud_collection', 'collection', P.collection, { click: d.collection }),
-      button(d, 'ui_hud_menu', 'menu', P.menu, { click: d.menu }),
-      button(d, 'ui_hud_items', 'items', P.items, { click: d.items }),
+      button(d, 'ui_hud_collection', 'collection', P.collection, d.collection),
+      button(d, 'ui_hud_menu', 'menu', P.menu, d.menu),
+      button(d, 'ui_hud_items', 'items', P.items, d.items),
     ),
     d.doors.length > 0 ? dock(d) : null,
     logo(d),

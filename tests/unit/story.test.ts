@@ -8,47 +8,45 @@ import { mulberry32 } from '../../src/core/rng';
 import { migrate } from '../../src/core/save/migrate';
 import { WORLD_SAVE_VERSION, type WorldSave } from '../../src/core/save/world';
 import { CUTSCENES } from '../../src/core/story/content';
-import { makeDue, newlyDue, nextFilm, tellScene, variantNow } from '../../src/core/story/rules';
+import { noteMoment, tellScene, variantNow, type StoryMoment } from '../../src/core/story/rules';
 import { storyOfOldSave } from '../../src/core/story/state';
 import { vi } from '../../src/i18n/vi';
 import { bandAt, captionAt, nextShot, titleAt } from '../../src/ui/story/captions';
 import { FILMS } from '../../src/ui/story/films';
+import { moment } from './storyKit';
 import v12 from '../fixtures/save-v12-derived.json';
 import v8 from '../fixtures/save-v8-real.json';
 
 const ctx = { now: 5_000, rng: mulberry32(1), dayOffsetMs: 0 };
 const fresh = (): WorldSave => SAVE_CODEC.newWorld(ctx, { reduceMotion: false });
 const scene = (id: string) => CUTSCENES.find((c) => c.id === id)!;
-const due = (w: WorldSave, trigger: Parameters<typeof newlyDue>[2]) => {
-  const r = makeDue(w, { scenes: CUTSCENES, trigger }, ctx);
+const note = (w: WorldSave, m: StoryMoment) => {
+  const r = noteMoment(w, { scenes: CUTSCENES, moment: m }, ctx);
   if (!r.ok) throw new Error(r.error);
   return r;
 };
 
 describe('which film is due', () => {
-  it('a new world waits for the opening, in the plaza only', () => {
-    const w = fresh();
-    expect(w.story).toEqual({ due: ['A01'], told: {} });
-    expect(nextFilm(w.story, CUTSCENES, 'plaza')?.id).toBe('A01');
-    expect(nextFilm(w.story, CUTSCENES, 'sobi_farm')).toBeNull();
+  it('a new world waits for the opening', () => {
+    expect(fresh().story).toEqual({ due: ['A01'], told: {} });
   });
 
   it('coming to the Farm starts nothing; the first care does, once', () => {
     const w = fresh();
-    expect(due(w, { kind: 'arrive', place: 'sobi_farm' }).state).toBe(w);
-    const fed = due(w, { kind: 'event', type: 'PIG_FED' });
+    expect(note(w, moment({ place: 'sobi_farm', arrived: true })).state).toBe(w);
+    const fed = note(w, moment({ place: 'sobi_farm', events: ['PIG_FED'], after: { cared: ['sobi_farm'] } }));
     expect(fed.events).toEqual([{ type: 'STORY_DUE', scenes: ['B01'] }]);
-    expect(due(fed.state, { kind: 'event', type: 'TROUGH_FILLED' }).state).toBe(fed.state);
-    expect(nextFilm(fed.state.story, CUTSCENES, 'sobi_farm')?.id).toBe('B01');
+    expect(note(fed.state, moment({ place: 'sobi_farm', events: ['TROUGH_FILLED'], before: { cared: ['sobi_farm'] } })).state).toBe(fed.state);
   });
 
   it('a film stays due until it ended, then never comes back', () => {
-    const w = due(fresh(), { kind: 'arrive', place: 'sobi_adventure' }).state;
+    const arrival = moment({ arrived: true });
+    const w = note(fresh(), arrival).state;
     expect(w.story.due).toContain('C01');
     const r = tellScene(w, { sceneId: 'C01', end: 'skipped' }, ctx);
     expect(r.ok && r.state.story).toEqual({ due: ['A01'], told: { C01: { at: 5_000, end: 'skipped' } } });
     if (!r.ok) return;
-    expect(due(r.state, { kind: 'arrive', place: 'sobi_adventure' }).state).toBe(r.state);
+    expect(note(r.state, arrival).state).toBe(r.state);
     expect(tellScene(r.state, { sceneId: 'C01', end: 'seen' }, ctx).ok).toBe(false);
   });
 

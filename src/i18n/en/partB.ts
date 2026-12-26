@@ -16,7 +16,7 @@ export const partB = {
       whenNight: "only bites at night",
       detail: "{rarity} · {desc} Grows up in {hours} hours.",
     },
-    hud: { water: "{percent}%", waterLabel: "Water clarity", fish: "{count}/{capacity} fish", eggs: "{count} eggs" },
+    hud: { water: "{percent}%", waterLabel: "Water clarity", fish: "{count}/{capacity} fish", fishOver: "{count} fish, {over} over", fishShort: "{count} fish", eggs: "{count} eggs" },
     scene: {
       fishing: "Fishing spot",
       shop: "Shop",
@@ -43,7 +43,7 @@ export const partB = {
     noGold: "Not enough Sobi Coin",
     noMaterial: "Missing {name}",
     tankTitle: "Fish tank",
-    tankLevel: "Tank level {level}: holds {capacity} fish ({count}/{capacity})",
+    tankLevel: "Tank level {level}: holds {capacity} fish, {count} inside",
     water: "Water clarity: {percent}%",
     waterState: { clear: "Crystal-clear water", ok: "Slightly cloudy water", dirty: "Cloudy water, fish fall sick easily!" },
     scalesLine: "Fish scales waiting to be collected: {count}/{cap}",
@@ -136,7 +136,7 @@ export const partB = {
       missed: "The fish got away! Try again.",
       caught: "You caught {name}!",
       caughtNew: "You caught {name} — a new species!",
-      quality: { perfect: "Perfect!", good: "Pretty good", ok: "Not bad" },
+      quality: { perfect: "Perfect!", good: "Pretty good!", ok: "Not bad!" },
       sizeCm: "{cm} cm long",
       record: "New best for this species! +{coins} Sobi Coin",
       events: {

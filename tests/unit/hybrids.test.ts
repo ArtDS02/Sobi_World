@@ -64,11 +64,14 @@ describe('every rare species can be bred from what the shops sell', () => {
     for (const f of FLOWER_LIST.filter((x) => x.hybrid || x.kind === 'RARE')) expect(CLOUD_HYBRIDS.recipes.some((r) => r.result === f.id), f.id).toBe(true);
   });
 
-  it('Aquarium: every fish above Common has a crossing recipe whose parents can be caught or bought', () => {
-    const starters = FISH_LIST.filter((f) => f.rarity === 'COMMON' && (f.catchWeight > 0 || AB.shop.some((l) => l.itemId === f.item))).map((f) => f.id);
+  it('Aquarium: every fish can be obtained through breeding or its designated fishing route', () => {
+    const starters = FISH_LIST.filter((f) => f.catchOnly || (f.rarity === 'COMMON' && (f.catchWeight > 0 || AB.shop.some((l) => l.itemId === f.item)))).map((f) => f.id);
     const all = reachable(FISH_HYBRIDS.recipes, starters);
     expect(FISH_LIST.filter((f) => !all.has(f.id)).map((f) => f.id)).toEqual([]);
-    for (const f of FISH_LIST.filter((x) => x.rarity !== 'COMMON')) expect(FISH_HYBRIDS.recipes.some((r) => r.result === f.id), f.id).toBe(true);
+    for (const f of FISH_LIST.filter((x) => x.rarity !== 'COMMON')) {
+      expect(FISH_HYBRIDS.recipes.some((r) => r.result === f.id), f.id).toBe(!f.catchOnly);
+      if (f.catchOnly) expect(f.catchWeight).toBeGreaterThan(0);
+    }
   });
 
   it('Farm: the twelve pigs of decision 035 each have a mutation recipe', () => {

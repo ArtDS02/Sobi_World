@@ -25,19 +25,21 @@ export interface SettingsVm {
   /** The newest backup is older than a week (desktop only). */
   backupWarning: string | null;
   backups: { name: string; label: string }[];
-  credits: string[];
+  /** The third-party work in the game, sounds and pictures apart (each opens its own list). */
+  credits: { title: string; lines: string[] }[];
   version: string;
 }
 
-/** Every manifest row with a credit (audio and third-party files, art standard §7.2). */
-export function creditLines(manifest: AssetManifest | null): string[] {
-  if (!manifest) return [];
-  const rows = Object.values(manifest).flatMap((v) => (Array.isArray(v) ? v : []));
-  return rows.flatMap((row: { id?: string; credit?: string; license?: string }) =>
-    row.id && row.credit
-      ? [t(vi.settings.credit, { id: row.id, credit: row.credit, license: row.license ?? '?' })]
-      : [],
-  );
+/** Every manifest row with a credit (audio and third-party files, art standard §7.2), sounds and pictures apart. */
+export function creditGroups(manifest: AssetManifest | null): SettingsVm['credits'] {
+  const lines = (sounds: boolean) =>
+    Object.entries(manifest ?? {}).flatMap(([kind, rows]) => (Array.isArray(rows) && (kind === 'audio') === sounds ? rows : []) as { id?: string; credit?: string; license?: string }[])
+      .flatMap((row) => (row.id && row.credit ? [t(vi.settings.credit, { id: row.id, credit: row.credit, license: row.license ?? '?' })] : []));
+  const [sounds, pictures] = [lines(true), lines(false)];
+  return [
+    ...(sounds.length > 0 ? [{ title: t(vi.settings.creditSounds, { count: sounds.length }), lines: sounds }] : []),
+    ...(pictures.length > 0 ? [{ title: t(vi.settings.creditPictures, { count: pictures.length }), lines: pictures }] : []),
+  ];
 }
 
 /** The backup list part of the screen (also used by the recovery screen). */
@@ -68,13 +70,13 @@ export function settingsVm(
   now?: number,
 ): SettingsVm {
   const at = save.settings.lastExportAt;
-  const credits = creditLines(manifest);
+  const credits = creditGroups(manifest);
   return {
     lastExport: at
       ? t(vi.settings.lastExport, { date: formatDateTime(at) })
       : vi.settings.neverExported,
     ...backupsVm(backups, now),
-    credits: credits.length > 0 ? credits : [vi.settings.creditsEmpty],
+    credits: credits.length > 0 ? credits : [{ title: vi.settings.creditsEmpty, lines: [] }],
     version: t(vi.desktop.version, { version: version ?? vi.settings.devVersion }),
   };
 }

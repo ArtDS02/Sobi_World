@@ -358,9 +358,15 @@ describe('gameStore event origins and rejections (spec §11.3)', () => {
     await store.dispatch(buy);
     expect(origins).toEqual(['action']);
 
-    clock.advance(7200 * SEC); // hunger reaches 0 → PIG_HUNGRY_ZERO on the next loop tick (NH-1)
-    timers.fire();
+    for (let i = 0; i < 15; i += 1) { // hunger reaches 0 → PIG_HUNGRY_ZERO on a loop tick (NH-1)
+      clock.advance(8 * 60 * SEC);
+      timers.fire();
+    }
     expect(origins.at(-1)).toBe('tick');
+
+    clock.advance(9 * 3600 * SEC); // the PC slept with the window open: time away, not time played
+    timers.fire();
+    expect(origins.at(-1)).toBe('catchup');
 
     page.visible = false;
     page.emit('visibilitychange');

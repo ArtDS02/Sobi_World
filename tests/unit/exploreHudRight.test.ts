@@ -8,7 +8,7 @@ import { FakeEl, installFakeDocument } from './exploreHudDom';
 
 beforeAll(installFakeDocument);
 const node = (e: HTMLElement) => e as unknown as FakeEl;
-const view = (over: Partial<WhereView> = {}): WhereView => ({ zoneName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', menuKey: (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null), ...over });
+const view = (over: Partial<WhereView> = {}): WhereView => ({ placeName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', menuKey: (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null), ...over });
 const actions = (): WhereActions => ({ openMap: vi.fn(), toggleQuick: vi.fn(), backToCamp: vi.fn(), toggleMenu: vi.fn(), pick: vi.fn() });
 
 describe('the quick-win switch', () => {
@@ -70,6 +70,17 @@ describe('the Menu controller', () => {
     const d = { doc, state: { hudMenu: false }, rerender: vi.fn(), leave: vi.fn(), openPanel: vi.fn() };
     return { menu: createHudMenu(d), d, listeners };
   };
+  it('in a fight, Esc drops the target being chosen (or the open skill list) before the game menu may open', () => {
+    const { menu, d, listeners } = setup();
+    Object.assign(d.state, { aim: { action: {} }, menu: null });
+    menu.sync();
+    const stop = vi.fn();
+    listeners.keydown!({ code: 'Escape', stopPropagation: stop });
+    expect(d.state).toMatchObject({ aim: null, menu: null });
+    expect(stop).toHaveBeenCalledOnce();
+    menu.sync();
+    expect(Object.keys(listeners)).toEqual([]);
+  });
   it('listens only while open; Esc closes it and stops the press there', () => {
     const { menu, d, listeners } = setup();
     menu.sync();

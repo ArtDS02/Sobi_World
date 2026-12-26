@@ -35,5 +35,6 @@ export function paintBackdrop(img: Phaser.GameObjects.Image, base: string, skinA
   // The old look, laid over the new one and faded away.
   const ghost = img.scene.add.image(img.x, img.y, before.key).setOrigin(img.originX, img.originY).setDisplaySize(before.width, before.height).setDepth(img.depth);
   if (before.tinted) ghost.setTint(before.tint);
+  if (img.pipeline && img.pipeline !== img.defaultPipeline) ghost.setPipeline(img.pipeline); // a living backdrop keeps its season while it fades
   img.scene.tweens.add({ targets: ghost, alpha: 0, duration: BACKDROP_FADE_MS, ease: 'Sine.easeInOut', onComplete: () => ghost.destroy() });
 }

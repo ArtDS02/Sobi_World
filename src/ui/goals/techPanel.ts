@@ -44,4 +44,4 @@ function card(c: TechCardVm, d: WorldPanelDeps): HTMLElement {
 }
 
 export const renderTechPanel = (d: WorldPanelDeps): HTMLElement =>
-  el('section', { class: 'tech', data: { screen: 'tech' } }, el('p', { class: 'orders__hint', text: vi.tech.intro }), el('ul', { class: 'tech__list' }, ...techCards(d.world, d.now).map((c) => card(c, d))));
+  el('section', { class: 'tech', data: { screen: 'tech' } }, el('p', { class: 'c-lead', text: vi.tech.intro }), el('ul', { class: 'tech__list' }, ...techCards(d.world, d.now).map((c) => card(c, d))));

@@ -1,34 +1,27 @@
-// When a story film plays (decision 108): the rules (core/story) say which one is due, this waits for a calm moment in the film's own
-// place, plays it over the game and writes down that it was told. Never more than one by itself before the player has done something
-// again, never while a popup, a loading screen or another program holds the game.
-import { MAPS } from '../areas/adventure/logic/config/content';
-import { adventureOf, hasAdventure } from '../areas/adventure/logic/save/lens';
-import { aquariumOf, hasAquarium } from '../areas/aquarium/logic/save/lens';
-import type { WorldSave } from '../core/save/world';
-import { CUTSCENES } from '../core/story/content';
-import { hasPassed, makeDue, markPast, newlyDue, nextFilm, tellScene, variantNow, type StoryFacts, type StoryTrigger } from '../core/story/rules';
+// When a story film plays (decision 108, reworked in 1.1). Only what the player does now, in this session, can start one: every act is
+// compared with how the world stood just before it, and the rules (core/story) answer with at most one film. That film waits for a calm
+// moment in its own place and plays over the game. A save that is opened, whatever it holds, starts nothing.
 import type { EventBase } from '../core/events';
+import { CUTSCENES } from '../core/story/content';
+import { filmFor, newlyDue, noteMoment, openStory, stillFits, tellScene, type StoryFacts, type StoryMoment } from '../core/story/rules';
 import type { GameStore } from '../core/world/gameStore';
 import { vi } from '../i18n/vi';
 import { isTold } from '../ui/story/library';
-import { playFilm, type Film } from '../ui/story/filmPlayer';
-import { FILMS } from '../ui/story/films';
+import { boardUp, storyFacts } from './storyFacts';
+import { showFilm, type StoryScreenDeps } from './storyScreen';
 
 const LOOK_MS = 250;
 /** Looks in a row that must find the game calm: a popup that closes to open the next one is not a pause. */
 const CALM_LOOKS = 3;
+/** A film that finds no calm this long after its moment waits for another one, instead of jumping out of nowhere. */
+const PATIENCE_LOOKS = 45_000 / LOOK_MS;
 
-export interface StoryFlowDeps {
-  /** The game's root: made inert under a film. */
-  game: HTMLElement;
+export interface StoryFlowDeps extends StoryScreenDeps {
   world: Pick<GameStore, 'getSnapshot' | 'dispatch' | 'onEvents'>;
+  now: () => number;
   place: () => string;
   /** Nothing else asks for the player's attention. */
   calm: () => boolean;
-  assetUrl: (id: string, key?: string) => string | null;
-  /** The game's keys and music rest until the returned function is called. */
-  quiet: () => () => void;
-  logError: (where: string, error: unknown) => void;
   /** Off for the disposable worlds of the dev tools. */
   enabled: boolean;
 }
@@ -36,157 +29,122 @@ export interface StoryFlowDeps {
 /** Films play by themselves for people: a driven browser (captures, measurements) gets them only when it asks (`?story=1`). */
 export const filmsWanted = (query: string, driven: boolean): boolean => !driven || new URLSearchParams(query).has('story');
 
-/** What the story rules need to know of a save. */
-export function storyFacts(save: WorldSave): StoryFacts {
-  const adventure = hasAdventure(save) ? adventureOf(save) : null;
-  const run = adventure?.run && !adventure.run.rift ? adventure.run : null;
-  const map = run ? MAPS[run.mapId] : undefined;
-  const walkedMaps = Object.keys(adventure?.explored ?? {});
-  const stat = (id: string) => (save.progression.stats[id] ?? 0) > 0;
-  const cared = [
-    ...(stat('cropsHarvested') ? ['sobi_garden'] : []),
-    ...(hasAquarium(save) && aquariumOf(save).fish.some((f) => f.lastFedAt !== undefined) ? ['sobi_aquarium'] : []),
-    ...(stat('flowersHarvested') || stat('potionsBrewed') ? ['sobi_cloud'] : []),
-  ];
+type Act = Pick<StoryMoment, 'arrived' | 'events' | 'freed' | 'read'>;
+
+/** What an act did, read off its events. */
+function actOf(events: readonly EventBase[]): Act {
+  const list = events as readonly (EventBase & { zoneId?: string; first?: boolean; loreId?: string })[];
   return {
-    trip: run && map ? { zone: run.zoneId, map: run.mapId, col: Math.floor(run.x / map.tile) } : null,
-    cleared: Object.keys(adventure?.cleared ?? {}),
-    walkedZones: [...new Set(walkedMaps.flatMap((id) => MAPS[id]?.zoneId ?? []))],
-    walkedMaps,
-    loreFound: adventure?.loreFound ?? [],
-    cared,
+    arrived: false,
+    events: [...new Set(list.map((e) => e.type))],
+    freed: list.find((e) => e.type === 'ADVENTURE_ZONE_CLEARED' && e.first)?.zoneId ?? null,
+    read: list.flatMap((e) => (e.type === 'ADVENTURE_LORE_FOUND' && e.loreId ? [e.loreId] : [])),
   };
-}
-
-const onTrip = (save: WorldSave): boolean => hasAdventure(save) && adventureOf(save).run !== null;
-
-/**
- * A fight, its reward board or the trip's result is still on the screen. A film never covers one (a quick fight has a board without a
- * battle stage, so the app's own "calm" cannot tell).
- */
-export function boardUp(save: WorldSave): boolean {
-  const run = hasAdventure(save) ? adventureOf(save).run : null;
-  return !!run && (!!run.report || run.phase !== 'explore');
 }
 
 export function createStoryFlow(d: StoryFlowDeps) {
-  let film: Film | null = null;
+  let playing = false;
   let timer: number | undefined;
   let calmLooks = 0;
-  /** A film just gave the game back: the next one waits until the player has done something. */
-  let resting = false;
-  /** A camp film was told on this stay at the camp: the next one waits for another return. */
-  let campTold = false;
-  /** The world whose old moments have been written down (its creation time). */
+  let looks = 0;
+  /** The film whose moment is now; it starts at the first calm. */
+  let next: string | null = null;
+  /** The opened save (`StoreSnapshot.opened`) whose films have been put in order, and how the world stood after the last act. */
   let settled: number | null = null;
+  let opening: number | undefined;
+  let before: StoryFacts | null = null;
 
-  const save = () => d.world.getSnapshot().save;
-  const canPlay = () => d.enabled && d.world.getSnapshot().status === 'ready' && !d.world.getSnapshot().readOnly;
-  const waiting = () => {
-    const s = save();
-    return s && canPlay() ? nextFilm(s.story, CUTSCENES, d.place(), !campTold && !onTrip(s)) : null;
-  };
+  const snap = () => d.world.getSnapshot();
+  const canPlay = () => d.enabled && snap().status === 'ready' && !!snap().save && !snap().readOnly;
+  const sceneOf = (id: string | null) => CUTSCENES.find((c) => c.id === id) ?? null;
 
-  function play(id: string, onEnd: (end: 'seen' | 'skipped') => void, goOn?: string) {
-    const scene = CUTSCENES.find((c) => c.id === id);
-    const s = save();
-    if (!scene || !s || film) return null;
-    const release = d.quiet();
-    const wasInert = d.game.inert;
-    d.game.inert = true;
-    const { settings } = s;
-    film = playFilm({
-      scene,
-      texts: vi.story.scenes[scene.id as keyof typeof vi.story.scenes],
-      variant: variantNow(s.story, scene),
-      painter: FILMS[scene.id],
-      url: (ref) => d.assetUrl(...(ref.split(':') as [string, string?])),
-      still: () => save()?.settings.reduceMotion ?? false,
-      sound: settings.musicOn,
-      ...(goOn ? { goOn } : {}),
-      onError: (e) => d.logError(`story film ${scene.id}`, e),
-      onEnd: (end) => {
-        film = null;
-        d.game.inert = wasInert;
-        release();
-        resting = true;
-        onEnd(end);
-      },
-    });
-    d.game.after(film.root);
-    film.root.focus();
-    return film;
+  function aim(id: string | null) {
+    next = id;
+    calmLooks = looks = 0;
+    if (id !== null && timer === undefined && !playing) timer = window.setTimeout(look, LOOK_MS);
   }
-
   function look() {
     timer = undefined;
-    const scene = film ? null : waiting();
-    if (!scene) return;
-    const now = save();
-    const covered = scene.place === 'sobi_adventure' && !!now && boardUp(now);
+    const save = snap().save;
+    const scene = sceneOf(next);
+    if (!scene || !save || playing) return;
+    if (!canPlay() || settled !== snap().opened || !save.story.due.includes(scene.id) || !stillFits(scene, d.place(), storyFacts(save))) return aim(null);
+    const covered = scene.place === 'sobi_adventure' && boardUp(save);
     calmLooks = !covered && d.calm() ? calmLooks + 1 : 0;
+    if (!covered && scene.when.kind !== 'newWorld') looks += 1;
+    if (looks > PATIENCE_LOOKS) return aim(null);
     if (calmLooks < CALM_LOOKS) return void (timer = window.setTimeout(look, LOOK_MS));
-    calmLooks = 0;
-    play(scene.id, (end) => {
-      if (scene.when.kind === 'campAfter') campTold = true;
-      void d.world.dispatch((w, c) => tellScene(w, { sceneId: scene.id, end }, c));
+    next = null;
+    playing = true;
+    showFilm(d, scene, save, {
+      ended: (end) => void d.world.dispatch((w, c) => tellScene(w, { sceneId: scene.id, end }, c)),
+      back: () => (playing = false),
     });
   }
-  /** A save just opened: films whose moment is behind it go to the list, none of them plays by itself. */
-  function settle() {
-    const s = save();
-    if (!s || !canPlay() || settled === s.meta.createdAt) return;
-    settled = s.meta.createdAt;
-    const facts = storyFacts(s);
-    if (CUTSCENES.some((c) => !(c.id in s.story.told) && !s.story.due.includes(c.id) && hasPassed(c, facts))) {
-      void d.world.dispatch((w, c) => markPast(w, { scenes: CUTSCENES, facts }, c));
-    }
-  }
-  /** Something happened: if a film waits here, it plays at the next calm moment. */
+
+  /**
+   * A save was just opened: films whose moment is behind it go to the list. Until that is written nothing can play. Done a moment later:
+   * the store takes no action while it is still reading a changed file.
+   */
   function wake() {
-    settle();
-    if (timer === undefined && !film && !resting && waiting()) look();
+    if (opening !== undefined || !canPlay() || settled === snap().opened) return;
+    next = null;
+    opening = window.setTimeout(() => {
+      opening = undefined;
+      const { save, opened } = snap();
+      if (!save || !canPlay()) return;
+      const facts = storyFacts(save);
+      void d.world.dispatch((w, c) => openStory(w, { scenes: CUTSCENES, facts }, c)).then((r) => {
+        if (!r.ok || snap().opened !== opened) return;
+        settled = opened;
+        before = storyFacts(snap().save!);
+        const first = sceneOf(snap().save!.story.due[0] ?? null);
+        if (first && first.place === d.place()) aim(first.id);
+      });
+    }, 0);
   }
-  function happened(trigger: StoryTrigger) {
-    const s = save();
-    if (!s || !canPlay() || newlyDue(s.story, CUTSCENES, trigger).length === 0) return;
-    void d.world.dispatch((w, c) => makeDue(w, { scenes: CUTSCENES, trigger }, c));
+
+  function happened(act: Act) {
+    const { save, opened } = snap();
+    if (!canPlay() || !save) return;
+    if (settled !== opened || !before) return wake();
+    const after = storyFacts(save);
+    const moment: StoryMoment = { ...act, place: d.place(), before, after };
+    before = after;
+    const keep = playing ? null : next;
+    const fresh = newlyDue(save.story, CUTSCENES, moment);
+    const args = { scenes: CUTSCENES, moment, keep };
+    const noted = noteMoment(save, args, { now: d.now() });
+    if (noted.ok && noted.state !== save) void d.world.dispatch((w, c) => noteMoment(w, args, c));
+    if (playing || keep !== null) return;
+    const film = filmFor(snap().save!.story, CUTSCENES, moment, fresh, d.now());
+    if (film) aim(film.id);
   }
 
   // Only what the player did counts: time passing, here or away, never starts a film.
   d.world.onEvents((events, origin) => {
     if (origin !== 'action') return;
-    const types = new Set(events.map((e) => e.type).filter((type) => !type.startsWith('STORY_')));
-    if (types.size > 0) resting = false;
-    for (const type of types) queueMicrotask(() => happened({ kind: 'event', type }));
-    if ([...types].some((type) => type.startsWith('ADVENTURE_'))) queueMicrotask(progressed);
+    const own = events.filter((e) => !e.type.startsWith('STORY_'));
+    if (own.length > 0) queueMicrotask(() => happened(actOf(own)));
   });
-  function progressed() {
-    const s = save();
-    if (s && onTrip(s)) campTold = false;
-    if (s) happened({ kind: 'progress', facts: storyFacts(s) });
-  }
 
   return {
+    /** The world changed: a save that was just opened is put in order first. */
     wake,
-    /** A film the player already knows, once more (the list of films): nothing is written, and the films that wait go on waiting as before. */
+    /** A film the player already knows, once more (the list of films): nothing is written. */
     replay(id: string, onEnd: () => void) {
-      const s = save();
-      const was = resting;
-      if (s && isTold(s.story, id)) play(id, () => ((resting = was), onEnd()), vi.story.library.back);
+      const save = snap().save;
+      const scene = sceneOf(id);
+      if (!save || !scene || playing || !isTold(save.story, id)) return;
+      playing = true;
+      showFilm(d, scene, save, { ended: () => {}, back: () => ((playing = false), onEnd()), goOn: vi.story.library.back });
     },
     /** The player came to a place. */
     arrived(place: string) {
-      resting = campTold = false;
-      settle();
-      happened({ kind: 'arrive', place });
-      progressed();
-      wake();
+      if (next !== null && sceneOf(next)?.place !== place) aim(null);
+      happened({ arrived: true, events: [], freed: null, read: [] });
     },
-    /** FeedbackDirector: a film just became due. Silent itself; true when the event was a film's. */
-    present(event: EventBase): boolean {
-      if (event.type === 'STORY_DUE') wake();
-      return event.type.startsWith('STORY_');
-    },
+    /** FeedbackDirector: true when the event was a film's (it has no toast or sound of its own). */
+    present: (event: EventBase): boolean => event.type.startsWith('STORY_'),
   };
 }

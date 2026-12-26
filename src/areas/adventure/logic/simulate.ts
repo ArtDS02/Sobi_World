@@ -4,14 +4,15 @@
 import type { WorldSave } from '../../../core/save/world';
 import { canStand, type Vec, type Walkable } from '../../../systems/character';
 import { MAPS, type AreaMap } from './config/content';
-import { reachableTiles, tileAt, tileCenter, walkableOf } from './maps';
+import { exitAt, reachFrom, walkableOf, type Reach } from './ground';
+import { tileCenter } from './maps';
 import { adventureOf, withAdventure } from './save/lens';
 import type { AdventureState } from './state';
 
 /** How far (tiles) from where it stands a stranded walker may be moved before it goes back to the spawn instead. */
 const NEAR_TILES = 3;
 
-type Ground = { walk: Walkable; reach: ReadonlySet<number> };
+type Ground = { walk: Walkable; reach: Reach };
 
 /**
  * The ground of an area for the gates opened on it. A catch-up asks once a slice (thousands after a long time away), so each is built
@@ -28,35 +29,21 @@ function groundOf(map: AreaMap, openedGates: readonly string[]): Ground {
   let ground = byGates.get(key);
   if (!ground) {
     const opened = new Set(open);
-    byGates.set(key, (ground = { walk: walkableOf(map, opened), reach: reachableTiles(map, map.spawn, opened) }));
+    const walk = walkableOf(map, opened);
+    byGates.set(key, (ground = { walk, reach: reachFrom(tileCenter(map, map.spawn.x, map.spawn.y), walk) }));
   }
   return ground;
 }
 
 /**
- * The middle of the tile nearest to `from` (within NEAR_TILES) that one can stand on and walk to from the spawn, never on an exit
- * (it may be shut, or walk the party out at once); ties go to the upper row, then the left column. null = none that near.
+ * The spot nearest to `from` (within NEAR_TILES) that one can stand on and walk to from the spawn, never on an exit (it may be shut, or
+ * walk the party out at once); ties go to the upper one, then the left one. null = none that near.
  */
-function nearestSpot(map: AreaMap, from: Vec, reach: ReadonlySet<number>, ground: Walkable): Vec | null {
-  let best: Vec | null = null;
-  let bestDist = NEAR_TILES * map.tile;
-  // Row by row, so the first of two equally near tiles is the one kept.
-  for (const i of [...reach].sort((p, q) => p - q)) {
-    const x = i % map.cols;
-    const y = Math.floor(i / map.cols);
-    const at = tileCenter(map, x, y);
-    const d = Math.hypot(at.x - from.x, at.y - from.y);
-    if (best ? d >= bestDist : d > bestDist) continue;
-    if (map.exits.some((e) => x >= e.x && x < e.x + e.w && y >= e.y && y < e.y + e.h) || !canStand(at, ground)) continue;
-    best = at;
-    bestDist = d;
-  }
-  return best;
-}
+const nearestSpot = (map: AreaMap, from: Vec, reach: Reach): Vec | null => reach.nearest(from, NEAR_TILES * map.tile, (p) => !exitAt(map, p));
 
 /**
  * The trip with its walker moved when it stands where nobody can stand, or on ground one cannot walk to from the spawn with the gates
- * opened so far: to the nearest good tile, else to the spawn. The same object when it is fine.
+ * opened so far: to the nearest good spot, else to the spawn. The same object when it is fine.
  */
 export function settleWalker(a: AdventureState): AdventureState {
   const run = a.run;
@@ -67,9 +54,8 @@ export function settleWalker(a: AdventureState): AdventureState {
   if (!map) return a;
   const { walk, reach } = groundOf(map, a.openedGates);
   const from = { x: run.x, y: run.y };
-  const tile = tileAt(map, from);
-  if (canStand(from, walk) && reach.has(tile.y * map.cols + tile.x)) return a;
-  const near = nearestSpot(map, from, reach, walk);
+  if (canStand(from, walk) && reach.has(from)) return a;
+  const near = nearestSpot(map, from, reach);
   if (near) return { ...a, run: { ...run, ...near } };
   return { ...a, run: { ...run, ...tileCenter(map, map.spawn.x, map.spawn.y), facing: 'down' } };
 }

@@ -324,7 +324,7 @@ describe('map editor model', () => {
   it('lists every object once, hits the top one, and selects by rectangle', () => {
     const m = area();
     const objs = E.objectsOf(m);
-    const count = m.covers.length + m.props.length + m.exits.length + m.gates.length + 1 + (m.shrine ? 1 : 0) + m.chests.length + m.nodes.length + m.puzzles.length + m.springs.length + m.npcs.length + m.lore.length + m.groups.length + (m.spawns?.length ?? 0) + 1;
+    const count = m.covers.length + m.props.length + m.exits.length + m.gates.length + 1 + (m.shrine ? 1 : 0) + m.chests.length + m.nodes.length + m.puzzles.length + m.springs.length + m.npcs.length + m.lore.length + m.groups.length + (m.spawns?.length ?? 0) + (m.portal ? 1 : 0);
     expect(objs).toHaveLength(count);
     expect(E.objectAt(m, m.spawn.x, m.spawn.y)!.kind).toBe('spawn');
     const chest = m.chests[0]!;
@@ -354,8 +354,13 @@ describe('map editor model', () => {
     const m = area();
     const pub = MAPS.map_forest_deep!;
     const why = E.removeObjects(m, [{ kind: 'chests', id: m.chests[0]!.id }, { kind: 'portal', id: m.id }], pub);
-    expect(why).toHaveLength(2);
+    expect(why).toHaveLength(1); // no boss here, so no portal either
     expect(m.chests).toHaveLength(pub.chests.length);
+    const boss = E.addRow(m, 'groups', { ...MAPS.map_forest_heart!.groups.find((g) => g.kind === 'boss')! }, { x: 6, y: 6 }, M.thingIds(MAP_LIST))!;
+    expect(m.portal).toEqual({ x: 8, y: 5 });
+    expect(E.removeObjects(m, [{ kind: 'portal', id: m.id }], pub)).toHaveLength(1);
+    expect(E.removeObjects(m, [boss], pub)).toEqual([]);
+    expect(m.portal).toBeUndefined();
     const copy = E.duplicateObject(m, { kind: 'springs', id: m.springs[0]!.id }, { x: 3, y: 3 }, M.thingIds(MAP_LIST))!;
     expect(E.removeObjects(m, [copy], pub)).toEqual([]);
     expect(m.springs.some((s) => s.id === copy.id)).toBe(false);

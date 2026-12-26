@@ -63,8 +63,6 @@ const SPOT_LABEL: Record<string, string> = {
   spring: vi.cloud.spring,
   cauldron: vi.cloud.cauldron,
   title: 'Bảng tên tầng',
-  tierUp: 'Mũi tên lên tầng',
-  tierDown: 'Mũi tên xuống tầng',
   bird: 'Chỗ đậu của chim mây',
   mill: vi.garden.mill,
   composter: vi.garden.composter,

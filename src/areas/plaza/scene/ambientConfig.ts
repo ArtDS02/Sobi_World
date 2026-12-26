@@ -1,5 +1,5 @@
 // The numbers of the plaza's living details (design px, ms, 0..1): clouds, water, the fountain, the portal,
-// butterflies, signs, lamps and sparkles. Looks only; where things stand is the layout.
+// butterflies, signs and sparkles. Looks only; where things stand is the layout.
 export const PLAZA_AMBIENT = {
   clouds: {
     /** Cloud art ids (manifest rows), drifting right and wrapping round. */
@@ -122,46 +122,11 @@ export const PLAZA_AMBIENT = {
       prop_plaza_sign: { centre: 0.345, width: 0.6, fontPx: 26, icon: { at: 0.29, size: 0.17 } },
     } as Record<string, { centre: number; width: number; fontPx: number; icon: { at: number; size: number } | null }>,
   },
-  lamps: {
-    glowColor: 0xffd48a,
-    radius: 48,
-    /** Glow alpha by how dark it is (the day look's `lights` 0..1): [by day, at night]. */
-    alpha: [0.0, 0.62] as [number, number],
-    /** A slow breath of the glow's size (amount, period); a faint flicker of its alpha only at "full" (amount, Hz, never > 3). */
-    breathe: 0.12,
-    breatheMs: 3600,
-    flicker: 0.06,
-    flickerHz: 1.6,
-  },
   animals: {
     /** Idle moves: how far (px / rad), and how long one takes (ms). */
     breathe: { scale: 0.045, ms: 1500 },
     peck: { angle: 0.35, ms: 380, everyMs: [1400, 3600] as [number, number] },
     hop: { height: 9, ms: 260, everyMs: [1800, 4200] as [number, number] },
     sway: { angle: 0.05, ms: 2000 },
-  },
-  dust: {
-    /** Sunlit specks drifting slowly over the grass (darker than the stone, so they read) and, now and then, a small glint. */
-    areas: [
-      { x: 0.225, y: 0.4, width: 0.07, height: 0.065 },
-      { x: 0.62, y: 0.45, width: 0.12, height: 0.12 },
-      { x: 0.56, y: 0.26, width: 0.13, height: 0.085 },
-    ],
-    everyMs: 520,
-    lifeMs: [4200, 6000] as [number, number],
-    moteSize: [11, 15] as [number, number],
-    moteAlpha: 0.85,
-    color: 0xffeaa6,
-    /** Every this-many-th speck is a glint instead. */
-    sparkEvery: 4,
-    sparkSize: [17, 23] as [number, number],
-    sparkColor: 0xffd56a,
-  },
-  light: {
-    /** The evening tint is a multiply layer over the world; this much of its strength is used. */
-    strength: 0.85,
-    depth: 90_000,
-    pollMs: 20_000,
-    transitionMs: 1200,
   },
 } as const;

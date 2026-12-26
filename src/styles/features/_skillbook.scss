@@ -328,8 +328,8 @@ $sb-ranks: (
     display: grid;
     gap: $sp-3;
 
-    // A line's rows hold at most two nodes: two trees side by side.
-    &.is-line { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+    // A line's rows hold up to four nodes with their names: one tree to a row unless the board is very wide.
+    &.is-line { grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr)); }
   }
 
   &__empty {
@@ -642,7 +642,7 @@ $sb-ranks: (
 }
 
 // Reduced motion: no lifts or fades.
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .skill-book__opt,
   .skill-tree__node,
   .skill-tree__ring { transition: none; }

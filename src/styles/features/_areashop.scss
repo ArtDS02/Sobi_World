@@ -120,7 +120,7 @@
     font-size: $fs-sm;
     line-height: 1.15;
     color: var(--shop-muted);
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
   }
 
@@ -238,6 +238,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+.is-reduced-motion {
   .c-shop__card, .c-shop__buy { transition: none; }
 }

@@ -16,7 +16,7 @@ export const PLAZA_VIEW = {
   /** Data key keeping a door's drawn scale (the hover swells from it). */
   baseScaleData: 'plazaBaseScale',
   /** Hover over a door: it swells this much from its foot. */
-  hover: { swell: 1.04, ms: 140 },
+  hover: { swell: 1.025, ms: 220 },
   /** Ground contact for the base-less painted entrances and scenery. */
   contact: {
     tint: 0x586d39,

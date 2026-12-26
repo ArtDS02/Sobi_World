@@ -2,6 +2,7 @@
 // registers it in core/area-registry; nothing outside this folder knows how fish live.
 import type { AreaModule } from '../../core/area-registry/registry';
 import { addToBag } from '../../core/inventory/bag';
+import { HEALTH } from '../../core/config/health';
 import { INVENTORY } from '../../core/config/inventory';
 import { pick, randomId } from '../../core/rng';
 import { t } from '../../i18n/format';
@@ -40,7 +41,8 @@ export const aquariumArea: AreaModule = {
   // One formula for every mode (ARCHITECTURE §6): water, fish and eggs are closed forms of time.
   simulate: (world, now, _rng, dayOffsetMs, mode) => advanceAquariumWorld(world, now, dayOffsetMs, mode),
   simulatedAt: (world) => aquariumOf(world).lastTickedAt,
-  rebase: (world, to) => withAquarium(world, { ...aquariumOf(world), lastTickedAt: to }),
+  // The skipped time counts for an illness (it goes by the real clock): the grace period starts at `to`, or a sick fish dies at once.
+  rebase: (world, to) => withAquarium(world, { ...aquariumOf(world), lastTickedAt: to, graceUntil: Math.max(aquariumOf(world).graceUntil ?? 0, to + HEALTH.deathGraceMs) }),
   codex: () => [
     {
       id: 'fish',

@@ -1,5 +1,6 @@
 // (pig, now, layout) → what the farm canvas draws for one pig (spec §11, §11.2). Pure: Phaser
 // code only applies the result. Position is derived from the slot and id, never stored.
+import { bareYard, homeAt } from '../state/yard';
 import { pigFrame, pigTexture } from './farmArt';
 import type { FarmLayout } from '../config/layout';
 import type { AssetRegistry } from '../../../../core/assets/registry';
@@ -49,20 +50,13 @@ export function hashId(id: string): number {
   return h >>> 0;
 }
 
-const frac = (n: number) => n - Math.floor(n);
 const lerp = (a: number, b: number, t: number) => a + (b - a) * Math.min(1, Math.max(0, t));
 
-/**
- * Normalised feet position inside the ellipse inscribed in the walk area: x spread by slot, y by
- * id within the ellipse's height at that x.
- */
+/** Normalised feet position at home: free ground of the yard, spread by slot (state/yard.ts). */
 export function pigSpot(pig: Pick<Pig, 'id' | 'slotIndex'>, layout: FarmLayout) {
-  const w = layout.walkArea;
-  const u = frac(FARM_VIEW.PIG_SPREAD_OFFSET + pig.slotIndex * FARM_VIEW.PIG_SPREAD_STEP);
-  const v = (hashId(pig.id) % 1000) / 999;
-  const dx = (u * 2 - 1) * 0.9;
-  const dy = (v * 2 - 1) * Math.sqrt(1 - dx * dx);
-  return { x: w.x + ((dx + 1) / 2) * w.width, y: w.y + ((dy + 1) / 2) * w.height };
+  const { width, height } = layout.designSize;
+  const p = homeAt(bareYard(layout), pig.slotIndex);
+  return { x: p.x / width, y: p.y / height };
 }
 
 /** Scale from growth (baby → adult) times the depth scale by Y (back → front). */

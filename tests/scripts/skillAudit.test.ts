@@ -71,10 +71,10 @@ describe('auditSkills', () => {
 });
 
 describe('real content', () => {
-  it('has 134 skills, all scored, element rows summing to 134', () => {
+  it('has 256 skills, all scored, element rows summing to 256', () => {
     const r = runSkillAudit(10);
-    expect(r.total.total).toBe(134);
-    expect(r.rows.reduce((n, x) => n + x.total, 0)).toBe(134);
+    expect(r.total.total).toBe(256);
+    expect(r.rows.reduce((n, x) => n + x.total, 0)).toBe(256);
     expect(r.missingScores).toEqual([]);
   });
 });

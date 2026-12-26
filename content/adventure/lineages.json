@@ -40,7 +40,7 @@
       "id": "loi_duong",
       "nameVi": "Dòng Lôi Dương",
       "guardianVi": "Lôi Dương – Heo Sừng Gọi Sấm",
-      "descVi": "Hậu duệ của Guardian thức tỉnh đầu tiên: nhanh, sấm sét lan khắp trận.",
+      "descVi": "Hậu duệ của Thủ hộ thức tỉnh đầu tiên: nhanh, sấm sét lan khắp trận.",
       "element": "LIGHTNING",
       "unique": ["skill_ld_thunder_strike", "skill_ld_swift_bolt", "skill_ld_chain", "skill_ld_call_thunder"],
       "ultimate": "skill_ult_ld"
@@ -91,20 +91,35 @@
     "PIG_KNIGHT": {
       "lineage": "thiet_giap",
       "classId": "striker",
-      "unique": [null, null, "skill_tg_iron_oath", null]
+      "unique": [null, "skill_tg_twin_guard", "skill_tg_iron_oath", null]
     },
     "PIG_SAMURAI": {
       "lineage": "thiet_giap",
       "classId": "striker",
       "unique": [null, null, null, "skill_tg_spike_barrage"]
     },
-    "PIG_ROBOT": { "lineage": "thiet_giap", "classId": "tanker", "element2": "LIGHTNING" },
-    "PIG_NINJA": { "lineage": "da_mac", "classId": "striker" },
-    "PIG_VAMPIRE": { "lineage": "da_mac", "classId": "striker" },
+    "PIG_ROBOT": {
+      "lineage": "thiet_giap",
+      "classId": "tanker",
+      "element2": "LIGHTNING",
+      "unique": [null, "skill_tg_overdrive", null, null]
+    },
+    "PIG_NINJA": {
+      "lineage": "da_mac",
+      "classId": "striker",
+      "ultimate": "skill_ult_night_ink",
+      "unique": [null, "skill_dm_shadow_double", null, "skill_dm_ink_print"]
+    },
+    "PIG_VAMPIRE": {
+      "lineage": "da_mac",
+      "classId": "striker",
+      "ultimate": "skill_ult_sun_moon",
+      "unique": [null, "skill_dm_night_feast", null, null]
+    },
     "PIG_PIRATE": {
       "lineage": "nam_hai",
       "classId": "striker",
-      "unique": [null, null, null, "skill_nh_whirlpool"]
+      "unique": [null, null, "skill_nh_treasure_hook", "skill_nh_whirlpool"]
     },
     "PIG_POSEIDON": {
       "lineage": "nam_hai",
@@ -113,8 +128,16 @@
       "ultimate": "skill_ult_trident",
       "unique": [null, null, "skill_nh_rising_tide", null]
     },
-    "PIG_STORM": { "lineage": "loi_duong", "classId": "striker" },
-    "PIG_TIGER": { "lineage": "loi_duong", "classId": "striker" },
+    "PIG_STORM": {
+      "lineage": "loi_duong",
+      "classId": "striker",
+      "unique": [null, "skill_ld_stored_charge", null, null]
+    },
+    "PIG_TIGER": {
+      "lineage": "loi_duong",
+      "classId": "striker",
+      "unique": [null, null, "skill_ld_triple_seal", null]
+    },
     "PIG_VALKYRIE": {
       "lineage": "quang_tru",
       "classId": "striker",
@@ -124,14 +147,21 @@
       "lineage": "quang_tru",
       "classId": "support",
       "element2": "NATURE",
-      "unique": [null, null, "skill_qt_dawn_spear", null]
+      "unique": [null, null, "skill_qt_dawn_spear", null],
+      "ultimate": "skill_ult_rain_rainbow"
     },
-    "PIG_DRAGON": { "lineage": "hoa_giai", "classId": "mage" },
+    "PIG_DRAGON": {
+      "lineage": "hoa_giai",
+      "classId": "mage",
+      "ultimate": "skill_ult_thunder_rain",
+      "unique": [null, null, "skill_hg_fire_carpet", null]
+    },
     "PIG_PHOENIX": {
       "lineage": "hoa_giai",
       "classId": "mage",
       "element2": "LIGHT",
-      "ultimate": "skill_ult_phoenix"
+      "ultimate": "skill_ult_phoenix",
+      "unique": [null, "skill_hg_sleeping_ember", null, null]
     },
     "PIG_TURTLE": {
       "lineage": "quy_son",
@@ -142,7 +172,8 @@
       "lineage": "quy_son",
       "classId": "tanker",
       "element2": "LIGHT",
-      "unique": [null, null, "skill_qs_dust_cloud", null]
+      "unique": [null, null, "skill_qs_dust_cloud", null],
+      "ultimate": "skill_ult_offbeat_stars"
     },
     "PIG_GALAXY": {
       "lineage": "hu_khong",
@@ -157,12 +188,91 @@
       "ultimate": "skill_ult_mythical",
       "unique": [null, null, "skill_hk_null_ward", null]
     },
-    "PIG_BOAR": { "lineage": "moc_mau", "classId": "tanker" },
-    "PIG_HEDGEHOG": { "lineage": "thiet_giap", "classId": "tanker" },
-    "PIG_SUNFLOWER": { "lineage": "moc_mau", "classId": "support" }
+    "PIG_BOAR": {
+      "lineage": "moc_mau",
+      "classId": "tanker",
+      "ultimate": "skill_ult_guardian_tree",
+      "unique": [null, null, "skill_mm_thorn_bed", null]
+    },
+    "PIG_HEDGEHOG": {
+      "lineage": "thiet_giap",
+      "classId": "tanker",
+      "unique": [null, "skill_tg_spiked_mail", null, null]
+    },
+    "PIG_SUNFLOWER": {
+      "lineage": "moc_mau",
+      "classId": "support",
+      "unique": [null, null, null, "skill_mm_photosynthesis"]
+    }
   },
   "fish": {
-    "fish_pufferfish": { "lineage": "moc_mau", "classId": "mage" },
-    "fish_betta": { "lineage": "hoa_giai", "classId": "striker" }
+    "fish_ca_tran_de": {
+      "lineage": "nam_hai",
+      "classId": "striker",
+      "unique": [null, "skill_nh_wave_wall", null, null]
+    },
+    "fish_hai_quy_mien_da": {
+      "lineage": "quy_son",
+      "classId": "tanker",
+      "ultimate": "skill_ult_dawn_island",
+      "unique": [null, null, "skill_qs_reef_ring", null]
+    },
+    "fish_ha_da_hong_lo": {
+      "lineage": "hoa_giai",
+      "classId": "tanker",
+      "unique": [null, "skill_hg_tiny_furnace", null, null]
+    },
+    "fish_hai_cau_doi_trieu": {
+      "lineage": "nam_hai",
+      "classId": "striker",
+      "ultimate": "skill_ult_tide_circus",
+      "unique": [null, null, "skill_nh_double_wave", null]
+    },
+    "fish_hai_sam_gu_gai": {
+      "lineage": "moc_mau",
+      "classId": "support",
+      "ultimate": "skill_ult_life_spring",
+      "unique": [null, "skill_mm_thorn_picker", null, null]
+    },
+    "fish_rua_mai_bac": {
+      "lineage": "quy_son",
+      "classId": "tanker",
+      "ultimate": "skill_ult_bronze_citadel",
+      "unique": [null, null, "skill_qs_stepped_dome", null]
+    },
+    "fish_ca_ngua_bom_chop": {
+      "lineage": "loi_duong",
+      "classId": "striker",
+      "ultimate": "skill_ult_ocean_storm",
+      "unique": [null, "skill_ld_pass_spark", null, null]
+    },
+    "fish_bach_tuoc_mo_neo": {
+      "lineage": "thiet_giap",
+      "classId": "striker",
+      "unique": [null, null, "skill_tg_anchor_lock", null]
+    },
+    "fish_muc_nang_bong_ran": {
+      "lineage": "da_mac",
+      "classId": "mage",
+      "unique": [null, null, "skill_dm_ink_print", null]
+    },
+    "fish_sua_chuong_ho_phach": {
+      "lineage": "quang_tru",
+      "classId": "support",
+      "ultimate": "skill_ult_waking_galaxy",
+      "unique": [null, null, "skill_qt_dawn_bell", null]
+    },
+    "fish_pufferfish": {
+      "lineage": "moc_mau",
+      "classId": "mage",
+      "ultimate": "skill_ult_burning_garden",
+      "unique": [null, "skill_mm_spike_ball", null, null]
+    },
+    "fish_betta": {
+      "lineage": "hoa_giai",
+      "classId": "striker",
+      "ultimate": "skill_ult_silk_bloom",
+      "unique": [null, null, null, "skill_hg_silk_dance"]
+    }
   }
 }

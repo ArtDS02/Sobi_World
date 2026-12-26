@@ -281,7 +281,7 @@ export class ActPlayer {
     const fade = Math.min(0.45, (act.fade ?? 200) / Math.max(1, act.dur));
     const obj: Phaser.GameObjects.Image | Phaser.GameObjects.Rectangle = act.focus && a
       ? this.scene.add.image(a.chest.x, a.chest.y, VIGNETTE_KEY).setDisplaySize(W * 2.4, W * 2.4).setTint(color)
-      : this.scene.add.rectangle(0, 0, W, H, color, 1).setOrigin(0);
+      : this.scene.add.rectangle(-W * 0.1, -H * 0.1, W * 1.2, H * 1.2, color, 1).setOrigin(0); // past the edges: the camera shakes
     obj.setDepth(act.focus ? AIR_DEPTH - 20 : TINT_DEPTH).setAlpha(0);
     this.h.add(act.dur, (t) => obj.setAlpha(act.alpha * fadeIO(t, fade, fade)), () => obj.destroy());
   }

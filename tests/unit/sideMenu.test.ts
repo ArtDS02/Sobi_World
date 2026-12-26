@@ -18,7 +18,7 @@ describe('side menu: what each Area shows', () => {
   it('Cloud and Garden: expand the area, upgrade, forge, shop, bag — in that order', () => {
     for (const area of ['cloud', 'garden'] as const) {
       expect(sideMenuItems(area, all()).map((i) => i.id)).toEqual(['expand', 'upgrade', 'forge', 'shop', 'bag']);
-      expect(sideMenuItems(area, all()).map((i) => i.label)).toEqual(['Mở rộng khu vực', 'Nâng cấp khu vực', 'Xưởng đúc khuông', 'Cửa hàng', 'Túi vật phẩm']);
+      expect(sideMenuItems(area, all()).map((i) => i.label)).toEqual(['Mở rộng khu vực', 'Nâng cấp khu vực', 'Xưởng đúc khuôn', 'Cửa hàng', 'Túi vật phẩm']);
     }
   });
 
@@ -78,7 +78,7 @@ describe('side menu: strings, position and motion', () => {
   it('"Giảm chuyển động" switches the drop animation off (also for the system preference)', () => {
     const css = readFileSync('src/styles/features/_sidemenu.scss', 'utf8');
     expect(css).toContain('.is-reduced-motion .c-sidemenu__panel.is-fresh { animation: none; }');
-    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.c-sidemenu__panel\.is-fresh \{ animation: none; \}/);
+    expect(css).not.toContain('prefers-reduced-motion'); // the game's own setting decides, never Windows
   });
 });
 

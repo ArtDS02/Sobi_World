@@ -1,0 +1,172 @@
+// The farm windows on the cozy frame (update 1.1): how wide each is, and the small pieces several of them share (a lead line, page
+// tabs, reward chips, buttons in a group).
+@use 'tokens' as *;
+@use 'mixins' as *;
+@use 'popupKit' as *;
+
+$widths: (
+  menu: 46rem,
+  settings: 66rem,
+  orders: $pu-size-l,
+  collection: $pu-size-l,
+  achievements: $pu-size-l,
+  market: 60rem,
+  history: 46rem,
+  breeder: 46rem,
+  weather: 46rem,
+  festival: 50rem,
+);
+
+@each $panel, $width in $widths {
+  .c-window[data-panel='#{$panel}'] .c-window__panel { max-width: min(#{$width}, calc(100vw - 2.5rem)); }
+}
+
+@each $panel in (shop, menu, settings, orders, collection, achievements, market, history, breeder, weather, festival, merchant) {
+  .c-window[data-panel='#{$panel}'] .c-window__body {
+    @include pu-scrollbar;
+
+    margin-bottom: $sp-3; // the content scrolls above the stitched line, never under it
+    padding: $sp-3 1.25rem $sp-2;
+  }
+}
+
+.c-window[data-panel] {
+  h3, h4, p { margin: 0; }
+
+  // What a button of a window looks like; a panel says where it wants another one.
+  &:is([data-panel='orders'], [data-panel='achievements'], [data-panel='collection'], [data-panel='settings'], [data-panel='festival']) .c-window__body .c-button {
+    min-height: $sp-touch-min;
+    font-weight: 800;
+
+    &:not(:disabled) { @include pu-btn-small; }
+    &.c-button--ghost:not(:disabled) { @include pu-btn-ghost($pu-paper); }
+    &.c-button--go:not(:disabled) { @include pu-btn-go; }
+    &.c-button--danger:not(:disabled) { @include pu-btn-ghost($pu-paper); color: $pu-bad; border-color: $pu-bad; }
+    &:disabled { @include pu-btn-off; border-color: transparent; }
+  }
+}
+
+// One quiet sentence that explains the page.
+.c-lead {
+  margin: 0;
+  font-size: $fs-sm;
+  color: $pu-ink-soft;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.c-tabs {
+  @include pu-tabs;
+
+  .c-icon { width: 1.6rem; height: 1.6rem; }
+  small { font-size: 0.8rem; font-variant-numeric: tabular-nums; opacity: 0.85; }
+}
+
+.c-pay {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $sp-1;
+  justify-content: center;
+}
+
+.c-pay__chip {
+  @include pu-chip($pu-reward);
+
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.c-pay__art { width: 1.25rem; height: 1.25rem; object-fit: contain; }
+
+// ---- The Menu (approved sample mau-menu.png) --------------------------------------------------------------------
+.menu-screen {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $sp-2 $sp-4;
+
+  &__group--wide { grid-column: 1 / -1; }
+
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: $sp-3;
+  }
+
+  &__group--half &__items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  &__item {
+    @include pu-card;
+
+    position: relative;
+    display: grid;
+    grid-template-rows: 4.25rem auto;
+    gap: $sp-1;
+    justify-items: center;
+    align-items: center;
+    min-height: 7.25rem;
+    padding: $sp-2;
+    font: inherit;
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.15;
+    color: $pu-ink;
+    text-align: center;
+    cursor: pointer;
+    transition: translate $dur-fast ease-out, border-color $dur-fast;
+
+    &:hover { background: #fff; border-color: $pu-honey; translate: 0 -2px; }
+    &:active { translate: 0 1px; }
+    &:focus-visible { outline: $focus-ring solid $pu-chestnut; outline-offset: 2px; }
+  }
+
+  &__art { width: 4.25rem; height: 4.25rem; object-fit: contain; }
+
+  &__badge.c-dot { top: -0.45rem; right: -0.35rem; z-index: 1; }
+
+  &__foot { display: grid; grid-column: 1 / -1; justify-content: center; padding-top: $sp-2; }
+
+  // The settings: one long button, picture beside its name.
+  &__foot &__item {
+    grid-template-rows: none;
+    grid-template-columns: auto auto;
+    gap: $sp-3;
+    justify-content: center;
+    min-width: 13rem;
+    min-height: 3.5rem;
+    padding: $sp-1 $sp-6;
+  }
+
+  &__foot &__art { width: 2.5rem; height: 2.5rem; }
+}
+
+// A low screen: smaller pictures, so the whole Menu shows without scrolling.
+@media (max-height: 46rem) {
+  .menu-screen {
+    gap: $sp-1 $sp-4;
+
+    .c-group { padding-top: 1.1rem; padding-bottom: $sp-2; }
+    &__item { grid-template-rows: 3.25rem auto; min-height: 5.75rem; padding: $sp-1 $sp-2; }
+    &__art { width: 3.25rem; height: 3.25rem; }
+    &__foot { padding-top: $sp-1; }
+    &__foot &__item { min-height: 3rem; }
+  }
+}
+
+// The chances at the fishing pier: small tiles instead of one long column.
+.c-dialog__panel--rod.c-dialog__panel--cozy .aquarium-dialog__odds {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  gap: $sp-1;
+  padding: $sp-2 0 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 2.4rem minmax(0, 1fr) auto;
+    gap: $sp-2;
+    align-items: center;
+    padding: $sp-1 $sp-2;
+    text-align: left;
+    background: $pu-ivory;
+    border-radius: $radius-md;
+  }
+}

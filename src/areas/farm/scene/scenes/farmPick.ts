@@ -41,7 +41,8 @@ export function makeClickable(
   return scene.add
     .text(img.x, bottom + l.offsetY, vi.farm[action], {
       color: l.color,
-      backgroundColor: l.background,
+      stroke: l.stroke,
+      strokeThickness: l.strokePx,
       fontSize: `${l.fontPx}px`,
       fontFamily: l.fontFamily,
       fontStyle: 'bold',

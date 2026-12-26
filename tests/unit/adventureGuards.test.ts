@@ -1,6 +1,7 @@
 // Creatures on guard (decision 103, docs/agent-loop/map2d-song-dong/design.md §B1): the rule itself, and where the content puts the
 // guards, the other creatures and the way they look.
 import { beforeAll, describe, expect, it } from 'vitest';
+import { keeperOf } from '../../src/areas/adventure/logic/keeper';
 import type { AreaMap, MapGroup } from '../../src/areas/adventure/logic/config/content';
 
 /** The halls of the bosses that hold no way out (moved there they stood in a far corner, or lost their head to the map's edge). */
@@ -112,7 +113,10 @@ const CHECKS: Record<string, Check> = {
     const all = k.flood([map.spawn], k.cells(k.guards));
     const things = w.rules.thingsOf(map);
     const out: string[] = [];
-    for (const t of [...map.exits, { ...map.portal, w: 2, h: 2, id: map.id }]) {
+    // The portal's keeper may stand in the way to it: it sleeps until that one falls anyway.
+    const others = k.guards.filter((g) => (g.kind === 'subboss' || g.kind === 'special') && g.id !== keeperOf(map)?.id);
+    if (map.portal && !k.beside({ ...map.portal, w: 2, h: 2 }, k.flood([map.spawn], k.cells(others)), true)) out.push(`the portal of ${map.id} is barred by another fight`);
+    for (const t of map.exits) {
       if (!k.beside(t, optional, true)) out.push(`${t.id} is barred by an optional fight`);
       if (!('lock' in t && t.lock === 'guardian') && !k.beside(t, all, true)) out.push(`${t.id} is barred`);
     }

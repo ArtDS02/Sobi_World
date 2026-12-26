@@ -1,0 +1,258 @@
+// The Adventure's camp (update 1.1; ui/campView.ts): one board that fills the window under the HUD, the tools over three frames (map,
+// companions, team). Colours, type and the stitched groups follow docs/UI_POPUP_STANDARD.md. Only the inner lists scroll.
+@use 'sass:color';
+@use '../core/tokens' as *;
+@use '../core/mixins' as *;
+@use '../core/popupKit' as *;
+@use './adventureCampKit' as *;
+
+.adventure-host.is-camp .adventure-ui__main {
+  inset: 0 $sp-3 0.6rem;
+  padding: 0;
+  overflow: visible;
+  pointer-events: none;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.adventure-host.is-camp .a-hud__pills, .adventure-host.is-camp .a-hud__nav { z-index: 2; }
+
+// The guide's bell stands beside the HUD's buttons, off the board.
+.app.is-adventure:has(.adventure-ui.is-camp) .guide__bell-host { top: 0.95rem; right: 14.3rem; @include mq(lg) { right: 16rem; } }
+
+.adv-camp {
+  position: absolute;
+  inset: 0;
+  color: $pu-ink;
+
+  :where(h1, h2, h3, p, ul, figure) { padding: 0; margin: 0; }
+  h2, h3 { margin: 0; } // over the panel's own heading margins
+  .adv-icon { width: 1.35rem; height: 1.35rem; }
+
+  // ---- the sign and the beast holding the board's edge
+  &__sign { position: absolute; top: 0; left: 50%; z-index: 3; width: 10rem; height: 6.35rem; pointer-events: none; transform: translateX(-50%); }
+  &__peek { position: absolute; bottom: 0; left: 0; width: 100%; }
+  &__sign-board {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 8.6rem;
+    transform: translateX(-50%) rotate(-1.5deg);
+    h1 { position: absolute; inset: 20% 14% 14% 8%; display: grid; place-items: center; font-size: 1.12rem; font-weight: 800; line-height: 0.95; color: #fff3c4; text-align: center; text-shadow: 0 2px 0 #5b3a1c, 0 0 3px #5b3a1c; white-space: pre-line; }
+  }
+  &__sign-art { display: block; width: 100%; }
+
+  &__board {
+    position: absolute;
+    inset: 5.75rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.6rem 0.7rem 0.7rem;
+    pointer-events: auto;
+    background: linear-gradient($pu-paper, #fbe8c6);
+    border: 4px solid #8a5a2b;
+    border-radius: 1.5rem;
+    box-shadow: inset 0 0 0 3px $pu-line, 0 0 0 2px #5b3a1c, 0 10px 24px rgba(40, 24, 8, 0.35);
+  }
+
+  // ---- the tools
+  &__tools { display: flex; flex: none; gap: 0.5rem; align-items: center; min-width: 0; padding: 0 0.2rem; }
+  &__tool {
+    @include camp-press;
+    position: relative;
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+    height: 2.75rem;
+    padding: 0 0.85rem 0 0.5rem;
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: $fw-bold;
+    color: $pu-ink;
+    white-space: nowrap;
+    background: $camp-card;
+    border: 2px solid $pu-line;
+    border-radius: 1rem;
+    box-shadow: 0 3px 0 $pu-line;
+    &:disabled { color: $pu-ink-soft; background: $pu-off; box-shadow: none; img { opacity: 0.5; } }
+  }
+  &__tool-art { width: 2.1rem; height: 2.1rem; object-fit: contain; }
+  &__count { min-width: 1.5rem; padding: 0 0.35rem; font-size: 0.8rem; line-height: 1.4rem; color: #fff; text-align: center; background: $pu-action-small; border-radius: 999px; }
+  &__loot { @include camp-press; @include pu-btn-go; display: inline-flex; gap: 0.4rem; align-items: center; height: 2.75rem; padding: 0 1rem 0 0.5rem; font: inherit; font-weight: $fw-bold; white-space: nowrap; border: 0; border-radius: 1rem; &:disabled { @include pu-btn-off; } }
+  &__leader { display: flex; flex: 1 1 0; gap: 0.35rem; align-items: center; justify-content: flex-end; min-width: 0; small { @include one-line; min-width: 0; margin-right: 0.15rem; font-size: 0.875rem; font-weight: $fw-bold; color: $pu-ink-soft; } }
+  &__leader-btn { @include camp-pill; flex: none; height: 2.75rem; padding: 0 0.8rem 0 0.3rem; overflow: hidden; border-radius: 1rem; }
+  &__leader-art { width: 2.1rem; height: 2.4rem; margin-top: 0.2rem; object-fit: cover; object-position: top; }
+
+  // ---- the three frames
+  &__cols { display: grid; flex: 1; grid-template-columns: minmax(17.5rem, 25fr) minmax(0, 49fr) minmax(19.5rem, 26fr); gap: 0.6rem; min-height: 0; }
+  &__frame { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; background: $pu-ivory; border: 2px solid $pu-honey; border-radius: 1.2rem; box-shadow: 0 3px 0 rgba($pu-honey, 0.45); }
+  &__bar {
+    display: flex;
+    flex: none;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 0.25rem 0.8rem 0.3rem 0.45rem;
+    color: #fff;
+    background: linear-gradient(transparent 31%, rgba($pu-chestnut, 0.12) 32%, transparent 35%, transparent 70%, rgba(#fff, 0.1) 71%, transparent 74%), linear-gradient(color.adjust($pu-wood, $lightness: 4%), $pu-wood-deep);
+    border-bottom: 2px solid $pu-chestnut;
+    i { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; font-size: 1rem; font-style: normal; font-weight: 800; color: $pu-chestnut; background: $pu-ivory; border-radius: 50%; }
+    h2 { font-size: 1.2rem; font-weight: 800; line-height: 1.3; text-shadow: 0 2px 0 $pu-chestnut; }
+    small { padding: 0 0.6rem; margin-left: auto; font-size: 0.8rem; font-weight: $fw-bold; line-height: 1.5; color: $pu-ink; background: $pu-reward; border-radius: 999px; }
+  }
+
+  // A group: a stitched line with its title set into it.
+  &__group {
+    position: relative;
+    padding: 0.85rem 0.6rem 0.6rem;
+    border: 2px dashed rgba($pu-honey, 0.75);
+    border-radius: 1rem;
+    > h3 { position: absolute; top: -0.78rem; left: 0.7rem; display: inline-flex; gap: 0.3rem; align-items: center; max-width: calc(100% - 1.4rem); padding: 0 0.4rem; font-size: 0.95rem; font-weight: 800; line-height: 1.4rem; color: $pu-chestnut; background: $pu-ivory; small { font-size: 0.8rem; color: $pu-ink-soft; } }
+  }
+
+  // ---- 1 the map
+  &__zones { display: grid; flex: 1 1 0; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(3.9rem, 1fr); gap: 0.45rem; min-height: 0; padding: 0.55rem 0.55rem 0.3rem; overflow: hidden auto; }
+  &__zone {
+    @include camp-press;
+    position: relative;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    font: inherit;
+    color: #fff;
+    text-align: left;
+    background: #6d5a49;
+    border: 3px solid $camp-card;
+    border-radius: 0.9rem;
+    box-shadow: 0 0 0 2px $pu-line, 0 3px 0 1px $pu-line;
+    &.is-rift { grid-column: 1 / -1; }
+    &.is-selected { border-color: #fff; box-shadow: 0 0 0 3px $pu-action, 0 3px 8px 2px rgba($pu-action, 0.35); }
+    &.is-locked { display: grid; place-items: center; cursor: help; background: #2b2420; border-color: #3a312b; box-shadow: 0 2px 0 1px rgba(#2b2420, 0.35); }
+  }
+  &__zone-lock { width: 1.7rem; height: 1.7rem; opacity: 0.55; object-fit: contain; filter: grayscale(0.7); }
+  &__zone-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; }
+  &__zone-lv { position: absolute; top: 0.3rem; left: 0.3rem; padding: 0 0.45rem; font-size: 0.8rem; font-weight: $fw-bold; line-height: 1.3rem; color: $pu-ink; background: rgba(#fffaf0, 0.94); border-radius: 999px; }
+  &__zone-boss { position: absolute; top: 0.2rem; right: 0.25rem; }
+  &__zone-crown { display: block; width: 1.7rem; height: 1.7rem; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.5)); }
+  &__zone-foot {
+    position: absolute;
+    inset: auto 0 0;
+    display: grid;
+    gap: 1px;
+    padding: 1rem 0.45rem 0.3rem;
+    background: linear-gradient(transparent, rgba(40, 24, 12, 0.6) 45%, rgba(40, 24, 12, 0.82));
+    b { overflow: hidden; font-size: 0.95rem; line-height: 1.1; text-wrap: balance; text-shadow: 0 1px 2px #000; }
+  }
+  &__zone-found { display: flex; gap: 0.35rem; align-items: center; .adventure-ui__meter { flex: 1; min-width: 0; height: 0.45rem; background: rgba(#fff, 0.35); } small { font-size: 0.8rem; font-weight: $fw-bold; line-height: 1; text-shadow: 0 1px 2px #000; } }
+
+  &__group.is-chosen { flex: none; margin: 0.95rem 0.55rem 0.55rem; }
+  &__desc { display: -webkit-box; overflow: hidden; font-size: 0.875rem; font-weight: 500; line-height: 1.35; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  &__facts { display: flex; flex-wrap: wrap; gap: 0.2rem 0.6rem; align-items: center; justify-content: space-between; margin-top: 0.35rem; }
+  &__fact { display: inline-flex; gap: 0.3rem; align-items: center; font-size: 0.875rem; font-weight: $fw-bold; }
+  &__fact-art { width: 1.4rem; height: 1.4rem; object-fit: contain; }
+  &__foes { display: inline-flex; gap: 2px; .adv-icon { width: 1.3rem; height: 1.3rem; } }
+  &__starts { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; max-height: 4.9rem; padding: 0.35rem 0 0.2rem; margin-top: 0.3rem; overflow-y: auto; border-top: 2px dashed $pu-line; small { width: 100%; font-size: 0.8rem; font-weight: $fw-bold; color: $pu-ink-soft; } }
+  &__chip { @include camp-pill; }
+  &__chip-art { width: 1.3rem; height: 1.3rem; object-fit: contain; }
+
+  // ---- 2 the companions
+  &__sieve { display: flex; flex: none; flex-wrap: wrap; gap: 0.4rem 0.5rem; align-items: center; padding: 0.55rem 0.6rem 0.35rem; }
+  &__tabs { display: flex; flex: 0 0 100%; flex-wrap: wrap; gap: 0.35rem; }
+  &__tab { @include camp-pill; flex: 1 1 auto; min-height: 2.3rem; small { padding: 0 0.35rem; font-size: 0.8rem; color: $pu-ink; background: $pu-reward; border-radius: 999px; } }
+  &__elems { display: flex; gap: 0.2rem; }
+  &__search { flex: 1 1 5.5rem; }
+  &__elem { @include camp-press; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; background: $camp-card; border: 2px solid $pu-line; border-radius: 50%; &.is-on { border-color: $camp-green; box-shadow: 0 0 0 3px rgba($camp-green, 0.4); } }
+  &__search input, &__sort { width: 100%; min-height: 2.1rem; padding: 0 0.7rem; font: inherit; font-size: 0.875rem; color: $pu-ink; background: $camp-card; border: 2px solid $pu-line; border-radius: 999px; @include camp-focus; }
+  &__sort { width: auto; max-width: 10.5rem; padding: 0 0.4rem; font-weight: $fw-bold; cursor: pointer; }
+
+  &__crew { display: flex; flex: 1; flex-direction: column; gap: 1.1rem; min-height: 0; padding: 0.95rem 0.6rem 0.6rem; overflow: hidden auto; }
+  &__crew.is-few { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
+  &__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: 0.55rem; }
+  &__card {
+    position: relative;
+    display: grid;
+    gap: 0.25rem;
+    min-width: 0;
+    padding: 0.25rem 0.3rem 0.4rem;
+    background: $camp-card;
+    border: 2px solid $pu-line;
+    border-radius: 0.95rem;
+    box-shadow: 0 3px 0 $pu-line;
+    transition: transform $dur-fast ease-out, box-shadow $dur-fast ease-out;
+    &:hover { box-shadow: 0 5px 0 $pu-line, 0 8px 14px rgba(120, 70, 20, 0.16); transform: translateY(-2px); }
+    @each $name, $c in $camp-elements {
+      &.is-#{$name} .adv-camp__face { background: radial-gradient(ellipse 60% 46% at 50% 62%, rgba($c, 0.34), transparent); }
+    }
+    &.is-selected { background: #f4fbe6; border-color: $camp-green; box-shadow: 0 0 0 2px rgba($camp-green, 0.45), 0 3px 0 $pu-go-deep; }
+    &.is-off .adv-camp__face { opacity: 0.5; filter: grayscale(0.5); }
+  }
+  &__pick { position: relative; display: grid; justify-items: center; min-width: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; background: none; border: 0; border-radius: 0.7rem; @include camp-focus; &:disabled { cursor: not-allowed; } }
+  &__face { width: 4.6rem; height: 4.6rem; object-fit: contain; }
+  &__els { position: absolute; top: 0; left: 0; z-index: 1; display: grid; gap: 2px; }
+  &__lv { position: absolute; top: 0; right: 0; z-index: 1; display: inline-flex; gap: 2px; align-items: baseline; padding: 0 0.35rem; line-height: 1.25rem; color: $pu-chestnut; background: $pu-reward; border-radius: 999px; small { font-size: 0.7rem; font-weight: $fw-bold; } b { font-size: 0.9rem; font-variant-numeric: tabular-nums; } }
+  &__tick { position: absolute; top: 3.2rem; right: 0.35rem; z-index: 1; width: 1.5rem; height: 1.5rem; background: $camp-green; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3); &::after { position: absolute; top: 0.15rem; left: 0.42rem; width: 0.35rem; height: 0.7rem; content: ''; border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(45deg); } }
+  &__rest { position: absolute; top: 2.5rem; z-index: 1; max-width: 100%; padding: 0.1rem 0.45rem; font-size: 0.75rem; font-weight: $fw-bold; line-height: 1.15; color: #fff; text-align: center; background: rgba(74, 48, 32, 0.86); border-radius: 0.6rem; }
+  &__name { @include one-line; max-width: 100%; font-size: 0.9rem; font-weight: $fw-bold; line-height: 1.3; }
+  &__energy { display: flex; gap: 0.15rem; align-items: center; width: 100%; padding: 0 0.15rem; .adventure-ui__meter { min-width: 0; height: 0.45rem; } }
+  &__bolt { flex: none; width: 0.9rem; height: 0.9rem; object-fit: contain; }
+  &__quick { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem; white-space: nowrap; }
+  &__btn-art { width: 1.25rem; height: 1.25rem; object-fit: contain; }
+  &__quick .adventure-ui__sheet-btn, &__tree-btn { @include camp-press; display: inline-flex; gap: 0.15rem; align-items: center; justify-content: center; min-height: 1.75rem; padding: 0 0.35rem; font: inherit; font-size: 0.8rem; font-weight: $fw-bold; color: $pu-ink; background: $pu-paper; border: 2px solid $pu-line; border-radius: 0.6rem; }
+  &__tree-btn.has-points { color: $pu-action-small; background: #ffeef1; border-color: #f4bfca; }
+
+  &__group.is-none { display: grid; align-content: center; justify-items: center; min-height: 10rem; padding: 1.2rem 1.4rem; font-size: 0.875rem; color: $pu-ink-soft; text-align: center; border-color: rgba($pu-honey, 0.45); }
+  &__none-art { width: 3.2rem; height: 3.2rem; margin-bottom: 0.4rem; object-fit: contain; opacity: 0.35; }
+  &__none { display: grid; gap: 0.7rem; place-items: center; padding: 2.5rem 1rem; color: $pu-ink-soft; }
+  &__waiting { flex: none; padding: 0.3rem 0.8rem; font-size: 0.8rem; color: $pu-ink-soft; background: $pu-paper; border-top: 2px dashed $pu-line; }
+  &__soft { @include camp-pill; }
+  &__gift { display: flex; flex: none; gap: 0.7rem; align-items: center; padding: 0.4rem 0.8rem; margin: 0.4rem 0.6rem 0; background: $pu-reward; border: 2px solid #f0c768; border-radius: 1rem; p { font-size: 0.875rem; } .c-action { flex: none; margin-left: auto; } }
+  &__gift-art { width: 3rem; height: 3rem; object-fit: contain; }
+  &__gift.is-large { flex: 1; flex-direction: column; justify-content: center; margin: 0.6rem; text-align: center; background: radial-gradient(circle at 50% 36%, #fff3c9, $pu-ivory 62%); border: 2px dashed rgba($pu-honey, 0.75); .adv-camp__gift-art { width: 9rem; height: 9rem; } b { font-size: 1.35rem; font-weight: 800; } p { max-width: 26rem; margin-top: 0.3rem; font-size: 1rem; } .c-action { margin: 0.4rem 0 0; } }
+  &__take { @include pu-btn-go; min-height: 2.9rem; padding: 0 1.4rem; font-size: 1.05rem; border: 0; border-radius: 999px; }
+
+  // ---- the First Guardians' picture
+  &__legend { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; pointer-events: auto; cursor: pointer; background: $c-backdrop; border-radius: 1.5rem; figure { position: relative; padding: 0.7rem; background: $pu-paper; border: 3px solid $pu-honey; border-radius: 1.5rem; box-shadow: $pu-shadow; } figcaption { margin-bottom: 0.4rem; font-size: 1.35rem; font-weight: 800; text-align: center; } }
+  &__legend-art { display: block; width: min(56rem, 76vw); max-height: 68vh; object-fit: contain; border-radius: 1rem; }
+  &__legend-x { @include camp-press; position: absolute; top: -1.1rem; right: -1.1rem; display: grid; place-items: center; width: 2.9rem; height: 2.9rem; font: inherit; font-size: 1.2rem; font-weight: 800; color: #fff; background: $pu-close; border: 3px solid #fff; border-radius: 50%; }
+}
+
+// Low windows (1280 × 720): the same frames, a little tighter.
+@media (max-height: 800px) {
+  .adv-camp__board { gap: 0.4rem; padding: 0.45rem 0.6rem 0.55rem; }
+  .adv-camp__tool, .adv-camp__loot, .adv-camp__leader-btn { height: 2.4rem; }
+  .adv-camp__tool-art { width: 1.8rem; height: 1.8rem; }
+  .adv-camp__desc { display: none; } // it stays the region's tooltip
+  .adv-camp__facts { margin-top: 0; }
+  .adv-camp__zones { grid-auto-rows: minmax(3.95rem, 1fr); }
+  .adv-camp__zone-foot { gap: 0; padding: 0.5rem 0.35rem 0.15rem 0.4rem; b { font-size: 0.8rem; line-height: 1; } } // two lines stay under the level
+  .adv-camp__zone-lv { top: 0.1rem; left: 0.15rem; font-size: 0.72rem; line-height: 1rem; }
+  .adv-camp__zone-crown { width: 1.4rem; height: 1.4rem; }
+  .adv-camp__slot { height: 5.6rem; }
+  .adv-camp__slot-face { width: 2.9rem; height: 2.9rem; }
+  .adv-camp__team { gap: 0.9rem; padding: 0.85rem 0.6rem 0.2rem; }
+  .adv-camp__team .adv-camp__group { padding: 0.75rem 0.5rem 0.4rem; }
+  .adv-camp__help, .adv-camp__match, .adv-camp__roles { margin-top: 0.35rem; }
+  .adv-camp__help .adv-camp__soft { min-height: 1.8rem; }
+  .adv-camp__ration-art { width: 1.6rem; height: 1.6rem; }
+  .adv-camp__formation-use { min-height: 2.5rem; }
+  .adv-camp__go { padding: 0.15rem 0.6rem 0.5rem; }
+  .adv-camp__why, .adv-camp__where { margin-bottom: 0.1rem; }
+  .adv-camp__start { min-height: 3rem; }
+}
+
+// Narrow windows: the class tabs and the sieve keep to one row each.
+@media (max-width: 1450px) {
+  .adv-camp__tabs { gap: 0.25rem; }
+  .adv-camp__tab { gap: 0.2rem; padding: 0 0.4rem; font-size: 0.8rem; }
+  .adv-camp__elem { width: 1.85rem; height: 1.85rem; .adv-icon { width: 1.2rem; height: 1.2rem; } }
+  .adv-camp__sieve { gap: 0.35rem; }
+  .adv-camp__sort { max-width: 8rem; }
+  .adv-camp__foes .adv-icon { width: 1.15rem; height: 1.15rem; }
+}
+
+@media (min-width: 1700px) {
+  .adv-camp__cards { grid-template-columns: repeat(auto-fill, minmax(8.4rem, 1fr)); }
+  .adv-camp__face { width: 5.4rem; height: 5.4rem; }
+  .adv-camp__slot { height: 8.6rem; }
+  .adv-camp__slot-face { width: 5.2rem; height: 5.2rem; }
+}

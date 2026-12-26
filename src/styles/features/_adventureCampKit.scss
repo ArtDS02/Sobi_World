@@ -1,0 +1,38 @@
+// The parts the camp's frames share: element colours, focus ring, press, the small capsule.
+@use '../core/tokens' as *;
+@use '../core/popupKit' as *;
+
+$camp-elements: (metal: #8f9aa6, nature: #5fb544, water: #3f9ee0, fire: #ef7036, earth: #b0834a, lightning: #e9b81f, dark: #8457c4, light: #e9c45f, void: #2f6c66);
+$camp-card: #fffdf6;
+$camp-green: #5c9a1c;
+
+@mixin camp-focus { &:focus-visible { outline: $focus-ring solid $pu-action; outline-offset: 2px; } }
+@mixin camp-press {
+  cursor: pointer;
+  transition: transform $dur-fast ease-out, filter $dur-fast ease-out, box-shadow $dur-fast ease-out;
+  &:hover:not(:disabled, [aria-disabled]) { filter: brightness(1.05); transform: translateY(-1px); }
+  &:active:not(:disabled, [aria-disabled]) { transform: translateY(2px); }
+  &:disabled { cursor: not-allowed; }
+  @include camp-focus;
+}
+// A small capsule: a filter, a starting place, a helper.
+@mixin camp-pill {
+  @include camp-press;
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0 0.65rem;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: $fw-bold;
+  color: $pu-ink;
+  white-space: nowrap;
+  background: $camp-card;
+  border: 2px solid $pu-line;
+  border-radius: 999px;
+  box-shadow: 0 2px 0 $pu-line;
+  &.is-on { color: #fff; background: $camp-green; border-color: $pu-go-deep; box-shadow: 0 2px 0 $pu-go-deep; }
+}
+@mixin one-line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

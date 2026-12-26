@@ -1,10 +1,12 @@
-// Settings (spec §9.3, §10.4, §12): sound and motion toggles, export / import / open the save
-// folder, backups with restore, credits and version.
+// Settings (spec §9.3, §10.4, §12), in groups: the volume sliders, the display, the maps, the language, the keys, the save files
+// (export / import / open the folder, backups with restore, start again), credits and version.
 import { EFFECTS_VALUES, type SettingKey } from '../../logic/actions/setSetting';
 import type { FarmGame } from '../../logic/types';
 import { vi } from '../../../../i18n/vi';
-import { renderDisplaySettings, type DisplayChoice } from '../../../../ui/components/displaySettings';
+import { renderDisplaySettings, switchRow, type DisplayChoice } from '../../../../ui/components/displaySettings';
+import { group } from '../../../../ui/components/group';
 import { renderKeySettings } from '../../../../ui/components/keySettingsView';
+import { renderMixer, type SoundControls } from '../../../../ui/components/soundMixer';
 import { el } from '../../../../ui/dom';
 import type { KeySettings } from '../../../../ui/world/keySettings';
 import type { SettingsVm } from '../settingsVm';
@@ -28,12 +30,6 @@ export interface SettingsHandlers {
   reset(): void;
 }
 
-const TOGGLES: [SettingKey, string][] = [
-  ['musicOn', vi.settings.music],
-  ['sfxOn', vi.settings.sfx],
-  ['reduceMotion', vi.settings.reduceMotion],
-];
-
 const button = (text: string, onClick: () => void, variant = '') =>
   el('button', {
     class: `c-button ${variant}`.trim(),
@@ -42,52 +38,24 @@ const button = (text: string, onClick: () => void, variant = '') =>
     on: { click: onClick },
   });
 
-const section = (title: string, ...children: (HTMLElement | null)[]) =>
-  el(
-    'section',
-    { class: 'settings__section' },
-    el('h3', { class: 'settings__heading', text: title }),
-    ...children,
-  );
-
-function toggle(
-  settings: FarmGame['settings'],
-  key: SettingKey,
-  label: string,
-  h: SettingsHandlers,
-) {
-  const on = settings[key];
-  return el(
-    'div',
-    { class: 'settings__toggle' },
-    el('span', { class: 'settings__label', text: label }),
-    el('button', {
-      class: `c-button${on ? '' : ' c-button--ghost'}`,
-      text: on ? vi.settings.on : vi.settings.off,
-      attrs: { type: 'button', role: 'switch', 'aria-checked': String(on), 'aria-label': label },
-      on: { click: () => h.toggle(key, !on) },
-    }),
-  );
-}
-
 type EffectsValue = (typeof EFFECTS_VALUES)[number];
 
 /** Off / Light / Full: one radio group, the arrow keys move inside it like any radio group. */
 function effectsChoice(current: EffectsValue, h: SettingsHandlers): HTMLElement[] {
   const s = vi.settings;
-  const group = el(
+  const choices = el(
     'div',
     { class: 'settings__choices', attrs: { role: 'radiogroup', 'aria-label': s.effects, 'aria-describedby': 'settings-effects-hint' } },
     ...EFFECTS_VALUES.map((id) =>
       el('button', {
-        class: `c-button${id === current ? '' : ' c-button--ghost'}`,
         text: s.effectsModes[id],
+        data: { focus: `effects-${id}` },
         attrs: { type: 'button', role: 'radio', 'aria-checked': String(id === current), tabindex: id === current ? '0' : '-1', 'data-value': id },
         on: { click: () => id !== current && h.setEffects(id) },
       }),
     ),
   );
-  group.addEventListener('keydown', (e) => {
+  choices.addEventListener('keydown', (e) => {
     const step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
     if (!step) return;
     e.preventDefault();
@@ -95,84 +63,81 @@ function effectsChoice(current: EffectsValue, h: SettingsHandlers): HTMLElement[
     h.setEffects(next);
   });
   return [
-    el('div', { class: 'settings__toggle', data: { setting: 'effects' } }, el('span', { class: 'settings__label', text: s.effects }), group),
+    el('div', { class: 'settings__toggle', data: { setting: 'effects' } }, el('span', { class: 'settings__label', text: s.effects }), choices),
     el('p', { class: 'settings__hint', text: s.effectsHint, attrs: { id: 'settings-effects-hint' } }),
   ];
 }
 
+const actions = (...buttons: (HTMLElement | null)[]) => el('div', { class: 'settings__actions' }, ...buttons);
+const hint = (text: string) => el('p', { class: 'settings__hint', text });
+
+/** Sound and what the picture does on the left; the maps, the language and the keys on the right; the save files under both. */
 export function renderSettingsScreen(
   save: FarmGame,
   vm: SettingsVm,
   h: SettingsHandlers,
   keys?: KeySettings,
   display?: DisplayChoice,
+  sound?: SoundControls,
 ): HTMLElement {
+  const s = vi.settings;
+  const motion = [
+    switchRow('reduceMotion', s.reduceMotion, save.settings.reduceMotion, () => h.toggle('reduceMotion', !save.settings.reduceMotion)),
+    ...effectsChoice(save.settings.effects, h),
+  ];
+  const [maps, access, language] = display ? renderDisplaySettings(display, ...motion) : [null, group(s.display, {}, ...motion), null];
   return el(
     'section',
     { class: 'settings', data: { screen: 'settings' } },
-    section(
-      vi.settings.sound,
-      ...TOGGLES.map(([key, label]) => toggle(save.settings, key, label, h)),
-      ...effectsChoice(save.settings.effects, h),
+    el(
+      'div',
+      { class: 'settings__columns' },
+      el('div', { class: 'settings__col' }, sound ? group(s.volume.title, { data: { section: 'sound' }, picture: 'ui_icon_sound_on' }, renderMixer(sound), hint(s.volume.hint)) : null, access!),
+      el('div', { class: 'settings__col' }, maps!, language!, keys ? renderKeySettings(keys) : null),
     ),
-    ...(display ? renderDisplaySettings(display) : []),
-    keys ? renderKeySettings(keys) : null,
-    section(
-      vi.settings.saveFile,
-      el('p', { class: 'settings__hint', text: vm.lastExport }),
+    group(
+      s.data,
+      { cls: 'settings__data', data: { section: 'data' }, picture: 'ui_hud_collection' },
       el(
         'div',
-        { class: 'settings__actions' },
-        button(vi.settings.export, h.exportSave),
-        button(vi.settings.import, h.importSave, 'c-button--ghost'),
-        h.openSaveFolder
-          ? button(vi.settings.openSaveFolder, h.openSaveFolder, 'c-button--ghost')
+        { class: 'settings__block' },
+        el('h4', { class: 'settings__sub', text: s.saveFile }),
+        hint(vm.lastExport),
+        actions(
+          button(s.export, h.exportSave),
+          button(s.import, h.importSave, 'c-button--ghost'),
+          h.openSaveFolder ? button(s.openSaveFolder, h.openSaveFolder, 'c-button--ghost') : null,
+        ),
+        hint(s.saveFolderHint),
+      ),
+      el(
+        'div',
+        { class: 'settings__block' },
+        el('h4', { class: 'settings__sub', text: s.backups }),
+        vm.backupsNote ? hint(vm.backupsNote) : null,
+        vm.backupWarning ? el('p', { class: 'settings__warn', attrs: { role: 'status' }, text: vm.backupWarning }) : null,
+        vm.backups.length > 0
+          ? el(
+              'ul',
+              { class: 'settings__backups' },
+              ...vm.backups.map((b) => el('li', { class: 'settings__backup' }, el('span', { text: b.label }), button(s.restoreBackup, () => h.restore(b.name, b.label), 'c-button--ghost'))),
+            )
           : null,
+        actions(button(s.checkSave, h.checkSave, 'c-button--ghost')),
+        hint(s.checkSaveHint),
       ),
-      el('p', { class: 'settings__hint', text: vi.settings.saveFolderHint }),
+      h.takePhoto ? el('div', { class: 'settings__block' }, el('h4', { class: 'settings__sub', text: s.album }), actions(button(s.takePhoto, h.takePhoto, 'c-button--ghost')), hint(s.albumHint)) : null,
+      el('div', { class: 'settings__block' }, el('h4', { class: 'settings__sub', text: s.reset }), actions(button(s.reset, h.reset, 'c-button--danger')), hint(s.resetHint)),
     ),
-    h.takePhoto
-      ? section(vi.settings.album, el('p', { class: 'settings__hint', text: vi.settings.albumHint }), el('div', { class: 'settings__actions' }, button(vi.settings.takePhoto, h.takePhoto)))
-      : null,
-    section(
-      vi.settings.backups,
-      vm.backupsNote ? el('p', { class: 'c-empty', text: vm.backupsNote }) : null,
-      vm.backupWarning ? el('p', { class: 'c-banner', attrs: { role: 'status' }, text: vm.backupWarning }) : null,
-      el('p', { class: 'settings__hint', text: vi.settings.checkSaveHint }),
-      el('div', { class: 'settings__actions' }, button(vi.settings.checkSave, h.checkSave, 'c-button--ghost')),
-      vm.backups.length > 0
-        ? el(
-            'ul',
-            { class: 'settings__backups' },
-            ...vm.backups.map((b) =>
-              el(
-                'li',
-                { class: 'settings__backup' },
-                el('span', { text: b.label }),
-                button(
-                  vi.settings.restoreBackup,
-                  () => h.restore(b.name, b.label),
-                  'c-button--ghost',
-                ),
-              ),
-            ),
-          )
-        : null,
-    ),
-    section(
-      vi.settings.reset,
-      el('p', { class: 'settings__hint', text: vi.settings.resetHint }),
-      el(
-        'div',
-        { class: 'settings__actions' },
-        button(vi.settings.reset, h.reset, 'c-button--danger'),
+    group(
+      s.credits,
+      { cls: 'settings__about', data: { section: 'credits' }, picture: 'ui_icon_happiness', aside: vm.version },
+      hint(s.about),
+      ...vm.credits.map((c) =>
+        c.lines.length > 0
+          ? el('details', { class: 'settings__credits' }, el('summary', { text: c.title }), el('ul', {}, ...c.lines.map((line) => el('li', { text: line }))))
+          : hint(c.title),
       ),
-    ),
-    section(
-      vi.settings.credits,
-      el('p', { class: 'settings__hint', text: vi.settings.about }),
-      el('ul', { class: 'settings__credits' }, ...vm.credits.map((c) => el('li', { text: c }))),
-      el('p', { class: 'settings__version', text: vm.version }),
     ),
   );
 }

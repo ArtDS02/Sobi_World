@@ -1,6 +1,6 @@
 // The fold-away dock of an Area (ui/components/dockToggle.ts): a round button at the bottom right, a dock that slides up from
 // below, a small tab on its top edge that slides it away. Keyframe animations only (no transitions) so a capture hook can step
-// them; "Giảm chuyển động" and prefers-reduced-motion show and hide at once.
+// them; "Giảm chuyển động" shows and hides at once.
 @use '../core/tokens' as *;
 @use '../core/mixins' as *;
 
@@ -155,9 +155,3 @@ $_slide: calc(100% + 16px);
 .is-reduced-motion .a-docktgl.is-fresh .a-docktgl__frame,
 .is-reduced-motion .a-docktgl.is-fresh .a-docktgl__open { animation: none; }
 .is-reduced-motion .a-docktgl.is-fresh:not(.is-open) .a-docktgl__panel { visibility: hidden; }
-
-@media (prefers-reduced-motion: reduce) {
-  .a-docktgl.is-fresh .a-docktgl__frame,
-  .a-docktgl.is-fresh .a-docktgl__open { animation: none; }
-  .a-docktgl.is-fresh:not(.is-open) .a-docktgl__panel { visibility: hidden; }
-}

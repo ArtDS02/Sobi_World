@@ -5,6 +5,7 @@
 // display's refresh rate (60 here), so "60" means "at least 60". Needs Chrome or Edge (Playwright).
 import { readFileSync } from 'node:fs';
 import { startServer } from '../anim-review/lib/server';
+import { V6_TRACKS, type V6Id } from '../../content/schemas/adventure/v6';
 import { evalIn, openBrowser } from '../anim-review/lib/session';
 
 const arg = (n: string, d = ''): string => {
@@ -15,23 +16,25 @@ const ids = (process.argv[2] ?? '').split(',').filter(Boolean);
 if (ids.length === 0 || ids[0]!.startsWith('--')) throw new Error('usage: tsx scripts/animation/fps.ts <skillId[,skillId…]> [--mode off|light|full]');
 const mode = arg('mode');
 const skills = new Map((JSON.parse(readFileSync('content/adventure/skills.json', 'utf8')) as { skills: { id: string; type: string }[] }).skills.map((s) => [s.id, s]));
-const srv = await startServer('fps', Number(arg('port', '5197')));
+const port = Number(arg('port', '5197'));
+const srv = await startServer('fps-' + port, port);
 const { browser } = await openBrowser(!process.argv.includes('--software'));
 try {
   const context = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
   const page = await context.newPage();
-  await page.goto(`${srv.base}/admin.html?run=fps${mode ? `&vfx3d=${mode}` : ''}#/battle-lab`, { waitUntil: 'load' });
-  await page.waitForFunction('window.__animLab && window.__animLab.ready()', undefined, { timeout: 30_000 });
+  await page.goto(`${srv.base}/admin.html?run=fps${mode ? `&vfx3d=${mode}` : ''}#/battle-lab`, { waitUntil: 'commit', timeout: 90_000 });
+  await page.waitForFunction('window.__animLab && window.__animLab.ready()', undefined, { timeout: 120_000 });
   await page.addStyleTag({ content: '[data-stage]{position:fixed!important;left:0!important;top:0!important;width:1600px!important;height:900px!important;max-width:none!important;max-height:none!important;z-index:99999!important;aspect-ratio:auto!important}' });
   const gpu = await evalIn<string>(page, `(() => { const g = document.createElement('canvas').getContext('webgl'); const e = g && g.getExtension('WEBGL_debug_renderer_info'); return g && e ? String(g.getParameter(e.UNMASKED_RENDERER_WEBGL)) : 'unknown'; })()`);
   console.log(`GPU: ${gpu}${mode ? `  mode: ${mode}` : ''}`);
   for (const id of ids) {
     const sk = skills.get(id);
-    if (!sk) throw new Error(`unknown skill ${id}`);
-    const enemy = sk.type === 'enemy';
-    const config = { skill: id, allies: 3, foes: enemy ? 2 : 3, crit: false, ko: false, fast: false, reduce: false, reaction: '', phase: false, win: false, corruption: 0, fromEnemy: enemy, ...(enemy ? { attacker: 'enemy_forest_wolf', target: 'pig_knight' } : { attacker: 'pig_knight', target: 'enemy_forest_wolf' }) };
+    const track = V6_TRACKS.get(id as V6Id);
+    if (!sk && !track) throw new Error(`unknown skill ${id}`);
+    const enemy = track ? (track.n >= 51 && track.n <= 122) || !!track.card.original?.startsWith('skill_e_') : sk!.type === 'enemy';
+    const config = { skill: track ? '' : id, v6: track ? id : '', allies: 3, foes: enemy ? 2 : 3, crit: false, ko: false, fast: false, reduce: false, reaction: '', phase: false, win: false, corruption: 0, fromEnemy: enemy, ...(enemy ? { attacker: 'enemy_forest_wolf', target: 'pig_knight' } : { attacker: 'pig_knight', target: 'enemy_forest_wolf' }) };
     await evalIn(page, `window.__animLab.configure(${JSON.stringify(config)})`);
-    await page.waitForFunction('window.__animLab.ready()', undefined, { timeout: 30_000 });
+    await page.waitForFunction('window.__animLab.ready()', undefined, { timeout: 120_000 });
     const runs: { fps: number; worst: number }[] = [];
     for (let r = 0; r < 4; r++) {
       await evalIn(page, 'window.__animLab.play(false)');

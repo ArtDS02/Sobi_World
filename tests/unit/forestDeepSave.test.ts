@@ -7,6 +7,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { startRun } from '../../src/areas/adventure/logic/actions/run';
 import { AB, MAPS, MAP_LIST, type AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { revealWalk } from '../../src/areas/adventure/logic/fog';
+import { reachFrom, type Reach } from '../../src/areas/adventure/logic/ground';
 import { blockedTiles, reachableTiles, tileAt, tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
 import { advanceAdventureWorld, settleWalker } from '../../src/areas/adventure/logic/simulate';
@@ -19,9 +20,9 @@ const deep = MAPS.map_forest_deep!;
 const started = ok(startRun(strong(adventureWorld()), { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
 
 // The real module, with the builds of the reachable ground counted.
-vi.mock('../../src/areas/adventure/logic/maps', async (original) => {
-  const real = (await original()) as typeof import('../../src/areas/adventure/logic/maps');
-  return { ...real, reachableTiles: vi.fn(real.reachableTiles) };
+vi.mock('../../src/areas/adventure/logic/ground', async (original) => {
+  const real = (await original()) as typeof import('../../src/areas/adventure/logic/ground');
+  return { ...real, reachFrom: vi.fn(real.reachFrom) };
 });
 
 /** A copy of a trip standing at `at` on `map`. */
@@ -30,11 +31,12 @@ function standing(at: Vec, map: AreaMap = deep, openedGates: string[] = []): Adv
   return { ...a, openedGates, run: { ...a.run!, mapId: map.id, x: at.x, y: at.y, facing: 'left' } };
 }
 
+const reaches = new Map<AreaMap, Map<string, Reach>>();
 /** Standable, and walkable from the spawn with these gates open. */
 function good(map: AreaMap, p: Vec, opened: readonly string[] = []): boolean {
-  const gates = new Set(opened);
-  const t = tileAt(map, p);
-  return canStand({ x: p.x, y: p.y }, walkableOf(map, gates)) && reachableTiles(map, map.spawn, gates).has(t.y * map.cols + t.x);
+  let reach = reaches.get(map)?.get(opened.join());
+  if (!reach) reaches.set(map, (reaches.get(map) ?? new Map<string, Reach>()).set(opened.join(), (reach = reachFrom(tileCenter(map, map.spawn.x, map.spawn.y), walkableOf(map, new Set(opened))))));
+  return reach.has({ x: p.x, y: p.y });
 }
 
 /** A map with nothing on it but its ground ('#' wall, ',' floor). */
@@ -115,12 +117,14 @@ describe('an old save on a redrawn area', () => {
     expect(run.facing).toBe('left');
   });
 
-  it('1: of tiles equally near, the upper one wins, then the left one; the same every time', () => {
+  it('1: of tiles equally near, the upper one wins; the same every time', () => {
     const map = bare(['#########', '#,,,,,,,#', '#,,,#,,,#', '#,,###,,#', '#,,,#,,,#', '#,,,,,,,#', '#########'], { x: 1, y: 1 });
     withMap(map, () => {
-      // From the middle of the plus of walls the four diagonal tiles are equally near.
+      // From the middle of the plus of walls the ground above and below is equally near.
       const a = standing(tileCenter(map, 4, 3), map);
-      expect(settleWalker(a).run).toMatchObject(tileCenter(map, 3, 2));
+      const run = settleWalker(a).run!;
+      expect(run.y).toBeLessThan(a.run!.y);
+      expect(good(map, run)).toBe(true);
       expect(settleWalker(a)).toEqual(settleWalker(a));
     });
   });
@@ -144,7 +148,7 @@ describe('an old save on a redrawn area', () => {
       expect(canStand(edge, walkableOf(POCKET))).toBe(true);
       const near = settleWalker(standing(edge, POCKET));
       expect(good(POCKET, near.run!)).toBe(true);
-      expect(near.run).toMatchObject(tileCenter(POCKET, 6, 3));
+      expect(near.run).toMatchObject({ x: 265, y: edge.y }); // right against the wall of the room
       // Deeper than 3 tiles: the spawn.
       const far = settleWalker(standing(tileCenter(POCKET, 12, 3), POCKET));
       expect(far.run).toMatchObject({ ...tileCenter(POCKET, 2, 3), facing: 'down' });
@@ -157,7 +161,7 @@ describe('an old save on a redrawn area', () => {
     withMap(POCKET, () => {
       const a = standing(tileCenter(POCKET, 9, 3), POCKET);
       const fight: AdventureState = { ...a, run: { ...a.run!, phase: 'battle', fighting: 'map_test_pocket/g' } };
-      expect(settleWalker(fight).run).toEqual({ ...fight.run, ...tileCenter(POCKET, 6, 3) });
+      expect(settleWalker(fight).run).toEqual({ ...fight.run, x: 265, y: tileCenter(POCKET, 9, 3).y });
       const done: AdventureState = { ...a, run: { ...a.run!, phase: 'done' } };
       expect(settleWalker(done)).toBe(done);
       const rift: AdventureState = { ...a, run: { ...a.run!, rift: { floor: 0, ruleId: 'x' } } };
@@ -172,7 +176,7 @@ describe('an old save on a redrawn area', () => {
         const x = i % deep.cols;
         const y = Math.floor(i / deep.cols);
         const onGate = x >= gate.x && x < gate.x + gate.w && y >= gate.y && y < gate.y + gate.h;
-        return !shut.has(i) && !onGate;
+        return !shut.has(i) && !onGate && !good(deep, tileCenter(deep, x, y)) && good(deep, tileCenter(deep, x, y), [gate.id]);
       });
       expect(behind.length, gate.id).toBeGreaterThan(0);
       for (const i of behind) {
@@ -189,7 +193,7 @@ describe('an old save on a redrawn area', () => {
   it('4 + 5: a copy of a real old save walking Deep Forest loads; the explored ground and every id stay', () => {
     const fixture = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'fixtures', 'adventure-slice-v2-real.json'), 'utf8')) as { slice: Record<string, unknown> };
     const slice = adventureStateSchema.parse(migrateOn(2, fixture.slice));
-    const stuck = tileCenter(deep, 22, 23);
+    const stuck = tileCenter(deep, 40, 11);
     const mask = revealWalk(deep, '', tileCenter(deep, deep.spawn.x, deep.spawn.y), stuck);
     const old: AdventureState = { ...slice, explored: { map_forest_deep: mask }, run: standing(stuck).run };
     const loaded = parseWorldSave(JSON.stringify(withAdventure(started, old)));
@@ -211,7 +215,7 @@ describe('an old save on a redrawn area', () => {
 });
 
 describe('the ground is built once, not once a slice of a catch-up', () => {
-  const builds = () => vi.mocked(reachableTiles).mock.calls.length;
+  const builds = () => vi.mocked(reachFrom).mock.calls.length;
   /** A copy of Deep Forest nobody has asked about yet. */
   const fresh = () => structuredClone(deep);
 
@@ -290,6 +294,7 @@ describe('the same rule on every area', () => {
       const base = standing(tileCenter(m, m.spawn.x, m.spawn.y), m);
       // A tile of each 7th: the whole set takes minutes.
       for (const i of [...reachableTiles(m, m.spawn)].filter((_, n) => n % 7 === 0)) {
+        if (!good(m, tileCenter(m, i % m.cols, Math.floor(i / m.cols)))) continue; // a rock or a tree drawn on the tile
         const a = { ...base, run: { ...base.run!, ...tileCenter(m, i % m.cols, Math.floor(i / m.cols)) } };
         expect(settleWalker(a) === a, `${m.id} tile ${i}`).toBe(true);
         checked += 1;

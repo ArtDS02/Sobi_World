@@ -58,6 +58,9 @@ export const groundShapeSchema = z.discriminatedUnion('kind', [
   }),
 ]);
 
+/** A rect in design px, any corner. */
+const backdropRect = z.strictObject({ x: z.number(), y: z.number(), width: z.number().positive(), height: z.number().positive() });
+
 export const plazaLayoutSchema = z.strictObject({
   designSize: z.strictObject({ width: z.number().int().positive(), height: z.number().int().positive() }),
   /** Where the character may stand (fractions of the design frame). */
@@ -71,9 +74,9 @@ export const plazaLayoutSchema = z.strictObject({
   /**
    * A painted picture of the whole frame (decision 024): shown instead of the code-painted ground once its art is no longer a
    * placeholder. The ground shapes still say where the water blocks and where the paths are. `above` / `below` / `sides` fill
-   * the view outside the frame (a window of another shape).
+   * the view outside the frame (a window of another shape). `at`: where the picture lies when it is larger than the frame (design px).
    */
-  backdrop: z.strictObject({ art: z.string().regex(/^[a-z][a-z0-9_]*$/), above: color, below: color, sides: color }).optional(),
+  backdrop: z.strictObject({ art: z.string().regex(/^[a-z][a-z0-9_]*$/), above: color, below: color, sides: color, at: backdropRect.optional() }).optional(),
   ground: z.array(groundShapeSchema),
   placements: z.array(plazaPlacementSchema),
   /** How close to a door (design px, from the foot of the art) the character gets its key hint. */

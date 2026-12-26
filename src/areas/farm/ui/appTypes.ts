@@ -6,6 +6,7 @@ import type { PanelId } from '../../../ui/components/popup';
 import type { FileDialogs } from '../../../core/save/port';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import type { DisplayChoice } from '../../../ui/components/displaySettings';
+import type { SoundControls } from '../../../ui/components/soundMixer';
 import type { KeySettings } from '../../../ui/world/keySettings';
 import type { Suggestion } from '../../../core/area-registry/registry';
 import type { CodexKind } from '../../../core/collection/codex';
@@ -72,6 +73,8 @@ export interface AppOptions {
   keySettings?: KeySettings;
   /** Text size, colors, screen shake and language, shown in the settings screen (GĐ13). */
   displayChoice?: DisplayChoice;
+  /** The volume sliders, shown in the settings screen and behind the top bar's speaker. */
+  sound?: SoundControls;
   /** Gems of the wallet (the farm's own state has none); null when unknown. */
   gems?: () => number | null;
   /** The away-screen lines of the other Areas (the Garden, the Aquarium). */
@@ -109,6 +112,8 @@ export type Place = 'plaza' | 'area' | 'garden' | 'aquarium' | 'cloud' | 'advent
 export interface MountedApp {
   /** Tells the shell which place is on screen. */
   setPlace: (place: Place) => void;
+  /** Draws the shell again: something outside the save changed (the plaza's doors are ready). */
+  refresh: () => void;
   /** Opens a panel (the bag, the menu) from the app's own HUD. */
   openPanel: (panel: PanelId) => void;
   /** A panel or dialog covers the world (the character stands still then). */

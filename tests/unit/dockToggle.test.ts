@@ -128,7 +128,7 @@ describe('dock toggle', () => {
     expect(css).not.toMatch(/transition\s*:/);
     expect(css).toContain('@keyframes docktgl-dock-in');
     expect(css).toMatch(/\.is-reduced-motion[^{]*\{[^}]*animation: none/);
-    expect(css).toContain('prefers-reduced-motion');
+    expect(css).not.toContain('prefers-reduced-motion');
   });
 
   it('the four Areas have four different stand-in pictures', () => {

@@ -13,6 +13,8 @@ import { vi } from '../../../i18n/vi';
 export interface AwayLine {
   text: string;
   tone: 'info' | 'warn' | 'alert';
+  /** The Area whose summary said it (none = the farm): a line without a button still belongs on its own card. */
+  place?: 'garden' | 'aquarium' | 'cloud' | 'adventure';
   /** A button to the place that needs care (undefined = nothing to do). */
   action?: { label: string; goto: FarmGoto };
 }
@@ -46,9 +48,11 @@ const template = (key: string): string =>
 
 function lineVm(line: SummaryLine): AwayLine {
   const goto = line.goto as FarmGoto | undefined;
+  const place = /^summary\.(garden|aquarium|cloud|adventure)\./.exec(line.key)?.[1] as AwayLine['place'];
   return {
     text: t(template(line.key), line.params ?? {}),
     tone: line.tone ?? 'info',
+    ...(place ? { place } : {}),
     ...(goto ? { action: { label: BUTTON[goto.target], goto } } : {}),
   };
 }

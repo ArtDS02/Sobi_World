@@ -18,7 +18,8 @@ export interface ControlInput {
   dispose(): void;
 }
 
-const typingTarget = (t: EventTarget | null): boolean =>
+/** A field has the focus: the game's own keys are not read then. */
+export const typingTarget = (t: EventTarget | null): boolean =>
   typeof HTMLElement !== 'undefined' &&
   t instanceof HTMLElement &&
   (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));

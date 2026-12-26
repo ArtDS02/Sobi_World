@@ -7,8 +7,9 @@ import type { Goals } from '../../core/goals/api';
 import type { WorldSave } from '../../core/save/world';
 import { t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
-import { openDialog } from '../components/dialog';
+import { openDialog, useCozyFrame } from '../components/dialog';
 import { art } from '../components/icon';
+import { npcTalk } from '../components/npcTalk';
 import { el, patch } from '../dom';
 import { localDay, localOffsetMs } from '../localDay';
 import { nextStepVm, noticesVm, type NextGoto, type NextStepInput, type NoticeVm } from './nextStep';
@@ -63,6 +64,14 @@ export function createGuideLayer(d: GuideDeps) {
     if (open && e.target instanceof Node && !bellHost.contains(e.target)) toggle(false);
   };
   document.addEventListener('pointerdown', outside, true);
+  // Esc closes it too, and does nothing else then (it is also the key of the settings).
+  const onEsc = (e: KeyboardEvent) => {
+    if (!open || e.key !== 'Escape') return;
+    e.stopImmediatePropagation();
+    toggle(false);
+    bellHost.querySelector<HTMLElement>('.notices__bell')?.focus({ preventScroll: true });
+  };
+  document.addEventListener('keydown', onEsc, true);
 
   function noticeRow(n: NoticeVm): HTMLElement {
     return el(
@@ -107,17 +116,9 @@ export function createGuideLayer(d: GuideDeps) {
     const npc = npcOf(areaId);
     if (!npc) return;
     const dialog = openDialog(d.dialogs, npc.nameVi, vi.action.close);
+    useCozyFrame(dialog.body, { closeOnly: true, size: 'm', picture: npc.artId });
     const vm = current();
-    const answer = el('p', { class: 'npc__answer', text: npc.greetingVi });
-    dialog.body.append(
-      el('div', { class: 'npc' },
-        el('div', { class: 'npc__head' }, art(npc.artId, 'npc__art', npc.nameVi), answer),
-        vm ? el('p', { class: 'npc__next', text: vm.text }) : null,
-        el('div', { class: 'npc__topics' }, ...npc.topics.map((topic) =>
-          el('button', { class: 'c-button c-button--ghost npc__topic', text: topic.titleVi, attrs: { type: 'button' }, on: { click: () => { answer.textContent = topic.textVi; } } }),
-        )),
-      ),
-    );
+    dialog.body.append(npcTalk(npc, vm ? el('p', { class: 'npc__next' }, art('ui_hud_bell', 'npc__next-art'), el('span', { text: vm.text })) : null));
   }
 
   function sync() {
@@ -132,7 +133,7 @@ export function createGuideLayer(d: GuideDeps) {
     patch(npcHost, npc ? npcButton(npc, shape, news, () => openNpc(npc.area)) : null);
   }
 
-  return { host, sync, dispose: () => document.removeEventListener('pointerdown', outside, true) };
+  return { host, sync, dispose: () => (document.removeEventListener('pointerdown', outside, true), document.removeEventListener('keydown', onEsc, true)) };
 }
 
 type Npc = NonNullable<ReturnType<typeof npcOf>>;

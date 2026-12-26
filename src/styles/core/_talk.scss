@@ -1,0 +1,96 @@
+// Talking to a guide (src/ui/components/npcTalk.ts) and the Breeder's rumours.
+@use 'tokens' as *;
+@use 'popupKit' as *;
+
+.npc {
+  display: grid;
+  gap: $sp-3;
+
+  p { margin: 0; }
+
+  &__head { display: flex; gap: $sp-4; align-items: center; }
+  &__art { flex: none; width: 8.5rem; height: 8.5rem; object-fit: contain; }
+
+  // What they say, with a tail towards the face.
+  &__bubble {
+    @include pu-card;
+
+    position: relative;
+    display: grid;
+    flex: 1;
+    gap: $sp-1;
+    align-content: center;
+    min-height: 7rem;
+    padding: $sp-3 $sp-4;
+    text-align: left;
+
+    &::before {
+      position: absolute;
+      top: calc(50% - 0.6rem);
+      left: -0.7rem;
+      width: 1.1rem;
+      height: 1.1rem;
+      content: '';
+      background: inherit;
+      border: solid $pu-line;
+      border-width: 0 0 2px 2px;
+      rotate: 45deg;
+    }
+  }
+
+  &__name { color: $pu-wood-deep; }
+  &__answer { font-size: 1.05rem; line-height: 1.45; }
+
+  &__next {
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    padding: $sp-2 $sp-3;
+    font-weight: $fw-bold;
+    text-align: left;
+    background: $pu-reward;
+    border-radius: $radius-md;
+  }
+
+  &__next-art { flex: none; width: 1.8rem; height: 1.8rem; object-fit: contain; }
+
+  &__topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: $sp-2; }
+
+  &__topic {
+    @include pu-card;
+
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    min-height: 3.25rem;
+    padding: $sp-1 $sp-3;
+    font: inherit;
+    font-weight: $fw-bold;
+    line-height: 1.2;
+    color: $pu-ink;
+    text-align: left;
+    cursor: pointer;
+
+    &:hover { background: #fff; border-color: $pu-honey; }
+    &[aria-pressed='true'] { background: $pu-reward; border-color: $pu-action; }
+    &:focus-visible { outline: $focus-ring solid $pu-chestnut; outline-offset: 2px; }
+  }
+
+  &__topic-art { flex: none; width: 2.25rem; height: 2.25rem; object-fit: contain; }
+}
+
+.breeder {
+  &__rumors { display: grid; margin: 0; padding: 0; list-style: none; }
+
+  &__rumor {
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    padding: $sp-2 $sp-1;
+    line-height: 1.4;
+
+    & + & { border-top: 2px dashed $pu-line; }
+  }
+
+  &__rumor-art { flex: none; width: 2.5rem; height: 2.5rem; object-fit: contain; }
+}

@@ -15,7 +15,7 @@ const FACING_LABEL: Record<M.Facing, string> = { up: '↑ Lên', down: '↓ Xu�
 /** The marks of an area on its grid, the spawns on top (the selected one outlined). */
 function marksOf(map: AreaMap, selected: string): GridMark[] {
   const marks: GridMark[] = [
-    { x: map.portal.x, y: map.portal.y, w: 2, h: 2, colour: '#b98cf0', text: 'P' },
+    ...(map.portal ? [{ x: map.portal.x, y: map.portal.y, w: 2, h: 2, colour: '#b98cf0', text: 'P' }] : []),
     ...map.exits.map((e): GridMark => ({ x: e.x, y: e.y, w: e.w, h: e.h, colour: '#fff6d8', text: '>' })),
     ...map.groups.map((g): GridMark => ({ x: g.x, y: g.y, colour: '#e05050' })),
   ];

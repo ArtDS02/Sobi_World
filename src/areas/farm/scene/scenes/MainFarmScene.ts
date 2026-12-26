@@ -12,10 +12,9 @@ import { SCENE_KEYS } from '../config/phaser';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { noEffects } from '../feedback/effects';
 import { fxScale } from '../../../../ui/world/fxLevel';
-import { localOffsetMs } from '../../../../ui/localDay';
-import { weatherNow } from '../../../../systems/weather/live';
 import { Ambient } from '../fx/ambient';
 import { DayNightDirector } from '../fx/DayNightDirector';
+import { FarmEnv } from '../fx/FarmEnv';
 import { SeasonDirector } from '../fx/SeasonDirector';
 import { PigLife } from '../fx/PigLife';
 import { SceneEffects } from '../fx/SceneEffects';
@@ -28,7 +27,8 @@ import { GiftBoxes } from '../prefabs/GiftBoxes';
 import { Nameplates } from '../prefabs/Nameplates';
 import { addContactShadow, addHover, addShadow, Badge } from '../prefabs/ObjectDecor';
 import type { PigEnv } from '../prefabs/pigEnv';
-import { PigSprite } from '../prefabs/PigSprite';
+import { PIG_ID_DATA, PigSprite } from '../prefabs/PigSprite';
+import { crowdGap, crowdScale, makeYard, type Yard } from '../state/yard';
 import { giftSpot, type Rect } from '../view/giftPlacement';
 import { pigView, type FarmLayout } from '../view/pigView';
 import { placementTransform, placementView, visibleLayout } from '../view/sceneLayout';
@@ -54,12 +54,16 @@ export class MainFarmScene extends Phaser.Scene {
   private ordersBadge: Badge | null = null;
   private layout!: FarmLayout;
   private pigEnv!: PigEnv;
+  private yard!: Yard; // the pigs' free ground, without the owned decorations' places
+  private yardKey = '';
+  private hovered: string | null = null; // the pig under the pointer shows its name
   private ambient!: Ambient;
   private plates!: Nameplates;
   private gifts!: GiftBoxes;
   private dayNight!: DayNightLayer;
   private dayClock!: DayNightDirector;
-  private season!: SeasonDirector; // seasonal art, backdrop palette, environment FX (SE-1, MU-2)
+  private season!: SeasonDirector; // seasonal art, backdrop palette, butterflies (SE-1, MU-2)
+  private env!: FarmEnv; // light of the hour, weather, wind (ui/world/env)
   private life!: PigLife; // the pigs' needs-driven behaviour (PL-1)
   private readonly obstacles: Rect[] = []; // world object bounds; gift boxes keep clear (U06)
   private readonly props = new FarmProps(); // trough texture + owned decorations (PG-3)
@@ -82,25 +86,24 @@ export class MainFarmScene extends Phaser.Scene {
     if (this.deps.deferPigFallbacks) ensurePigFallbacks(this);
     this.pigEnv = {
       layout: this.layout,
+      yard: () => this.yard,
+      crowd: () => crowdScale(this.pigs.size),
       troughX: () => this.trough?.x ?? null,
       reduceMotion: () => this.deps.store.getSnapshot().save?.settings.reduceMotion ?? false,
     };
+    this.plotYard(this.deps.store.getSnapshot());
     warnLoadErrors(this.load);
     this.ambient = new Ambient(this, this.pigEnv.reduceMotion);
     this.plates = new Nameplates(this);
     this.gifts = new GiftBoxes(this, this.pigEnv.reduceMotion);
     const settings = () => this.deps.store.getSnapshot().save?.settings;
-    this.dayNight = new DayNightLayer(this, () => ({ mode: settings()?.effects ?? 'full', still: settings()?.reduceMotion ?? false }));
+    this.dayNight = new DayNightLayer(this);
     const backdrop = Backdrop.follow(this, this.layout, (rect) => this.dayNight.setView(rect));
     const seasonPreview = () => this.bridge.seasonPreview;
     const phase = () => this.dayClock?.phase() ?? 'day';
-    const effects = () => this.deps.store.getSnapshot().save?.settings.effects ?? 'full';
-    const weather = () => {
-      const world = this.deps.store.worldSave();
-      const now = this.deps.now();
-      return world ? weatherNow(world, now, localOffsetMs(now)) : null;
-    };
-    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, effects, weather);
+    const effects = () => settings()?.effects ?? 'full';
+    this.env = new FarmEnv(this, this.deps.env, () => ({ mode: effects(), still: this.pigEnv.reduceMotion() }));
+    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, effects);
     this.drawPlacements();
     this.season.update();
     const preview = () => this.bridge.phasePreview;
@@ -108,6 +111,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.dayClock = new DayNightDirector(this, this.dayNight, this.deps.now, preview, bedtime);
     this.life = new PigLife({
       layout: this.layout,
+      yard: () => this.yard,
       now: this.deps.now,
       night: () => this.dayClock.isNight(),
       reduceMotion: this.pigEnv.reduceMotion,
@@ -121,8 +125,13 @@ export class MainFarmScene extends Phaser.Scene {
     this.input.on(Phaser.Input.Events.POINTER_DOWN, (_p: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => {
       this.deps.onPick(pickOf(over[0]));
     });
-    // The numbers kept running while the scene slept (the player was in the plaza): draw them now.
-    this.events.on(Phaser.Scenes.Events.WAKE, () => this.sync(this.deps.store.getSnapshot()));
+    this.input.on(Phaser.Input.Events.GAMEOBJECT_OVER, (_p: Phaser.Input.Pointer, o: Phaser.GameObjects.GameObject) => {
+      this.hovered = (o.getData(PIG_ID_DATA) as string | undefined) ?? null;
+    });
+    this.input.on(Phaser.Input.Events.GAMEOBJECT_OUT, (_p: Phaser.Input.Pointer, o: Phaser.GameObjects.GameObject) => {
+      if (o.getData(PIG_ID_DATA) === this.hovered) this.hovered = null;
+    });
+    this.events.on(Phaser.Scenes.Events.WAKE, () => this.bridge.refresh()); // the numbers kept running while the scene slept
     const off = this.deps.store.subscribe((s) => this.sync(s));
     this.bridge.refresh = () => this.sync(this.deps.store.getSnapshot());
     this.bridge.effects = new SceneEffects(this, {
@@ -138,10 +147,12 @@ export class MainFarmScene extends Phaser.Scene {
       this.plates.destroy();
       this.gifts.destroy();
       this.dayNight.destroy();
+      this.env.destroy();
       this.bridge.refresh = () => {};
       this.bridge.effects = noEffects;
     });
-    this.sync(this.deps.store.getSnapshot());
+    // Not yet: `sync` leaves a scene alone that is not running, and create is still part of the start (an empty yard until the next tick).
+    this.events.once(Phaser.Scenes.Events.CREATE, () => this.bridge.refresh());
   }
 
   private drawPlacements() {
@@ -187,10 +198,7 @@ export class MainFarmScene extends Phaser.Scene {
       const contact = p.layer > 2 && CONTACT_SHADOW_IDS.has(p.id)
         ? addContactShadow(this, img, 0.23)
         : null;
-      this.season.track(
-        p.id, img, this.dress(img, p, contact),
-        contact?.refresh,
-      );
+      this.season.track(p.id, img, this.dress(img, p, contact), contact?.refresh);
     });
   }
 
@@ -211,7 +219,7 @@ export class MainFarmScene extends Phaser.Scene {
       this.props.addDecor(p.decor, p.spot ?? 0, img, shadow, contact?.refresh); // no click, light or obstacle
       return null;
     }
-    this.dayNight.addLight(img, p.action);
+    this.env.dress(p.id, img);
     this.obstacles.push(img.getBounds());
     const seasonTag = !!p.signed && SEASON_UNSIGNED_IDS.includes(p.id);
     let tag: Phaser.GameObjects.Text | null = null;
@@ -223,22 +231,29 @@ export class MainFarmScene extends Phaser.Scene {
     return seasonTag ? tag : null;
   }
 
-  /** Dev / capture hook (`__sobiFx.play('call:farm@forceGust')`): a wind gust now. */
-  forceGust() {
-    this.season.forceGust();
-  }
-
   override update(time: number, delta: number) {
     this.ambient.update(delta);
     this.season.tick(time);
+    this.env.update(delta);
     this.life.update(delta);
-    spreadCrowd(this.pigs, delta);
-    this.plates.update((id) => this.pigs.get(id)?.plateAnchor() ?? null);
+    spreadCrowd(this.pigs, crowdGap(this.pigs.size), delta);
+    const named = new Set([this.hovered, this.bridge.selectedId].filter((id): id is string => id !== null));
+    this.plates.update(named, (id) => this.pigs.get(id)?.plateAnchor() ?? null, delta);
+  }
+
+  /** The yard again when a decoration was bought, moved or stored. */
+  private plotYard(snap: FarmSnapshot) {
+    const shown = (id: string, spot: number) => FarmProps.shows(snap.save, id, spot);
+    const key = this.layout.placements.map((p) => (p.decor && shown(p.decor, p.spot ?? 0) ? 1 : 0)).join('');
+    if (key === this.yardKey) return;
+    this.yardKey = key;
+    this.yard = makeYard(this.layout, shown);
   }
 
   private sync(snap: FarmSnapshot) {
     const save = snap.save;
     if (!this.sys.isActive()) return;
+    this.plotYard(snap);
     this.ambient.sync();
     this.dayClock.update();
     this.season.update();
@@ -257,12 +272,7 @@ export class MainFarmScene extends Phaser.Scene {
         sprite = new PigSprite(this, pig.id, view, this.pigEnv, this.life.add(pig.id));
         this.pigs.set(pig.id, sprite);
       }
-      sprite.apply(
-        view,
-        this.art.anchorsOf(view.artId),
-        pig.id === this.bridge.selectedId,
-        this.fxAnchor,
-      );
+      sprite.apply(view, this.art.anchorsOf(view.artId), pig.id === this.bridge.selectedId, this.fxAnchor);
     }
     this.plates.sync(new Map((save?.pigs ?? []).map((p) => [p.id, p.name])));
     const pigHomes = (save?.pigs ?? []).map((p) => pigView(p, now, this.layout, this.deps.assets));
