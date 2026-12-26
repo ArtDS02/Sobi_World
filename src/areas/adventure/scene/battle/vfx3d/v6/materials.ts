@@ -272,7 +272,7 @@ export class Materials {
       case 'LIGHT':
       case 'SELF':
       case 'SUPPORT':
-        dazzle(light, 0, n, seed, t, pos, power * 0.52);
+        dazzle(light, 0, n, seed, t, pos, power * (element === 'LIGHT' ? 0.44 : 0.26));
         break;
       case 'WATER':
         this.sheet(at.clone().setY(0.02), 0.59 * power, unit(age / 210), 0.65 * unit(1.4 - t * 1.7));

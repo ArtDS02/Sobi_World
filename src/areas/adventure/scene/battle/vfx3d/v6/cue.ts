@@ -1,6 +1,7 @@
 // The director supplies actual struck positions in order. Never infer damage, status success or a new target here.
 import type { V6Element, V6Track } from '../../../../../../../content/schemas/adventure/v6';
 import { F, Paint, arc, blue, each, ease, gold, h, ink, move, orbit, pearl, sat, sin, type Curve, type P } from './paint';
+import { rays } from './refinedKit';
 
 const palette: Record<V6Element, number> = {
   FIRE: 0xff7a2a,
@@ -140,6 +141,7 @@ export class Cue {
       d.scatter(at, t, blue, F.drop, scale * 0.47, 0.55, 36);
     }
     if (elem === 'DARK') d.parts.shadow(at, scale * (0.36 + 0.59 * ease(age / 120)), 0.68, 0.81 * (1 - ease(age / 250)));
+    if (elem === 'SELF') rays(d, at, age / 340, 0.72 * scale, c);
     if (elem === 'FIRE' || elem === 'WATER' || elem === 'SELF') d.gleam(at, 0.64 * scale, c, 1 - ease(age / 134));
   }
 

@@ -69,27 +69,25 @@ export interface SimResult {
   reactions: Record<string, number>;
 }
 
-/** The SP a fighter of `level` has (levels and the zone bosses before the given zone), spent along the tree in order. */
+/** The SP a fighter of `level` has (levels and the zone bosses before the given zone), spent along the tree in order: the last tier only with what the upgrades leave. */
 export function autoTree(classId: ClassId, sp: number): Pick<Fighter, 'tree' | 'sp' | 'skills'> {
   const f = { tree: {} as Record<string, number>, sp, skills: null as string[] | null };
   const order = [...TREES[classId]].sort((a, b) => a.tier - b.tier || (a.branch === 'right' ? 1 : 0) - (b.branch === 'right' ? 1 : 0));
-  const opened: string[] = [];
-  for (let pass = 0; pass < 3; pass += 1) {
-    for (const n of order) {
-      if (nodeLevel(f, n) > 0) continue;
-      if (whyNotStep(f, classId, n.id) === null) {
-        f.sp -= stepCost(f, n)!;
-        f.tree[n.id] = 1;
-        opened.push(n.skill);
-      }
+  const openUp = (nodes: typeof order) => {
+    for (const n of nodes) {
+      if (nodeLevel(f, n) > 0 || whyNotStep(f, classId, n.id) !== null) continue;
+      f.sp -= stepCost(f, n)!;
+      f.tree[n.id] = 1;
     }
-  }
+  };
+  for (let pass = 0; pass < 3; pass += 1) openUp(order.filter((n) => n.tier < 4));
   for (let guard = 0; guard < 40; guard += 1) {
     const n = order.filter((x) => nodeLevel(f, x) > 0 && whyNotStep(f, classId, x.id) === null).sort((a, b) => b.tier - a.tier)[0];
     if (!n) break;
     f.sp -= stepCost(f, n)!;
     f.tree[n.id] = nodeLevel(f, n) + 1;
   }
+  openUp(order);
   // The loadout a sensible player would carry: the strongest openers, heals, shields and a taunt for a tanker.
   const worth = (id: string): number => {
     const s = SKILLS[id]!;

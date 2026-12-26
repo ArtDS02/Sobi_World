@@ -15,17 +15,29 @@
 - Khóa 123–133 là bản vẽ khác của 11 kỹ năng đã duyệt: giữ bản đã duyệt, bản mới chỉ có trong Battle Lab.
 - Khóa `_plus`, `_tell`, `_proc` chưa gắn vào luật trận, chỉ có trong Battle Lab.
 
+## Vẽ lại lần hai
+- 36 chiêu điểm 6,5 được vẽ lại hoặc làm mạnh hơn: `vfx3d/v6/refined*.ts`, `r4/cometOrbit.ts`. Điểm mới: `docs/animation/vfx3d/SCORES.md`.
+- Khối nổ cam và lớp hồng phủ màn hình nằm ở hai màn dùng chung `crit` và `heavy` trong `battle_fx.json`: thay bằng vòng tia, mảnh sáng và viền tối nhẹ.
+- Lớp phủ màu và viền tối phủ quá mép màn hình, để camera rung không lộ mép.
+- Cá Ngựa Bờm Chớp: màu xanh vàng cùng dấu tia chớp dễ gợi sinh vật của bên thứ ba. Đổi sang thân hồng san hô, mào và bụng ngà, bỏ dấu tia chớp. Dáng, tên và id giữ nguyên.
+
 ## Cân bằng
-Quái có thêm lựa chọn thì tự mạnh lên (ít phải đánh thường), nên đòn mới của quái nhẹ hơn thiết kế gốc: lực × 0,67 (chiêu lớn × 0,78), tỉ lệ gây trạng thái × 0,65, máu hồi và khiên × 0,6, chiêu hỗ trợ hồi chiêu thêm 2 lượt.
+Bản đầu của quyết định này đổ lỗi cho kỹ năng quái là sai. Nguyên nhân chính là người chơi mô phỏng (`autoTree`) dồn điểm vào ba nút mới và bỏ nâng kỹ năng cũ. Nay nó nâng xong tầng 1–3 rồi mới mở tầng 4.
 
-`npm run sim:adventure`, đường đi hợp lý, cả chuyến thắng %. "Trước" 40 chuyến, "nay" 25 chuyến, nên lệch vài điểm là nhiễu. Mô phỏng chỉ dùng kỹ năng của dòng, không tính kỹ năng theo loài, nên phần mạnh thêm của người chơi chưa vào bảng.
+Kỹ năng mới của quái khu cuối cũng nhẹ đi: lực thêm × 0,6–0,86, hồi chiêu thêm 1–4 lượt, tỉ lệ gây trạng thái × 0,6, máu hồi và khiên × 0,4–0,6. Chúng vẫn chiếm 11–27 % lượt đánh của quái theo khu.
 
-| Khu, đội | Trước | Nay |
+`simulateTrips`, 80 chuyến, đồ hiếm, thắng %: đường hợp lý / đánh hết. Lệch khoảng 5–10 điểm là nhiễu. Mô phỏng không tính kỹ năng theo loài của người chơi.
+
+| Khu, cấp, đội | Trước V6 | Nay |
 |---|---|---|
-| Rừng cấp 6, đỡ + đánh + hỗ trợ | 97,5 | 100 |
-| Rừng cấp 6, bộ ba khởi đầu | 100 | 100 |
-| Thành Đèn Tắt cấp 30, đỡ + đánh + hỗ trợ | 47,5 | 80 |
-| Thành Đèn Tắt cấp 30, bộ ba khởi đầu | 100 | 80 |
-| Thành Đèn Tắt cấp 28, bộ ba khởi đầu | 97,5 | 84 |
+| Đèn Tắt 28, khởi đầu | 93,8 / 85 | 95 / 81,3 |
+| Đèn Tắt 30, khởi đầu | 96,3 / 97,5 | 95 / 96,3 |
+| Đèn Tắt 30, đỡ + đánh + hỗ trợ | 52,5 / 38,8 | 56,3 / 27,5 |
+| Mất Ngủ 28, khởi đầu | 37,5 / 36,3 | 42,5 / 32,5 |
+| Mất Ngủ 30, khởi đầu | 37,5 / 35 | 36,3 / 41,3 |
+| Mất Ngủ 30, đỡ + đánh + hỗ trợ | 80 / 61 | 65 / 61,3 |
+| Đảo Rùa 22, khởi đầu | 100 / 100 | 93,8 / 96,3 |
+| Đảo Rùa 22, đỡ + đánh + hỗ trợ | 35 / 22,5 | 17,5 / 7,5 |
+| Đảo Rùa 28, khởi đầu | 100 / 100 | 100 / 100 |
 
-Quét sạch mọi bầy ở khu cuối khó hơn rõ: bộ ba khởi đầu cấp 30 từ 97,5 xuống 16. Muốn nhẹ lại thì hạ hệ số lực trên trong `skills.json`.
+Đội đỡ + đánh + hỗ trợ vẫn khó hơn trước ở Đảo Rùa 22, Mất Ngủ 30 (đường hợp lý) và Đèn Tắt 30 (đánh hết).

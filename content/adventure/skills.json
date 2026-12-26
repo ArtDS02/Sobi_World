@@ -2638,15 +2638,15 @@
     {
       "id": "skill_e_paving_stone",
       "nameVi": "Đá Lót Đường",
-      "descVi": "Lật phiến đá đánh một mục tiêu rồi dựng làm chắn; bản thân nhận khiên bằng 6% máu tối đa của mình.",
+      "descVi": "Lật phiến đá đánh một mục tiêu rồi dựng làm chắn; bản thân nhận khiên bằng 4% máu tối đa của mình.",
       "type": "enemy",
       "category": "physical",
       "element": "EARTH",
       "target": "enemy",
-      "power": 0.85,
+      "power": 0.64,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "shield", "pct": 0.06, "to": "self" }]
+      "cooldown": 5,
+      "effects": [{ "kind": "shield", "pct": 0.04, "to": "self" }]
     },
     {
       "id": "skill_e_offbeat_clamp",
@@ -2669,23 +2669,23 @@
       "category": "magical",
       "element": "LIGHT",
       "target": "enemy",
-      "power": 0.75,
+      "power": 0.65,
       "mpCost": 12,
-      "cooldown": 3,
+      "cooldown": 4,
       "effects": [{ "kind": "status", "status": "accUp", "to": "self" }]
     },
     {
       "id": "skill_e_ink_smother",
       "nameVi": "Mực Che Tàn Lửa",
-      "descVi": "Mực trùm xuống dập tắt sức của một mục tiêu; 40% gây Giảm công.",
+      "descVi": "Mực trùm xuống dập tắt sức của một mục tiêu; 25% gây Giảm công.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 10,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "atkDown", "chance": 0.4 }]
+      "cooldown": 3,
+      "effects": [{ "kind": "status", "status": "atkDown", "chance": 0.25 }]
     },
     {
       "id": "skill_e_small_void",
@@ -2729,15 +2729,15 @@
     {
       "id": "skill_e_sweet_roots",
       "nameVi": "Rễ Chia Ngọt",
-      "descVi": "Rễ cây chuyền nhựa ngọt cho một đồng bọn; hồi 11% máu, nhận Hồi phục.",
+      "descVi": "Rễ cây chuyền nhựa ngọt cho một đồng bọn; hồi 4% máu, nhận Hồi phục.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "ally",
       "power": 0,
       "mpCost": 14,
-      "cooldown": 5,
-      "effects": [{ "kind": "heal", "pct": 0.11 }, { "kind": "status", "status": "regen" }]
+      "cooldown": 9,
+      "effects": [{ "kind": "heal", "pct": 0.04 }, { "kind": "status", "status": "regen" }]
     },
     {
       "id": "skill_e_lightning_rod",
@@ -2755,67 +2755,67 @@
     {
       "id": "skill_e_thin_strata",
       "nameVi": "Địa Tầng Mỏng",
-      "descVi": "Những lớp đá mỏng sụp dưới chân một mục tiêu; 25% gây Giảm thủ.",
+      "descVi": "Những lớp đá mỏng sụp dưới chân một mục tiêu; 15% gây Giảm thủ.",
       "type": "enemy",
       "category": "physical",
       "element": "EARTH",
       "target": "enemy",
-      "power": 0.85,
+      "power": 0.64,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "defDown", "chance": 0.25 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "defDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_hollow_bell",
       "nameVi": "Chuông Đồng Rỗng",
-      "descVi": "Chuông đồng rỗng úp xuống một mục tiêu; 15% gây Phong ấn 2 lượt.",
+      "descVi": "Chuông đồng rỗng úp xuống một mục tiêu; 10% gây Phong ấn 2 lượt.",
       "type": "enemy",
       "category": "physical",
       "element": "METAL",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 12,
-      "cooldown": 3,
-      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.15 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.1 }]
     },
     {
       "id": "skill_e_dawn_glass",
       "nameVi": "Kính Hứng Ban Mai",
-      "descVi": "Tấm kính gom nắng rọi vào một đồng bọn; xóa 1 trạng thái xấu, hồi 6% máu.",
+      "descVi": "Tấm kính gom nắng rọi vào một đồng bọn; xóa 1 trạng thái xấu, hồi 3% máu.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "ally",
       "power": 0,
       "mpCost": 10,
-      "cooldown": 5,
-      "effects": [{ "kind": "cleanse", "count": 1 }, { "kind": "heal", "pct": 0.06 }]
+      "cooldown": 9,
+      "effects": [{ "kind": "cleanse", "count": 1 }, { "kind": "heal", "pct": 0.03 }]
     },
     {
       "id": "skill_e_fading_lamp",
       "nameVi": "Đèn Mực Tắt Dần",
-      "descVi": "Đèn mực tắt dần trước mắt một mục tiêu; 40% gây Giảm chính xác.",
+      "descVi": "Đèn mực tắt dần trước mắt một mục tiêu; 25% gây Giảm chính xác.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 10,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.4 }]
+      "cooldown": 3,
+      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.25 }]
     },
     {
       "id": "skill_e_broken_ring",
       "nameVi": "Vòng Khuyết Năng Lượng",
-      "descVi": "Vòng khuyết siết lấy phép lực của một mục tiêu; 40% gây Giảm công phép.",
+      "descVi": "Vòng khuyết siết lấy phép lực của một mục tiêu; 25% gây Giảm công phép.",
       "type": "enemy",
       "category": "magical",
       "element": "VOID",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "matkDown", "chance": 0.4 }]
+      "cooldown": 3,
+      "effects": [{ "kind": "status", "status": "matkDown", "chance": 0.25 }]
     },
     {
       "id": "skill_e_three_gates",
@@ -2846,15 +2846,15 @@
     {
       "id": "skill_e_bell_garden",
       "nameVi": "Vườn Chuông Trái Mùa",
-      "descVi": "Vườn hoa chuông nở trái mùa, hồi sức cho cả bọn; hồi 9% máu.",
+      "descVi": "Vườn hoa chuông nở trái mùa, hồi sức cho cả bọn; hồi 5% máu.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "allAllies",
       "power": 0,
       "mpCost": 22,
-      "cooldown": 6,
-      "effects": [{ "kind": "heal", "pct": 0.09 }]
+      "cooldown": 7,
+      "effects": [{ "kind": "heal", "pct": 0.05 }]
     },
     {
       "id": "skill_e_lightning_scales",
@@ -2873,15 +2873,15 @@
     {
       "id": "skill_e_skewed_eclipse",
       "nameVi": "Nhật Thực Lệch Pha",
-      "descVi": "Nhật thực lệch pha phủ bóng lên cả đội; 25% gây Giảm chính xác.",
+      "descVi": "Nhật thực lệch pha phủ bóng lên cả đội; 15% gây Giảm chính xác.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "allEnemies",
-      "power": 0.9,
+      "power": 0.77,
       "mpCost": 26,
-      "cooldown": 4,
-      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.25 }]
+      "cooldown": 5,
+      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_paired_rift",
@@ -2891,10 +2891,10 @@
       "category": "magical",
       "element": "VOID",
       "target": "randomEnemies",
-      "power": 0.85,
+      "power": 0.73,
       "hits": 2,
       "mpCost": 22,
-      "cooldown": 3
+      "cooldown": 4
     },
     {
       "id": "skill_e_rising_well",
@@ -2925,17 +2925,17 @@
     {
       "id": "skill_e_puddle_face",
       "nameVi": "Vũng Nước Mượn Mặt",
-      "descVi": "Vũng nước mượn mặt một mục tiêu, lấy bớt sức của nó; 30% gây Giảm công, 30% gây Giảm công phép.",
+      "descVi": "Vũng nước mượn mặt một mục tiêu, lấy bớt sức của nó; 20% gây Giảm công, 20% gây Giảm công phép.",
       "type": "enemy",
       "category": "magical",
       "element": "WATER",
       "target": "enemy",
-      "power": 0.75,
+      "power": 0.65,
       "mpCost": 12,
-      "cooldown": 3,
+      "cooldown": 4,
       "effects": [
-        { "kind": "status", "status": "atkDown", "chance": 0.3 },
-        { "kind": "status", "status": "matkDown", "chance": 0.3 }
+        { "kind": "status", "status": "atkDown", "chance": 0.2 },
+        { "kind": "status", "status": "matkDown", "chance": 0.2 }
       ]
     },
     {
@@ -2954,15 +2954,15 @@
     {
       "id": "skill_e_hungry_coal",
       "nameVi": "Than Đói",
-      "descVi": "Hòn than đói cắn một mục tiêu rồi hút hơi ấm; bản thân hồi 5% máu.",
+      "descVi": "Hòn than đói cắn một mục tiêu rồi hút hơi ấm; bản thân hồi 3% máu.",
       "type": "enemy",
       "category": "magical",
       "element": "FIRE",
       "target": "enemy",
-      "power": 0.85,
+      "power": 0.73,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "heal", "pct": 0.05, "to": "self" }]
+      "cooldown": 3,
+      "effects": [{ "kind": "heal", "pct": 0.03, "to": "self" }]
     },
     {
       "id": "skill_e_ash_choke",
@@ -2992,15 +2992,15 @@
     {
       "id": "skill_e_dying_lantern",
       "nameVi": "Lồng Đèn Tàn Bấc",
-      "descVi": "Thu mình trong lồng đèn sắp tàn; nhận khiên bằng 11% máu tối đa của mình, nhận Tăng thủ.",
+      "descVi": "Thu mình trong lồng đèn sắp tàn; nhận khiên bằng 7% máu tối đa của mình, nhận Tăng thủ.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "self",
       "power": 0,
       "mpCost": 12,
-      "cooldown": 6,
-      "effects": [{ "kind": "shield", "pct": 0.11 }, { "kind": "status", "status": "defUp" }]
+      "cooldown": 7,
+      "effects": [{ "kind": "shield", "pct": 0.07 }, { "kind": "status", "status": "defUp" }]
     },
     {
       "id": "skill_e_buried_bloom",
@@ -3023,24 +3023,24 @@
       "category": "magical",
       "element": "NATURE",
       "target": "enemy",
-      "power": 0.75,
+      "power": 0.65,
       "mpCost": 10,
-      "cooldown": 2,
+      "cooldown": 3,
       "effects": [{ "kind": "dispel", "count": 1 }]
     },
     {
       "id": "skill_e_faded_mushrooms",
       "nameVi": "Rừng Nấm Tắt Màu",
-      "descVi": "Hai cụm nấm nhạt màu phun bào tử vào mục tiêu ngẫu nhiên; 30% gây Trúng độc.",
+      "descVi": "Hai cụm nấm nhạt màu phun bào tử vào mục tiêu ngẫu nhiên; 20% gây Trúng độc.",
       "type": "enemy",
       "category": "magical",
       "element": "NATURE",
       "target": "randomEnemies",
-      "power": 0.45,
+      "power": 0.27,
       "hits": 2,
       "mpCost": 14,
-      "cooldown": 3,
-      "effects": [{ "kind": "status", "status": "poison", "chance": 0.3 }]
+      "cooldown": 7,
+      "effects": [{ "kind": "status", "status": "poison", "chance": 0.2 }]
     },
     {
       "id": "skill_e_hollow_cocoon",
@@ -3109,28 +3109,28 @@
     {
       "id": "skill_e_bottomless_sink",
       "nameVi": "Hố Sụt Không Đáy",
-      "descVi": "Hố sụt mở ra dưới chân một mục tiêu; 25% gây Giảm né.",
+      "descVi": "Hố sụt mở ra dưới chân một mục tiêu; 15% gây Giảm né.",
       "type": "enemy",
       "category": "physical",
       "element": "EARTH",
       "target": "enemy",
-      "power": 1,
+      "power": 0.75,
       "mpCost": 14,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "evaDown", "chance": 0.25 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "evaDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_fossil_dust",
       "nameVi": "Bụi Hóa Thạch",
-      "descVi": "Bụi hóa thạch bám nặng chân cả đội; 25% gây Chậm.",
+      "descVi": "Bụi hóa thạch bám nặng chân cả đội; 15% gây Chậm.",
       "type": "enemy",
       "category": "physical",
       "element": "EARTH",
       "target": "allEnemies",
-      "power": 0.5,
+      "power": 0.38,
       "mpCost": 16,
-      "cooldown": 3,
-      "effects": [{ "kind": "status", "status": "spdDown", "chance": 0.25 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "spdDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_stone_tomb",
@@ -3152,28 +3152,28 @@
     {
       "id": "skill_e_retreating_steps",
       "nameVi": "Bậc Đá Lùi",
-      "descVi": "Bậc đá dựng lên che cả bọn; nhận Tăng thủ, nhận khiên bằng 5% máu của người dùng.",
+      "descVi": "Bậc đá dựng lên che cả bọn; nhận Tăng thủ, nhận khiên bằng 3% máu của người dùng.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "allAllies",
       "power": 0,
       "mpCost": 16,
-      "cooldown": 6,
-      "effects": [{ "kind": "status", "status": "defUp" }, { "kind": "shield", "pct": 0.05 }]
+      "cooldown": 7,
+      "effects": [{ "kind": "status", "status": "defUp" }, { "kind": "shield", "pct": 0.03 }]
     },
     {
       "id": "skill_e_rust_nail",
       "nameVi": "Đinh Rỉ Nở Hoa",
-      "descVi": "Đinh rỉ cắm vào một mục tiêu rồi nở hoa gỉ; 25% gây Giảm công.",
+      "descVi": "Đinh rỉ cắm vào một mục tiêu rồi nở hoa gỉ; 15% gây Giảm công.",
       "type": "enemy",
       "category": "physical",
       "element": "METAL",
       "target": "enemy",
-      "power": 0.9,
+      "power": 0.68,
       "mpCost": 10,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "atkDown", "chance": 0.25 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "atkDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_broken_saw",
@@ -3191,28 +3191,28 @@
     {
       "id": "skill_e_rust_mail",
       "nameVi": "Giáp Khâu Chỉ Gỉ",
-      "descVi": "Khâu lại lớp giáp bằng chỉ gỉ; nhận khiên bằng 11% máu tối đa của mình, nhận Tăng thủ.",
+      "descVi": "Khâu lại lớp giáp bằng chỉ gỉ; nhận khiên bằng 4% máu tối đa của mình, nhận Tăng thủ.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "self",
       "power": 0,
       "mpCost": 12,
-      "cooldown": 6,
-      "effects": [{ "kind": "shield", "pct": 0.11 }, { "kind": "status", "status": "defUp" }]
+      "cooldown": 8,
+      "effects": [{ "kind": "shield", "pct": 0.04 }, { "kind": "status", "status": "defUp" }]
     },
     {
       "id": "skill_e_oath_chain",
       "nameVi": "Xích Giữ Lời Thề",
-      "descVi": "Xích lời thề nối mình với một đồng bọn; nhận khiên bằng 11% máu của người dùng, nhận Tăng thủ.",
+      "descVi": "Xích lời thề nối mình với một đồng bọn; nhận khiên bằng 7% máu của người dùng, nhận Tăng thủ.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "ally",
       "power": 0,
       "mpCost": 12,
-      "cooldown": 5,
-      "effects": [{ "kind": "shield", "pct": 0.11 }, { "kind": "status", "status": "defUp" }]
+      "cooldown": 6,
+      "effects": [{ "kind": "shield", "pct": 0.07 }, { "kind": "status", "status": "defUp" }]
     },
     {
       "id": "skill_e_hollow_sunbeam",
@@ -3222,87 +3222,87 @@
       "category": "magical",
       "element": "LIGHT",
       "target": "enemy",
-      "power": 0.95,
+      "power": 0.82,
       "mpCost": 12,
-      "cooldown": 2
+      "cooldown": 3
     },
     {
       "id": "skill_e_late_dawn",
       "nameVi": "Bình Minh Sai Hẹn",
-      "descVi": "Bình minh đến muộn làm một mục tiêu lỡ nhịp; 25% gây Giảm chính xác.",
+      "descVi": "Bình minh đến muộn làm một mục tiêu lỡ nhịp; 15% gây Giảm chính xác.",
       "type": "enemy",
       "category": "magical",
       "element": "LIGHT",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.25 }]
+      "cooldown": 3,
+      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.15 }]
     },
     {
       "id": "skill_e_chipped_halo",
       "nameVi": "Hào Quang Sứt Mép",
-      "descVi": "Vầng hào quang sứt mép che một đồng bọn; nhận khiên bằng 11% máu của người dùng.",
+      "descVi": "Vầng hào quang sứt mép che một đồng bọn; nhận khiên bằng 4% máu của người dùng.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "ally",
       "power": 0,
       "mpCost": 12,
-      "cooldown": 5,
-      "effects": [{ "kind": "shield", "pct": 0.11 }]
+      "cooldown": 9,
+      "effects": [{ "kind": "shield", "pct": 0.04 }]
     },
     {
       "id": "skill_e_shadowless_hall",
       "nameVi": "Thánh Đường Không Bóng",
-      "descVi": "Vòm sáng không bóng dựng quanh cả bọn; nhận khiên bằng 5% máu của người dùng.",
+      "descVi": "Vòm sáng không bóng dựng quanh cả bọn; nhận khiên bằng 3% máu của người dùng.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "allAllies",
       "power": 0,
       "mpCost": 18,
-      "cooldown": 6,
-      "effects": [{ "kind": "shield", "pct": 0.05 }]
+      "cooldown": 7,
+      "effects": [{ "kind": "shield", "pct": 0.03 }]
     },
     {
       "id": "skill_e_late_shadow",
       "nameVi": "Bóng Đổ Muộn",
-      "descVi": "Cái bóng đến muộn đánh vào sau lưng một mục tiêu; 30% gây Giảm né.",
+      "descVi": "Cái bóng đến muộn đánh vào sau lưng một mục tiêu; 20% gây Giảm né.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "enemy",
-      "power": 0.8,
+      "power": 0.69,
       "mpCost": 10,
-      "cooldown": 2,
-      "effects": [{ "kind": "status", "status": "evaDown", "chance": 0.3 }]
+      "cooldown": 3,
+      "effects": [{ "kind": "status", "status": "evaDown", "chance": 0.2 }]
     },
     {
       "id": "skill_e_borrowed_dream",
       "nameVi": "Mộng Đen Mượn Chỗ",
-      "descVi": "Giấc mộng đen mượn chỗ trong đầu một mục tiêu; 20% gây Phong ấn 2 lượt.",
+      "descVi": "Giấc mộng đen mượn chỗ trong đầu một mục tiêu; 10% gây Phong ấn 2 lượt.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "enemy",
-      "power": 0.75,
+      "power": 0.65,
       "mpCost": 14,
-      "cooldown": 3,
-      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.2 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.1 }]
     },
     {
       "id": "skill_e_lamp_eating_night",
       "nameVi": "Màn Đêm Ăn Đèn",
-      "descVi": "Màn đêm nuốt hết ánh đèn quanh cả đội; 30% gây Giảm chính xác.",
+      "descVi": "Màn đêm nuốt hết ánh đèn quanh cả đội; 20% gây Giảm chính xác.",
       "type": "enemy",
       "category": "magical",
       "element": "DARK",
       "target": "allEnemies",
-      "power": 0.45,
+      "power": 0.39,
       "mpCost": 16,
-      "cooldown": 3,
-      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.3 }]
+      "cooldown": 4,
+      "effects": [{ "kind": "status", "status": "accDown", "chance": 0.2 }]
     },
     {
       "id": "skill_e_ownerless_veil",
@@ -3325,10 +3325,10 @@
       "category": "magical",
       "element": "VOID",
       "target": "randomEnemies",
-      "power": 0.55,
+      "power": 0.47,
       "hits": 2,
       "mpCost": 14,
-      "cooldown": 2
+      "cooldown": 3
     },
     {
       "id": "skill_e_forgotten_echo",
@@ -3353,7 +3353,7 @@
       "target": "ally",
       "power": 0,
       "mpCost": 12,
-      "cooldown": 5,
+      "cooldown": 6,
       "effects": [{ "kind": "status", "status": "evaUp" }, { "kind": "status", "status": "mdefUp" }]
     },
     {
@@ -3416,23 +3416,23 @@
       "category": "physical",
       "element": "EARTH",
       "target": "enemy",
-      "power": 0.85,
+      "power": 0.64,
       "mpCost": 14,
-      "cooldown": 2,
+      "cooldown": 5,
       "effects": [{ "kind": "dispel", "count": 1 }]
     },
     {
       "id": "skill_e_void_vine",
       "nameVi": "Dây Leo Cắm Vào Hư Vô",
-      "descVi": "Dây leo mọc từ hư vô hút sức một mục tiêu; bản thân hồi 5% máu.",
+      "descVi": "Dây leo mọc từ hư vô hút sức một mục tiêu; bản thân hồi 3% máu.",
       "type": "enemy",
       "category": "magical",
       "element": "VOID",
       "target": "enemy",
-      "power": 0.75,
+      "power": 0.65,
       "mpCost": 12,
-      "cooldown": 2,
-      "effects": [{ "kind": "heal", "pct": 0.05, "to": "self" }]
+      "cooldown": 3,
+      "effects": [{ "kind": "heal", "pct": 0.03, "to": "self" }]
     },
     {
       "id": "skill_e_moon_mirror",
@@ -3466,15 +3466,15 @@
     {
       "id": "skill_e_cold_fire",
       "nameVi": "Đêm Cháy Lạnh",
-      "descVi": "Lửa lạnh bùng lên giữa đêm, thiêu cả đội; 30% gây Bỏng.",
+      "descVi": "Lửa lạnh bùng lên giữa đêm, thiêu cả đội; 20% gây Bỏng.",
       "type": "enemy",
       "category": "magical",
       "element": "FIRE",
       "target": "allEnemies",
-      "power": 0.95,
+      "power": 0.82,
       "mpCost": 28,
-      "cooldown": 4,
-      "effects": [{ "kind": "status", "status": "burn", "chance": 0.3 }]
+      "cooldown": 5,
+      "effects": [{ "kind": "status", "status": "burn", "chance": 0.2 }]
     },
     {
       "id": "skill_e_upturned_roots",
@@ -3505,28 +3505,28 @@
     {
       "id": "skill_e_shadow_chapel",
       "nameVi": "Nhà Nguyện Của Bóng Rỗng",
-      "descVi": "Hàng nến bóng rỗng sưởi cho cả bọn; hồi 7% máu.",
+      "descVi": "Hàng nến bóng rỗng sưởi cho cả bọn; hồi 4% máu.",
       "type": "enemy",
       "category": "support",
       "element": null,
       "target": "allAllies",
       "power": 0,
       "mpCost": 24,
-      "cooldown": 6,
-      "effects": [{ "kind": "heal", "pct": 0.07 }]
+      "cooldown": 7,
+      "effects": [{ "kind": "heal", "pct": 0.04 }]
     },
     {
       "id": "skill_e_sky_rift",
       "nameVi": "Khe Trời Nuốt Tên",
-      "descVi": "Khe trời mở ra nuốt tên một mục tiêu; 25% gây Phong ấn 2 lượt.",
+      "descVi": "Khe trời mở ra nuốt tên một mục tiêu; 15% gây Phong ấn 2 lượt.",
       "type": "enemy",
       "category": "magical",
       "element": "VOID",
       "target": "enemy",
-      "power": 1.35,
+      "power": 1.16,
       "mpCost": 24,
-      "cooldown": 4,
-      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.25 }]
+      "cooldown": 5,
+      "effects": [{ "kind": "status", "status": "disable", "turns": 2, "chance": 0.15 }]
     }
   ]
 }

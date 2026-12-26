@@ -17,6 +17,9 @@ import { voidAndHybrids } from './voidAndHybrids';
 import { monsterTells } from './monsterTells';
 import { corruptStorm } from './corruptStorm';
 import { trigger } from './trigger';
+import { refined } from './refined';
+import { refinedFoes } from './refinedFoes';
+import { refinedFoesLate } from './refinedFoesLate';
 import { v6_043, v6_043_plus } from './r4/oceanStorm';
 import { v6_126, v6_126_plus } from './r4/steelSlash';
 import { v6_005, v6_005_plus } from './r4/fireCarpet';
@@ -53,6 +56,8 @@ const cast: Record<number, Score> = {
   ...voidAndHybrids,
   ...eclipse,
 };
+/** The second drawings: they replace the first `cast` and bring their own strike, ward and size. */
+const second: Record<number, Score> = { ...refined, ...refinedFoes, ...refinedFoesLate };
 /** Motifs that already fill their side of the field keep their size; the smallest ones are drawn larger; the rest grow by a quarter. */
 const FULL = new Set([5, 15, 16, 20, 21, 22, 32, 36, 66, 101, 109, 27, 65, 69, 70, 73, 75, 79, 82, 88, 97, 102, 107, 113, 117, 118, 119, 120, 121, 122, 124, 125, 133]);
 /** Scores that leave the strike itself to the director: they get the shared one, a little smaller. */
@@ -65,9 +70,10 @@ const growOf = (n: number) => (FULL.has(n) || (n >= 37 && n <= 50) ? 1 : SMALL.h
 export const v6Effects = {} as Record<V6Id, Vfx3dFactory>;
 for (const [key, track] of V6_TRACKS) {
   v6Effects[key] = (env) => {
-    const score = (track.mode === 'proc' ? trigger : cast)[track.n]!;
+    const redrawn = track.mode === 'cast' ? second[track.n] : undefined;
+    const score = redrawn ?? (track.mode === 'proc' ? trigger : cast)[track.n]!;
     const drawing = { ...track, ...track.pose };
-    const grow = growOf(track.n);
+    const grow = redrawn ? 1.15 : growOf(track.n);
     const brush = new Paint({ ...env, tall: env.tall * grow }, drawing, grow);
     return {
       update(age) {
@@ -77,8 +83,8 @@ for (const [key, track] of V6_TRACKS) {
         brush.start(poseTime(track, t), entry * exit);
         const cue = new Cue(brush, drawing);
         score(cue);
-        if (track.mode === 'cast' && QUIET.has(track.n)) cue.hit(cue.b, cue.time, 0.8);
-        if (track.mode === 'cast' && GUARDED.has(track.n)) cue.shield(cue.b, cue.time + 90, cue.c, 0.5);
+        if (!redrawn && track.mode === 'cast' && QUIET.has(track.n)) cue.hit(cue.b, cue.time, 0.8);
+        if (!redrawn && track.mode === 'cast' && GUARDED.has(track.n)) cue.shield(cue.b, cue.time + 90, cue.c, 0.5);
         brush.finish();
       },
       dispose() {

@@ -8487,18 +8487,16 @@
     "heavy": [
       { "do": "stop", "at": 0, "who": "actor", "dur": 120 },
       { "do": "punch", "at": 0, "who": "actor", "dur": 220, "zoom": 1.04 },
-      { "do": "flash", "at": 0, "who": "field", "dur": 160, "color": "#ffffff", "alpha": 0.25 },
+      { "do": "vignette", "at": 0, "who": "field", "dur": 260, "color": "#1c1030", "alpha": 0.28 },
       {
-        "do": "strip",
-        "at": 40,
+        "do": "burst",
+        "at": 0,
         "who": "actor",
-        "img": "fx_boom",
-        "spot": "behind",
-        "size": 0.8,
-        "tint": "#ffffff",
-        "alpha": 0.85
+        "ref": "streak_ring",
+        "tint": ["#ffffff", "#ffe9b0"],
+        "more": 1.2
       },
-      { "do": "burst", "at": 120, "who": "actor", "ref": "star_pop", "tint": ["#ffe36a"], "more": 1.2 },
+      { "do": "burst", "at": 60, "who": "actor", "ref": "spark_pop", "tint": ["#fff6dc"], "more": 1.3 },
       { "do": "move", "at": 160, "who": "actor", "dur": 420, "move": "bounce", "y": 14, "n": 2 }
     ],
     "miss": [
@@ -8661,26 +8659,40 @@
     "crit": [
       { "do": "stop", "at": 0, "who": "actor", "tier": "heavy", "dur": 120 },
       { "do": "punch", "at": 0, "who": "actor", "dur": 220, "zoom": 1.05 },
-      { "do": "flash", "at": 0, "who": "field", "dur": 140, "color": "#ff5a3a", "alpha": 0.28 },
-      { "do": "split", "at": 0, "who": "field", "dur": 120 },
+      { "do": "vignette", "at": 0, "who": "field", "dur": 320, "color": "#1c1030", "alpha": 0.42 },
       { "do": "shake", "at": 0, "who": "field", "dur": 260, "amount": 6, "dir": [1, 0.4] },
+      { "do": "glow", "at": 0, "who": "actor", "dur": 200, "color": "#ffd98a", "bright": 1.2 },
       {
-        "do": "strip",
-        "at": 30,
+        "do": "burst",
+        "at": 0,
         "who": "actor",
-        "spot": "behind",
-        "img": "fx_boom",
-        "size": 1,
-        "tint": "#ffe36a",
-        "alpha": 0.9
+        "ref": "streak_ring",
+        "tint": ["#ffe9b0", "#ffb347"],
+        "more": 1.8
       },
       {
         "do": "burst",
-        "at": 100,
+        "at": 0,
         "who": "actor",
-        "ref": "star_pop",
-        "tint": ["#ffe36a", "#ff7a3a"],
-        "more": 1.6
+        "ref": "streak_pop",
+        "tint": ["#fff2cf", "#ffb347"],
+        "more": 1.8
+      },
+      {
+        "do": "burst",
+        "at": 40,
+        "who": "actor",
+        "ref": "spark_pop",
+        "tint": ["#fff6dc", "#ffc860"],
+        "more": 1.8
+      },
+      {
+        "do": "burst",
+        "at": 90,
+        "who": "actor",
+        "ref": "metal_pop",
+        "tint": ["#ffd27a", "#fff2cf"],
+        "more": 1.2
       },
       { "do": "move", "at": 160, "who": "actor", "dur": 460, "move": "bounce", "y": 16, "n": 2 }
     ],
@@ -9882,7 +9894,15 @@
         "dur": 60,
         "hold": 260
       },
-      { "do": "strip", "at": 300, "who": "actor", "img": "fx_boom", "tint": "#d8b8ff" },
+      {
+        "do": "burst",
+        "at": 300,
+        "who": "actor",
+        "ref": "streak_pop",
+        "tint": ["#d8b8ff", "#8c7cff"],
+        "more": 1.6
+      },
+      { "do": "burst", "at": 320, "who": "actor", "ref": "void_ring" },
       { "do": "split", "at": 300, "who": "field", "dur": 80 },
       { "do": "sound", "at": 300, "who": "actor", "sound": "adv_void_hit" }
     ]

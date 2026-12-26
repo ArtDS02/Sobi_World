@@ -25,7 +25,7 @@ import { bigStar, orbitPoint, starColumn } from './cometOrbitParts';
 /** Delay between one foe's blow and the next (v6Gap of this key). */
 const GAP = 100;
 const DOTS = 9;
-const GLINTS = 10;
+const GLINTS = 18;
 const ARC = Math.PI * 1.7;
 
 function cometOrbit(plus: boolean): Vfx3dFactory {
@@ -62,7 +62,7 @@ function cometOrbit(plus: boolean): Vfx3dFactory {
       const last = i === N - 1;
       const near = Math.min(10, ...foes.filter((o) => o !== f).map((o) => Math.hypot(o.x - f.x, (o.z - f.z) * 1.6)));
       const rx = clamp(near * 0.4, 0.4 * T, 0.42 * T);
-      return { f, i, last, t: impact + i * GAP, c: f.clone().setY(0.5 * T), rx, rz: rx * 0.55, tilt: dir * (0.36 + 0.06 * i), power: last ? 1.35 : 1 + 0.05 * i, strand: sash(root, 24, [0.8, 0.65, 1.45], [0.45, 0.35, 1.1], [1.4, 1.1, 0.5], true, 20 + i), ring: sash(root, 48, [1.45, 1.15, 0.65], [0.9, 0.6, 1.4], [1.5, 1.3, 0.8], true, 30 + i) };
+      return { f, i, last, t: impact + i * GAP, c: f.clone().setY(0.5 * T), rx, rz: rx * 0.55, tilt: dir * (0.36 + 0.06 * i), power: last ? 2 : 1.5 + 0.1 * i, strand: sash(root, 24, [0.8, 0.65, 1.45], [0.45, 0.35, 1.1], [1.4, 1.1, 0.5], true, 20 + i), ring: sash(root, 48, [1.45, 1.15, 0.65], [0.9, 0.6, 1.4], [1.5, 1.3, 0.8], true, 30 + i) };
     });
     for (const o of orbits) o.ring.tailTone([0.4, 0.28, 1.0], 1);
     const lifeline = plus ? sash(root, 32, [0.55, 0.45, 1.1], [0.3, 0.22, 0.8], [1.2, 0.85, 0.3], true, 9) : null;
