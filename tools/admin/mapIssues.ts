@@ -164,6 +164,8 @@ function issueMessage(map: AreaMap, i: MapIssue, name: string, other: string): s
       return other ? `${name} khoá sau kẻ canh khu nhưng lại gần lối vào hơn ${other}.` : `${name} khoá sau kẻ canh khu nhưng map không có kẻ canh khu nào.`;
     case 'behindGate':
       return `${name} bị chắn sau cổng nguyên tố — đường chính không được cần mở cổng nguyên tố.`;
+    case 'portalAlone':
+      return map.portal ? `${name} không có trùm giữ cổng — chỉ khu có trùm mới có cổng.` : 'Khu có trùm nhưng chưa có cổng dịch chuyển đứng cạnh trùm.';
     case 'coverOutside':
       return `${name} vượt ra ngoài map.`;
     case 'coverEmpty':

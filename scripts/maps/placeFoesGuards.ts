@@ -71,7 +71,7 @@ function ways(v: View, target: Target): number[][] {
   const behind = (a: Spot & { from?: string }) => !!exit && a.from === exit.to && cheb(a, exit) <= 6;
   return [
     ...v.arrivals.filter((a) => !behind(a)).map((a) => [at(v, a)]),
-    goals(v, { ...map.portal, w: 2, h: 2 }),
+    ...(map.portal ? [goals(v, { ...map.portal, w: 2, h: 2 })] : []),
     ...map.exits.filter((e) => e.id !== target.id).map((e) => goals(v, e, true)),
     // No chest's guards between the party and the guardian: the main road asks for that one fight only (decision 103).
     ...(target.chest ? map.groups.filter(isGuardian).map((g) => meet(v, g)) : []),

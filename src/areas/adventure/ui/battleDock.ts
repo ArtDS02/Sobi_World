@@ -4,13 +4,14 @@ import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
 import type { ActionTab, BattleActionVm, BattleVm, UnitVm } from './battleVm';
-import { type ViewCtx, bar, iconOf, skillIcon } from './viewKit';
+import { statusRow } from './battlePlate';
+import { type ViewCtx, bar, elementIcon, iconOf, skillIcon } from './viewKit';
 import { ACTION_ART } from './vmKit';
 import { choose } from './battleCommand';
 import { portrait } from './battleField';
 
 
-/** The team, bottom left: portrait, name, level, health, MP, Rage and the way to the next level. */
+/** The team, bottom left: portrait with the level, name and elements, health, MP and Rage, the way to the next level, statuses. */
 export function party(vm: BattleVm): HTMLElement {
   return el(
     'div',
@@ -20,21 +21,17 @@ export function party(vm: BattleVm): HTMLElement {
       .map((u) =>
         el(
           'div',
-          {
-            class: `adventure-ui__teamrow${u.active ? ' is-active' : ''}${u.down ? ' is-down' : ''}`,
-          },
-          portrait(u, 'adventure-ui__teamrow-art'),
+          { class: `adventure-ui__teamrow${u.active ? ' is-active' : ''}${u.down ? ' is-down' : ''}` },
+          el(
+            'span',
+            { class: 'adventure-ui__teamrow-face' },
+            portrait(u, 'adventure-ui__teamrow-art'),
+            u.level !== null ? el('small', { text: String(u.level), attrs: { title: t(vi.adventure.battle.level, { level: u.level }) } }) : null,
+          ),
           el(
             'div',
             { class: 'adventure-ui__teamrow-text' },
-            el(
-              'b',
-              {},
-              el('span', { text: u.name }),
-              u.level !== null
-                ? el('small', { text: t(vi.adventure.battle.level, { level: u.level }) })
-                : null,
-            ),
+            el('b', {}, el('span', { text: u.name, attrs: { title: u.name } }), ...u.elements.map((e) => elementIcon(e))),
             el(
               'span',
               { class: 'adventure-ui__teamrow-hp' },
@@ -44,10 +41,12 @@ export function party(vm: BattleVm): HTMLElement {
             el(
               'span',
               { class: 'adventure-ui__teamrow-sub' },
-              bar(u.mpPercent, 'mp', u.mpText),
-              bar(u.ragePercent, `rage${u.rageFull ? ' is-full' : ''}`),
+              el('i', { attrs: { title: `${u.mpText} MP` } }, bar(u.mpPercent, 'mp', u.mpText)),
+              el('i', { attrs: { title: t(vi.adventure.battle.rage, { percent: u.ragePercent }) } }, bar(u.ragePercent, `rage${u.rageFull ? ' is-full' : ''}`)),
             ),
+            u.expPercent !== null ? el('i', { class: 'adventure-ui__teamrow-exp', attrs: { style: `width:${u.expPercent}%` } }) : null,
           ),
+          statusRow(u.statuses, 4, 'adventure-ui__teamrow-statuses'),
         ),
       ),
   );

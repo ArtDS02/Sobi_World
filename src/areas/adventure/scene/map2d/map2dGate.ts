@@ -38,6 +38,11 @@ export class Map2dGate {
     return this.waitUntil > 0 && performance.now() < this.waitUntil;
   }
 
+  /** The pack of the area is still on its way, whatever stands in for it. */
+  get loading(): boolean {
+    return this.waitUntil > 0;
+  }
+
   /** The dev flag asks for the packs under review. */
   get flagged(): boolean {
     return this.base !== null;

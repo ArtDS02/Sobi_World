@@ -75,7 +75,7 @@
     {
       "id": "affix_golden",
       "nameVi": "Vàng Óng",
-      "descVi": "Sinh vật đi lạc hiếm: ít máu nhưng giáp dày và né giỏi, bỏ chạy sau 3 vòng! Hạ được: tiền ×5, KN ×2, có thể rơi Gems.",
+      "descVi": "Sinh vật đi lạc hiếm: ít máu nhưng giáp dày và né giỏi, bỏ chạy sau 3 vòng! Hạ được: tiền ×5, KN ×2, có thể rơi Ngọc.",
       "art": "ui_icon_affix_golden",
       "weight": 1,
       "stats": { "hp": 0.6, "def": 2, "mdef": 2 },

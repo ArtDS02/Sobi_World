@@ -21,15 +21,19 @@ export class FarmProps {
     this.decor.push({ id, spot, art, shadow, refreshShadow });
   }
 
+  /** Whether the save shows decoration `id` on `spot`. */
+  static shows(save: FarmGame | null, id: string, spot: number): boolean {
+    const plan = save?.decorPlan?.[id as DecorId] ?? { spot: 0, stored: false };
+    return !!save?.decor.includes(id as DecorId) && !plan.stored && plan.spot === spot;
+  }
+
   sync(
     textures: Phaser.Textures.TextureManager,
     trough: Phaser.GameObjects.Image | null,
     save: FarmGame | null,
   ) {
-    const owned = new Set<string>(save?.decor ?? []);
     for (const d of this.decor) {
-      const plan = save?.decorPlan?.[d.id as DecorId] ?? { spot: 0, stored: false };
-      const shown = owned.has(d.id) && !plan.stored && plan.spot === d.spot;
+      const shown = FarmProps.shows(save, d.id, d.spot);
       d.art.setVisible(shown);
       d.shadow?.setVisible(shown);
       if (shown) d.refreshShadow?.();

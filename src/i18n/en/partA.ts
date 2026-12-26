@@ -56,7 +56,11 @@ export const partA = {
     locked: "Needs technology {tech} level {level}",
   },
 
+  menuGroups: { trade: "Trade", care: "Care and upgrades", today: "Today", journey: "Journey" },
+  menuWaiting: "Something is waiting",
+
   weather: {
+    all: "Kinds of weather",
     title: "Weather",
     intro: "The weather changes by the day and only adds chances; it never forces you to do anything.",
     today: "Today",
@@ -83,6 +87,7 @@ export const partA = {
     gift: "Claim festival gift (+{tokens} tokens)",
     giftDone: "Today's gift is claimed",
     giftWaiting: "gift",
+    closedTitle: "No festival yet",
     earnTitle: "How to earn tokens",
     earn: {
       "crop.harvested": "Harvest {per} crops",
@@ -132,7 +137,6 @@ export const partA = {
     map: "Map",
     menu: "Menu",
     items: "Items",
-    hubHere: "You are in the Plaza",
     mapSoon: "The map is coming soon",
     collection: "Collection",
     level: "Level {level}",

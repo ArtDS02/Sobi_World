@@ -110,8 +110,8 @@ export class RendererSwitch implements MapRenderer {
     this.active.chestHint(id, k);
   }
 
-  warp(k: number) {
-    this.active.warp(k);
+  settled() {
+    return !this.waiting && !this.layered.loading && this.active.ready();
   }
 
   screenOf(px: { x: number; y: number }) {

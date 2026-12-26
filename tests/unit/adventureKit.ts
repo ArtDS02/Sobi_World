@@ -3,13 +3,14 @@
 import { SAVE_CODEC } from '../../src/app/saveCodec';
 import { adventureArea } from '../../src/areas/adventure';
 import { battleAct, closeReport, engage, interact, returnToCamp, takeExit } from '../../src/areas/adventure/logic/actions/run';
-import { MAPS, ZONES } from '../../src/areas/adventure/logic/config/content';
+import { MAPS, ZONES, type AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { newFighter } from '../../src/areas/adventure/logic/fighters';
 import { ADVENTURE_MIGRATIONS } from '../../src/areas/adventure/logic/migrations';
 import { ADVENTURE_STATE_VERSION } from '../../src/areas/adventure/logic/state';
 import type { Raw } from '../../src/core/save/migrate';
 import { foeOrder } from '../../src/areas/adventure/logic/foes';
-import { reachableTiles, thingsOf, tileCenter } from '../../src/areas/adventure/logic/maps';
+import { reachFrom, walkableOf } from '../../src/areas/adventure/logic/ground';
+import { distanceToThing, thingsOf, tileCenter } from '../../src/areas/adventure/logic/maps';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
 import type { Fighter } from '../../src/areas/adventure/logic/state';
 import type { RosterEntry } from '../../src/core/area-registry/registry';
@@ -70,19 +71,23 @@ export function strong(world: WorldSave, level = 15, patch: Partial<Fighter> = {
   return withAdventure(world, { ...a, fighters });
 }
 
-/** A walkable tile next to a thing (or on an exit), reachable from the spawn with the gates open now. */
+/** A spot next to a thing (or on an exit), reachable from the spawn with the gates open now. */
 export function standBy(w: WorldSave, mapId: string, thingId: string): { x: number; y: number } {
   const map = MAPS[mapId]!;
   const t = thingsOf(map).find((x) => x.id === thingId)!;
-  const reach = reachableTiles(map, map.spawn, new Set(adventureOf(w).openedGates));
-  for (let y = t.y - 1; y <= t.y + t.h; y += 1) {
-    for (let x = t.x - 1; x <= t.x + t.w; x += 1) {
-      const inside = x >= t.x && x < t.x + t.w && y >= t.y && y < t.y + t.h;
-      if (inside !== (t.kind === 'exit')) continue;
-      if (reach.has(y * map.cols + x)) return tileCenter(map, x, y);
-    }
-  }
-  throw new Error(`no tile by ${thingId}`);
+  const reach = reachFrom(tileCenter(map, map.spawn.x, map.spawn.y), walkableOf(map, new Set(adventureOf(w).openedGates)));
+  const middle = { x: (t.x + t.w / 2) * map.tile, y: (t.y + t.h / 2) * map.tile };
+  const spot = reach.nearest(middle, 5 * map.tile, (p) => (t.kind === 'exit' ? distanceToThing(map, p, t) === 0 : distanceToThing(map, p, t) < map.tile));
+  if (!spot) throw new Error(`no spot by ${thingId}`);
+  return spot;
+}
+
+/** A spot on open ground right by where a group stands (its own tile may hold a stone's edge). */
+export function besideFoe(map: AreaMap, g: { x: number; y: number }): { x: number; y: number } {
+  const at = tileCenter(map, g.x, g.y);
+  const spot = reachFrom(tileCenter(map, map.spawn.x, map.spawn.y), walkableOf(map, new Set(map.gates.map((x) => x.id)))).nearest(at, map.tile);
+  if (!spot) throw new Error(`no ground at ${g.x},${g.y}`);
+  return spot;
 }
 
 /** Plays a battle on Auto to its end. */
@@ -109,7 +114,7 @@ export function walkTrip(w0: WorldSave, now = T0): WorldSave {
         const r = interact(w, { ...standBy(w, mapId, map.springs[0].id), id: map.springs[0].id }, ctxAt(now));
         if (r.ok) w = r.state;
       }
-      const r = engage(w, { ...tileCenter(map, g.x, g.y), groupId: g.id }, ctxAt(now));
+      const r = engage(w, { ...besideFoe(map, g), groupId: g.id }, ctxAt(now));
       if (r.ok) w = fight(r.state, now);
     }
     if (adventureOf(w).run?.phase !== 'explore') return w;

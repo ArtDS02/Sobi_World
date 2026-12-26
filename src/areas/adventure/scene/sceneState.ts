@@ -44,7 +44,7 @@ export interface AdventureSceneState {
   /** The team's pictures (knocked-out ones greyed). */
   followers: { art: string; down: boolean }[];
   groups: SceneGroup[];
-  /** The teleport gates of the area: open or why still shut (decision 043), and whether it leads on (forward) or back. */
+  /** The ways out of the area: open or why still shut (decision 043), and whether it leads on (forward) or back. */
   exits: { id: string; open: boolean; lock: 'guardian' | 'shortcut' | 'zone' | null; forward: boolean }[];
   openedGates: readonly string[];
   openedChests: readonly string[];
@@ -80,6 +80,6 @@ export interface SceneReport {
   exit(exitId: string, pos: ScenePos): void;
   /** Where the leader and the thing in reach are on the canvas, in shares of it (not faster than 30 a second, only when one moved over 1 px). */
   marks?(m: SceneMarks): void;
-  /** The party stepped into an open teleport gate (its light and sound start; `exit` follows when it is over). */
-  warp?(exitId: string): void;
+  /** The area on screen is whole: its pictures stand (null: no area is shown). The sheet over the way between two areas waits for it. */
+  settled?(mapId: string | null): void;
 }

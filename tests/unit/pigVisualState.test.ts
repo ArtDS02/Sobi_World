@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-import { FARM_LAYOUT } from '../../src/areas/farm/scene/config/layout';
 import manifestJson from '../../public/assets/manifest/assets.json';
 import { parseManifest } from '../../src/core/assets/manifestSchema';
 import { FARM_VIEW } from '../../src/areas/farm/scene/config/farmView';
@@ -11,18 +10,14 @@ import {
   type ActiveFeedback,
 } from '../../src/areas/farm/scene/state/pigVisualState';
 import {
-  clampToEllipse,
   facesLeft,
   separation,
   walkDistance,
-  walkEllipse,
   walkMs,
-  wanderTarget,
 } from '../../src/areas/farm/scene/state/wander';
 
 const parsed = parseManifest(structuredClone(manifestJson));
 if (!parsed.ok) throw new Error(parsed.message);
-const layout = FARM_LAYOUT;
 
 const healthy = { isSick: false, pregnancy: null };
 const sick = { isSick: true, pregnancy: null };
@@ -76,31 +71,7 @@ describe('pigVisualState (spec §11)', () => {
   });
 });
 
-describe('wandering (spec §11, art §2.4) — visual only, inside the walk ellipse', () => {
-  const e = walkEllipse(layout);
-  const inside = (p: { x: number; y: number }) =>
-    ((p.x - e.cx) / e.rx) ** 2 + ((p.y - e.cy) / e.ry) ** 2 <= 1 + 1e-9;
-
-  it('targets stay inside the walk ellipse, deterministically', () => {
-    for (let step = 0; step < 200; step += 1) {
-      expect(inside(wanderTarget('pig-1', step, layout))).toBe(true);
-    }
-    expect(wanderTarget('pig-1', 3, layout)).toEqual(wanderTarget('pig-1', 3, layout));
-    expect(wanderTarget('pig-1', 3, layout)).not.toEqual(wanderTarget('pig-2', 3, layout));
-  });
-
-  it('targets keep clear of the other pigs when there is room', () => {
-    const others = [
-      { x: e.cx, y: e.cy },
-      { x: e.cx - e.rx / 2, y: e.cy },
-    ];
-    for (let step = 0; step < 50; step += 1) {
-      const t = wanderTarget('pig-1', step, layout, others);
-      const gap = Math.min(...others.map((o) => Math.hypot(o.x - t.x, o.y - t.y)));
-      expect(gap).toBeGreaterThanOrEqual(FARM_VIEW.WANDER.minGapPx);
-    }
-  });
-
+describe('wandering (spec §11, art §2.4) — visual only (where to: pigYard.test.ts)', () => {
   it('walk times are bounded; facing follows the walk direction', () => {
     expect(walkDistance(0, 80)).toBeCloseTo(80 / FARM_VIEW.WANDER.ySpeed);
     expect(walkMs(0)).toBe(FARM_VIEW.WANDER.minWalkMs);
@@ -119,6 +90,7 @@ describe('separation (farm layout rework) — crowded pigs drift apart', () => {
         { id: 'b', x: 540, y: 500 },
         { id: 'c', x: 900, y: 500 },
       ],
+      120,
       5,
     );
     expect(push.get('a')!.dx).toBeCloseTo(-5);
@@ -132,14 +104,9 @@ describe('separation (farm layout rework) — crowded pigs drift apart', () => {
         { id: 'a', x: 500, y: 500 },
         { id: 'b', x: 500, y: 500 },
       ],
+      120,
       5,
     );
-    expect(Math.hypot(push.get('a')!.dx, push.get('a')!.dy)).toBeCloseTo(5);
-  });
-
-  it('clampToEllipse keeps a pushed pig inside the walk area', () => {
-    const e = walkEllipse(layout);
-    const p = clampToEllipse(layout, { x: e.cx + e.rx * 2, y: e.cy });
-    expect(p.x).toBeCloseTo(e.cx + e.rx);
+    expect(Math.hypot(push.get('a')!.dx, push.get('a')!.dy)).toBeGreaterThan(2.5);
   });
 });

@@ -11,6 +11,9 @@
   color: #fffbe9;
   outline: none;
 
+  // Made ready behind the mist (app/storyScreen).
+  &.is-veiled { visibility: hidden; }
+
   &.is-idle { cursor: none; }
 
   &__page {
@@ -101,9 +104,10 @@
     right: 14px;
     display: flex;
     gap: 8px;
-    transition: opacity .3s;
   }
-  &.is-idle &__bar:not(:focus-within) { opacity: 0; }
+  // The way out always stays in sight; the rest leaves the picture alone.
+  &.is-idle &__bar:not(:focus-within) .film__btn:not(.film__btn--skip) { opacity: 0; }
+  &.is-idle &__bar:not(:focus-within) .film__btn--skip { opacity: .72; }
 
   &__btn {
     padding: 8px 18px;
@@ -114,8 +118,27 @@
     font: inherit;
     font-weight: 700;
     cursor: pointer;
+    transition: opacity .3s, background .15s, border-color .15s;
 
     &:hover, &:focus-visible { border-color: #ffe499; background: #3a2e4d; }
+
+    &--skip {
+      padding: 8px 14px 8px 20px;
+      border-color: #ffe499;
+      background: #ffe9b4;
+      color: #3a2442;
+
+      &:hover, &:focus-visible { background: #fff6dc; border-color: #fff; }
+
+      kbd {
+        margin-left: 10px;
+        padding: 1px 7px;
+        border-radius: 7px;
+        background: #3a244222;
+        font: inherit;
+        font-size: .78em;
+      }
+    }
   }
 
   &__card {
@@ -135,5 +158,5 @@
 }
 
 .is-reduced-motion {
-  .film__bar { transition: none; }
+  .film__btn { transition: none; }
 }

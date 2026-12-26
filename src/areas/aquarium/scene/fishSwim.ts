@@ -19,15 +19,15 @@ export interface Motion {
   vy: number;
 }
 
-/** One frame of motion towards (tx, ty) at up to `max` px/s: the velocity eases towards the wish, which slows inside `arrive`. */
-export function steer(m: Motion, tx: number, ty: number, max: number, dtSec: number): Motion {
+/** One frame of motion towards (tx, ty) at up to `max` px/s: the velocity eases towards the wish (which slows inside `arrive`) and the push of its neighbours. */
+export function steer(m: Motion, tx: number, ty: number, max: number, dtSec: number, push = { x: 0, y: 0 }): Motion {
   const { steer: rate, arrive } = AQUARIUM_VIEW.swim;
   const dx = tx - m.x;
   const dy = ty - m.y;
   const dist = Math.hypot(dx, dy);
   const want = dist < 0.5 ? 0 : dist < arrive ? (max * dist) / arrive : max;
-  const wx = dist < 0.5 ? 0 : (dx / dist) * want;
-  const wy = dist < 0.5 ? 0 : (dy / dist) * want;
+  const wx = (dist < 0.5 ? 0 : (dx / dist) * want) + push.x;
+  const wy = (dist < 0.5 ? 0 : (dy / dist) * want) + push.y;
   const k = Math.min(1, rate * dtSec);
   const vx = m.vx + (wx - m.vx) * k;
   const vy = m.vy + (wy - m.vy) * k;
@@ -43,7 +43,7 @@ export type Mood = 'calm' | 'hungry' | 'sick';
  * The next spot to swim to: anywhere across, but only `climb` up or down; a hungry fish stays in the top third, a sick
  * one (and a bottom dweller, `low`) in the bottom half.
  */
-export function nextLeg(rng: Rng, at: { y: number }, box: Box, mood: Mood, low = false): { x: number; y: number } {
+export function nextLeg(rng: Rng, at: { x?: number; y: number }, box: Box, mood: Mood, low = false): { x: number; y: number } {
   const { climb } = AQUARIUM_VIEW.swim;
   const top = box.top + 30;
   const bottom = box.bottom - 30;
@@ -52,14 +52,23 @@ export function nextLeg(rng: Rng, at: { y: number }, box: Box, mood: Mood, low =
   // A hungry fish goes up to the surface now and then, to nibble at it.
   if (mood === 'hungry' && rng.next() < 0.35) return { x: box.left + 60 + rng.next() * (box.right - box.left - 120), y: box.top + 14 };
   const y = Math.min(hi, Math.max(lo, at.y + (rng.next() * 2 - 1) * climb));
-  return { x: box.left + 60 + rng.next() * (box.right - box.left - 120), y };
+  const span = box.right - box.left - 120;
+  let x = box.left + 60 + rng.next() * span;
+  // A leg goes somewhere: a goal right above or below would make the fish slide up and down on the spot.
+  if (at.x !== undefined && Math.abs(x - at.x) < Math.min(LEG_MIN, span * 0.3)) x = at.x + (at.x < box.left + 60 + span / 2 ? 1 : -1) * (LEG_MIN + rng.next() * 80);
+  return { x: Math.min(box.right - 60, Math.max(box.left + 60, x)), y };
 }
+
+/** Shortest way across of one leg, design px. */
+const LEG_MIN = 220;
 
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 /** What a swimmer asks of the scene: a bubble at its mouth. */
 export interface SwimHooks {
   bubble(x: number, y: number): void;
+  /** Where it goes next (the shoal: with its kind, and where there is room); absent = anywhere. */
+  leg?(): { x: number; y: number };
 }
 
 export class Swimmer {
@@ -76,6 +85,9 @@ export class Swimmer {
   private rigTime = 0;
   private rigBurst = 0;
   private rigBank = 0;
+  /** The push of the fish around it, -1..1 each way (fishSchool.ts). */
+  nudge = { x: 0, y: 0 };
+  private goalX = 0;
   private boostUntil = 0;
   private boost = 1;
   private gulpAt = -Infinity;
@@ -111,7 +123,7 @@ export class Swimmer {
 
   constructor(
     readonly img: FishBody,
-    readonly icon: Phaser.GameObjects.Text,
+    readonly icon: { setPosition(x: number, y: number): unknown; destroy(): void },
     readonly rng: Rng,
     public species: string,
   ) {
@@ -180,13 +192,18 @@ export class Swimmer {
     const tx = food ? food.x : this.tx;
     // Food still in the air: wait just under the surface.
     const ty = food ? Math.max(food.y, box.top + 12) : this.ty;
-    this.m = steer(this.m, tx, ty, max, dt);
+    this.goalX = tx;
+    // Pushed against the way it faces it gives way slowly, so it never slides backwards.
+    const room = food ? 0.35 : 1;
+    const back = this.nudge.x * this.facing < 0 ? 0.3 : 1;
+    this.m = steer(this.m, tx, ty, max, dt, { x: this.nudge.x * back * room * 60, y: this.nudge.y * room * 56 });
+    this.m = { ...this.m, x: Math.min(box.right - 20, Math.max(box.left + 20, this.m.x)), y: Math.min(box.bottom - 14, Math.max(box.top + 8, this.m.y)) };
     // Its own up-and-down: a jellyfish rises on a pulse and sinks, a dolphin porpoises, a seahorse bobs.
     const drift = food ? 0 : drive.drift;
     if (drift !== 0) this.m = { ...this.m, y: Math.min(box.bottom - 20, Math.max(box.top + 16, this.m.y + drift * dt)) };
-    if (!food && Math.hypot(this.tx - this.m.x, this.ty - this.m.y) < 8 && time >= this.restUntil) {
+    if (!food && Math.hypot(this.tx - this.m.x, this.ty - this.m.y) < 26 && time >= this.restUntil) {
       if (this.restUntil > 0) {
-        const leg = nextLeg(this.rng, this.m, box, this.mood, this.style.low);
+        const leg = hooks.leg?.() ?? nextLeg(this.rng, this.m, box, this.mood, this.style.low);
         this.tx = leg.x;
         this.ty = leg.y;
         if (this.mood !== 'sick' && this.rng.next() < s.dart.chance * this.style.dart) this.hurry(time, s.dart.factor, s.dart.ms);
@@ -203,7 +220,8 @@ export class Swimmer {
     const speed = Math.hypot(this.m.vx, this.m.vy);
     const effort = Math.min(1, speed / Math.max(1, s.speed * this.base));
     // Turning round: the body narrows to a sliver, flips, and widens again.
-    const wants: 1 | -1 = this.m.vx > 6 ? 1 : this.m.vx < -6 ? -1 : this.facing;
+    const goal = this.goalX - this.m.x;
+    const wants: 1 | -1 = this.m.vx > 6 && goal > 24 ? 1 : this.m.vx < -6 && goal < -24 ? -1 : this.facing;
     if (this.turn === 0 && wants !== this.facing) this.turn = 0.001;
     if (this.turn > 0) {
       const before = this.turn;
@@ -213,7 +231,7 @@ export class Swimmer {
     }
     // A round body (jellyfish, turtle, boxfish…) does not show a flat side: it only squeezes a little as it turns.
     const edge = Math.abs(Math.cos(Math.PI * this.turn));
-    const narrow = paddleTime === undefined ? (rig === 'ray' ? 0.28 + 0.72 * edge : st.narrowTurn ? Math.max(0.12, edge) : 0.85 + 0.15 * edge) : 1;
+    const narrow = paddleTime === undefined ? (rig === 'ray' ? 0.28 + 0.72 * edge : st.narrowTurn ? Math.max(0.2, edge) : 0.85 + 0.15 * edge) : 1;
     // The tail beat: quicker and wider with speed (and while turning); a resting fish just fans. The body bends in a
     // wave and the whole fish rocks a little against its tail.
     const push = Math.max(effort, this.turn > 0 ? 0.8 : 0);
@@ -235,7 +253,7 @@ export class Swimmer {
     const angle = tilt * 0.8 + wag * (tail ? 0.2 : 1) + (rock + bank) * this.facing;
     const motion = stroke ? { stroke } : tail ? { push, narrow } : undefined;
     this.img.pose(this.m.x, this.m.y + bob, this.facing === -1, angle, sx, sy, this.phase, bend, st.bend, true, paddleTime, motion);
-    this.icon.setPosition(this.m.x, this.m.y + bob - this.img.displayHeight * 0.6);
+    this.icon.setPosition(this.m.x, this.m.y + bob - this.img.displayHeight * 0.5 - 14);
     if (time >= this.bubbleAt) {
       this.bubbleAt = time + s.bubbleMs[0] + this.rng.next() * (s.bubbleMs[1] - s.bubbleMs[0]);
       hooks.bubble(this.m.x + this.facing * this.img.displayWidth * 0.42, this.m.y - this.img.displayHeight * 0.1);
@@ -245,7 +263,7 @@ export class Swimmer {
   /** Holds still where it is (reduced motion). */
   still() {
     this.img.pose(this.m.x, this.m.y, this.facing === -1, 0, this.base, this.base, 0, 0, 'none', false);
-    this.icon.setPosition(this.m.x, this.m.y - this.img.displayHeight * 0.6);
+    this.icon.setPosition(this.m.x, this.m.y - this.img.displayHeight * 0.5 - 14);
   }
 }
 

@@ -110,6 +110,12 @@ function toned(color: readonly [number, number, number], ground: readonly [numbe
   return tintOf(color.map((v, i) => Math.min(255, Math.round(v * light * (1 - hue + hue * (ground[i]! / mean))))) as [number, number, number]);
 }
 
+/** One more cluster of the corruption, `size` px tall, in the light of the ground at `at` (null while its picture is missing). */
+export function crystal(scene: Phaser.Scene, at: { x: number; y: number }, size: number, width: number): Phaser.GameObjects.Image | null {
+  const key = bake(scene, CRYSTAL, 'fx_corrupt_spikes', drawCrystal);
+  return key ? scene.add.image(0, 0, key).setOrigin(0.5, FOOT).setDisplaySize(size, size).setTint(toned([255, 255, 255], groundAt(scene, at.x, at.y, width), 0.4)) : null;
+}
+
 /** What grows at a group standing at `at`, `height` px tall: veins from corruption 3, a cluster from 4, a second at 5. `width`: the map's. */
 export function growthMarks(scene: Phaser.Scene, corruption: number, at: { x: number; y: number }, height: number, ratio: number, width: number): CorruptionMarks {
   if (corruption < 3) return NO_MARKS;

@@ -42,7 +42,7 @@ export const CONTENT_FILES: readonly ContentFileDef[] = [
   def('shared/time.json', 'world', '🕒', 'Thời gian', 'Buổi trong ngày, bước mô phỏng, trần bù offline', s('shared', 'time'), 'timeFileSchema'),
   def('shared/health.json', 'world', '🩺', 'Sức khỏe', 'Bệnh, nguy kịch, chết, ân hạn, bảo vệ người mới', s('shared', 'health'), 'healthFileSchema'),
   def('shared/progression.json', 'world', '📈', 'Cấp Sobi World', 'KN từng cấp, Phát triển thế giới', s('shared', 'progression'), 'progressionFileSchema'),
-  def('shared/plotSkins.json', 'world', '🧱', 'Mẫu khuông', 'Đúc mẫu ngoại hình: vật liệu, giá xu / Gems, điều kiện mở bản thiết kế', s('shared', 'plotSkins'), 'plotSkinsFileSchema'),
+  def('shared/plotSkins.json', 'world', '🧱', 'Mẫu khuôn', 'Đúc mẫu ngoại hình: vật liệu, giá xu / Gems, điều kiện mở bản thiết kế', s('shared', 'plotSkins'), 'plotSkinsFileSchema'),
   def('shared/bond.json', 'world', '💕', 'Thân thiết', 'Vuốt ve, món yêu thích, món ăn vặt', s('shared', 'bond'), 'bondFileSchema'),
   def('shared/minigame.json', 'world', '🎯', 'Mini-game nhịp', 'Tưới đúng nhịp: độ dài nhịp, vùng tốt, số lượt, tiền thưởng', s('shared', 'minigame'), 'minigameFileSchema'),
   def('shared/defaults.json', 'world', '🔇', 'Mặc định save mới', 'Âm thanh khi bắt đầu save mới (save cũ giữ lựa chọn riêng)', s('shared', 'defaults'), 'defaultsFileSchema'),
@@ -113,6 +113,7 @@ export const CONTENT_FILES: readonly ContentFileDef[] = [
   def('adventure/workshop.json', 'adventure', '⚒️', 'Cửa hàng, Lò Rèn & sách KN', 'Sách kinh nghiệm, giá cửa hàng Phiêu lưu, công thức Lò Rèn', s('adventure', 'workshop'), 'workshopFileSchema'),
   def('adventure/battle_fx.json', 'adventure', '✨', 'Animation trận', 'Nhịp, thân hình, hướng ảnh, hạt, hiệu ứng 9 hệ, phản ứng, kỹ năng riêng (xem thử ở Xưởng animation trận)', s('adventure', 'battleFx'), 'battleFxFileSchema'),
   def('adventure/art_extents.json', 'adventure', '📐', 'Số đo ảnh quái', 'Sinh tự động (npx tsx scripts/assets/extents.ts), không sửa tay: phần vẽ của từng ảnh, dùng tính cỡ theo bậc', s('adventure', 'artExtents'), 'artExtentsFileSchema'),
+  def('adventure/walk.json', 'adventure', '👣', 'Mặt đất đi được', 'Sinh tự động (python scripts/maps/walkGrid.py), không sửa tay: ô 10 px đi được của mỗi khu, cắt theo tranh', s('adventure', 'walk'), 'walkFileSchema'),
   def('adventure/balance.json', 'adventure', '⚔️', 'Cân bằng Adventure', 'Luật đánh, MP, Nộ, SP, đền, năng lượng, bản đồ', s('adventure', 'balance'), 'adventureBalanceFileSchema'),
   def('adventure/area.json', 'adventure', '🚪', 'Khu Adventure', 'Điều kiện mở, công trình, sản phẩm', '/content/schemas/area.ts', 'areaManifestSchema'),
 

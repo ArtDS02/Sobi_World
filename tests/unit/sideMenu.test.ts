@@ -18,7 +18,7 @@ describe('side menu: what each Area shows', () => {
   it('Cloud and Garden: expand the area, upgrade, forge, shop, bag — in that order', () => {
     for (const area of ['cloud', 'garden'] as const) {
       expect(sideMenuItems(area, all()).map((i) => i.id)).toEqual(['expand', 'upgrade', 'forge', 'shop', 'bag']);
-      expect(sideMenuItems(area, all()).map((i) => i.label)).toEqual(['Mở rộng khu vực', 'Nâng cấp khu vực', 'Xưởng đúc khuông', 'Cửa hàng', 'Túi vật phẩm']);
+      expect(sideMenuItems(area, all()).map((i) => i.label)).toEqual(['Mở rộng khu vực', 'Nâng cấp khu vực', 'Xưởng đúc khuôn', 'Cửa hàng', 'Túi vật phẩm']);
     }
   });
 

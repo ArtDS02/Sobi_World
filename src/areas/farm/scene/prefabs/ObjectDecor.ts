@@ -2,6 +2,7 @@
 // clickable objects and the pulsing notification badge. Visual only.
 import * as Phaser from 'phaser';
 import { followContactShadow } from '../../../../ui/world/contactShadow';
+import { SOFT_SHADOW, ensureSoftTextures } from '../../../../ui/world/softTextures';
 import { FARM_VIEW } from '../config/farmView';
 import { SHADOW_LIGHT_KEY } from './DayNightLayer';
 
@@ -23,23 +24,24 @@ export function addContactShadow(scene: Phaser.Scene, img: Phaser.GameObjects.Im
   return { image, refresh: () => followContactShadow(image, img, reach) };
 }
 
-/** The same soft shadow under a moving pig: follows its feet every layout. */
+/** The soft shadow under a moving pig: follows its feet every layout. A picture, not a shape: shapes are cut into triangles anew at
+ *  every change of size, which cost half the frame with 94 pigs. */
 export class FeetShadow {
-  private readonly shape: Phaser.GameObjects.Ellipse;
+  private readonly shape: Phaser.GameObjects.Image;
 
   constructor(private readonly scene: Phaser.Scene) {
-    const s = FARM_VIEW.SHADOW;
-    this.shape = scene.add.ellipse(0, 0, 1, 1, s.color, s.alpha);
+    ensureSoftTextures(scene);
+    this.shape = scene.add.image(0, 0, SOFT_SHADOW).setTintFill(FARM_VIEW.PIG_SHADOW.color);
   }
 
   follow(x: number, feetY: number, width: number, alpha: number) {
-    const s = FARM_VIEW.SHADOW;
+    const s = FARM_VIEW.PIG_SHADOW;
     this.shape
       .setPosition(x, feetY)
-      .setSize(width * s.width, width * s.width * s.height)
+      .setDisplaySize(width * s.width, width * s.width * s.height)
       .setDepth(feetY - 0.6)
       // Day / night shadow strength (DN), 1 until the layer sets it.
-      .setAlpha(alpha * ((this.scene.registry.get(SHADOW_LIGHT_KEY) as number | undefined) ?? 1));
+      .setAlpha(alpha * s.alpha * ((this.scene.registry.get(SHADOW_LIGHT_KEY) as number | undefined) ?? 1));
   }
 
   hide() {

@@ -7,8 +7,9 @@ import type { Goals } from '../../core/goals/api';
 import type { WorldSave } from '../../core/save/world';
 import { t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
-import { openDialog } from '../components/dialog';
+import { openDialog, useCozyFrame } from '../components/dialog';
 import { art } from '../components/icon';
+import { npcTalk } from '../components/npcTalk';
 import { el, patch } from '../dom';
 import { localDay, localOffsetMs } from '../localDay';
 import { nextStepVm, noticesVm, type NextGoto, type NextStepInput, type NoticeVm } from './nextStep';
@@ -107,17 +108,9 @@ export function createGuideLayer(d: GuideDeps) {
     const npc = npcOf(areaId);
     if (!npc) return;
     const dialog = openDialog(d.dialogs, npc.nameVi, vi.action.close);
+    useCozyFrame(dialog.body, { closeOnly: true, size: 'm', picture: npc.artId });
     const vm = current();
-    const answer = el('p', { class: 'npc__answer', text: npc.greetingVi });
-    dialog.body.append(
-      el('div', { class: 'npc' },
-        el('div', { class: 'npc__head' }, art(npc.artId, 'npc__art', npc.nameVi), answer),
-        vm ? el('p', { class: 'npc__next', text: vm.text }) : null,
-        el('div', { class: 'npc__topics' }, ...npc.topics.map((topic) =>
-          el('button', { class: 'c-button c-button--ghost npc__topic', text: topic.titleVi, attrs: { type: 'button' }, on: { click: () => { answer.textContent = topic.textVi; } } }),
-        )),
-      ),
-    );
+    dialog.body.append(npcTalk(npc, vm ? el('p', { class: 'npc__next' }, art('ui_hud_bell', 'npc__next-art'), el('span', { text: vm.text })) : null));
   }
 
   function sync() {

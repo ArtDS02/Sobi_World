@@ -1,0 +1,196 @@
+{
+  "map_storm_isles": {
+    "add": [
+      ["stone__dinh_giong__granit_a", 1712, 322, 104],
+      ["stone__dinh_giong__granit_a", 1722, 352, 92]
+    ]
+  },
+  "map_storm_landing": {
+    "add": [
+      ["stone__dinh_giong__granit_a", 2062, 490, 96],
+      ["stone__dinh_giong__granit_a", 2054, 528, 110],
+      ["stone__dinh_giong__granit_a", 2066, 566, 92],
+      ["stone__dinh_giong__granit_a", 2058, 602, 104],
+      ["stone__dinh_giong__granit_a", 2104, 626, 92],
+      ["stone__dinh_giong__granit_a", 2156, 632, 66],
+      ["stone__dinh_giong__granit_a", 2196, 632, 59]
+    ]
+  },
+  "map_coast_sunken": {
+    "add": [
+      ["stone__bien__da_bo_a", 2060, 380, 112],
+      ["stone__bien__da_bo_a", 2196, 1082, 118]
+    ]
+  },
+  "map_ruins_sanctum": {
+    "add": [
+      ["stone__nui__da_tang_c", 168, 112, 78],
+      ["stone__mau__da_b", 116, 202, 66],
+      ["stone__mau__da_b", 136, 172, 66],
+      ["stone__mau__da_b", 136, 212, 52],
+      ["stone__mau__da_b", 146, 152, 66],
+      ["stone__mau__da_b", 156, 222, 59],
+      ["stone__mau__da_b", 266, 152, 66],
+      ["stone__mau__da_b", 286, 222, 66],
+      ["stone__mau__da_b", 296, 162, 59],
+      ["stone__mau__da_b", 306, 212, 52],
+      ["stone__mau__da_b", 316, 182, 66],
+      ["stone__mau__da_b", 326, 202, 59]
+    ]
+  },
+  "map_mountain_pass": {
+    "remove": [
+      "wood__nui__cau_go_sat_lan_can_sau",
+      "wood__nui__cau_go_sat_lan_can_truoc"
+    ],
+    "add": [
+      ["stone__mau__da_b", 2346, 372, 52],
+      ["stone__mau__da_b", 2346, 402, 59],
+      ["stone__mau__da_b", 2346, 492, 52],
+      ["stone__mau__da_b", 2346, 522, 59]
+    ]
+  },
+  "map_forest_edge": {
+    "add": [
+      ["stone__mau__da_b", 406, 262, 59],
+      ["stone__mau__da_b", 426, 252, 59]
+    ]
+  },
+  "map_forest_heart": {
+    "add": [
+      ["stone__mau__da_b", 446, 752, 66],
+      ["stone__mau__da_b", 466, 762, 66],
+      ["stone__mau__da_b", 336, 762, 52],
+      ["stone__mau__da_b", 356, 752, 52]
+    ]
+  },
+  "map_mountain_foot": {
+    "add": [
+      ["stone__mau__da_b", 206, 242, 66],
+      ["stone__mau__da_b", 226, 232, 66],
+      ["stone__mau__da_b", 256, 242, 52],
+      ["stone__mau__da_b", 266, 262, 66],
+      ["stone__mau__da_b", 266, 332, 66]
+    ]
+  },
+  "map_mountain_mine": {
+    "add": [
+      ["stone__mau__da_b", 2206, 1242, 59],
+      ["stone__mau__da_b", 2236, 1232, 66],
+      ["stone__mau__da_b", 526, 912, 59],
+      ["stone__mau__da_b", 546, 922, 59],
+      ["stone__mau__da_b", 416, 912, 66]
+    ]
+  },
+  "map_mountain_peak": {
+    "add": [
+      ["stone__mau__da_b", 926, 672, 66]
+    ]
+  },
+  "map_ruins_gate": {
+    "add": [
+      ["stone__mau__da_b", 1766, 172, 66]
+    ]
+  },
+  "map_ruins_hall": {
+    "add": [
+      ["stone__mau__da_b", 1646, 552, 66],
+      ["stone__mau__da_b", 1666, 562, 66],
+      ["stone__mau__da_b", 1686, 572, 66],
+      ["stone__mau__da_b", 1706, 602, 66],
+      ["stone__mau__da_b", 1716, 582, 59],
+      ["stone__mau__da_b", 1726, 562, 52],
+      ["stone__mau__da_b", 1536, 572, 52],
+      ["stone__mau__da_b", 1576, 562, 66],
+      ["stone__mau__da_b", 1596, 552, 66],
+      ["stone__mau__da_b", 526, 1032, 59],
+      ["stone__mau__da_b", 406, 1032, 59]
+    ]
+  },
+  "map_forest_hollow": {
+    "add": [
+      ["stone__mau__da_b", 2046, 1152, 52],
+      ["stone__mau__da_b", 2046, 1182, 59],
+      ["stone__mau__da_b", 2066, 1122, 59],
+      ["stone__mau__da_b", 2086, 1132, 59],
+      ["stone__mau__da_b", 2126, 1132, 52],
+      ["stone__mau__da_b", 2146, 1122, 52],
+      ["stone__mau__da_b", 2286, 1102, 52],
+      ["stone__mau__da_b", 2306, 1092, 52]
+    ]
+  },
+  "map_forest_falls": {
+    "add": [
+      ["stone__mau__da_b", 446, 1182, 66],
+      ["stone__mau__da_b", 466, 1172, 66],
+      ["stone__mau__da_b", 306, 1202, 52]
+    ]
+  },
+  "map_mountain_tunnels": {
+    "add": [
+      ["stone__mau__da_b", 2166, 1092, 52],
+      ["stone__mau__da_b", 2186, 1082, 52],
+      ["stone__mau__da_b", 2246, 1072, 66],
+      ["stone__mau__da_b", 2266, 612, 59],
+      ["stone__mau__da_b", 2276, 632, 52],
+      ["stone__mau__da_b", 2246, 522, 66],
+      ["stone__mau__da_b", 2256, 552, 59]
+    ]
+  },
+  "map_coast_beach": {
+    "add": [
+      ["stone__bien__da_bo_c", 2726, 912, 66],
+      ["stone__bien__da_bo_c", 2746, 922, 66]
+    ]
+  },
+  "map_darklamp_clock": {
+    "add": [
+      ["stone__mau__da_b", 2206, 272, 59]
+    ]
+  },
+  "map_sleepless_gate": {
+    "add": [
+      ["stone__mau__da_b", 2016, 1212, 52],
+      ["stone__mau__da_b", 2036, 1192, 52]
+    ]
+  },
+  "map_sleepless_loom": {
+    "add": [
+      ["stone__mau__da_b", 2076, 1190, 66],
+      ["stone__mau__da_b", 2106, 1184, 59],
+      ["stone__mau__da_b", 1926, 1192, 52],
+      ["stone__mau__da_b", 1966, 1192, 66],
+      ["stone__mau__da_b", 2006, 1192, 59],
+      ["stone__mau__da_b", 2046, 1192, 52]
+    ]
+  },
+  "map_sleepless_village": {
+    "add": [
+      ["stone__mau__da_b", 1326, 1112, 52],
+      ["stone__mau__da_b", 1566, 1132, 52]
+    ]
+  },
+  "map_storm_nest": {
+    "add": [
+      ["stone__dinh_giong__granit_a", 1126, 1042, 59],
+      ["stone__dinh_giong__granit_a", 1146, 1032, 59]
+    ]
+  },
+  "map_turtle_shore": {
+    "add": [
+      ["stone__mau__da_b", 1146, 1152, 52],
+      ["stone__mau__da_b", 1186, 1152, 66],
+      ["stone__mau__da_b", 1406, 1152, 66],
+      ["stone__mau__da_b", 1446, 1142, 59]
+    ]
+  },
+  "map_turtle_fossil": {
+    "add": [
+      ["stone__mau__da_b", 1796, 1052, 66],
+      ["stone__mau__da_b", 1806, 1012, 59],
+      ["stone__mau__da_b", 1816, 1032, 52],
+      ["stone__mau__da_b", 2046, 1032, 52],
+      ["stone__mau__da_b", 2086, 1032, 66]
+    ]
+  }
+}

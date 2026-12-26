@@ -86,3 +86,11 @@ function patchParts(shown: Element, next: Element) {
   for (const o of old) o.remove();
   for (const f of fresh) shown.insertBefore(f, before);
 }
+
+/** `patch`, then the keyboard focus back on the new copy of the control that had it (matched by `data-focus`): a slider or a tab keeps the arrow keys after its own redraw. */
+export function patchKeepFocus(host: HTMLElement, next: HTMLElement | null) {
+  const had = document.activeElement;
+  const key = had instanceof HTMLElement && host.contains(had) ? had.dataset.focus : undefined;
+  patch(host, next);
+  if (key !== undefined && !had?.isConnected) host.querySelector<HTMLElement>(`[data-focus="${key}"]`)?.focus({ preventScroll: true });
+}

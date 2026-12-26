@@ -1,6 +1,7 @@
 // The sky over the world (GĐ12): the weather of the day drawn over the place the player is in (CSS: a tint and up to three repeating
 // layers of tapered rain streaks, six-arm flakes or soft fog bands, far to near, by the effects level; a soft rainbow arc), and a small chip with the weather, a mark for a running festival and one for the merchant. Presentation only: the
 // numbers of the weather run the same in every Area, seen or not. Re-rendered only when what it shows changes.
+// A place whose scene draws its own weather (KIT_WEATHER_PLACES, ui/world/env) gets the chips only.
 // An Area may narrow where the weather shows (setScope, fx-polish U2b): cut below a line (an aquarium's water surface) or none.
 import { DAY_MS } from '../../core/clock';
 import { FESTIVAL_RULES, MERCHANT_RULES } from '../../core/config/live';
@@ -13,7 +14,7 @@ import type { PanelId } from '../components/popup';
 import { el } from '../dom';
 import { localOffsetMs } from '../localDay';
 import { art } from '../components/icon';
-import { skyClip, skyPlan, type SkyScope } from './skyLook';
+import { KIT_WEATHER_PLACES, skyClip, skyPlan, type SkyScope } from './skyLook';
 import type { EffectsMode } from '../../systems/animation/rankAtmosphere';
 
 export interface SkyDeps {
@@ -43,7 +44,7 @@ export function createSkyLayer(d: SkyDeps): SkyLayer {
   let clipShown = '';
   // The scope of the place on screen: hide the overlay or cut it below a line (a CSS mask with a soft edge).
   const applyScope = () => {
-    const clip = skyClip(scopes.get(current));
+    const clip = skyClip(KIT_WEATHER_PLACES.has(current) ? { suppressed: true } : scopes.get(current));
     const signature = `${clip.suppressed}|${clip.mask ?? ''}`;
     if (signature === clipShown) return;
     clipShown = signature;

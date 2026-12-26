@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SKY_CLIP_FEATHER, WEATHER_SNOW_DAMP, seasonSnowDamp, skyClip, skyPlan } from '../../src/ui/live/skyLook';
+import { SKY_CLIP_FEATHER, skyClip, skyPlan } from '../../src/ui/live/skyLook';
 
 describe('skyPlan (weather layers by effects level)', () => {
   it('draws the tint only when effects are off', () => {
@@ -45,18 +45,5 @@ describe('skyClip (where an Area lets the weather show)', () => {
   });
   it('ignores a line that is not a number', () => {
     expect(skyClip({ clipBottom: Number.NaN })).toEqual({ suppressed: false, mask: null });
-  });
-});
-
-describe('seasonSnowDamp (no two thick snow layers)', () => {
-  it('halves the winter season particles while the weather snows', () => {
-    expect(seasonSnowDamp('winter', 'snowy')).toBe(WEATHER_SNOW_DAMP);
-    expect(WEATHER_SNOW_DAMP).toBeLessThanOrEqual(0.5);
-  });
-  it('leaves every other season and weather alone', () => {
-    expect(seasonSnowDamp('winter', 'rainy')).toBe(1);
-    expect(seasonSnowDamp('winter', null)).toBe(1);
-    expect(seasonSnowDamp('spring', 'snowy')).toBe(1);
-    expect(seasonSnowDamp(null, 'snowy')).toBe(1);
   });
 });

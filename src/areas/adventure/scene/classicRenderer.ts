@@ -58,7 +58,8 @@ export class ClassicRenderer implements MapRenderer {
     this.camera.follow(pos, delta, still);
     fadeCovers(map, objs.covers, pos, delta, still);
     fadeScenery(map, objs.scenery, pos, delta, still);
-    refreshThings(this.scene, map, objs, s, time, pos);
+    refreshThings(this.scene, map, objs, s);
+    objs.signs.frame(s, pos, still ? 0 : time, delta);
     objs.dressing.update(time, pos);
     updateGroups(s, map, objs, pos, time, still);
   }
@@ -67,8 +68,8 @@ export class ClassicRenderer implements MapRenderer {
     this.objs?.sparkles.get(id)?.setAlpha(k);
   }
 
-  warp(k: number) {
-    this.walker.setWarp(this.deps.reduceMotion() ? 0 : k);
+  settled() {
+    return this.ready();
   }
 
   screenOf(px: { x: number; y: number }) {

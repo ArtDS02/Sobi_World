@@ -152,6 +152,12 @@ export class Stage3d {
     }
   }
 
+  /** Makes the renderer and its canvases before the first effect needs them (the first skill must not stutter). */
+  warm() {
+    if (!this.init()) return;
+    this.fit(); this.post!.render(this.scene3, this.cam, MODES[this.mode].bloom);
+  }
+
   private fit() {
     const W = this.scene.scale.width;
     const H = this.scene.scale.height;

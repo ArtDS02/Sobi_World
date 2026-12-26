@@ -70,6 +70,17 @@ describe('the Menu controller', () => {
     const d = { doc, state: { hudMenu: false }, rerender: vi.fn(), leave: vi.fn(), openPanel: vi.fn() };
     return { menu: createHudMenu(d), d, listeners };
   };
+  it('in a fight, Esc drops the target being chosen (or the open skill list) before the game menu may open', () => {
+    const { menu, d, listeners } = setup();
+    Object.assign(d.state, { aim: { action: {} }, menu: null });
+    menu.sync();
+    const stop = vi.fn();
+    listeners.keydown!({ code: 'Escape', stopPropagation: stop });
+    expect(d.state).toMatchObject({ aim: null, menu: null });
+    expect(stop).toHaveBeenCalledOnce();
+    menu.sync();
+    expect(Object.keys(listeners)).toEqual([]);
+  });
   it('listens only while open; Esc closes it and stops the press there', () => {
     const { menu, d, listeners } = setup();
     menu.sync();

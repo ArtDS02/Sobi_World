@@ -1,6 +1,6 @@
-// The battle field (adventure-big-update-1 §1, §3, §9): where each unit stands (ours left facing right, theirs right facing left),
-// a unit with its nameplate (element, name, level, health, MP and the way to the next level, statuses, the enemies' intent) and its
-// target marker while an action is being aimed, the big marker over a whole side, and the turn bar at the very top.
+// The battle field (adventure-big-update-1 §1, §3, §9): a unit in its place (battleSpots.ts; ours left facing right, theirs right facing
+// left) with its name plate (battlePlate.ts), its numbers and its target marker while an action is being aimed, the big marker over a
+// whole side, and the turn bar at the very top.
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
@@ -10,42 +10,17 @@ import { floaterEl } from './battleFxView';
 import type { FloaterVm } from './battleFloaters';
 import { type BattleActionVm, type BattleVm, type UnitVm, effectOn } from './battleVm';
 import { OrderTracker, slotMotions } from './turnBarMotion';
-import { type ViewCtx, bar, corruptionPips, elementIcon, iconOf, statusChip } from './viewKit';
-import { ACTION_ART } from './vmKit';
+import { plate } from './battlePlate';
+import { type Spot, sideSpots } from './battleSpots';
+import { type ViewCtx, iconOf } from './viewKit';
 import { act } from './battleCommand';
-import { ESCORT_SPOTS } from './battlePhase';
 import { frameAir } from './battleFrames';
 import { battleLook, towers } from '../logic/foeSizes';
 import { mirrored } from './motionProfiles';
 
 
-/** Where each unit stands on the field (its feet, % of the field): ours on the left, theirs on the right, the first one in front. */
-export const SPOTS = {
-  ally: [
-    { x: 31, y: 79 },
-    { x: 19, y: 61 },
-    { x: 16, y: 93 },
-  ],
-  enemy: [
-    { x: 69, y: 79 },
-    { x: 81, y: 61 },
-    { x: 85, y: 93 },
-    { x: 93, y: 76 },
-  ],
-} as const;
-
-export interface Spot {
-  x: number;
-  y: number;
-}
-
 export const portrait = (u: { art: string; name: string }, cls: string) =>
   art(u.art, cls, u.name) ?? el('span', { class: cls });
-
-export const spotOf = (side: UnitVm['side'], index: number, besideGiant = false): Spot => {
-  const spots = besideGiant ? ESCORT_SPOTS : SPOTS[side];
-  return spots[index % spots.length]!;
-};
 
 /** The units a marker can be put on for an action aimed at one unit (or at the actor itself). */
 function aimable(u: UnitVm, action: BattleActionVm, actor: string | null): boolean {
@@ -85,7 +60,7 @@ function marker(
 
 export function unitOnField(
   u: UnitVm,
-  index: number,
+  spot: Spot,
   vm: BattleVm,
   ctx: ViewCtx,
   run: Run,
@@ -102,11 +77,6 @@ export function unitOnField(
       : null;
   const giant = towers(u.rank);
   const look = u.rank ? battleLook(u.art, u.rank) : null;
-  // The index among the escorts: the giant's own place in the row is skipped.
-  const foes = vm.units.filter((x) => x.side === 'enemy');
-  const escorts = foes.filter((x) => !towers(x.rank));
-  const besideGiant = u.side === 'enemy' && !giant && escorts.length < foes.length;
-  const spot = besideGiant ? spotOf(u.side, escorts.findIndex((x) => x.id === u.id), true) : spotOf(u.side, index);
   // A unit knocked out in this step stands until its blow lands, then falls (the stage plays the fall).
   const down = u.down && !falling;
   return el(
@@ -127,49 +97,7 @@ export function unitOnField(
         'data-boss': u.boss ? '1' : '0',
       },
     },
-    el(
-      'span',
-      { class: 'adventure-ui__plate' },
-      el(
-        'span',
-        { class: 'adventure-ui__plate-name' },
-        u.badge ? iconOf(u.badge.art, u.badge.name, 'adv-icon--foe') : null,
-        ...u.elements.map((e) => elementIcon(e)),
-        el('b', { text: u.name }),
-        u.corruption > 0 ? corruptionPips(u.corruption) : null,
-        u.level !== null
-          ? el('small', {
-              class: 'adventure-ui__plate-lv',
-              text: t(vi.adventure.battle.level, { level: u.level }),
-            })
-          : null,
-        u.guarding ? iconOf(ACTION_ART.guard, vi.adventure.battle.guard, 'is-guard') : null,
-      ),
-      el(
-        'span',
-        { class: 'adventure-ui__plate-hp' },
-        bar(u.hpPercent, 'hp', u.hpText),
-        el('small', { text: u.hpText }),
-      ),
-      u.side === 'ally'
-        ? el(
-            'span',
-            { class: 'adventure-ui__plate-sub' },
-            bar(u.mpPercent, 'mp', u.mpText),
-            u.expPercent !== null ? bar(u.expPercent, 'exp') : null,
-          )
-        : null,
-      u.statuses.length > 0
-        ? el('span', { class: 'adventure-ui__statuses' }, ...u.statuses.map(statusChip))
-        : null,
-      u.intentArt
-        ? el(
-            'span',
-            { class: 'adventure-ui__intent', attrs: { title: u.intent ?? '' } },
-            iconOf(u.intentArt, u.intent ?? ''),
-          )
-        : null,
-    ),
+    plate(u, think),
     el(
       'span',
       { class: 'adventure-ui__body', attrs: { 'data-body': u.id } },
@@ -194,14 +122,10 @@ export function unitOnField(
               : null,
           )
         : null,
+      floaters.length > 0
+        ? el('span', { class: 'adventure-ui__floats' }, ...floaters.map((f) => floaterEl(f, elapsed)))
+        : null,
     ),
-    // An enemy about to act seems to think first: three dots over its head for the length of the pause (decision 062).
-    think
-      ? el('span', { class: 'adventure-ui__think', attrs: { style: `--think-delay:${think.delay}ms;--think-ms:${think.ms}ms`, 'aria-hidden': 'true' } }, el('i'), el('i'), el('i'))
-      : null,
-    floaters.length > 0
-      ? el('span', { class: 'adventure-ui__floats' }, ...floaters.map((f) => floaterEl(f, elapsed)))
-      : null,
   );
 }
 
@@ -212,7 +136,8 @@ export function sideMarker(
   action: BattleActionVm,
   ctx: ViewCtx,
 ): HTMLElement | null {
-  const standing = units.map((u, i) => ({ u, s: spotOf(side, i) })).filter((x) => !x.u.down);
+  const spots = sideSpots(side, units);
+  const standing = units.map((u, i) => ({ u, s: spots[i]! })).filter((x) => !x.u.down);
   if (standing.length === 0) return null;
   const xs = standing.map((x) => x.s.x);
   const ys = standing.map((x) => x.s.y);

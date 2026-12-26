@@ -18,7 +18,7 @@ import { cloudSuggestions } from '../../src/areas/cloud/logic/suggest';
 import { cloudSummaryLines } from '../../src/areas/cloud/logic/summary';
 import { cloudEventsToWorld } from '../../src/areas/cloud/logic/worldEvents';
 import { rewindCloud } from '../../src/areas/cloud/logic/rewind';
-import { actingTier, emptyIn, unfertilizedIn } from '../../src/areas/cloud/ui/cloudTierVm';
+import { actingTier, tierPillVm, emptyIn, unfertilizedIn } from '../../src/areas/cloud/ui/cloudTierVm';
 import { buyShopItem } from '../../src/areas/cloud/logic/actions/shop';
 import { cloudShopVm } from '../../src/areas/cloud/ui/cloudShopVm';
 import { aquariumArea } from '../../src/areas/aquarium';
@@ -495,6 +495,13 @@ describe('cloud bulk buttons act on the tier on screen (decision 028)', () => {
     expect(emptyIn(s, 1)).toHaveLength(0);
     expect(unfertilizedIn(s, 1)).toHaveLength(PLOTS_PER_TIER);
     expect(unfertilizedIn(s, 0)).toHaveLength(0);
+  });
+
+  it('the name pill shows the tier on screen, its neighbours and whether it is still closed', () => {
+    const own = (plots: number): WorldSave => { const w = cloudWorld(); const c = cloudOf(w); return withCloud(w, { ...c, plots: Array.from({ length: plots }, () => c.plots[0]!) }); };
+    expect(tierPillVm(own(15), 0)).toEqual({ title: 'Vườn Trên Mây', down: false, up: true, locked: false });
+    expect(tierPillVm(own(15), 1)).toEqual({ title: 'Tầng 2 · Tầng Mây Cầu Vồng', down: true, up: false, locked: true });
+    expect(tierPillVm(own(150), 9)).toMatchObject({ title: 'Tầng 10 · Đỉnh Mây', down: true, up: false, locked: false });
   });
 });
 

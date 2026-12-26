@@ -17,6 +17,10 @@
 }
 
 // The pills, square buttons and bottom tray are the shared Area HUD (_areahud.scss, decision 031).
+// The Cloud has one more pill at the left: in a small window the name stands between them and the buttons.
+.cloud-ui__tiers {
+  @media (max-width: 1300px) { left: 65%; .a-hud__switch-title { min-width: 0; } }
+}
 
 // Bác Cú Giả Kim breathes in his portrait (the shared guide button; only his art moves). Off with reduceMotion.
 .npc-button__art[src*='npc_alchemist'] {

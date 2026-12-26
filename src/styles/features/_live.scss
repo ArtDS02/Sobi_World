@@ -1,0 +1,112 @@
+// The popups of the living world (GĐ12): weather, festival, merchant. Owns `.live*`.
+@use '../core' as *;
+
+[data-screen='weather'],
+[data-screen='festival'],
+[data-screen='merchant'] {
+  display: grid;
+  gap: $sp-3;
+  text-align: center;
+
+  ul { margin: 0; padding: 0; list-style: none; }
+  .c-action__reason { font-size: 0.8rem; }
+
+  // Today and tomorrow: a pane of that sky each.
+  .live__sky { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: $sp-3; padding-top: $sp-1; }
+
+  .live__weather {
+    --sky: linear-gradient(#bfe6fb, #eaf7ef 70%, #dff0bf);
+
+    display: grid;
+    gap: $sp-1;
+    align-content: start;
+    justify-items: center;
+    padding: $sp-3;
+    background: var(--sky);
+    border: 3px solid #fff;
+    border-radius: 1.15rem;
+    box-shadow: 0 0 0 2px $pu-honey, 0 5px 0 2px $pu-line;
+
+    &.is-rainy { --sky: linear-gradient(#b8cbdd, #dfe8ec 70%, #cfe0c4); }
+    &.is-foggy { --sky: linear-gradient(#d3dadd, #eef0ea 75%); }
+    &.is-snowy { --sky: linear-gradient(#cbdcec, #fbfdff 75%); }
+    &.is-rainbow { --sky: linear-gradient(#c3e3fb, #fbe7f2 55%, #fff5d3); }
+
+    p { font-size: 0.95rem; }
+  }
+
+  .live__label { padding: 0 $sp-4; font-size: $fs-sm; font-weight: 800; line-height: 1.8; background: #fff; border-radius: 9999px; }
+  .live__picture { width: 7rem; height: 7rem; object-fit: contain; filter: drop-shadow(0 4px 5px rgba($pu-chestnut, 0.25)); }
+  .live__name { font-size: 1.4rem; }
+
+  .live__kinds { display: grid; }
+
+  .live__kind {
+    display: grid;
+    grid-template-columns: 2.5rem 6.5rem minmax(0, 1fr);
+    gap: $sp-3;
+    align-items: center;
+    padding: $sp-1 $sp-2;
+    font-size: $fs-sm;
+    text-align: left;
+
+    & + & { border-top: 2px dashed $pu-line; }
+    &.is-now { background: $pu-reward; border-radius: $radius-md; }
+    b { font-size: 1rem; }
+  }
+
+  .live__kind-art { width: 2.5rem; height: 2.5rem; object-fit: contain; }
+
+  // The one it is about, with what is said beside it.
+  .live__hero { display: flex; gap: $sp-4; align-items: center; padding: $sp-2 $sp-2 0; text-align: left; }
+  .live__banner { flex: none; width: 9rem; height: 9rem; object-fit: contain; filter: drop-shadow(0 5px 6px rgba($pu-chestnut, 0.25)); }
+  .live__hero-body { display: grid; flex: 1; gap: $sp-2; min-width: 0; }
+  .live__title { font-size: 1.4rem; font-weight: 800; }
+  .live__bubble { @include pu-card; padding: $sp-3 $sp-4; }
+
+  .live__tokens {
+    display: inline-flex;
+    gap: $sp-2;
+    align-items: center;
+    justify-self: start;
+    padding: $sp-1 $sp-4 $sp-1 $sp-2;
+    background: $pu-reward;
+    border: 2px solid $pu-honey;
+    border-radius: 9999px;
+  }
+
+  .live__ticket { width: 1.8rem; height: 1.8rem; object-fit: contain; }
+  .live__next { font-weight: 800; color: $pu-good; }
+  .live__demand { padding: $sp-1 $sp-3; font-weight: $fw-bold; background: #effbe3; border: 2px solid $pu-go; border-radius: $radius-md; }
+
+  .live__earn {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: $sp-2;
+
+    li { @include pu-card; display: flex; gap: $sp-2; align-items: center; padding: $sp-2; font-weight: $fw-bold; line-height: 1.25; text-align: left; }
+  }
+
+  .live__earn-art { flex: none; width: 2.5rem; height: 2.5rem; object-fit: contain; }
+
+  .live__shop { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: $sp-2; }
+  .live__row { @include pu-card; display: flex; gap: $sp-3; align-items: center; padding: $sp-2 $sp-3; text-align: left; }
+  .live__goods { flex: none; width: 3rem; height: 3rem; object-fit: contain; }
+  .live__row-body { display: grid; flex: 1; min-width: 0; line-height: 1.3; }
+  .live__limit { font-size: 0.85rem; color: $pu-ink-soft; }
+
+  .live__offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: $sp-3; }
+
+  .live__offer {
+    @include pu-card;
+
+    display: flex;
+    flex-direction: column;
+    gap: $sp-2;
+    padding: $sp-3;
+
+    &.is-done { opacity: 0.65; }
+    > .c-action { margin-top: auto; }
+    .c-button { width: 100%; }
+  }
+}

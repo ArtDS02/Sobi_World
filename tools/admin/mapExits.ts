@@ -34,7 +34,7 @@ export interface ExitsSave {
 
 function marks(map: AreaMap, strongExit: string | null, strongSpawn: string | null, strongExits: ReadonlySet<string> = new Set()): GridMark[] {
   return [
-    { x: map.portal.x, y: map.portal.y, w: 2, h: 2, colour: '#b98cf0', text: 'P' },
+    ...(map.portal ? [{ x: map.portal.x, y: map.portal.y, w: 2, h: 2, colour: '#b98cf0', text: 'P' }] : []),
     ...map.groups.map((g): GridMark => ({ x: g.x, y: g.y, colour: '#e05050' })),
     ...M.spawnsOf(map).map((s): GridMark => ({ x: s.x, y: s.y, colour: s.id === 'spawn_default' ? '#ffffff' : '#ffd84a', text: 'S', strong: s.id === strongSpawn })),
     ...map.exits.map((e): GridMark => ({ x: e.x, y: e.y, w: e.w, h: e.h, colour: '#ff9b3d', text: '>', strong: e.id === strongExit || strongExits.has(e.id) })),

@@ -54,7 +54,7 @@ describe('overhead covers', () => {
     for (const map of Object.values(MAPS)) expect(coverAt(map, tileCenter(map, map.spawn.x, map.spawn.y)), map.id).toBeUndefined();
   });
   it('a cover counts in the discovery', () => {
-    const base: Pick<AdventureState, 'openedChests' | 'openedGates' | 'loreFound' | 'activePortals' | 'foundSecrets'> = { openedChests: [], openedGates: [], loreFound: [], activePortals: [], foundSecrets: [] };
+    const base: Pick<AdventureState, 'openedChests' | 'openedGates' | 'loreFound' | 'beaten' | 'foundSecrets'> = { openedChests: [], openedGates: [], loreFound: [], beaten: [], foundSecrets: [] };
     const before = discovery(base, [F1.id]);
     const after = discovery({ ...base, foundSecrets: [F1.covers[0]!.id] }, [F1.id]);
     expect(after.total).toBe(before.total);

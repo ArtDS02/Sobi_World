@@ -18,6 +18,7 @@ import reactionsRaw from '../../../../../content/adventure/reactions.json';
 import skillsRaw from '../../../../../content/adventure/skills.json';
 import statusesRaw from '../../../../../content/adventure/statuses.json';
 import workshopRaw from '../../../../../content/adventure/workshop.json';
+import walkRaw from '../../../../../content/adventure/walk.json';
 import zonesRaw from '../../../../../content/adventure/zones.json';
 import { areaManifestSchema } from '../../../../../content/schemas/area';
 import { artExtentsFileSchema } from '../../../../../content/schemas/adventure/artExtents';
@@ -33,6 +34,7 @@ import { sceneryFileSchema } from '../../../../../content/schemas/adventure/scen
 import { elementsFileSchema, reactionsFileSchema, statusesFileSchema } from '../../../../../content/schemas/adventure/rules';
 import { skillsFileSchema } from '../../../../../content/schemas/adventure/skills';
 import { workshopFileSchema } from '../../../../../content/schemas/adventure/workshop';
+import { walkFileSchema } from '../../../../../content/schemas/adventure/walk';
 import { zonesFileSchema } from '../../../../../content/schemas/adventure/zones';
 import { loadContent } from '../../../../core/content/load';
 import type { RosterEntry } from '../../../../core/area-registry/registry';
@@ -56,6 +58,7 @@ export const ADVENTURE_CONTENT = {
   enemies: loadContent('adventure/enemies.json', enemiesFileSchema, enemiesRaw),
   zones: loadContent('adventure/zones.json', zonesFileSchema, zonesRaw),
   maps: loadContent('adventure/maps.json', mapsFileSchema, mapsRaw),
+  walk: loadContent('adventure/walk.json', walkFileSchema, walkRaw),
   props: loadContent('adventure/props.json', propsFileSchema, propsRaw),
   scenery: loadContent('adventure/scenery.json', sceneryFileSchema, sceneryRaw),
   equipment: loadContent('adventure/equipment.json', equipmentFileSchema, equipmentRaw),

@@ -4,6 +4,7 @@ import type { FarmGame } from '../../logic/types';
 import { vi } from '../../../../i18n/vi';
 import { actionButton } from '../components/actionButton';
 import { art, icon } from '../../../../ui/components/icon';
+import { payChips } from '../../../../ui/components/rewards';
 import { el } from '../../../../ui/dom';
 import { ordersVm, type OrderCardVm } from '../ordersVm';
 
@@ -30,12 +31,12 @@ export function renderOrdersScreen(save: FarmGame, now: number, on: OrdersHandle
 function renderCard(card: OrderCardVm, on: OrdersHandlers): HTMLElement {
   return el(
     'li',
-    { class: `orders__card${card.fulfilled ? ' is-done' : ''}`, data: { order: card.id } },
+    { class: `orders__card${card.fulfilled ? ' is-done' : card.button.reason === null ? ' is-ready' : ''}`, data: { order: card.id } },
     el('div', { class: 'orders__pic' }, art(card.artId, 'orders__art', card.want)),
     el('p', { class: 'orders__want', text: card.want }),
     el('p', { class: 'orders__req', text: card.gender }),
     el('p', { class: 'orders__req' }, icon('happiness'), card.minHappiness),
-    el('p', { class: 'orders__reward' }, icon('gold'), card.reward),
+    el('div', { class: 'orders__reward' }, payChips(card.pay, card.reward)),
     el(
       'div',
       { class: 'orders__foot' },

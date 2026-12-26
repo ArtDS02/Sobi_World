@@ -113,7 +113,7 @@ CATALOGUE_SIZES.prop_npc_alchemist = { width: 240, height: 300 };
 
 // GĐ14 plaza on the owner's mock-up (decision 024, batch world-01-scene). The backdrop has the mock-up's own shape
 // (1837 × 856 → 1932 × 900) and is the plaza's design frame; the doors are redrawn at the mock-up's scale.
-CATALOGUE_SIZES.bg_plaza = { width: 1932, height: 900 };
+CATALOGUE_SIZES.bg_plaza = { width: 2460, height: 1460 };
 CATALOGUE_SIZES.prop_portal_gate = { width: 400, height: 320 };
 CATALOGUE_SIZES.prop_sea_dock = { width: 280, height: 300 };
 CATALOGUE_SIZES.prop_fountain = { width: 220, height: 240 };

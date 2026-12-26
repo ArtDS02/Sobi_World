@@ -3,6 +3,7 @@
 // twice; no pull lets it hook itself, with no reaction to the score), then hold to keep the fish in the green zone until it is reeled in. One water scene (the pier, the rod, the line and
 // the bobber) shows where the line went. The score and the depth go to castLine; the catch is read from its events and
 // shown big. A streak of catches (kept for the session, presentation only) nudges the score up.
+import { useCozyFrame } from '../../../ui/components/dialog';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
 import { formatDuration, t } from '../../../i18n/format';
@@ -213,7 +214,6 @@ export function openFishing(k: DialogKit) {
     let stage: HTMLElement;
     const status = (text: string) => (refs.status = el('p', { class: 'aquarium-rod__status', attrs: { 'aria-live': 'polite' }, text }));
     const hint = (text: string) => el('small', { class: 'aquarium-rod__hint', text });
-
     if (phase.kind === 'aim') {
       stage = el(
         'div',
@@ -293,7 +293,7 @@ export function openFishing(k: DialogKit) {
     );
     const log = catchBookView(w, showBook, (open) => (showBook = open));
     return (root = el('div', { class: 'aquarium-dialog' }, stage, odds, log));
-  }, (body) => body.closest('.c-dialog__panel')?.classList.add('c-dialog__panel--rod'), 'orders');
+  }, (body) => (useCozyFrame(body, { closeOnly: true, size: 'm', picture: 'bld_fish_dock' }), body.closest('.c-dialog__panel')?.classList.add('c-dialog__panel--rod')));
   k.onFrame(frame); // the power marker, the bobber and the fight move on the frame loop
   k.onClose(detach); // after open(): the keys go the moment the dialog closes
 }

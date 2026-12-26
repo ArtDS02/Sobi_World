@@ -194,8 +194,12 @@ export function kindFrame(kind: SwimKind, p: number, time: number, seed: number)
     case 'dolphin':
       // Porpoising: up and down along the way.
       return { speed: 1, sx: 1, sy: 1, rot: 0, drift: s * 38 };
+    case 'fish': {
+      // Stroke and glide: a few beats carry it, then it coasts.
+      const stroke = Math.sin(time / 620 + seed * 3) * 0.6 + Math.sin(time / 1430 + seed) * 0.4;
+      return { speed: 1 + stroke * 0.32, sx: 1, sy: 1, rot: 0, drift: 0 };
+    }
     case 'eel':
-    case 'fish':
       return { speed: 1, sx: 1, sy: 1, rot: 0, drift: 0 };
   }
 }

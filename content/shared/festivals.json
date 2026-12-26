@@ -31,7 +31,7 @@
     {
       "id": "fest_flower",
       "nameVi": "Lễ hội hoa",
-      "descVi": "Mây trời nở rộ! Hái hoa và nấu potion để nhận Vé Lễ Hội.",
+      "descVi": "Mây trời nở rộ! Hái hoa và nấu thuốc để nhận Vé Lễ Hội.",
       "area": "sobi_cloud",
       "artId": "ui_fest_flower",
       "startDay": 14,

@@ -11,6 +11,7 @@ import { AB, COMBAT_CONTEXT, ENEMIES, ENGAGEMENT, EVENTS, LOOT_TABLES, MAPS, ZON
 import { addCount, enemyInits, playEnemies, rollTable } from '../encounter';
 import { allyInit } from '../fighters';
 import { foePresent, foeSky, groupNow, staysBeaten, withClass, zonePurified } from '../foes';
+import { exitAt } from '../ground';
 import { distanceToThing, thingsOf, tileCenter } from '../maps';
 import { inTouch } from '../touch';
 import type { Run } from '../state';
@@ -18,7 +19,7 @@ import { autoBattle, groupAffix, quickWinnable, teamLevel, withAffix } from '../
 import { credit, put, runAdventure, type AdventureResult } from './kit';
 import { settleBattle } from './battle';
 import { findCover, lightPuzzle, seeGround } from './secrets';
-import { commit, exitOpen, meetFoes, finish, homeResult, giveExp, groupEnemies, groupKey, placeAt, portalLit, recordFeats, shortcutsBack, speak, stepOf, type Step } from './trip';
+import { commit, exitOpen, meetFoes, finish, homeResult, giveExp, groupEnemies, groupKey, openedGates, placeAt, portalArrival, portalLit, recordFeats, shortcutsBack, speak, stepOf, type Step } from './trip';
 
 export type Position = Vec & { facing?: Run['facing'] | undefined };
 
@@ -211,16 +212,16 @@ export function interact(world: WorldSave, args: Position & { id: string }, ctx:
 /** Through the lit portal of this area to another lit portal (any zone), or back to the camp (`to: 'camp'`). */
 export function travel(world: WorldSave, args: Position & { to: string }, ctx: ActionContext): AdventureResult {
   return onFoot(world, args, ctx, (st, map) => {
-    const portal = thingsOf(map).find((t) => t.kind === 'portal')!;
+    const portal = thingsOf(map).find((t) => t.kind === 'portal');
+    if (!portal || !portalLit(st.w, st.a, map.id)) return fail('PORTAL_INACTIVE');
     if (distanceToThing(map, here(st), portal) > AB.explore.reach) return fail('TOO_FAR');
-    if (!portalLit(st.w, st.a, map.id)) return fail('PORTAL_INACTIVE');
     if (args.to === 'camp') {
       finish(st, homeResult(st.run));
       return { ok: true };
     }
     const dest = MAPS[args.to];
     if (!dest || dest.id === map.id || !portalLit(st.w, st.a, dest.id)) return fail('PORTAL_INACTIVE');
-    const at = tileCenter(dest, dest.spawn.x, dest.spawn.y);
+    const at = portalArrival(dest, openedGates(st.a));
     st.run.mapId = dest.id;
     st.run.zoneId = dest.zoneId;
     st.run.x = at.x;
@@ -239,7 +240,7 @@ export function takeExit(world: WorldSave, args: Position & { exitId: string }, 
   return onFoot(world, args, ctx, (st, map) => {
     const exit = map.exits.find((e) => e.id === args.exitId);
     if (!exit) return fail('INVALID_REQUEST');
-    if (distanceToThing(map, here(st), exit) > map.tile) return fail('TOO_FAR');
+    if (distanceToThing(map, here(st), exit) > map.tile && exitAt(map, here(st)) !== exit) return fail('TOO_FAR');
     const dest = MAPS[exit.to];
     if (!dest || !ZONES[dest.zoneId]) return fail('INVALID_REQUEST');
     if (!exitOpen(st.w, st.a, map, exit)) return fail('PORTAL_INACTIVE');

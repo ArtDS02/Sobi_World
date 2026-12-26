@@ -97,15 +97,15 @@ export const mapSchema = z.strictObject({
   cols: posInt,
   rows: posInt,
   terrain: z.array(z.string()),
-  /** Where the party stands when it arrives by the portal (or from the camp); exits name it `spawn_default`. */
+  /** Where the party stands when it sets off from the camp; exits name it `spawn_default`. */
   spawn: point,
   /**
    * Named arrival points (decision 047): where the party lands coming in by an exit (`exits[].arrive` of the area it comes from), how it
    * faces then. The game reads the exit's own `arriveX/Y`; these keep the arrivals named and the same for every exit using them.
    */
   spawns: z.array(z.strictObject({ id: id('spawn'), nameVi: text, ...cell, facing: z.enum(FACINGS).optional() })).optional(),
-  /** Top-left tile of the 2×2 portal. */
-  portal: point,
+  /** Top-left tile of the 2×2 portal. Only an area with a boss has one: it stands beside the boss and wakes when that boss falls. */
+  portal: point.optional(),
   /**
    * The ways to the areas around (adventure-big-update-1 §13, decision 043). `lock: 'guardian'` = it stands behind the area's guardian
    * or boss and opens only once that one is beaten; `lock: 'shortcut'` = shut until the party walks the way back from the other side;

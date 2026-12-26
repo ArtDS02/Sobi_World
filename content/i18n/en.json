@@ -658,9 +658,7 @@
     "crops/crop_watermelon/nameVi": "Watermelon",
     "crops/crop_sunflower/nameVi": "Sunflower"
   },
-  "plaza/layout.json": {
-    "placements/prop_order_board/label": "Order board"
-  },
+  "plaza/layout.json": { "placements/prop_order_board/label": "Order board" },
   "shared/festivals.json": {
     "festivals/fest_harvest/nameVi": "Harvest Festival",
     "festivals/fest_harvest/descVi": "A bumper crop! Harvest plants and deliver orders to earn Festival Tokens.",

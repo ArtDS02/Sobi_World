@@ -1,50 +1,43 @@
-// Wandering targets (spec §11, art standard §2.4): visual only, anywhere in the ellipse inscribed
-// in layout.walkArea. Deterministic per (pig id, step) so tests and replays agree; never saved.
-import {
-  clampToEllipse as clampTo,
-  ellipsePoint as pointOn,
-  insideEllipse as inside,
-  separation as separate,
-  walkEllipse as areaEllipse,
-} from '../../../../systems/layout/walkArea';
+// Wandering targets (spec §11, art standard §2.4): visual only, anywhere on the free ground of the yard (yard.ts). Deterministic per
+// (pig id, step) so tests and replays agree; never saved.
+import { separation as separate } from '../../../../systems/layout/walkArea';
 import { FARM_VIEW } from '../config/farmView';
-import { hashId, type FarmLayout } from '../view/pigView';
-
-const unit = (pigId: string, step: number, salt: number) =>
-  (hashId(`${pigId}:${step}:${salt}`) % 10007) / 10006;
-
-/** The walk ellipse inscribed in layout.walkArea, in design px (systems/layout). */
-export const walkEllipse = (layout: FarmLayout) => areaEllipse(layout.designSize, layout.walkArea);
-
-/** Point of the ellipse for unit square coordinates (u, v), area-uniform. */
-export const ellipsePoint = (layout: FarmLayout, u: number, v: number) => pointOn(walkEllipse(layout), u, v);
+import { hashId } from '../view/pigView';
+import { groundGap, scatter, type Point, type Yard } from './yard';
 
 /**
- * Next stroll target in design px: anywhere in the walk ellipse, re-rolled (up to WANDER.tries)
- * while it lands within WANDER.minGapPx of another pig, so pigs and their names spread out.
+ * Next stroll target: free ground a pleasant walk away from `from`, with a clear way there and at least `gap` from every other pig.
+ * When a crowd leaves no such place, the roomiest of the tries.
  */
 export function wanderTarget(
   pigId: string,
   step: number,
-  layout: FarmLayout,
-  others: readonly { x: number; y: number }[] = [],
-): { x: number; y: number } {
+  yard: Yard,
+  from: Point | null = null,
+  others: readonly Point[] = [],
+  gap: number = FARM_VIEW.YARD.gapPx[1],
+): Point {
   const w = FARM_VIEW.WANDER;
-  let best = { x: 0, y: 0 };
-  let bestGap = -1;
+  const base = (hashId(pigId) % 4093) + step * 37;
+  let best: Point | null = null;
+  let bestScore = -Infinity;
   for (let i = 0; i < w.tries; i++) {
-    const p = ellipsePoint(layout, unit(pigId, step, 10 + i * 2), unit(pigId, step, 11 + i * 2));
-    const gap = Math.min(Infinity, ...others.map((o) => Math.hypot(o.x - p.x, o.y - p.y)));
-    if (gap >= w.minGapPx) return p;
-    if (gap > bestGap) {
+    const p = scatter(yard, base + i * 11, 8);
+    if (!yard.free(p)) continue;
+    const far = from ? Math.max(0, Math.hypot(p.x - from.x, p.y - from.y) - w.maxWalkPx) : 0;
+    const blocked = from !== null && !yard.clear(from, p);
+    const room = Math.min(gap, ...others.map((o) => groundGap(o, p)));
+    if (!far && !blocked && room >= gap) return p;
+    const score = room - far * 0.3 - (blocked ? 400 : 0);
+    if (score > bestScore) {
       best = p;
-      bestGap = gap;
+      bestScore = score;
     }
   }
-  return best;
+  return best ?? yard.clamp(from ?? { x: yard.bounds.left, y: yard.bounds.bottom });
 }
 
-/** Time to walk `distancePx` at WANDER.speedPx, never shorter than one squash cycle. */
+/** Time to walk `distancePx` at WANDER.speedPx, never shorter than a few steps. */
 export const walkMs = (distancePx: number): number =>
   Math.max(FARM_VIEW.WANDER.minWalkMs, (distancePx / FARM_VIEW.WANDER.speedPx) * 1000);
 
@@ -52,22 +45,30 @@ export const walkMs = (distancePx: number): number =>
 export const walkDistance = (dx: number, dy: number): number =>
   Math.hypot(dx, dy / FARM_VIEW.WANDER.ySpeed);
 
+/** Steady walk: a short start and stop (share `edge` of the time each) with constant speed between. */
+export function steady(t: number, edge: number): number {
+  const e = Math.max(0.001, Math.min(0.5, edge));
+  const v = 1 / (1 - e);
+  if (t < e) return (v * t * t) / (2 * e);
+  if (t > 1 - e) return 1 - (v * (1 - t) * (1 - t)) / (2 * e);
+  return v * (t - e / 2);
+}
+
 /** Facing after moving from `fromX` to `toX`: left when the target is to the left. */
 export const facesLeft = (fromX: number, toX: number, current: boolean): boolean =>
   toX === fromX ? current : toX < fromX;
 
-/** Whether `p` lies inside the walk ellipse (the trough and the house stand outside it). */
-export const insideEllipse = (layout: FarmLayout, p: { x: number; y: number }): boolean =>
-  inside(walkEllipse(layout), p);
-
-/** `p` moved inside the walk ellipse (unchanged when already in). */
-export const clampToEllipse = (layout: FarmLayout, p: { x: number; y: number }) => clampTo(walkEllipse(layout), p);
-
 /**
- * Gentle push between standing pigs closer than WANDER.minGapPx (names never stack): each one of a
- * pair moves half the overlap away, at most `maxStep` px. Coincident pigs split by id. Pure.
+ * Gentle push between pigs closer than `gap` on the ground (yard.ts groundGap): each one of a pair moves half the overlap away, at
+ * most `maxStep` px. Coincident pigs split by id. Pure.
  */
-export const separation = (
+export function separation(
   pigs: readonly { id: string; x: number; y: number }[],
+  gap: number,
   maxStep: number,
-): Map<string, { dx: number; dy: number }> => separate(pigs, FARM_VIEW.WANDER.minGapPx, maxStep, hashId);
+): Map<string, { dx: number; dy: number }> {
+  const k = FARM_VIEW.YARD.rowWeight;
+  const out = separate(pigs.map((p) => ({ ...p, y: p.y * k })), gap, maxStep, hashId);
+  for (const [id, d] of out) out.set(id, { dx: d.dx, dy: d.dy / k });
+  return out;
+}

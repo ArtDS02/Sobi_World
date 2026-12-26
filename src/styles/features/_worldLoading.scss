@@ -1,4 +1,4 @@
-#app[inert] { visibility: hidden; }
+#app[inert]:not(.is-under-film) { visibility: hidden; } // under a film the game stays in sight while the mist closes over it
 
 .world-loading {
   --loading-accent: #f6d49b;

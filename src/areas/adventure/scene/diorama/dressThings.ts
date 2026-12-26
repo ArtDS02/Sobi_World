@@ -176,7 +176,6 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
   for (const d of decorOf(map)) await put(d.art, undefined, d.x, d.y, d.w);
   const has = (id: string) => art(id) !== null;
   const cracks: Placed[] = [];
-  const glows: THREE.Sprite[] = [];
   const zone = zoneOfMapId(map);
   for (const t of thingsOf(map)) {
     if (t.kind === 'chest') continue;
@@ -184,21 +183,10 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
       const e = map.exits.find((x) => x.id === t.id);
       const open = s.exits.find((x) => x.id === t.id)?.open ?? true;
       const id = exitArt(zone, e?.kind, open);
-      const wide = Math.max(t.w, t.h) + 1.7;
-      // Shut: what the 2D map draws barring it (the zone's bramble), as a thorny wall over the exit's tiles; open: the passage.
+      // Shut: what the 2D map draws barring it (the zone's bramble), as a thorny wall over the exit's tiles; open: the path simply goes on.
       const bar = !open && id ? await cardOf(art, id) : null;
       if (bar) group.add(buildBarrier(bar, t, u, ground, 41, 1.25 * barrier));
       if (bar && barrier > 1) group.add(contactShadow(blob, t.x + t.w / 2, ground(t.x + t.w / 2, t.y + t.h), t.y + t.h - 0.1, t.w + 1.4, 1.8));
-      else if (id) await put(id, undefined, t.x + t.w / 2, t.y + t.h - 0.1, wide);
-      // A soft warm-gold glow on the ground at an open exit (a shut one has its ember thorns: a glow there showed through the bramble
-      // as a box). It stands on the ground, never over the party.
-      if (open) {
-        const spot = new THREE.Sprite(new THREE.SpriteMaterial({ map: blob, color: new THREE.Color(1.6, 1.35, 0.6), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.5 }));
-        spot.position.set(t.x + t.w / 2, ground(t.x + t.w / 2, t.y + t.h / 2) + 0.35, t.y + t.h / 2);
-        spot.scale.set(wide * 1.5, wide * 0.8, 1);
-        glows.push(spot);
-        group.add(spot);
-      }
       continue;
     }
     const a = thingArt(t, map, s, has);
@@ -261,7 +249,6 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
   }
   const glow = (t: number) => {
     lives.forEach((f) => f(t));
-    glows.forEach((s, i) => (s.material.opacity = 0.32 + 0.2 * (0.5 + 0.5 * Math.sin(t * 1.7 + i * 2))));
   };
   return { group, foes, glow };
 }

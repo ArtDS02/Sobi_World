@@ -8,16 +8,16 @@ import { followContactShadow } from '../../../ui/world/contactShadow';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { PROPS, type AreaMap } from '../logic/config/content';
 import { thingsOf, type Thing } from '../logic/maps';
-import { vi } from '../../../i18n/vi';
 import { decalsOf, wallPropsOf } from './decals';
 import { drawCliffs } from './mapCliffs';
 import { dressCorruption } from './mapCorruption';
-import { chestSparkle, corruptionMarks, foeLabel, MAP_FONT, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
+import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
+import { ExitSigns } from './exitSigns';
 import { drawCover } from './mapCovers';
 import { edgeColour, layGround } from './mapGround';
 import { layScenery, type SceneryFades } from './mapScenery';
 import { layScene } from './mapScene';
-import { chestArt, crackArt, exitArt, MIMIC_ART, puzzleArt, SPRING_ART } from './mapKit';
+import { chestArt, crackArt, MIMIC_ART, puzzleArt, SPRING_ART } from './mapKit';
 import { dressArea, type AreaDressing } from './mapDepth';
 import type { AdventureSceneState } from './sceneState';
 
@@ -84,17 +84,6 @@ function standOn(scene: Phaser.Scene, k: string, map: AreaMap, x: number, y: num
   return img;
 }
 
-/**
- * An exit's picture: the kit's passage of its kind (an arch, a cave, a tunnel, stairs, stepping stones) or, while shut, what bars it
- * (decision 045); else its own teleport gate art (`adv_warp_gate`, on / off), else the area portal's.
- */
-const gateKey = (scene: Phaser.Scene, open: boolean, map?: AreaMap, kind?: string): string => {
-  const kit = map ? exitArt(zoneOfMapId(map), kind, open) : null;
-  if (kit && scene.textures.exists(textureKey(kit))) return textureKey(kit);
-  const own = textureKey('adv_warp_gate', open ? 'on' : 'off');
-  return scene.textures.exists(own) ? own : key(scene, 'adv_portal', open ? 'on' : 'off');
-};
-
 export interface MapObjects {
   layer: Phaser.GameObjects.Container;
   things: Map<string, Phaser.GameObjects.Image>;
@@ -116,8 +105,8 @@ export interface MapObjects {
     }
   >;
   sparkles: Map<string, Phaser.GameObjects.Text>;
-  /** The teleport gates (exits): the portal picture, its swirl of light while open, the lock and its words while shut. */
-  gates: Map<string, { img: Phaser.GameObjects.Image; glow: Phaser.GameObjects.Image; lock: Phaser.GameObjects.Container; words: Phaser.GameObjects.Text }>;
+  /** The signs at the ways out, and the mist over a shut one. */
+  signs: ExitSigns;
   dressing: AreaDressing;
   /** The overhead covers over hidden places, drawn over the party (decision 045). */
   covers: Map<string, Phaser.GameObjects.Container>;
@@ -209,24 +198,11 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
     groups.set(g.id, { img, sx: img.scaleX, sy: img.scaleY, phase, shadow, label, aura, zzz, marks });
     layer.add([shadow, ...(marks.veins ? [marks.veins] : []), ...(aura ? [aura] : []), ...marks.spikes, img, ...(zzz ? [zzz] : []), label]);
   }
-  const gates: MapObjects['gates'] = new Map();
-  for (const e of map.exits) {
-    const view = s.exits.find((x) => x.id === e.id);
-    const cx = (e.x + e.w / 2) * t;
-    const feet = (e.y + e.h) * t;
-    const glow = scene.add.image(cx, feet - t * 1.4, 'adv-fx-blob').setDisplaySize(t * 3.4, t * 3.4).setTint(view?.forward ? 0x9ae6ff : 0xd8ffd0).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0.6);
-    const img = standOn(scene, gateKey(scene, !!view?.open, map, e.kind), map, e.x - 0.5, e.y, e.w + 1, e.h, 1.05);
-    const words = scene.add.text(0, -6, lockWords(view?.lock ?? null), { fontFamily: MAP_FONT, fontSize: '16px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1);
-    const lockKey = textureKey('ui_icon_lock');
-    const lockIcon = scene.textures.exists(lockKey) ? [scene.add.image(0, -words.height - 22, lockKey).setDisplaySize(34, 34)] : [];
-    const lock = scene.add.container(cx, (e.y - 0.4) * t, [words, ...lockIcon]).setVisible(false);
-    gates.set(e.id, { img, glow, lock, words });
-    layer.add([glow, img, lock]);
-  }
+  const signs = new ExitSigns(scene, map);
   const covers = new Map<string, Phaser.GameObjects.Container>();
   for (const c of map.covers) covers.set(c.id, drawCover(scene, map, c));
-  layer.once(Phaser.GameObjects.Events.DESTROY, () => covers.forEach((g) => g.destroy()));
-  return { layer, things, groups, sparkles, gates, dressing, covers, scenery };
+  layer.once(Phaser.GameObjects.Events.DESTROY, () => (covers.forEach((g) => g.destroy()), signs.dispose()));
+  return { layer, things, groups, sparkles, signs, dressing, covers, scenery };
 }
 
 /** The crack across a false wall: a dark zigzag over its rock. */
@@ -240,36 +216,11 @@ function crackOver(scene: Phaser.Scene, map: AreaMap, th: { x: number; y: number
   return g.strokePath();
 }
 
-/** What a shut exit says when the party comes close (decision 043). */
-const lockWords = (lock: AdventureSceneState['exits'][number]['lock']): string =>
-  lock === 'shortcut' ? vi.adventure.explore.shortcutLocked : lock === 'zone' ? vi.adventure.explore.zoneLocked : vi.adventure.explore.gateLocked;
-
 /** Tint of a group's picture by corruption 1–5 (decision 045): from its own colours toward a sick violet. */
 export const CORRUPTION_TINT = [0xffffff, 0xf0e2f6, 0xe0c8ee, 0xcfaae6, 0xb98ad8];
 
-/** Re-points the things whose state changed (a chest opened, a gate gone, a portal lit, a teleport gate opened). */
-export function refreshThings(scene: Phaser.Scene, map: AreaMap, objs: MapObjects, s: AdventureSceneState, time = 0, near: { x: number; y: number } | null = null) {
-  for (const e of map.exits) {
-    const g = objs.gates.get(e.id);
-    const view = s.exits.find((x) => x.id === e.id);
-    if (!g || !view) continue;
-    const k = gateKey(scene, view.open, map, e.kind);
-    if (g.img.texture.key !== k) {
-      // A kit passage and what bars it differ in shape: keep the width, take the new picture's height.
-      g.img.setTexture(k);
-      const width = (e.w + 1) * map.tile * 1.05;
-      g.img.setDisplaySize(width, (width * g.img.height) / Math.max(1, g.img.width));
-    }
-    // A kit barrier is drawn shut already; an older gate darkens.
-    if (k.startsWith('adv_map_') || view.open) g.img.clearTint();
-    else g.img.setTint(0x9a9aa8);
-    // An open gate breathes light; a shut one is dark and says why when the party comes close.
-    g.glow.setVisible(view.open).setAlpha(0.45 + 0.25 * Math.sin(time / 380)).setRotation(time / 1600);
-    const close = !!near && Math.hypot(near.x - (e.x + e.w / 2) * map.tile, near.y - (e.y + e.h / 2) * map.tile) < map.tile * 4;
-    const words = lockWords(view.lock);
-    if (g.words.text !== words) g.words.setText(words);
-    g.lock.setVisible(!view.open && close);
-  }
+/** Re-points the things whose state changed (a chest opened, a gate gone, a portal lit). */
+export function refreshThings(scene: Phaser.Scene, map: AreaMap, objs: MapObjects, s: AdventureSceneState) {
   for (const th of thingsOf(map)) {
     const img = objs.things.get(th.id);
     if (!img) continue;

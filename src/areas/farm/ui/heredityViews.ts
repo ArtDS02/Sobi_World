@@ -2,7 +2,9 @@
 import { npcAt } from '../../../core/config/goals';
 import { vi } from '../../../i18n/vi';
 import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
+import { group } from '../../../ui/components/group';
 import { art } from '../../../ui/components/icon';
+import { npcTalk } from '../../../ui/components/npcTalk';
 import { el } from '../../../ui/dom';
 import type { FarmGame, Pig } from '../logic/types';
 import { breederVm, pedigreeVm, type AncestorVm, type PedigreeVm, type TraitChipVm } from './heredityVm';
@@ -59,34 +61,16 @@ export function openPedigreeDialog(host: HTMLElement, pig: Pig): void {
   d.body.append(pedigreeEl(vm));
 }
 
+const RUMOR_ART = { recipe: 'ui_btn_breed', tip: 'ui_icon_trait_lucky_star', none: 'ui_icon_happiness' } as const;
+
 /** The Breeder's panel: who she is, today's rumours and what she can explain. */
 export function renderBreederPanel(save: FarmGame, now: number, dayOffsetMs: number): HTMLElement {
   const npc = npcAt('breeding');
   const vm = breederVm(save, now, dayOffsetMs);
-  const answer = el('p', { class: 'npc__answer', text: npc?.greetingVi ?? '' });
-  return el(
-    'section',
-    { class: 'breeder', data: { screen: 'breeder' } },
-    el(
-      'div',
-      { class: 'npc' },
-      el('div', { class: 'npc__head' }, npc ? art(npc.artId, 'npc__art', npc.nameVi) : null, answer),
-      el('h4', { class: 'breeder__heading', text: vi.breeder.today }),
-      el('ul', { class: 'breeder__rumors' }, ...vm.rumors.map((r) => el('li', { class: `breeder__rumor is-${r.kind}`, text: r.text }))),
-      npc && npc.topics.length > 0
-        ? el(
-            'div',
-            { class: 'npc__topics' },
-            ...npc.topics.map((topic) =>
-              el('button', {
-                class: 'c-button c-button--ghost npc__topic',
-                text: topic.titleVi,
-                attrs: { type: 'button' },
-                on: { click: () => { answer.textContent = topic.textVi; } },
-              }),
-            ),
-          )
-        : null,
-    ),
+  const rumors = group(
+    vi.breeder.today,
+    {},
+    el('ul', { class: 'breeder__rumors' }, ...vm.rumors.map((r) => el('li', { class: `breeder__rumor is-${r.kind}` }, art(RUMOR_ART[r.kind], 'breeder__rumor-art'), el('span', { text: r.text })))),
   );
+  return el('section', { class: 'breeder', data: { screen: 'breeder' } }, npc ? npcTalk(npc, rumors) : rumors);
 }

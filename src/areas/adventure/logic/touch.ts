@@ -3,6 +3,7 @@
 import type { Vec } from '../../../systems/character';
 import { AB, type AreaMap, type MapGroup } from './config/content';
 import { mapDrawing } from './foeSizes';
+import { atBody } from './foeBody';
 import { guardDistance } from './guards';
 import { groupPosition } from './maps';
 
@@ -27,9 +28,9 @@ export function groupReach(map: AreaMap, g: Pick<MapGroup, 'kind' | 'disguise' |
   return { x, y: Math.max(touch, Math.min(x, WIDE_DEPTH_TILES * map.tile)) };
 }
 
-/** Is `p` close enough to touch the group: inside the oval of its reach (smaller while it sleeps), widened by `slack` px. */
+/** Is `p` close enough to touch the group: inside the oval of its reach (smaller while it sleeps) or right against its body, widened by `slack` px. */
 export function inTouch(map: AreaMap, g: MapGroup, art: string, p: Vec, asleep: boolean, slack = 0): boolean {
-  return inReach(groupPosition(map, g), groupReach(map, g, art), p, asleep, slack) || guardDistance(map, g, p) < GUARD_TOUCH + slack;
+  return inReach(groupPosition(map, g), groupReach(map, g, art), p, asleep, slack) || atBody(map, g, art, p, asleep, slack) || guardDistance(map, g, p) < GUARD_TOUCH + slack;
 }
 
 /** Shared with the scene, which can keep the static centres and radii. */

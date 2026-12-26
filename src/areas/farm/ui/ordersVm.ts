@@ -7,6 +7,7 @@ import { happiness } from '../logic/happiness';
 import type { FarmGame } from '../logic/types';
 import { formatDuration, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
+import type { Pay } from '../../../ui/components/rewards';
 import type { ActionVm } from './actionsVm';
 
 export interface OrderCardVm {
@@ -17,6 +18,7 @@ export interface OrderCardVm {
   gender: string;
   minHappiness: string;
   reward: string;
+  pay: Pay;
   expiresIn: string;
   fulfilled: boolean;
   /** The "Giao đơn" button; disabled with a reason when no pig fits. */
@@ -49,6 +51,7 @@ export function ordersVm(save: FarmGame, now: number): OrderCardVm[] {
         gender: t(vi.order.wantGender, { gender: vi.gender[o.wantGender ?? 'any'] }),
         minHappiness: t(vi.order.minHappiness, { value: o.minHappiness }),
         reward: t(vi.order.reward, { gold: formatInt(o.rewardGold), xp: o.rewardXp }),
+        pay: { coins: o.rewardGold, xp: o.rewardXp },
         expiresIn: t(vi.order.expiresIn, { time: formatDuration(o.expiresAt - now) }),
         fulfilled: o.fulfilledAt !== null,
         button: {

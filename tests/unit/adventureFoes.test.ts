@@ -9,7 +9,7 @@ import { enemyInits } from '../../src/areas/adventure/logic/encounter';
 import { areaCorruption, canFlee, corruptionOf, corruptionOfTags, foePresent, foeReward, groupNow, grownElement, isGuardian, staysBeaten, withClass } from '../../src/areas/adventure/logic/foes';
 import { tileCenter } from '../../src/areas/adventure/logic/maps';
 import { adventureOf } from '../../src/areas/adventure/logic/save/lens';
-import { T0, adventureWorld, ctxAt, err, keys, ok, squad, strong } from './adventureKit';
+import { T0, adventureWorld, besideFoe, ctxAt, err, keys, ok, squad, strong } from './adventureKit';
 
 const mossling = () => enemyInits(['enemy_mossling'])[0]!;
 
@@ -97,7 +97,7 @@ describe('on the map', () => {
     const map = MAPS.map_forest_edge!;
     const g = map.groups.find((x) => x.sleep)!;
     let w = ok(startRun(strong(adventureWorld()), { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
-    w = ok(engage(w, { ...tileCenter(map, g.x, g.y), groupId: g.id, quick: false }, ctxAt(T0)));
+    w = ok(engage(w, { ...besideFoe(map, g), groupId: g.id, quick: false }, ctxAt(T0)));
     const battle = adventureOf(w).run!.battle!;
     const foes = battle.combatants.filter((c) => c.side === 'enemy');
     expect(foes.every((c) => c.statuses.some((s) => s.id === 'stun') || c.hp <= 0)).toBe(true);
@@ -108,8 +108,8 @@ describe('on the map', () => {
     const g = map.groups.find((x) => x.sleep)!;
     const w = ok(startRun(strong(adventureWorld()), { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
     const at = tileCenter(map, g.x, g.y);
-    // Just beyond the sleeping reach, inside the usual one, on whichever side is walkable.
-    const off = AB.explore.touch * AB.foes.sleepTouch + map.tile + 4;
+    // Beyond its body, the sleeping touch and the tile of slack, on whichever side is walkable.
+    const off = AB.explore.touch * AB.foes.sleepTouch + 2 * map.tile;
     const tries = [{ x: at.x - off, y: at.y }, { x: at.x + off, y: at.y }, { x: at.x, y: at.y - off }, { x: at.x, y: at.y + off }];
     const results = tries.map((p) => err(engage(w, { ...p, groupId: g.id, quick: false }, ctxAt(T0))));
     expect(results.some((r) => r === 'TOO_FAR')).toBe(true);

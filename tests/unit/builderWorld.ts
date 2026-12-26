@@ -24,7 +24,6 @@ export function caveRow(): Raw {
     terrain: Array.from({ length: rows }, (_, y) => (y === 0 || y === rows - 1 ? '#'.repeat(cols) : `#${'.'.repeat(cols - 2)}#`)),
     spawn: { x: 15, y: 10 },
     spawns: [{ id: 'spawn_from_forest_deep', nameVi: 'Từ Rừng Sâu', x: 2, y: 9, facing: 'down' }],
-    portal: { x: 17, y: 9 },
     exits: [{ id: TO_DEEP, x: 1, y: 9, w: 1, h: 2, to: DEEP, arriveX: 61, arriveY: 7, kind: 'trail', arrive: 'spawn_from_it_cave', facing: 'down' }],
     props: [],
     groups: [],

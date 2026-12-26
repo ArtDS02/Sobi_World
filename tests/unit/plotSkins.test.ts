@@ -194,7 +194,7 @@ describe('the forge cards', () => {
     const ready = world(STARRY_BAG);
     expect(skinCardsVm(ready, probe(ready)).find((c) => c.itemId === 'starry')!.buys.map((b) => b.reason)).toEqual([null, null]);
     const poor = world(STARRY_BAG, 100, 3);
-    expect(skinCardsVm(poor, probe(poor)).find((c) => c.itemId === 'starry')!.buys.map((b) => b.reason)).toEqual(['Không đủ Sobi Coin.', 'Không đủ Gems.']);
+    expect(skinCardsVm(poor, probe(poor)).find((c) => c.itemId === 'starry')!.buys.map((b) => b.reason)).toEqual(['Không đủ Sobi Coin.', 'Không đủ Ngọc.']);
     const done = ok(GOALS.forgeSkin('starry', 'coins')(ready, ctxAt()));
     expect(skinCardsVm(done, probe(done)).find((c) => c.itemId === 'starry')!.owned).toBe('Đã có');
   });

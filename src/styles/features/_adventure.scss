@@ -19,10 +19,10 @@ $adv-elements: (
   void: #2f6c66,
 );
 // The bottom margin of a scaled unit's name plate, for a unit box of `$box`. The first value puts the plate on top of the
-// drawing (--unit-air); the second is the lowest margin that still leaves a plate 3.2rem tall under the field's top edge
+// drawing (--unit-air); the second is the lowest margin that still leaves a plate --plate-h tall under the field's top edge
 // (--spot-y = the feet, % of the field). The smaller (more negative) one wins.
 @function plate-drop($box) {
-  @return unquote('min(calc(var(--unit-air, 0) * -#{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - 3.2rem))');
+  @return unquote('min(calc(var(--unit-air, 0) * -1 * #{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - var(--plate-h, 3.4rem)))');
 }
 
 $adv-cream: #fdf4de;
@@ -117,6 +117,7 @@ $adv-pink: #ef5a78;
   flex: none;
 
   .adv-icon { width: 1.45rem; height: 1.45rem; }
+  &.is-more { align-items: center; justify-content: center; min-width: 1.45rem; height: 1.35rem; font-size: 0.72rem; font-weight: $fw-bold; color: $adv-ink; background: #fff; border: 2px solid #d9b77a; border-radius: 999px; }
   small {
     position: absolute;
     right: -4px;
@@ -230,320 +231,9 @@ $adv-pink: #ef5a78;
 }
 
 // ======================================================================================================================
-// The camp
-
-.adventure-host.is-camp .adventure-ui__main {
-  // The board is the panel: the camp's painting shows around it, the sign rises into the HUD's row.
-  top: 4.4rem;
-  padding: 0;
-  overflow: visible;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
-  @include mq(lg) { top: 4.9rem; }
-}
+// The camp is in _adventureCamp.scss; the level medal and bar below are the companion's sheet's too.
 
 .adventure-ui {
-  &__hub {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    padding-top: 4.7rem;
-  }
-
-  // The wooden sign with the beast peeking from behind the board.
-  &__sign {
-    position: absolute;
-    top: -4.3rem;
-    left: 50%;
-    z-index: 3;
-    width: 14rem;
-    height: 9.9rem;
-    pointer-events: none;
-    transform: translateX(-50%);
-  }
-
-  &__peek {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    width: 14.5rem;
-    transform: translateX(-50%);
-  }
-
-  &__sign-board {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    width: 12.5rem;
-    transform: translateX(-50%) rotate(-1.5deg);
-
-    h1 {
-      position: absolute;
-      inset: 16% 10% 22%;
-      display: grid;
-      place-items: center;
-      margin: 0;
-      font-size: 2rem;
-      line-height: 0.92;
-      color: #fff3c4;
-      text-align: center;
-      letter-spacing: 0.01em;
-      -webkit-text-stroke: 1.5px $adv-wood-dark;
-      text-shadow: 0 3px 0 $adv-wood-dark, 0 4px 6px rgba(0, 0, 0, 0.35);
-    }
-  }
-
-  &__sign-art { display: block; width: 100%; }
-
-  // The cream board with its wooden frame and the leaves on its corners.
-  &__board {
-    position: relative;
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    gap: 0.4rem;
-    min-height: 0;
-    padding: $sp-2 $sp-4;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    background: linear-gradient($adv-cream, #fbefd2);
-    border: 5px solid $adv-wood;
-    border-radius: 1.4rem;
-    box-shadow: inset 0 0 0 3px #f3dcae, 0 0 0 3px $adv-wood-dark, 0 10px 24px rgba(40, 24, 8, 0.35);
-
-    > * { flex: none; }
-  }
-
-  &__leaves {
-    position: absolute;
-    z-index: 2;
-    width: 3.2rem;
-    pointer-events: none;
-
-    &.is-left { top: 5.2rem; left: -1.9rem; margin-top: -1.6rem; transform: rotate(-90deg); }
-    &.is-right { top: 5.2rem; right: -1.9rem; margin-top: -1.6rem; transform: scaleX(-1) rotate(-90deg); }
-  }
-
-  &__board-head {
-    display: flex;
-    flex-wrap: wrap;
-    gap: $sp-2 $sp-3;
-    align-items: center;
-  }
-
-  // A wooden plaque with words on it.
-  &__plaque {
-    position: relative;
-    flex: none;
-    width: 13.5rem;
-
-    h2 {
-      position: absolute;
-      inset: 0 18% 0 14%;
-      display: flex;
-      align-items: center;
-      margin: 0;
-      font-size: 1.2rem;
-      color: #fff6dc;
-      white-space: nowrap;
-      text-shadow: 0 2px 0 $adv-wood-dark;
-    }
-
-    &.is-small { width: 12rem; h2 { font-size: 1rem; } }
-  }
-
-  &__plaque-art { display: block; width: 100%; }
-
-  &__quest {
-    display: flex;
-    flex: 1;
-    flex-wrap: wrap;
-    gap: $sp-2;
-    align-items: center;
-    justify-content: flex-end;
-
-    .c-button { min-height: 2.2rem; padding: 0 $sp-3; font-size: $fs-sm; }
-    > .adventure-ui__note { max-width: 22rem; }
-  }
-
-  &__leader { display: inline-flex; gap: $sp-1; align-items: center; }
-
-  &__legend { display: block; align-self: center; width: min(100%, 38rem); height: auto; border-radius: $radius-md; }
-
-  // Zone cards: a slice of the zone's painting, its words, discovery and the elements met there.
-  &__zones {
-    display: grid;
-    grid-auto-columns: minmax(21rem, 1fr);
-    grid-auto-flow: column;
-    gap: $sp-3;
-    padding: 2px 2px $sp-1;
-    overflow-x: auto;
-  }
-
-  &__zone {
-    display: grid;
-    grid-template-columns: 8.5rem minmax(0, 1fr);
-    grid-template-rows: 1fr auto;
-    gap: $sp-1 $sp-2;
-    padding: $sp-2;
-    font: inherit;
-    color: $adv-ink;
-    text-align: left;
-    cursor: pointer;
-    background: #fffaf0;
-    border: 3px solid #e5cf9f;
-    border-radius: 1rem;
-    box-shadow: 0 3px 0 #e2c992;
-    transition: transform 0.15s ease-out;
-
-    &:hover { transform: translateY(-2px); }
-    &.is-selected { border-color: $adv-green; box-shadow: 0 0 0 3px rgba(111, 194, 76, 0.45), 0 3px 0 #4f9a33; }
-    &.is-off { filter: grayscale(0.55); opacity: 0.85; }
-    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
-  }
-
-  &__zone-art { grid-row: 1 / 3; width: 8.5rem; height: 100%; min-height: 5.2rem; object-fit: cover; border: 2px solid #fff; border-radius: 0.7rem; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); }
-  &__zone-text { display: grid; gap: 2px; align-content: start; b { font-size: 1.05rem; } }
-  &__zone-desc { display: -webkit-box; overflow: hidden; font-size: $fs-xs; line-height: 1.25; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-  &__zone-meta { color: $c-text-muted; font-size: $fs-xs; }
-  &__zone-lock { justify-self: start; padding: 1px $sp-2; font-size: $fs-xs; font-weight: $fw-bold; color: #fff; background: #9d8a76; border-radius: 999px; }
-  &__zone-foot { display: flex; flex-wrap: wrap; gap: 2px $sp-2; min-width: 0; align-items: center; }
-  &__zone-bar { position: relative; flex: 1 1 4rem; min-width: 0; .adventure-ui__meter { height: 1rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.65rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5); } }
-  &__zone-foes { display: inline-flex; gap: 2px; }
-
-  // The companions' plaque, the element chips and the search, one row.
-  &__team-head { display: flex; gap: $sp-2; align-items: center; min-width: 0; }
-
-  &__filters {
-    display: flex;
-    flex: 1;
-    min-width: 0;
-    gap: $sp-1;
-    align-items: center;
-    padding: 2px;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  &__filter {
-    display: inline-flex;
-    flex: none;
-    gap: 4px;
-    align-items: center;
-    min-height: 2.2rem;
-    padding: 0 $sp-3;
-    font: inherit;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-    color: $adv-ink;
-    cursor: pointer;
-    background: #fffaf0;
-    border: 2px solid #e5cf9f;
-    border-radius: 999px;
-    box-shadow: 0 2px 0 #e2c992;
-
-    &.is-on { color: #fff; background: $adv-green; border-color: #4f9a33; box-shadow: 0 2px 0 #3e7d27; }
-  }
-
-  &__search {
-    flex: 0 0 12rem;
-
-    input {
-      width: 100%;
-      min-height: 2.2rem;
-      padding: 0 $sp-3;
-      font: inherit;
-      font-size: $fs-sm;
-      color: $adv-ink;
-      background: #fffaf0;
-      border: 2px solid #e5cf9f;
-      border-radius: 999px;
-    }
-  }
-
-  // Companion cards: portrait, element badges, class badge, bars.
-  &__fighters {
-    display: grid;
-    grid-auto-columns: 9.6rem;
-    grid-auto-flow: column;
-    gap: $sp-2;
-    padding: 4px 2px $sp-2;
-    overflow-x: auto;
-  }
-
-  &__fighter {
-    position: relative;
-    display: grid;
-    align-content: start;
-    gap: 3px;
-    padding: $sp-1 $sp-1 $sp-2;
-    background: #fffaf0;
-    border: 3px solid #e5cf9f;
-    border-radius: 1rem;
-    box-shadow: 0 3px 0 #e2c992;
-
-    @each $name, $c in $adv-elements {
-      &.is-#{$name}.is-selected { border-color: $c; box-shadow: 0 0 0 3px rgba($c, 0.35), 0 3px 0 color.adjust($c, $lightness: -12%); }
-    }
-
-    &.is-off { opacity: 0.72; }
-  }
-
-  &__fighter-pick {
-    position: relative;
-    display: grid;
-    justify-items: center;
-    gap: 1px;
-    padding: 2px;
-    font: inherit;
-    color: $adv-ink;
-    cursor: pointer;
-    background: transparent;
-    border: 0;
-
-    b { max-width: 100%; overflow: hidden; font-size: $fs-sm; text-overflow: ellipsis; white-space: nowrap; }
-    small { font-size: 0.68rem; color: $c-text-muted; }
-    &:disabled { cursor: not-allowed; }
-    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
-  }
-
-  &__fighter-art { width: 4.8rem; height: 4.8rem; object-fit: contain; }
-  &__fighter-pick &__fighter-honor { max-width: 100%; overflow: hidden; font-style: italic; color: #a06a10; text-overflow: ellipsis; white-space: nowrap; }
-
-  // The bonds of the chosen team (decision 039).
-  &__bonds { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: $fs-xs; small { font-weight: $fw-bold; color: $adv-wood; } }
-  &__bond { padding: 1px $sp-2; font-weight: $fw-bold; color: #5a2a8a; cursor: help; background: #f1e4ff; border: 2px solid #b48ae6; border-radius: 999px; }
-  &__fighter-els { position: absolute; top: 2px; left: 2px; display: grid; gap: 2px; }
-  &__fighter-class { position: absolute; top: 0; right: 0; padding: 3px; background: $adv-cream-2; border-radius: 0.5rem; }
-
-  &__fighter-check {
-    position: absolute;
-    top: -0.55rem;
-    right: 1.7rem;
-    width: 1.5rem;
-    height: 1.5rem;
-    background: $adv-green;
-    border: 2px solid #fff;
-    border-radius: 0.4rem;
-    box-shadow: 0 2px 0 #3e7d27;
-
-    &::after {
-      position: absolute;
-      top: 2px;
-      left: 6px;
-      width: 6px;
-      height: 11px;
-      content: '';
-      border: solid #fff;
-      border-width: 0 3px 3px 0;
-      transform: rotate(45deg);
-    }
-  }
-
-  &__meters { display: grid; gap: 3px; padding: 0 $sp-1; }
-
   // The level medal on a companion's portrait, and its level bar with the numbers on it (adventure-big-update-1 §15).
   &__fighter-lv {
     position: absolute;
@@ -581,147 +271,6 @@ $adv-pink: #ef5a78;
     &.is-exp::before { content: '★'; color: #e0a018; }
     &.is-energy::before { content: 'ϟ'; font-weight: $fw-bold; color: #3f9ee0; }
   }
-
-  &__fighter &__chip { max-width: 100%; overflow: hidden; font-size: 0.62rem; text-overflow: ellipsis; white-space: nowrap; }
-
-  &__sheet-btn {
-    justify-self: center;
-    padding: 1px $sp-2;
-    font: inherit;
-    font-size: $fs-xs;
-    font-weight: $fw-bold;
-    color: $adv-wood;
-    cursor: pointer;
-    background: $adv-cream-2;
-    border: 2px solid #e5cf9f;
-    border-radius: 999px;
-  }
-
-  &__prep { display: flex; flex-wrap: wrap; gap: $sp-1 $sp-2; align-items: center; .c-button { font-size: $fs-xs; } }
-  &__prep-list { display: flex; flex-wrap: wrap; gap: $sp-1; }
-
-  // The bottom bar: the chosen team, the formations, where to start, and the two ways to set off.
-  &__start {
-    position: sticky;
-    bottom: -$sp-2;
-    z-index: 1;
-    display: flex;
-    gap: $sp-2 $sp-3;
-    align-items: center;
-    padding: $sp-2 $sp-3;
-    margin: auto (-$sp-2) 0;
-    background: #f6e5bf;
-    border: 2px solid #e5cf9f;
-    border-radius: 1rem;
-  }
-
-  &__team-now { display: flex; flex: none; gap: $sp-1; align-items: center; b { margin-right: $sp-1; color: $adv-ink; white-space: nowrap; } }
-
-  &__slot {
-    width: 2.8rem;
-    height: 2.8rem;
-    overflow: hidden;
-    background: #fffaf0;
-    border: 2px dashed #d4b984;
-    border-radius: 0.6rem;
-
-    @each $name, $c in $adv-elements {
-      &.is-#{$name} { border: 2px solid $c; }
-    }
-  }
-
-  &__slot-art { width: 100%; height: 100%; object-fit: contain; }
-
-  &__formations { display: flex; flex: none; gap: 4px; align-items: center; }
-  &__formation { display: inline-flex; overflow: hidden; border: 2px solid #e5cf9f; border-radius: 999px; }
-  &__formation-use, &__formation-save {
-    padding: 2px $sp-2;
-    font: inherit;
-    font-size: $fs-xs;
-    font-weight: $fw-bold;
-    color: $adv-ink;
-    cursor: pointer;
-    background: #fffaf0;
-    border: 0;
-    &.is-empty { color: $c-text-muted; cursor: default; }
-  }
-  &__formation-save { color: #fff; background: $adv-wood; }
-
-  &__start-at { display: inline-flex; flex: 0 1 auto; gap: $sp-1; align-items: center; min-width: 0; font-size: $fs-xs; select { max-width: 11rem; font: inherit; border-radius: $radius-sm; } }
-
-  &__warnings {
-    flex: 1 1 8rem;
-    min-width: 0;
-    padding: 0;
-    margin: 0;
-    font-size: $fs-xs;
-    color: #b0402c;
-    list-style: none;
-    li::before { content: '! '; font-weight: $fw-bold; }
-    li.is-reason { color: $adv-wood; &::before { content: '› '; } }
-  }
-
-  &__go {
-    display: flex;
-    gap: $sp-2;
-    flex: none;
-    align-items: flex-start;
-    margin-left: auto;
-
-    .c-action { display: grid; gap: 2px; justify-items: center; }
-    // The reason is the button's tooltip and the team bar's own words; no extra line under the big buttons.
-    .c-action__reason { display: none; }
-  }
-
-  &__go-start {
-    min-width: 9.5rem;
-    min-height: 3rem;
-    font-size: 1.2rem;
-    color: #fff;
-    background: linear-gradient(#ff8199, $adv-pink);
-    border: 3px solid #fff;
-    border-radius: 999px;
-    box-shadow: 0 4px 0 #c43a58, 0 6px 14px rgba(196, 58, 88, 0.35);
-    &:disabled { filter: grayscale(0.6); }
-  }
-
-  &__go-sweep {
-    min-height: 3rem;
-    padding: 0 $sp-4;
-    font-weight: $fw-bold;
-    color: $adv-wood;
-    background: #fffaf0;
-    border: 3px solid #e5cf9f;
-    border-radius: 999px;
-    box-shadow: 0 4px 0 #e2c992;
-  }
-
-  // The zone line under the board.
-  &__info {
-    display: inline-flex;
-    gap: $sp-2;
-    align-items: center;
-    align-self: center;
-    padding: 2px $sp-3;
-    margin-top: -0.6rem;
-    z-index: 1;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-    color: $adv-ink;
-    background: #fffaf0;
-    border: 2px solid #e5cf9f;
-    border-radius: 0.6rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  }
-
-  &__info-foes { display: inline-flex; gap: 2px; }
-}
-
-@include mq-short {
-  .adventure-ui__hub { padding-top: 4rem; }
-  .adventure-ui__sign { top: -3.9rem; transform: translateX(-50%) scale(0.8); transform-origin: top center; }
-  .adventure-ui__zone-art { min-height: 5rem; }
-  .adventure-ui__fighter-art { width: 4.4rem; height: 4.4rem; }
 }
 
 // ======================================================================================================================
@@ -739,6 +288,9 @@ $adv-pink: #ef5a78;
 
 .adventure-ui {
   &__battle {
+    // One party member's box, and the height kept for the team and the commands at the bottom: the field ends above them.
+    --unit: clamp(6.4rem, 17vh, 10.5rem);
+    --dock-h: 11.9rem;
     position: absolute;
     inset: 0;
     color: $adv-ink;
@@ -756,15 +308,15 @@ $adv-pink: #ef5a78;
     gap: $sp-2;
     align-items: center;
     width: 36rem; // fixed: the bar never moves or resizes, only what is inside it slides
-    max-width: calc(100% - 34rem);
+    max-width: calc(100% - 26rem);
     pointer-events: none;
     transform: translateX(-50%);
 
     > * { pointer-events: auto; }
   }
 
-  &__pills { display: grid; flex: none; gap: 3px; justify-items: end; min-width: 6.5rem; }
-  &__round-pill { padding: 1px $sp-3; font-size: $fs-xs; font-weight: $fw-bold; color: #fff; white-space: nowrap; background: $adv-navy; border: 2px solid rgba(255, 255, 255, 0.6); border-radius: 999px; }
+  &__pills { display: grid; flex: none; gap: 2px; justify-items: end; min-width: 6.5rem; max-width: 11rem; }
+  &__round-pill { max-width: 100%; padding: 1px $sp-3; overflow: hidden; text-overflow: ellipsis; font-size: $fs-xs; font-weight: $fw-bold; color: #fff; white-space: nowrap; background: $adv-navy; border: 2px solid rgba(255, 255, 255, 0.6); border-radius: 999px; }
 
   &__turns {
     position: relative;
@@ -824,7 +376,7 @@ $adv-pink: #ef5a78;
   // Three dots over an enemy that is about to act (decision 062): shown from --think-delay for --think-ms.
   &__think {
     position: absolute;
-    top: -0.6rem;
+    bottom: calc(100% + 3px);
     left: 50%;
     z-index: 6;
     display: flex;
@@ -846,12 +398,12 @@ $adv-pink: #ef5a78;
   &__turn-art { width: 100%; height: 100%; object-fit: contain; }
   &__turn-sep { flex: none; width: 0.6rem; height: 0.6rem; margin: 0 2px; border: solid $adv-wood; border-width: 3px 3px 0 0; transform: rotate(45deg); }
 
-  // ---- tools (Auto, x2, log), on the right under the area HUD's buttons
-  &__tools { position: absolute; top: 1rem; right: 0; z-index: 30; display: grid; gap: 2px; justify-items: end; .adv-round { transform: scale(0.85); transform-origin: right center; } }
+  // ---- tools (Auto, x2, log): a short row in the top right corner, beside the turn bar
+  &__tools { position: absolute; top: -4.7rem; right: 0; z-index: 30; display: flex; gap: $sp-2; .adv-round { width: 3.9rem; > .adv-icon { width: 2.9rem; height: 2.9rem; } small { white-space: nowrap; } } }
 
   // ---- the field: feet on the ground (under the effects canvas, battleStage.ts)
   // A size container: a name plate reads the field's height (cqh) to stay inside it (plate-drop).
-  &__field { position: absolute; top: 0.5rem; right: 5rem; bottom: 8.4rem; left: 1rem; z-index: 10; pointer-events: none; container-type: size; }
+  &__field { position: absolute; top: 1.3rem; right: 0; bottom: var(--dock-h); left: 0; z-index: 10; pointer-events: none; container-type: size; }
 
   // The effects canvas of the battle stage: over the field, under the banner, the dock and the turn bar; never takes a click.
   &__fxcanvas { position: absolute; inset: 0; z-index: 12; display: none; width: 100%; height: 100%; pointer-events: none; &.is-on { display: block; } &.is-ground { z-index: 9; } }
@@ -894,12 +446,13 @@ $adv-pink: #ef5a78;
   // Every creature is drawn looking right (motionProfiles.ART_FACING): a unit is mirrored only when its picture looks the wrong way.
   // A scaled box leaves more air over the picture: the name plate comes down by the extra (up, when a later phase is taller
   // than its box), and further when it would leave the top of the field, where the turn bar is.
-  &__unit[style*='--unit-scale'] &__plate { margin-bottom: plate-drop(10rem); }
+  &__unit[style*='--unit-scale'] &__plate { margin-bottom: plate-drop(var(--unit)); }
+  &__unit:has(.adv-status) { --plate-h: 5rem; }
   &__unit.is-mirrored &__face { transform: scaleX(-1); }
   // The Phaser battle stage draws the fighters (decision 042): the DOM keeps their boxes (the layout, the markers) but not their pictures.
   .adventure-host.has-stage &__face { visibility: hidden; }
 
-  &__unit-art { display: block; width: calc(10rem * var(--unit-scale, 1)); height: calc(10rem * var(--unit-scale, 1)); object-fit: contain; object-position: bottom; }
+  &__unit-art { display: block; width: calc(var(--unit) * var(--unit-scale, 1)); height: calc(var(--unit) * var(--unit-scale, 1)); object-fit: contain; object-position: bottom; }
 
   // ---- nameplate over the head
   &__plate {
@@ -908,18 +461,19 @@ $adv-pink: #ef5a78;
     align-self: end;
     display: grid;
     gap: 2px;
-    min-width: 8.5rem;
-    max-width: 11rem;
-    padding: 3px 7px 4px;
+    width: 10rem;
+    padding: 3px 7px 5px;
     margin-bottom: 4px;
-    background: rgba(255, 251, 240, 0.9);
+    background: rgba(255, 251, 240, 0.92);
     border: 2px solid rgba(138, 90, 43, 0.55);
     border-radius: 0.7rem;
     box-shadow: 0 2px 6px rgba(40, 24, 8, 0.22);
+
+    // An enemy about to act shows what it will do in a cell of its own, left of the name.
+    &.has-intent { grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; > *:not(.adventure-ui__intent, .adventure-ui__think) { grid-column: 2; } }
   }
-  // An enemy's name row also carries its rank, elements and corruption pips: it may grow wider before the name is cut.
-  &__unit--enemy &__plate { max-width: 17rem; border-color: rgba(154, 106, 214, 0.6); }
-  &__unit.is-boss &__plate { min-width: 12rem; max-width: 14rem; }
+  &__unit--enemy &__plate { width: 13.5rem; border-color: rgba(154, 106, 214, 0.6); }
+  &__unit.is-boss &__plate { width: 17rem; }
   &__unit.is-active &__plate { border-color: #f5a623; box-shadow: 0 0 0 2px rgba(255, 210, 90, 0.6), 0 2px 6px rgba(40, 24, 8, 0.22); }
 
   &__plate-name {
@@ -927,37 +481,35 @@ $adv-pink: #ef5a78;
     gap: 3px;
     align-items: center;
     min-width: 0;
-    font-size: 0.74rem;
-    line-height: 1.1;
+    font-size: 0.78rem;
+    line-height: 1.15;
     b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .adv-icon--elem { width: 1.15rem; height: 1.15rem; }
-    .adv-icon--foe { flex: none; width: 1.3rem; height: 1.3rem; }
-    .is-guard { width: 1.1rem; height: 1.1rem; }
+    .adv-icon--elem { flex: none; width: 1.1rem; height: 1.1rem; }
+    .adv-icon--foe { flex: none; width: 1.25rem; height: 1.25rem; }
+    .is-guard { flex: none; width: 1.1rem; height: 1.1rem; }
   }
-  &__plate-lv { flex: none; padding: 0 4px; font-size: 0.62rem; font-weight: $fw-bold; color: #fff; background: #d48a1a; border-radius: 999px; }
   // Corruption 1–5 (decision 045): violet pips, darker as the level rises.
-  &__corruption { flex: none; font-size: 0.58rem; letter-spacing: -1px; color: #a24fc8; &.is-c4, &.is-c5 { color: #6b1f8f; text-shadow: 0 0 4px rgba(150, 40, 200, 0.6); } }
-  &__plate-hp { position: relative; .adventure-ui__meter { height: 0.78rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.58rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65); } }
-  &__plate-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; .adventure-ui__meter { height: 0.3rem; } }
+  &__plate-foot { display: flex; gap: 6px; align-items: center; justify-content: space-between; min-height: 1rem; }
+  &__corruption { flex: none; font-size: 0.7rem; line-height: 1; letter-spacing: -1px; color: #a24fc8; &.is-c4, &.is-c5 { color: #6b1f8f; text-shadow: 0 0 4px rgba(150, 40, 200, 0.6); } }
+  &__plate-hp { position: relative; .adventure-ui__meter { height: 0.85rem; background: rgba(62, 38, 34, 0.55); } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.64rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65); } }
   &__unit--enemy &__plate-hp .c-bar__fill { background: linear-gradient(#ff8a8a, #e04848); }
 
   &__intent {
-    position: absolute;
-    top: 50%;
-    left: -1.3rem;
-    display: inline-flex;
+    display: grid;
+    grid-row: 1 / 4;
+    grid-column: 1;
+    place-items: center;
+    align-self: center;
     padding: 2px;
     background: #fff;
     border: 2px solid #9a6ad6;
     border-radius: 0.6rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
-    transform: translateY(-50%);
     animation: adventure-intent 1s ease-in-out infinite alternate;
-    .adv-icon { width: 1.5rem; height: 1.5rem; }
+    .adv-icon { width: 1.7rem; height: 1.7rem; }
   }
   &__unit.is-active &__intent { animation: adventure-intent-act 0.5s ease-in-out infinite alternate; }
 
-  &__statuses { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; .adv-icon { width: 1.35rem; height: 1.35rem; } }
+  &__statuses { display: flex; gap: 6px; margin-top: 1px; .adv-icon { width: 1.3rem; height: 1.3rem; } }
 
   &__eff {
     position: absolute;
@@ -978,15 +530,21 @@ $adv-pink: #ef5a78;
   // ---- the log (from the tools)
   &__log {
     position: absolute;
-    top: 4rem;
-    right: 4.5rem;
+    top: -4.5rem; // the free top left corner, beside the turn bar and over the heads of our team
+    left: 0;
     z-index: 35;
-    width: min(24rem, 60vw);
-    max-height: 45%;
-    padding: $sp-2 $sp-2 $sp-2 $sp-6;
+    width: min(23rem, calc(50% - 19rem));
+    height: min(12.5rem, 21.5vh);
+    // Newest at the bottom, and scrolled there: the rows are written last first.
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 1px;
+    > :first-child { margin-bottom: auto; } // a short log starts at the top
+    padding: $sp-2 $sp-4;
     margin: 0;
     overflow-y: auto;
     font-size: $fs-sm;
+    list-style: none;
     background: rgba(255, 250, 240, 0.97);
     border: 2px solid #e5cf9f;
     border-radius: 1rem;
@@ -1001,7 +559,7 @@ $adv-pink: #ef5a78;
     left: 0;
     z-index: 20;
     display: grid;
-    grid-template-columns: 23rem minmax(0, 1fr) 8.5rem;
+    grid-template-columns: 23rem minmax(0, 1fr) 7.4rem;
     gap: $sp-3;
     align-items: end;
     pointer-events: none;
@@ -1011,8 +569,8 @@ $adv-pink: #ef5a78;
 
   &__party {
     display: grid;
-    gap: 5px;
-    padding: $sp-3;
+    gap: 3px;
+    padding: 7px;
     background: linear-gradient($adv-cream, #fbefd2);
     border: 3px solid $adv-wood;
     border-radius: 1rem;
@@ -1020,26 +578,40 @@ $adv-pink: #ef5a78;
   }
 
   &__teamrow {
-    display: flex;
-    gap: $sp-3;
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr) 3.3rem;
+    gap: $sp-2;
     align-items: center;
-    padding: 3px 6px;
+    height: 3.35rem;
+    padding: 0 6px;
     border-radius: 0.8rem;
 
     &.is-active { background: #fff1c4; box-shadow: 0 0 0 2px $c-honey; }
     &.is-down { filter: grayscale(1); opacity: 0.55; }
   }
 
-  &__teamrow-art { flex: none; width: 3.4rem; height: 3.4rem; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
+  &__teamrow-face {
+    position: relative;
+    width: 3rem;
+    height: 3rem;
+    small { position: absolute; right: -4px; bottom: -2px; min-width: 1.35rem; padding: 0 4px; font-size: 0.7rem; font-weight: $fw-bold; line-height: 1.2rem; color: #fff; text-align: center; background: #d48a1a; border: 2px solid #fff6e0; border-radius: 999px; }
+  }
+  &__teamrow-art { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
   &__teamrow-text {
+    position: relative;
     display: grid;
-    flex: 1;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2px;
     min-width: 0;
-    b { display: flex; gap: 4px; align-items: center; font-size: 1.02rem; span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } small { flex: none; padding: 0 6px; font-size: 0.78rem; color: #fff; background: #d48a1a; border-radius: 999px; } }
+    b { display: flex; gap: 3px; align-items: center; min-width: 0; font-size: 0.92rem; line-height: 1.15; span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+    .adv-icon--elem { flex: none; width: 1.1rem; height: 1.1rem; }
   }
-  &__teamrow-hp { position: relative; .adventure-ui__meter { height: 1.2rem; } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.82rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); } }
-  &__teamrow-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; .adventure-ui__meter { height: 0.5rem; } }
+  &__teamrow-hp { position: relative; .adventure-ui__meter { height: 1rem; background: rgba(62, 38, 34, 0.55); } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.76rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); } }
+  &__teamrow-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; .adventure-ui__meter { height: 0.45rem; min-width: 0; } }
+  // The way to the next level: a hair of gold under the bars.
+  &__teamrow-exp { height: 2px; background: #f2b33d; border-radius: 2px; }
+  // Four cells: up to four statuses, or three and how many more there are.
+  &__teamrow-statuses { display: grid; grid-template-columns: repeat(2, 1.4rem); gap: 3px 7px; align-content: center; .adv-status { width: 1.4rem; height: 1.4rem; } .adv-icon { width: 1.4rem; height: 1.4rem; } }
 
   &__cmd {
     position: relative;
@@ -1048,7 +620,6 @@ $adv-pink: #ef5a78;
     align-self: end;
     min-height: 5.2rem;
     padding: $sp-2 $sp-3;
-    margin-bottom: $sp-1;
     background: linear-gradient($adv-cream, #fbefd2);
     border: 3px solid $adv-wood;
     border-radius: 1.1rem;
@@ -1085,7 +656,7 @@ $adv-pink: #ef5a78;
 
     .adv-icon { width: 1.6rem; height: 1.6rem; }
     &:hover { transform: translateY(-1px); }
-    &.is-on { color: #fff; background: linear-gradient(#ffb44a, #e5801c); border-color: #b85e08; box-shadow: 0 1px 0 #9a4c05, inset 0 2px 4px rgba(0, 0, 0, 0.18); transform: translateY(2px); }
+    &.is-on { color: #fff; background: linear-gradient(#ffb44a, #e5801c); border-color: #b85e08; box-shadow: 0 1px 0 #9a4c05, inset 0 2px 4px rgba(0, 0, 0, 0.18); transform: none; }
     &.is-ult::after { position: absolute; top: -5px; right: -5px; width: 0.8rem; height: 0.8rem; content: ''; background: #ff5a3c; border: 2px solid #fff; border-radius: 50%; animation: adventure-rage 0.6s ease-in-out infinite alternate; }
   }
 
@@ -1142,7 +713,7 @@ $adv-pink: #ef5a78;
     &::after { transform: translate(-50%, -50%) rotate(-45deg); }
   }
 
-  &__cards { display: grid; grid-auto-columns: 13rem; grid-auto-flow: column; gap: $sp-2; padding-bottom: 6px; overflow-x: auto; }
+  &__cards { display: grid; grid-auto-columns: minmax(7.9rem, 14rem); grid-auto-flow: column; gap: $sp-2; padding-bottom: 6px; overflow-x: auto; }
 
   &__card {
     display: grid;
@@ -1179,10 +750,11 @@ $adv-pink: #ef5a78;
     place-content: center;
     justify-items: center;
     justify-self: end;
-    width: 8rem;
-    height: 8rem;
+    width: 7.2rem;
+    height: 7.2rem;
+    margin-bottom: 6px;
     font: inherit;
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: $fw-bold;
     line-height: 1.1;
     color: #fff;
@@ -1198,7 +770,7 @@ $adv-pink: #ef5a78;
     &:active { transform: translateY(2px); box-shadow: 0 3px 0 #b85408; }
     &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 3px; }
   }
-  &__attack-gap { width: 8rem; }
+  &__attack-gap { width: 7.2rem; }
 }
 
 // While aiming, name plates never take a click meant for a marker (ANIM-002).
@@ -1295,16 +867,6 @@ $adv-pink: #ef5a78;
 .adv-reticle--side.is-ally .adv-reticle__x::before,
 .adv-reticle--side.is-ally .adv-reticle__x::after { box-shadow: 0 0 0 2px #2e9d6a, 0 0 8px rgba(80, 220, 150, 0.9); }
 
-@include mq-short {
-  .adventure-ui__unit-art { width: calc(6.5rem * var(--unit-scale, 1)); height: calc(6.5rem * var(--unit-scale, 1)); }
-  .adventure-ui__unit[style*='--unit-scale'] .adventure-ui__plate { margin-bottom: plate-drop(6.5rem); }
-  .adventure-ui__field { bottom: 7.4rem; }
-  .adventure-ui__dock { grid-template-columns: 19rem minmax(0, 1fr) 6.5rem; }
-  .adventure-ui__attack { width: 6.5rem; height: 6.5rem; .adv-icon { width: 2.2rem; height: 2.2rem; } }
-  .adventure-ui__attack-gap { width: 6.5rem; }
-  .adventure-ui__plate { min-width: 7rem; }
-}
-
 @keyframes adventure-slot {
   from { opacity: 0.65; }
   to { opacity: 1; }
@@ -1323,15 +885,21 @@ $adv-pink: #ef5a78;
 // ---- the HUD phases (ANIM-010, ui/battleHud.ts): while a skill plays the dock slides away, the name plates keep only their health and the
 // turn bar shrinks; only transform / opacity move, so the layout never jumps and the dock still takes clicks while it slides.
 .adventure-ui__battle {
-  &.is-dock-hidden .adventure-ui__dock { opacity: 0; transform: translateY(110%); pointer-events: none; > * { pointer-events: none; } }
-  &.is-dock-compact .adventure-ui__dock { transform: translateY(14%); }
-  &.is-plates-hp-only .adventure-ui__plate-name, &.is-plates-hp-only .adventure-ui__plate-sub { opacity: 0; }
-  &.is-hud-moving.is-dock-hidden .adventure-ui__dock { animation: adventure-dock-out 0.22s ease-in both; }
-  &.is-hud-moving:not(.is-dock-hidden) .adventure-ui__dock { animation: adventure-dock-in 0.22s ease-out both; }
-  &.is-hud-moving.is-plates-hp-only .adventure-ui__plate-name, &.is-hud-moving.is-plates-hp-only .adventure-ui__plate-sub { animation: adventure-plate-out 0.18s ease-in both; }
+  // The team stays (its health falls while the enemies answer); only the commands leave.
+  &.is-dock-hidden { .adventure-ui__cmd, .adventure-ui__attack { opacity: 0; transform: translateY(150%); pointer-events: none; } }
+  .adventure-ui__plate { transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease; }
+  &.is-coming .adventure-ui__plate { animation: adventure-plate-in 0.36s ease-out var(--come, 0ms) both; }
+  // Only the health is left of a plate: no card behind it.
+  &.is-plates-hp-only .adventure-ui__plate { background: transparent; border-color: transparent; box-shadow: none; }
+  &.is-plates-hp-only .adventure-ui__plate-hp .adventure-ui__meter { background: rgba(38, 24, 40, 0.72); box-shadow: 0 0 0 2px rgba(255, 246, 226, 0.85), 0 2px 5px 1px rgba(20, 10, 30, 0.45); }
+  &.is-plates-hp-only { .adventure-ui__plate-name, .adventure-ui__plate-foot, .adventure-ui__intent { opacity: 0; } }
+  &.is-hud-moving.is-dock-hidden { .adventure-ui__cmd, .adventure-ui__attack { animation: adventure-dock-out 0.22s ease-in both; } }
+  &.is-hud-moving:not(.is-dock-hidden) { .adventure-ui__cmd:not(.is-aiming), .adventure-ui__attack { animation: adventure-dock-in 0.22s ease-out both; } }
+  &.is-hud-moving.is-plates-hp-only { .adventure-ui__plate-name, .adventure-ui__plate-foot { animation: adventure-plate-out 0.18s ease-in both; } }
 }
-@keyframes adventure-dock-out { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(110%); } }
-@keyframes adventure-dock-in { from { opacity: 0; transform: translateY(110%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes adventure-dock-out { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(150%); } }
+@keyframes adventure-dock-in { from { opacity: 0; transform: translateY(150%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes adventure-plate-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes adventure-plate-out { from { opacity: 1; } to { opacity: 0; } }
 
 @keyframes adventure-reticle-in {
@@ -1348,10 +916,18 @@ $adv-pink: #ef5a78;
   to { scale: 1.04; }
 }
 
+// The fight has the screen to itself: the guide, his bell and the side buttons of the world wait outside, messages come under the turn bar.
+.app:has(.adventure-host.is-active.is-battle) {
+  .guide { display: none; }
+  .c-toast-host { top: 7.4rem; }
+}
+
 // ======================================================================================================================
 // The exploration HUD and the summary
 
 // The summary of a trip: a card in the middle over the zone's painting.
+// A trip lost: the camp behind the board dims to dusk (behind it: inside the board the wash covered its own paper).
+.adventure-host.is-active:has(.adventure-ui__done.is-lose)::before { position: absolute; inset: 0; pointer-events: none; content: ''; background: radial-gradient(circle, rgba(58, 40, 74, 0.35), rgba(38, 20, 44, 0.72)); animation: adventure-lose-wash 1.4s ease-out both; }
 .adventure-host.is-done .adventure-ui__main {
   top: 50%;
   right: auto;
@@ -1445,7 +1021,6 @@ $adv-pink: #ef5a78;
     &.is-win h3 { color: $c-success; }
     &.is-lose h3 { color: $c-danger; animation: adventure-lose-title 1.2s ease-out both; }
     &.is-lose { position: relative; animation: adventure-lose-fall 1.1s ease-out both; }
-    &.is-lose::before { position: fixed; inset: 0; z-index: -1; pointer-events: none; content: ''; background: radial-gradient(circle, rgba(120, 90, 100, 0.35), rgba(70, 20, 30, 0.7)); animation: adventure-lose-wash 1.4s ease-out both; }
     &.is-rift h3 { color: #6a2fa0; }
   }
 
@@ -1488,23 +1063,6 @@ $adv-pink: #ef5a78;
 
 .adventure-explore__event.is-tip { bottom: auto; top: 6.5rem; display: grid; gap: $sp-1; background: #eef8ff; border-color: #6aaee0; }
 
-.adventure-sheet {
-  display: grid;
-  gap: $sp-2;
-  &__honors { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: $sp-1; padding: 0; margin: 0; list-style: none; li { display: grid; padding: $sp-1 $sp-2; background: $c-surface-alt; border-radius: $radius-md; small { font-size: $fs-xs; color: $c-text-muted; } } li.is-locked { opacity: 0.5; } li.is-earned { background: #fff1d0; } li.is-shown { box-shadow: 0 0 0 2px #f2c14e; } }
-  &__feats { display: grid; gap: 2px; padding-left: $sp-4; margin: 0; font-size: $fs-sm; }
-  &__tabs { display: flex; flex-wrap: wrap; gap: $sp-1; }
-  &__arts { display: flex; align-items: flex-end; gap: $sp-3; }
-  &__art { width: 6rem; height: 6rem; object-fit: contain; }
-  &__guardian { width: 5rem; height: 5rem; object-fit: contain; opacity: 0.9; }
-  &__stats dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px $sp-3; margin: 0; dd { margin: 0; font-weight: $fw-bold; } }
-  &__skills { display: grid; gap: $sp-1; padding: 0; margin: 0; list-style: none; }
-  &__skill { padding: $sp-1 $sp-2; background: $c-surface-alt; border-radius: $radius-md; p { margin: 2px 0 0; font-size: $fs-xs; } &.is-locked { opacity: 0.6; } &.is-ultimate { background: #fff1d0; } }
-  &__skill-name { display: flex; gap: $sp-2; align-items: center; .adv-icon--skill { width: 2.2rem; height: 2.2rem; } }
-  &__class { display: flex; gap: $sp-2; align-items: center; }
-  &__temple { display: grid; gap: $sp-2; justify-items: start; }
-}
-
 .adventure-tree {
   display: grid;
   gap: $sp-2;
@@ -1528,11 +1086,9 @@ $adv-pink: #ef5a78;
 
 }
 
-.adventure-portal { justify-items: stretch; }
-
 .adventure-ui {
   // The last step over the field (decision 039): numbers rising from the units, one banner, a short shake.
-  &__floats { position: absolute; top: 22%; left: 50%; z-index: 5; display: grid; gap: 2px; justify-items: center; pointer-events: none; transform: translateX(-50%); }
+  &__floats { position: absolute; top: 34%; left: 50%; z-index: 5; display: grid; gap: 2px; justify-items: center; pointer-events: none; transform: translateX(-50%); }
   &__float {
     font-size: 1.7rem;
     font-weight: $fw-bold;
@@ -1554,8 +1110,8 @@ $adv-pink: #ef5a78;
 
   &__fxbanner {
     position: absolute;
-    top: 30%;
-    left: 50%;
+    top: 3.6rem; // under the turn bar, between the two sides
+    left: 45%;
     z-index: 14;
     display: flex;
     gap: $sp-3;
@@ -1613,12 +1169,12 @@ $adv-pink: #ef5a78;
 
 // The intent of a monster beats softly; the one about to act swells and its border pulses red (ANIM-082).
 @keyframes adventure-intent {
-  from { transform: translateY(-50%) scale(1); }
-  to { transform: translateY(-50%) scale(1.08); }
+  from { transform: scale(0.97); }
+  to { transform: scale(1.03); }
 }
 @keyframes adventure-intent-act {
-  from { transform: translateY(-50%) scale(1.25); border-color: #ff4a4a; box-shadow: 0 0 0 0 rgba(255, 74, 74, 0.7); }
-  to { transform: translateY(-50%) scale(1.25); border-color: #ff9a4a; box-shadow: 0 0 10px 4px rgba(255, 74, 74, 0.55); }
+  from { transform: scale(1.08); border-color: #ff4a4a; box-shadow: 0 0 0 0 rgba(255, 74, 74, 0.7); }
+  to { transform: scale(1.08); border-color: #ff9a4a; box-shadow: 0 0 8px 3px rgba(255, 74, 74, 0.55); }
 }
 
 // The turn bar slides (ANIM-081): a slot that moved up the line starts where it was (--turn-shift) and glides home; a new slot pops in.
@@ -1656,7 +1212,7 @@ $adv-pink: #ef5a78;
   .adventure-ui__field, .adventure-ui__round-pill { animation: none !important; }
   .adventure-ui__float, .adventure-ui__fxbanner { animation-name: adventure-fade !important; }
   .adventure-ui__intent, .adventure-ui__turn { animation: none !important; }
-  .adventure-ui__intro, .adventure-ui__done.is-lose, .adventure-ui__done.is-lose h3, .adventure-ui__done.is-lose::before { animation: none !important; }
+  .adventure-ui__done.is-lose, .adventure-ui__done.is-lose h3 { animation: none !important; }
 }
 
 @keyframes adventure-fade {
@@ -1666,27 +1222,6 @@ $adv-pink: #ef5a78;
 }
 
 // ======================================================================================================================
-// Going into a battle (ANIM-105): two panels close in 0–25 %, the call sweeps over 25–80 %, the panels open 80–100 %.
-.adventure-ui__intro {
-  position: absolute;
-  inset: 0;
-  z-index: 40;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  pointer-events: none;
-  animation: adventure-intro-fade 1000ms linear calc(var(--intro-skip, 0ms) * -1) both;
-  &::before, &::after { position: absolute; top: 0; bottom: 0; width: 50%; content: ''; background: linear-gradient(#2a1c3a, #14102a); }
-  &::before { left: 0; animation: adventure-intro-left 1000ms ease-in-out calc(var(--intro-skip, 0ms) * -1) both; }
-  &::after { right: 0; animation: adventure-intro-right 1000ms ease-in-out calc(var(--intro-skip, 0ms) * -1) both; }
-  > b { position: relative; z-index: 1; font-size: 3rem; color: #fff; letter-spacing: 0.08em; text-shadow: 0 4px 0 #6a2fa0, 0 0 18px rgba(255, 220, 120, 0.8); animation: adventure-intro-text 1000ms ease-out calc(var(--intro-skip, 0ms) * -1) both; }
-}
-
-@keyframes adventure-intro-left { 0% { transform: translateX(-100%); } 25%, 78% { transform: none; } 100% { transform: translateX(-100%); } }
-@keyframes adventure-intro-right { 0% { transform: translateX(100%); } 25%, 78% { transform: none; } 100% { transform: translateX(100%); } }
-@keyframes adventure-intro-text { 0%, 22% { opacity: 0; transform: translateX(-60vw); } 40% { opacity: 1; transform: none; } 62% { transform: scale(1.1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translateX(40vw); } }
-@keyframes adventure-intro-fade { 0%, 98% { opacity: 1; } 100% { opacity: 0; } }
-
 // The fallen party (ANIM-105): the screen washes red-grey and the card sinks in slowly, then the title settles.
 @keyframes adventure-lose-wash { from { opacity: 0; } to { opacity: 1; } }
 @keyframes adventure-lose-fall { 0% { opacity: 0; filter: grayscale(1); transform: translateY(-30px); } 60% { opacity: 1; } 100% { opacity: 1; filter: grayscale(0.35); transform: none; } }

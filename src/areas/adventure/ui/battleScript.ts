@@ -207,10 +207,10 @@ export function stepScript(p: Readonly<PlayingStep>, sides: ReadonlyMap<string, 
     }
   }
   if (p.enter) {
-    let i = 0;
+    const nth = { ally: 0, enemy: 0 };
     for (const [id, side] of sides) {
       const acts = actionScript(side === 'ally' ? 'enter_ally' : 'enter_enemy');
-      run(c, acts, -ENTER_MS + (side === 'ally' ? 0 : 300) + (i++ % 4) * (side === 'ally' ? 90 : 110), 1, id, [], neutral);
+      run(c, acts, -ENTER_MS + (side === 'ally' ? 0 : 60) + (nth[side]++ % 4) * 90, 1, id, [], neutral);
     }
   }
   out.cues.sort((x, y) => x.at - y.at);

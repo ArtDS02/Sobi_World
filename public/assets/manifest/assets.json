@@ -1748,7 +1748,10 @@
     {
       "id": "prop_fountain",
       "status": "production",
-      "asset": "props/prop_fountain.png"
+      "asset": "props/prop_fountain.png",
+      "seasons": {
+        "winter": "props/prop_fountain_winter.png"
+      }
     },
     {
       "id": "prop_bench_wood",
@@ -3064,47 +3067,79 @@
     {
       "id": "prop_plaza_tree_round",
       "status": "production",
-      "asset": "props/prop_plaza_tree_round.png"
+      "asset": "props/prop_plaza_tree_round.png",
+      "seasons": {
+        "autumn": "props/prop_plaza_tree_round_autumn.png",
+        "winter": "props/prop_plaza_tree_round_winter.png"
+      }
     },
     {
       "id": "prop_plaza_tree_pine",
       "status": "production",
-      "asset": "props/prop_plaza_tree_pine.png"
+      "asset": "props/prop_plaza_tree_pine.png",
+      "seasons": {
+        "autumn": "props/prop_plaza_tree_pine_autumn.png",
+        "winter": "props/prop_plaza_tree_pine_winter.png"
+      }
     },
     {
       "id": "prop_plaza_bush",
       "status": "production",
-      "asset": "props/prop_plaza_bush.png"
+      "asset": "props/prop_plaza_bush.png",
+      "seasons": {
+        "autumn": "props/prop_plaza_bush_autumn.png",
+        "winter": "props/prop_plaza_bush_winter.png"
+      }
     },
     {
       "id": "prop_plaza_flowerbed",
       "status": "production",
-      "asset": "props/prop_plaza_flowerbed.png"
+      "asset": "props/prop_plaza_flowerbed.png",
+      "seasons": {
+        "autumn": "props/prop_plaza_flowerbed_autumn.png",
+        "winter": "props/prop_plaza_flowerbed_winter.png"
+      }
     },
     {
       "id": "prop_plaza_lamp",
       "status": "production",
-      "asset": "props/prop_plaza_lamp.png"
+      "asset": "props/prop_plaza_lamp.png",
+      "seasons": {
+        "winter": "props/prop_plaza_lamp_winter.png"
+      }
     },
     {
       "id": "prop_plaza_bench",
       "status": "production",
-      "asset": "props/prop_plaza_bench.png"
+      "asset": "props/prop_plaza_bench.png",
+      "seasons": {
+        "winter": "props/prop_plaza_bench_winter.png"
+      }
     },
     {
       "id": "prop_plaza_planter",
       "status": "production",
-      "asset": "props/prop_plaza_planter.png"
+      "asset": "props/prop_plaza_planter.png",
+      "seasons": {
+        "autumn": "props/prop_plaza_planter_autumn.png",
+        "winter": "props/prop_plaza_planter_winter.png"
+      }
     },
     {
       "id": "prop_plaza_rock",
       "status": "production",
-      "asset": "props/prop_plaza_rock.png"
+      "asset": "props/prop_plaza_rock.png",
+      "seasons": {
+        "winter": "props/prop_plaza_rock_winter.png"
+      }
     },
     {
       "id": "prop_plaza_sign",
       "status": "production",
-      "asset": "props/prop_plaza_sign.png"
+      "asset": "props/prop_plaza_sign.png",
+      "seasons": {
+        "winter": "props/prop_plaza_sign_winter.png"
+      }
     },
     {
       "id": "prop_world_logo",
@@ -30317,32 +30352,53 @@
     {
       "id": "prop_garden_gate",
       "status": "production",
-      "asset": "buildings/prop_garden_gate.png"
+      "asset": "buildings/prop_garden_gate.png",
+      "seasons": {
+        "autumn": "buildings/prop_garden_gate_autumn.png",
+        "winter": "buildings/prop_garden_gate_winter.png"
+      }
     },
     {
       "id": "prop_sea_dock",
       "status": "production",
-      "asset": "buildings/prop_sea_dock.png"
+      "asset": "buildings/prop_sea_dock.png",
+      "seasons": {
+        "winter": "buildings/prop_sea_dock_winter.png"
+      }
     },
     {
       "id": "prop_sky_tree",
       "status": "production",
-      "asset": "buildings/prop_sky_tree.png"
+      "asset": "buildings/prop_sky_tree.png",
+      "seasons": {
+        "autumn": "buildings/prop_sky_tree_autumn.png",
+        "winter": "buildings/prop_sky_tree_winter.png"
+      }
     },
     {
       "id": "prop_portal_gate",
       "status": "production",
-      "asset": "buildings/prop_portal_gate.png"
+      "asset": "buildings/prop_portal_gate.png",
+      "seasons": {
+        "winter": "buildings/prop_portal_gate_winter.png"
+      }
     },
     {
       "id": "prop_farm_yard",
       "status": "production",
-      "asset": "buildings/prop_farm_yard.png"
+      "asset": "buildings/prop_farm_yard.png",
+      "seasons": {
+        "autumn": "buildings/prop_farm_yard_autumn.png",
+        "winter": "buildings/prop_farm_yard_winter.png"
+      }
     },
     {
       "id": "prop_main_house",
       "status": "production",
-      "asset": "buildings/prop_main_house.png"
+      "asset": "buildings/prop_main_house.png",
+      "seasons": {
+        "winter": "buildings/prop_main_house_winter.png"
+      }
     },
     {
       "id": "bld_sprinkler",
@@ -31275,7 +31331,11 @@
     {
       "id": "bg_plaza",
       "status": "production",
-      "asset": "environment/bg_plaza.png"
+      "asset": "environment/bg_plaza.png",
+      "seasons": {
+        "autumn": "environment/bg_plaza_autumn.png",
+        "winter": "environment/bg_plaza_winter.png"
+      }
     },
     {
       "id": "bg_loading_world",
@@ -31441,6 +31501,11 @@
       "status": "production",
       "asset": "environment/adv_tile_ruins_water.png",
       "tile": true
+    },
+    {
+      "id": "ui_adv_world_areas",
+      "status": "production",
+      "asset": "environment/ui_adv_world_areas.webp"
     },
     {
       "id": "bg_battle_darklamp",
@@ -31653,6 +31718,21 @@
       "id": "ui_icon_star",
       "status": "production",
       "asset": "ui/ui_icon_star.png"
+    },
+    {
+      "id": "ui_icon_sound_on",
+      "status": "production",
+      "asset": "ui/ui_icon_sound_on.png"
+    },
+    {
+      "id": "ui_icon_sound_off",
+      "status": "production",
+      "asset": "ui/ui_icon_sound_off.png"
+    },
+    {
+      "id": "ui_icon_music",
+      "status": "production",
+      "asset": "ui/ui_icon_music.png"
     },
     {
       "id": "ui_aqua_fish",

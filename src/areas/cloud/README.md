@@ -17,4 +17,4 @@ Nối với Area khác chỉ qua vật phẩm (`content/shared/items.json`): Hea
 
 ## Bậc nâng cấp tầng mây (decision 056)
 - `content/cloud/tiers.json` (5 bậc, giá, vật phẩm, cổng cấp, % bội thu; sửa ở Admin) · `logic/actions/buildings.ts` `upgradeTier` (xu qua sổ cái `CLOUD_TIER_UPGRADE` + vật phẩm, KN một lần) · `harvestFlowers` thêm "bội thu" theo bậc của tầng (`ctx.rng`; `simulate()` không đổi) · slice v3 `tierLevels` (thưa, vắng = bậc 1).
-- UI: dòng bậc + nút Nâng bậc trên banner tầng (`scene/cloudTierBar.ts`), hộp thoại chung `ui/components/tierUpgradeDialog.ts`, cảnh theo bậc `CLOUD_SCENERY` (`scene/cloudView.ts`).
+- UI: tên tầng và mũi tên đổi tầng ở viên thuốc giữa trên (`ui/cloudUi.ts`, kiểu Garden), thông báo tầng chưa mở (`scene/cloudTierNote.ts`), hộp thoại chung `ui/components/tierUpgradeDialog.ts`, cảnh theo bậc `CLOUD_SCENERY` (`scene/cloudView.ts`).

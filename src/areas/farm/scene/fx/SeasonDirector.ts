@@ -14,8 +14,6 @@ import { FALLBACK_PROP_KEY, seasonLoadList, seasonalTextureKey, textureKey } fro
 import { farmSeason } from '../state/seasonClock';
 import { SeasonFxLayer } from './SeasonFxLayer';
 import type { EffectsMode } from '../../../../systems/animation/rankAtmosphere';
-import type { WeatherId } from '../../../../systems/weather/weather';
-import { seasonSnowDamp } from '../../../../ui/live/skyLook';
 
 interface Tracked {
   id: string;
@@ -42,8 +40,6 @@ export class SeasonDirector {
     private readonly phase: () => DayPhase,
     /** The player's effects level (settings.effects): how many season particles show. */
     private readonly effects: () => EffectsMode = () => 'full',
-    /** The weather of the day (the sky overlay draws it): winter snow thins while it snows too (fx-polish U2b). */
-    private readonly weather: () => WeatherId | null = () => null,
   ) {
     // FX anchors = the tracked placements (spring trees, the well, the barn …), by display bounds.
     const anchors = () =>
@@ -97,17 +93,13 @@ export class SeasonDirector {
     this.scene.load.start();
   }
 
-  forceGust() {
-    this.fx.forceGust();
-  }
-
   setReduceMotion(off: boolean) {
     this.fx.setHidden(off);
   }
 
   tick(time: number) {
     // The day / night phase can change between season polls (clock, admin preview): a cheap key check.
-    this.fx.setLevel(this.effects(), seasonSnowDamp(this.season, this.weather()));
+    this.fx.setLevel(this.effects());
     if (this.season) this.fx.set(this.season, this.phase());
     this.fx.update(time);
   }

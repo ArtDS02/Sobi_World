@@ -40,7 +40,7 @@
       "id": "loi_duong",
       "nameVi": "Dòng Lôi Dương",
       "guardianVi": "Lôi Dương – Heo Sừng Gọi Sấm",
-      "descVi": "Hậu duệ của Guardian thức tỉnh đầu tiên: nhanh, sấm sét lan khắp trận.",
+      "descVi": "Hậu duệ của Thủ hộ thức tỉnh đầu tiên: nhanh, sấm sét lan khắp trận.",
       "element": "LIGHTNING",
       "unique": ["skill_ld_thunder_strike", "skill_ld_swift_bolt", "skill_ld_chain", "skill_ld_call_thunder"],
       "ultimate": "skill_ult_ld"

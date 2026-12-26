@@ -1,6 +1,6 @@
 // Audio player (spec §12): the 12 canonical keys resolved through manifest.audio (volume, loop).
 // One music track and one weather loop at a time (scene()), cross-faded when the place changes. Music plays while
-// settings.musicOn; effects and the weather loop while settings.sfxOn. A key without a file, a
+// settings.musicOn; effects while settings.sfxOn; the volume sliders scale each kind (and 0 stops its loop). A key without a file, a
 // failed load or a blocked play() is silence — never a thrown error, never a production log.
 import type { AssetRegistry } from '../../../../core/assets/registry';
 import { AUDIO_KEYS, type AudioKey } from '../../../../core/config/assetIds';
@@ -27,6 +27,8 @@ export interface AudioOptions {
   createClip: ClipFactory;
   /** Current toggles; null while there is no save yet (nothing plays). */
   settings: () => { musicOn: boolean; sfxOn: boolean } | null;
+  /** The volume sliders, 0..1 per kind of sound (core/settings/sound.ts); mutes included. Absent = full, and `settings` alone switches. */
+  gains?: () => { music: number; effects: number; ambience: number };
   /** Desktop shell: playback is allowed at launch. Web dev: wait for `unlock()` (first gesture). */
   unlocked: boolean;
   /** Dev builds log a failure once per key; production stays silent. */
@@ -71,7 +73,9 @@ export class AudioManager implements AudioPort {
   private readonly voices = new Map<AudioKey, Voice>();
   private wanted: Record<Bus, AudioKey | null> = { music: 'music_farm', ambience: null };
   private stopFade: (() => void) | null = null;
+  /** A story film is on: the loops fade to nothing (`duck` 1 … 0), stop, and come back the same way. */
   private hushed = false;
+  private duck = 1;
   private unlocked: boolean;
   private readonly warned = new Set<string>();
 
@@ -86,12 +90,14 @@ export class AudioManager implements AudioPort {
   play(key: AudioKey): boolean {
     const track = this.tracks.get(key);
     if (track?.loop || track?.kind === 'music') return false; // loops are driven by scene()
-    if (!this.unlocked || !this.opts.settings()?.sfxOn) return false;
+    const settings = this.opts.settings();
+    const gain = this.gain('effects');
+    if (!this.unlocked || !settings || (this.opts.gains ? gain <= 0 : !settings.sfxOn)) return false;
     if (!track) {
       this.warnOnce(key, `no file for ${key}`);
       return false;
     }
-    this.start(key, this.clip(key, track));
+    this.start(key, this.clip(key, track, gain));
     return true;
   }
 
@@ -112,28 +118,33 @@ export class AudioManager implements AudioPort {
   /** A story film has its own music: the loops rest until it ends. */
   hush(on: boolean): void {
     this.hushed = on;
+    if (!this.opts.every) this.duck = on ? 0 : 1;
     this.sync();
   }
 
   /** Starts, stops or cross-fades the loops to match the scene and the settings (call on every settings change). */
   sync(): void {
-    const settings = this.unlocked && !this.hushed ? this.opts.settings() : null;
-    const on: Record<Bus, boolean> = { music: !!settings?.musicOn, ambience: !!settings?.sfxOn };
-    let fading = false;
+    const settings = this.unlocked && !(this.hushed && this.duck <= 0) ? this.opts.settings() : null;
+    const on: Record<Bus, boolean> = {
+      music: !!settings && (this.opts.gains ? this.gain('music') > 0 : settings.musicOn),
+      ambience: !!settings && (this.opts.gains ? this.gain('ambience') > 0 : settings.sfxOn),
+    };
+    let fading = this.duck !== (this.hushed ? 0 : 1);
     for (const bus of ['music', 'ambience'] as const) {
       const key = on[bus] ? this.wanted[bus] : null;
-      // Switched off or hushed: at once. Only a change of place fades.
+      // Switched off: at once. A change of place and a hush fade.
       if (!on[bus]) for (const v of this.voices.values()) if (v.bus === bus) this.halt(v);
       const others = [...this.voices].some(([k, v]) => v.bus === bus && v.playing && k !== key);
       const voice = key ? this.voice(key, bus) : null;
       if (voice && !voice.playing) {
         voice.playing = true;
         voice.level = others && this.opts.every ? 0 : 1;
-        voice.clip.volume = voice.track.volume * voice.level;
+        this.tune(voice);
         this.start(key!, voice.clip);
       }
       for (const [k, v] of this.voices) {
         if (v.bus !== bus || !v.playing) continue;
+        this.tune(v); // a slider may have moved
         if (!this.opts.every) {
           if (k !== key) this.halt(v);
         } else if (v.level !== (k === key ? 1 : 0)) fading = true;
@@ -144,19 +155,34 @@ export class AudioManager implements AudioPort {
 
   private fadeStep(): void {
     const step = FADE_STEP_MS / CROSSFADE_MS;
-    let moving = false;
+    const rest = this.hushed ? 0 : 1;
+    this.duck = rest ? Math.min(1, this.duck + step) : Math.max(0, this.duck - step);
+    if (this.duck < 1e-6) this.duck = 0;
+    if (this.duck > 1 - 1e-6) this.duck = 1;
+    if (this.duck === 0) for (const v of this.voices.values()) this.halt(v);
+    let moving = this.duck !== rest;
     for (const [key, v] of this.voices) {
       if (!v.playing) continue;
       const goal = key === this.wanted[v.bus] ? 1 : 0;
       v.level = goal ? Math.min(1, v.level + step) : Math.max(0, v.level - step);
       if (v.level < 1e-6) this.halt(v);
-      else v.clip.volume = v.track.volume * v.level;
+      else this.tune(v);
       if (v.playing && v.level !== goal) moving = true;
     }
     if (!moving) {
       this.stopFade?.();
       this.stopFade = null;
     }
+  }
+
+  private gain(kind: Bus | 'effects'): number {
+    return this.opts.gains?.()[kind] ?? 1;
+  }
+
+  /** A loop's volume: its own, times where its fade stands, times the player's slider. */
+  private tune(v: Voice): void {
+    const volume = v.track.volume * v.level * this.duck * this.gain(v.bus);
+    if (v.clip.volume !== volume) v.clip.volume = volume;
   }
 
   private halt(v: Voice): void {
@@ -181,11 +207,11 @@ export class AudioManager implements AudioPort {
     return voice;
   }
 
-  private clip(key: AudioKey, track: AudioTrack): AudioClip | null {
+  private clip(key: AudioKey, track: AudioTrack, gain = 1): AudioClip | null {
     try {
       const clip = this.opts.createClip(track.url, track.loop);
       clip.loop = track.loop;
-      clip.volume = track.volume;
+      clip.volume = track.volume * gain;
       return clip;
     } catch {
       this.warnOnce(key, `cannot create ${key}`);

@@ -9,12 +9,14 @@ import { playSyringe } from '../../../ui/world/syringe';
 import type { WorldRect } from '../../../systems/layout/camera';
 import type { SceneState } from '../logic/derived';
 import type { AquariumFx } from './aquariumFx';
-import { AQUARIUM_VIEW, murkAlpha, type AquariumPlace } from './aquariumView';
+import { AQUARIUM_VIEW, type AquariumPlace } from './aquariumView';
 import { nextLeg, type Swimmer } from './fishSwim';
+import type { AquariumWater } from './water/AquariumWater';
+import { dirtOf } from './water/waterLook';
 
 export interface AquariumCareDeps {
   fx: AquariumFx;
-  murk: Phaser.GameObjects.Rectangle;
+  water: AquariumWater;
   swimmers: () => Iterable<Swimmer>;
   fish: (id: string) => Swimmer | undefined;
   place: () => AquariumPlace;
@@ -29,8 +31,8 @@ export class AquariumCare {
   private sickSeen = new Map<string, boolean>();
   /** Flying drones (each entry stops one). */
   private drones = new Set<() => void>();
-  /** The water drone is on its way: the murk stays as it was until it pours. */
-  murkHeld = false;
+  /** The water drone is on its way, or its wave crosses the tank: the dirt is theirs to change. */
+  dirtHeld = false;
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -61,7 +63,7 @@ export class AquariumCare {
     const before = this.lastWater;
     this.lastWater = state.water;
     if (before === null || state.water - before < 5 || calm) return;
-    this.waterByDrone(murkAlpha(before), murkAlpha(state.water));
+    this.waterByDrone(dirtOf(before), dirtOf(state.water));
   }
 
   /**
@@ -113,17 +115,15 @@ export class AquariumCare {
     });
   }
 
-  /** The water drone hovers at the left of the water and pours; the murk waits for it, then clears. */
+  /** The water drone hovers at the left of the water and pours; the dirt waits for it, then clears. */
   private waterByDrone(from: number, to: number) {
     const d = AQUARIUM_VIEW.drone;
     const w = this.d.place().water;
-    this.murkHeld = true;
-    this.d.murk.setAlpha(from);
+    this.dirtHeld = true;
+    this.d.water.setDirt(from);
     const x = w.left + (w.right - w.left) * AQUARIUM_VIEW.water.pourAt;
     this.fly(this.droneArt('water'), x, AQUARIUM_VIEW.water.pourMs, d.puffWater, (at) => {
-      this.murkHeld = false;
-      this.d.murk.setAlpha(to);
-      this.d.fx.changeWater(w, this.d.place().murk, this.d.murk, from, this.d.view(), at.y + d.size * 0.28);
+      this.d.fx.changeWater({ box: w, water: this.d.water, from, to, view: this.d.view(), pourTop: at.y + d.size * 0.28, done: () => (this.dirtHeld = false) });
       const { happyFactor, happyMs } = AQUARIUM_VIEW.water;
       for (const s of this.d.swimmers()) {
         s.hurry(this.scene.time.now, happyFactor, happyMs);
@@ -150,7 +150,7 @@ export class AquariumCare {
   calmDown() {
     for (const stop of [...this.drones]) stop();
     this.drones.clear();
-    this.murkHeld = false;
+    this.dirtHeld = false;
     this.d.fx.clear();
     this.lastWater = null;
     this.sickSeen.clear();

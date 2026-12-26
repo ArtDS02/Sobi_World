@@ -276,3 +276,9 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Quái cùng màu nền: đo khoảng cách màu quái và nền rồi mới thêm quầng sáng. Quầng phải mờ dần; viền gọn nét nhìn như hình dán.
 - Chỉnh màu cầu theo **số đo cạnh nền** (trung vị màu mặt cầu và gạch hai đầu), không theo mắt: hai kiểu mặt cầu lệch hai hướng ngược nhau.
 - Hình "lối mở" không đặt vật nằm giữa đường: vật chắn rẽ sang hai bên, lòng lối trống.
+
+### Ô chặn vô hình (chủ dự án chỉ ra, 2026-12-26)
+- Ô 40 px chặn cả ô dù tranh chỉ có viên đá ở góc, cầu bị chặn nửa mặt. Va chạm phải cắt theo tranh ở ô nhỏ (`walkGrid.py`).
+- Nền vẽ rộng hơn ô cổng, ô lính gác thì hai đầu là tường vô hình: chêm đá thật (`walkPlugs.json`) hoặc mọc tinh thể.
+- Lối phải rộng từ 40 px. Khe vừa khít 28–30 px thì phép đo bảo tới được mà người chơi kẹt.
+- Đo "tới được" bằng thân người (28 × 14 px), không bằng ô liền nhau: Đèo Núi từng nghẽn ở cổ hẹp dù ô vẫn nối.

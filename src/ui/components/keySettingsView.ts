@@ -3,6 +3,7 @@
 import { KEY_SLOTS, keyLabel, type Control } from '../../core/settings/keys';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
+import { group } from './group';
 import type { KeySettings } from '../world/keySettings';
 
 /** The controls that do something (decision 025: nobody walks, so the move and interact keys are kept in the settings but not shown). */
@@ -33,10 +34,9 @@ export function renderKeySettings(ctl: KeySettings): HTMLElement {
       on: { click: () => ctl.clear(control, slot) },
     });
   };
-  return el(
-    'section',
-    { class: 'settings__section keys', data: { section: 'keys' } },
-    el('h3', { class: 'settings__heading', text: vi.keys.title }),
+  return group(
+    vi.keys.title,
+    { cls: 'keys', data: { section: 'keys' }, picture: 'ui_hud_settings' },
     el('p', { class: 'settings__hint', text: vi.keys.hint }),
     el(
       'div',

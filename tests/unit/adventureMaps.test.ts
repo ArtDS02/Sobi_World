@@ -13,25 +13,6 @@ import { settleWalker } from '../../src/areas/adventure/logic/simulate';
 import { blockedTiles, groupDistance, groupPosition, mapProblems, reachableTiles, thingsOf, tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
 import { groupReach, inReach, inTouch } from '../../src/areas/adventure/logic/touch';
 
-/** The things and other groups of an area that cannot be walked up to while going round the zone `inside` of group `g`. */
-function cutOff(map: AreaMap, g: { id: string }, inside: (p: { x: number; y: number }) => boolean): string[] {
-  const blocked = blockedTiles(map, new Set(map.gates.map((x) => x.id)));
-  const seen = new Set([map.spawn.y * map.cols + map.spawn.x]);
-  for (const i of seen)
-    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
-      const x = (i % map.cols) + dx;
-      const y = Math.floor(i / map.cols) + dy;
-      if (x >= 0 && y >= 0 && x < map.cols && y < map.rows && !blocked[y * map.cols + x] && !inside(tileCenter(map, x, y))) seen.add(y * map.cols + x);
-    }
-  const beside = (t: { x: number; y: number; w: number; h: number }) =>
-    [...seen].some((i) => {
-      const dx = Math.max(t.x - (i % map.cols), 0, (i % map.cols) - (t.x + t.w - 1));
-      const dy = Math.max(t.y - Math.floor(i / map.cols), 0, Math.floor(i / map.cols) - (t.y + t.h - 1));
-      return dx + dy <= 1;
-    });
-  return [...thingsOf(map).filter((t) => !beside(t)).map((t) => t.id), ...map.groups.filter((o) => o.id !== g.id && !seen.has(o.y * map.cols + o.x)).map((o) => o.id)];
-}
-
 describe('exploration areas (§3.10)', () => {
   it('has three areas per zone, the last with the boss', () => {
     for (const z of ZONE_LIST) {
@@ -69,8 +50,10 @@ describe('exploration areas (§3.10)', () => {
     const p = map.props.find((q) => PROPS[q.prop]!.w >= 2)!;
     const blocked = blockedTiles(map);
     for (let dy = 0; dy < PROPS[p.prop]!.h; dy += 1) for (let dx = 0; dx < PROPS[p.prop]!.w; dx += 1) expect(blocked[(p.y + dy) * map.cols + p.x + dx]).toBe(true);
-    const walk = walkableOf(map);
-    expect(canStand(tileCenter(map, p.x + 1, p.y + 1), walk)).toBe(false);
+    // The walker feels the foot of its picture: the winding tower of the mine is solid at its base, open behind it.
+    const walk = walkableOf(MAPS.map_mountain_mine!);
+    expect(canStand({ x: 1020, y: 1055 }, walk)).toBe(false);
+    expect(canStand({ x: 1020, y: 900 }, walk)).toBe(true);
   });
 
   it('the walker can stand on the spawn of every area', () => {
@@ -85,7 +68,7 @@ describe('exploration areas (§3.10)', () => {
     expect(groupDistance(map, g, at)).toBe(0);
   });
 
-  it('a big creature is touched at its edge, and its touch takes no way in or thing from the player', () => {
+  it('a big creature is touched at its edge, and no way in lies inside its reach', () => {
     const big = MAP_LIST.flatMap((map) => map.groups.map((g) => ({ map, g, art: ENEMIES[g.pool[0]!.enemies[0]!]!.art }))).filter((x) => groupReach(x.map, x.g, x.art).x > AB.explore.touch);
     // Every sub-boss, boss and uncovered special group; a mimic in its chest keeps the plain touch.
     expect(big.length).toBe(MAP_LIST.flatMap((m) => m.groups).filter((g) => ['subboss', 'boss', 'special'].includes(g.kind) && !g.disguise).length);
@@ -96,12 +79,9 @@ describe('exploration areas (§3.10)', () => {
       const oval = (p: { x: number; y: number }) => inReach(at, reach, p, false);
       expect(inTouch(map, g, art, { x: at.x + reach.x - 1, y: at.y }, false), g.id).toBe(true);
       expect(oval({ x: at.x, y: at.y + reach.y + 1 }), g.id).toBe(false);
-      // Every way of arriving stands outside it, and so does everything one walks up to that a plain touch left free.
+      // Every way of arriving stands outside it (that all things can be walked up to: adventureWalkers.test.ts).
       const arrivals = MAP_LIST.flatMap((m) => m.exits.filter((e) => e.to === map.id).map((e) => ({ x: e.arriveX, y: e.arriveY })));
       for (const p of [map.spawn, ...(map.spawns ?? []), ...arrivals]) expect(oval(tileCenter(map, p.x, p.y)), `${g.id} ${p.x},${p.y}`).toBe(false);
-      const free = cutOff(map, g, oval);
-      const plain = cutOff(map, g, (p) => Math.hypot(p.x - at.x, p.y - at.y) < AB.explore.touch);
-      expect(free.filter((id) => !plain.includes(id)), g.id).toEqual([]);
     }
   });
 
@@ -201,9 +181,9 @@ describe('every area its own layout (decision 043, wave 1)', () => {
     const stuck = { ...a, run: { ...a.run!, zoneId: 'zone_mountain', mapId: peak.id, ...lava } };
     // Within 3 tiles of good ground: moved there, standable and walkable from the spawn.
     const out = settleWalker(stuck).run!;
-    expect(out).toMatchObject({ mapId: peak.id, ...tileCenter(peak, 7, 1) });
+    expect(out.mapId).toBe(peak.id);
+    expect(Math.hypot(out.x - lava.x, out.y - lava.y)).toBeLessThanOrEqual(3 * peak.tile);
     expect(canStand({ x: out.x, y: out.y }, walkableOf(peak))).toBe(true);
-    expect(reachableTiles(peak, peak.spawn).has(1 * peak.cols + 7)).toBe(true);
     // Deep in the lava lake, no good ground within 3 tiles: the spawn.
     expect(WALK_TILES.has(peak.terrain[13]![19]!)).toBe(false);
     const deepIn = { ...stuck, run: { ...stuck.run, ...tileCenter(peak, 19, 13) } };

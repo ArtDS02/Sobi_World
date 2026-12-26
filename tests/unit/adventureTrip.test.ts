@@ -1,11 +1,13 @@
 // Adventure V2 trips (decision 037, spec §2–§3, §16): starting at the entrance or a lit portal, walking on the grid, using things within
 // reach (treasure chest once per save, gates that need an element, springs once per trip), touching a group starts a battle, the area's
-// guardian lights its portal, the boss clears the zone (SP the first time), fleeing, exits, portals, going home, losing, the quick trip,
+// boss lights its portal and clears the zone (SP the first time), fleeing, exits, portals, going home, losing, the quick trip,
 // and that a saved trip plays on the same way.
 import { describe, expect, it } from 'vitest';
 import { engage, flee, interact, moveTo, returnToCamp, startRun, sweepZone, takeExit, travel } from '../../src/areas/adventure/logic/actions/run';
 import { AB, MAPS } from '../../src/areas/adventure/logic/config/content';
-import { tileCenter } from '../../src/areas/adventure/logic/maps';
+import { canStartAt, portalLit } from '../../src/areas/adventure/logic/actions/trip';
+import { keeperOf } from '../../src/areas/adventure/logic/keeper';
+import { distanceToThing, thingsOf, tileCenter } from '../../src/areas/adventure/logic/maps';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
 import type { WorldSave } from '../../src/core/save/world';
 import { T0, adventureWorld, ctxAt, err, fight, keys, ok, squad, standBy, strong, walkTrip } from './adventureKit';
@@ -68,7 +70,7 @@ describe('battles on the map', () => {
     expect(adventureOf(w).run!.defeated).toContain(`${F1.id}/${g.id}`);
     expect(err(engage(w, { ...tileCenter(F1, g.x, g.y), groupId: g.id }, ctxAt(T0)))).toBe('ALREADY_OPENED');
   });
-  it('the guardian can be fled too (decision 063): it stays unbeaten; beating it lights the portal', () => {
+  it('the guardian can be fled too (decision 063): it stays unbeaten; beating it lights no portal (1.1: only a boss keeps one)', () => {
     let w = start(strong(adventureWorld()));
     const g = F1.groups.find((x) => x.kind === 'elite')!;
     w = ok(engage(w, { ...tileCenter(F1, g.x, g.y), groupId: g.id }, ctxAt(T0)));
@@ -76,18 +78,21 @@ describe('battles on the map', () => {
     expect(adventureOf(fled).run).toMatchObject({ phase: 'explore', graceUntil: T0 + AB.explore.graceMs });
     expect(adventureOf(fled).run!.defeated).not.toContain(`${F1.id}/${g.id}`);
     w = fight(w);
-    expect(adventureOf(w).activePortals).toContain(F1.id);
+    expect(adventureOf(w).beaten).toContain(`${F1.id}/${g.id}`);
+    expect(portalLit(w, adventureOf(w), F1.id)).toBe(false);
   });
 });
 
 describe('a whole trip', () => {
-  it('a strong team beats the forest: the zone is cleared, every portal lit, SP for the first time, a win', () => {
+  it('a strong team beats the forest: the zone is cleared, the portal of its boss lit, SP for the first time, a win', () => {
     let w = start(strong(adventureWorld(), 14));
     w = walkTrip(w);
     const a = adventureOf(w);
     expect(a.run!.result).toBe('win');
     expect(a.cleared.zone_forest).toBe(1);
-    expect(a.activePortals).toEqual(expect.arrayContaining(['map_forest_edge', 'map_forest_deep', 'map_forest_heart']));
+    expect(portalLit(w, a, 'map_forest_heart')).toBe(true);
+    expect(canStartAt(w, a, 'map_forest_edge') && canStartAt(w, a, 'map_forest_heart')).toBe(true);
+    expect(canStartAt(w, a, 'map_forest_deep')).toBe(false);
     expect(a.fighters[squad[0]!.key]!.sp).toBeGreaterThanOrEqual(AB.sp.bossFirstClear);
     expect(a.fighters[squad[0]!.key]!.bossClears).toEqual(['zone_forest']);
     expect(Object.keys(a.pending).length).toBeGreaterThan(0);
@@ -110,8 +115,17 @@ describe('a whole trip', () => {
     w = start(w, 'zone_forest', 'map_forest_heart');
     expect(adventureOf(w).run!.mapId).toBe('map_forest_heart');
     const heart = MAPS.map_forest_heart!;
-    w = ok(travel(w, { ...tileCenter(heart, heart.spawn.x, heart.spawn.y), to: 'map_forest_edge' }, ctxAt(T0)));
-    expect(adventureOf(w).run!.mapId).toBe('map_forest_edge');
+    // The trip began at the lit portal, in front of it; from there one may go to another lit portal only.
+    const at = { x: adventureOf(w).run!.x, y: adventureOf(w).run!.y };
+    expect(distanceToThing(heart, at, thingsOf(heart).find((t) => t.kind === 'portal')!)).toBeLessThanOrEqual(AB.explore.reach);
+    expect(err(travel(w, { ...at, to: 'map_forest_edge' }, ctxAt(T0)))).toBe('PORTAL_INACTIVE');
+    const falls = MAPS.map_forest_falls!;
+    const both = withAdventure(w, { ...adventureOf(w), beaten: [...adventureOf(w).beaten, `${falls.id}/${keeperOf(falls)!.id}`] });
+    const there = ok(travel(both, { ...at, to: falls.id }, ctxAt(T0)));
+    const run = adventureOf(there).run!;
+    expect(run).toMatchObject({ mapId: falls.id, phase: 'explore' });
+    expect(distanceToThing(falls, run, thingsOf(falls).find((t) => t.kind === 'portal')!)).toBeLessThanOrEqual(AB.explore.reach);
+    w = start(withAdventure(w, { ...adventureOf(w), run: null }));
     const exit = F1.exits[0]!;
     w = ok(takeExit(w, { ...standBy(w, F1.id, exit.id), exitId: exit.id }, ctxAt(T0)));
     expect(adventureOf(w).run!.mapId).toBe('map_forest_deep');

@@ -188,7 +188,6 @@ const SCENES: Scene[] = [
   farm('F3', 'season=summer&phase=night&weather=sunny'),
   farm('F4', 'season=autumn&phase=afternoon&weather=sunny'),
   farm('F5', 'season=winter&phase=day&weather=sunny'),
-  farm('F5_gust', 'season=winter&phase=day&weather=sunny', { act: async (p) => void (await p.evaluate("window.__sobiFx.play('call:farm@forceGust')")) }),
   { id: 'D1', unit: 'U2', area: 'farm', query: 'season=spring&phase=night&weather=sunny', variants: { light: VAR.light } },
   { id: 'D2', unit: 'U2', area: 'farm', query: 'season=spring&phase=dawn&weather=sunny' },
   { id: 'W1', unit: 'U2', area: 'farm', query: 'season=spring&phase=day&weather=rainy', variants: VAR },

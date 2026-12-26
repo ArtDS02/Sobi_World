@@ -298,10 +298,19 @@ describe('AudioManager: the loops of a place', () => {
     r.audio.sync();
     expect(r.clips.get('amb_rain')!.playing).toBe(false);
     r.settings.musicOn = r.settings.sfxOn = true;
+    // A film: the loops fade away and come back, they are not cut.
+    const loud = r.clips.get('music_plaza')!.volume;
     r.audio.hush(true);
+    r.run(500);
+    expect(r.clips.get('music_plaza')!.volume).toBeGreaterThan(0);
+    expect(r.clips.get('music_plaza')!.volume).toBeLessThan(loud);
+    r.run(600);
     expect([...r.clips.values()].some((c) => c.playing)).toBe(false);
     r.audio.hush(false);
     expect([...r.clips.values()].every((c) => c.playing)).toBe(true);
+    expect(r.clips.get('music_plaza')!.volume).toBeLessThan(loud);
+    r.run(1100);
+    expect(r.clips.get('music_plaza')!.volume).toBeCloseTo(loud);
   });
 
   it('a loop is never played as an effect, and a missing track is silence', () => {
