@@ -457,9 +457,3 @@ $sign-edge: #8a5a2b;
 
 // The weather chips sit under the plaza's taller profile card.
 .sky[data-place='plaza'] .sky__chips { top: 4.6rem; }
-
-.menu-screen {
-  display: grid;
-  gap: $sp-2;
-  &__item { width: 100%; }
-}

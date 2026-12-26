@@ -2,6 +2,7 @@
 // app implements it (src/app/start.ts); scenes never reach the store or the DOM themselves, so a scene stays a drawing.
 import type { Control } from '../../core/settings/keys';
 import type { SkyScope } from '../live/skyLook';
+import type { EnvState } from './env/envState';
 
 /** The key hint shown near an object: the key (a control) and what it does or why it does not. */
 export interface WorldPrompt {
@@ -25,6 +26,8 @@ export interface WorldHost {
   reduceMotion(): boolean;
   /** The effects intensity the player chose (decision 057, B8): how much light and how many particles to show. */
   effects(): 'off' | 'light' | 'full';
+  /** Season, weather and light of the hour, for the environment kit (ui/world/env). */
+  env(): EnvState;
   /** A panel or dialog covers the world: clicks on the world are left alone. */
   paused(): boolean;
   /** An interaction that did nothing (a closed door): the error feedback. */

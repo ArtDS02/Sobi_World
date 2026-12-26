@@ -13,7 +13,7 @@ import { withSynergies } from '../bonds';
 import { tileCenter } from '../maps';
 import type { AdventureState, RunMember } from '../state';
 import { countOf, put, runAdventure, take, type AdventureResult } from './kit';
-import { freshRun, portalLit, zoneOpen } from './trip';
+import { canStartAt, freshRun, openedGates, portalArrival, zoneOpen } from './trip';
 
 export interface PartyArgs {
   keys: string[];
@@ -62,10 +62,10 @@ export function startRun(world: WorldSave, args: PartyArgs & { zoneId: string; m
     const mapId = args.mapId ?? zone.maps[0]!;
     const map = MAPS[mapId];
     if (!map || map.zoneId !== zone.id) return { ok: false, error: 'INVALID_REQUEST' };
-    if (!portalLit(w, a, mapId)) return { ok: false, error: 'PORTAL_INACTIVE' };
+    if (!canStartAt(w, a, mapId)) return { ok: false, error: 'PORTAL_INACTIVE' };
     const party = chargeParty(w, a, args, ctx);
     if (!party.ok) return party;
-    const at = tileCenter(map, map.spawn.x, map.spawn.y);
+    const at = mapId === zone.maps[0] ? tileCenter(map, map.spawn.x, map.spawn.y) : portalArrival(map, openedGates(a));
     const run = freshRun({ zoneId: zone.id, mapId, x: at.x, y: at.y, seed: Math.floor(ctx.rng.next() * 2 ** 31), team: party.team, prep: party.prep, startedAt: ctx.now });
     return { ok: true, world: put(party.world, { ...a, fighters: party.fighters, run }), events: [{ type: 'ADVENTURE_RUN_STARTED', zoneId: zone.id, team: args.keys, prep: party.prep }] };
   });

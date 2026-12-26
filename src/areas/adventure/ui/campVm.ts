@@ -11,8 +11,8 @@ import { vi } from '../../../i18n/vi';
 import type { Element } from '../../../systems/combat/types';
 import { startRun } from '../logic/actions/start';
 import { sweepZone } from '../logic/actions/sweep';
-import { portalLit } from '../logic/actions/trip';
-import { AB, ELEMENT_CHART, ENEMIES, MAPS, PREP_ITEMS, SKILLS, ZONE_LIST, ZONES, identityOf } from '../logic/config/content';
+import { canStartAt } from '../logic/actions/trip';
+import { AB, ELEMENT_CHART, ENEMIES, MAPS, PREP_ITEMS, SKILLS, ZONE_LIST, ZONES, identityOf, zoneAreas } from '../logic/config/content';
 import { zoneDiscovery } from '../logic/progress';
 import { adventureOf } from '../logic/save/lens';
 import { fighterCardVm, type FighterCardVm } from './fighterVm';
@@ -41,6 +41,8 @@ export function hudVm(world: WorldSave): HudVm {
 export interface StartPointVm {
   mapId: string;
   label: string;
+  /** The area's own name. */
+  place: string;
 }
 
 export interface ZoneCardVm {
@@ -88,9 +90,9 @@ export function zoneCards(world: WorldSave): ZoneCardVm[] {
       levels: t(vi.adventure.camp.levels, { from: z.levels[0], to: z.levels[1] }),
       foes: t(vi.adventure.camp.foes, { elements: foeElements.map(elementLabel).join(' ') }),
       foeElements,
-      starts: z.maps
-        .filter((m) => portalLit(world, a, m))
-        .map((m, i) => ({ mapId: m, label: t(i === 0 && m === z.maps[0] ? vi.adventure.camp.entrance : vi.adventure.camp.portal, { map: MAPS[m]!.nameVi }) })),
+      starts: zoneAreas(z)
+        .filter((m) => canStartAt(world, a, m))
+        .map((m, i) => ({ mapId: m, place: MAPS[m]!.nameVi, label: t(i === 0 && m === z.maps[0] ? vi.adventure.camp.entrance : vi.adventure.camp.portal, { map: MAPS[m]!.nameVi }) })),
       hasDoom: enemies.some((e) => [...e.skills, ...e.phases.flatMap((p) => p.addSkills)].some((s) => SKILLS[s]?.effects.some((x) => x.kind === 'status' && x.status === 'doom'))),
     };
   });
@@ -100,21 +102,16 @@ export interface PrepVm {
   itemId: string;
   name: string;
   effect: string;
+  /** The effect in a word or two, for the tile. */
+  short: string;
   have: number;
 }
 
 export function prepVms(world: WorldSave): PrepVm[] {
-  return Object.values(PREP_ITEMS).map((p) => ({
-    itemId: p.itemId,
-    name: nameOfItem(p.itemId),
-    effect: [
-      ...Object.entries(p.shares).map(([k, v]) => `+${pct(v ?? 0)}% ${vi.adventure.stat[k as keyof typeof vi.adventure.stat]}`),
-      bonusText(p.flat),
-    ]
-      .filter(Boolean)
-      .join(', '),
-    have: world.inventory.items[p.itemId] ?? 0,
-  }));
+  return Object.values(PREP_ITEMS).map((p) => {
+    const effect = [...Object.entries(p.shares).map(([k, v]) => `+${pct(v ?? 0)}% ${vi.adventure.stat[k as keyof typeof vi.adventure.stat]}`), bonusText(p.flat)].filter(Boolean).join(', ');
+    return { itemId: p.itemId, name: nameOfItem(p.itemId), effect, short: effect.split(', ')[0] ?? '', have: world.inventory.items[p.itemId] ?? 0 };
+  });
 }
 
 export interface FormationVm {
@@ -122,6 +119,8 @@ export interface FormationVm {
   label: string;
   names: string;
   keys: string[];
+  /** The portraits of the companions in it. */
+  arts: string[];
   usable: boolean;
 }
 
@@ -153,7 +152,7 @@ export function campVm(world: WorldSave, roster: readonly RosterEntry[], now: nu
     loot: lootCount > 0 ? { label: t(vi.adventure.camp.collectLoot, { count: lootCount }), reason: errorText(probe(world, run.loot, now)), count: lootCount } : null,
     formations: Array.from({ length: AB.team.formations }, (_, i) => {
       const keys = (a.formations[i]?.keys ?? []).filter((k) => fighters.some((f) => f.key === k));
-      return { index: i, label: t(vi.adventure.camp.formationN, { n: i + 1 }), names: keys.length > 0 ? keys.map((k) => names.get(k) ?? k).join(', ') : vi.adventure.camp.formationEmpty, keys, usable: keys.length > 0 };
+      return { index: i, label: t(vi.adventure.camp.formationN, { n: i + 1 }), names: keys.length > 0 ? keys.map((k) => names.get(k) ?? k).join(', ') : vi.adventure.camp.formationEmpty, keys, arts: keys.flatMap((k) => fighters.find((f) => f.key === k)?.art ?? []), usable: keys.length > 0 };
     }),
     leader: a.leader,
   };

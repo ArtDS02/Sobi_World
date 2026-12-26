@@ -133,7 +133,7 @@
         {
           "id": "release",
           "titleVi": "Thả cá vào bể",
-          "textVi": "Cá câu được nằm trong túi. Thả vào bể để nuôi lớn (cá nuôi lớn bán được giá hơn nhiều), hoặc bán luôn, hoặc giữ cho đơn hàng và Codex."
+          "textVi": "Cá câu được nằm trong túi. Thả vào bể để nuôi lớn (cá nuôi lớn bán được giá hơn nhiều), hoặc bán luôn, hoặc giữ cho đơn hàng và Bộ sưu tập."
         },
         {
           "id": "scales",
@@ -162,7 +162,7 @@
         {
           "id": "flowers",
           "titleVi": "Hoa thường và hoa hiếm",
-          "textVi": "Hoa thường (Cúc Mây, Bồ Công Anh) lớn nhanh và dễ bán. Hoa hiếm (Hồng Cầu Vồng, Lan Sao) lớn chậm, sản lượng ít nhưng là nguyên liệu quý cho potion và cho việc lai giống."
+          "textVi": "Hoa thường (Cúc Mây, Bồ Công Anh) lớn nhanh và dễ bán. Hoa hiếm (Hồng Cầu Vồng, Lan Sao) lớn chậm, sản lượng ít nhưng là nguyên liệu quý để nấu thuốc và cho việc lai giống."
         },
         {
           "id": "night",
@@ -171,8 +171,8 @@
         },
         {
           "id": "potions",
-          "titleVi": "Nấu potion",
-          "textVi": "Vạc ở góc vườn nấu potion từ hoa và Nước tinh khiết. Healing Potion chữa heo hay cá đang ốm (cả khi nguy kịch) và nâng tâm trạng. Potion Vui Vẻ chỉ nâng tâm trạng. Potion Chiến Đấu để dành cho chuyến phiêu lưu sau này."
+          "titleVi": "Nấu thuốc",
+          "textVi": "Vạc ở góc vườn nấu thuốc từ hoa và Nước tinh khiết. Thuốc Hồi Phục chữa heo hay cá đang ốm (cả khi nguy kịch) và nâng tâm trạng. Thuốc Vui Vẻ chỉ nâng tâm trạng. Thuốc Chiến Đấu để dành cho chuyến phiêu lưu sau này."
         },
         {
           "id": "mutation",

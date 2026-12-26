@@ -8614,15 +8614,12 @@
       }
     ],
     "enter_ally": [
-      { "do": "move", "at": 0, "who": "actor", "dur": 420, "move": "appear", "x": -160, "y": -60 },
-      { "do": "move", "at": 420, "who": "actor", "dur": 160, "move": "squash", "scale": 0.85 },
-      { "do": "strip", "at": 400, "who": "actor", "img": "fx_poof", "spot": "feet", "size": 0.6, "y": -10 }
+      { "do": "move", "at": 60, "who": "actor", "dur": 620, "move": "appear", "x": -230 },
+      { "do": "move", "at": 680, "who": "actor", "dur": 180, "move": "squash", "scale": 0.93 }
     ],
     "enter_enemy": [
-      { "do": "strip", "at": 0, "who": "actor", "img": "fx_poof", "size": 1.1, "tint": "#5a3a7a" },
-      { "do": "move", "at": 120, "who": "actor", "dur": 260, "move": "appear", "scale": 0.6 },
-      { "do": "move", "at": 380, "who": "actor", "dur": 160, "move": "puff_up", "scale": 1.08 },
-      { "do": "move", "at": 540, "who": "actor", "dur": 200, "move": "shake", "x": 3 }
+      { "do": "move", "at": 140, "who": "actor", "dur": 640, "move": "appear", "x": -230 },
+      { "do": "move", "at": 780, "who": "actor", "dur": 200, "move": "puff_up", "scale": 1.05 }
     ],
     "boss_phase": [
       { "do": "tint", "at": 0, "who": "field", "dur": 600, "color": "#200818", "alpha": 0.35, "fade": 150 },

@@ -14,6 +14,7 @@ import { WORLD_LEVELS } from '../../src/core/config/progression';
 import { worldXp } from '../../src/core/progression/levels';
 import { parseSave } from '../../src/core/save/migrate';
 import type { WorldSave, WorldTransaction } from '../../src/core/save/world';
+import { keeperOf } from '../../src/areas/adventure/logic/keeper';
 import { ADVENTURE_AREA_ID, AB, MAP_LIST, ZONE_LIST, identityOf } from '../../src/areas/adventure/logic/config/content';
 import { newFighter } from '../../src/areas/adventure/logic/fighters';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
@@ -143,7 +144,8 @@ world = withAdventure(world, {
   fighters,
   run: null,
   cleared: Object.fromEntries(ZONE_LIST.map((z) => [z.id, Math.max(1, adv.cleared[z.id] ?? 0)])),
-  activePortals: [...new Set([...adv.activePortals, ...MAP_LIST.map((m) => m.id)])],
+  // Every boss that keeps a portal has fallen, so every portal is lit.
+  beaten: [...new Set([...adv.beaten, ...MAP_LIST.flatMap((m) => (m.portal ? [`${m.id}/${keeperOf(m)!.id}`] : []))])],
 });
 
 const json = JSON.stringify(world);

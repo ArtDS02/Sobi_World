@@ -1,0 +1,14 @@
+// The mist between the game and a film or a fight (ui/components/mistTransition). Owns `.mist`.
+.mist {
+  position: fixed;
+  inset: 0;
+  z-index: 108; // over a story film, under the loading screen
+  overflow: hidden;
+  touch-action: none;
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}

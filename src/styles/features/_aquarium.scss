@@ -29,6 +29,39 @@
 .aquarium-ui {
   &__hud, &__inner { display: contents; }
 
+  // The name of the place (one per tank level) at the top centre, like the Garden's zone switcher; it opens the tank card.
+  &__place {
+    position: absolute;
+    top: $sp-2;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: baseline;
+    gap: $sp-2;
+    max-width: 17rem;
+    height: 2.4rem;
+    padding: 0 $sp-4;
+    font: inherit;
+    line-height: calc(2.4rem - 6px);
+    color: #4a3a7a;
+    white-space: nowrap;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.94);
+    border: 3px solid $pz-violet-rim;
+    border-radius: 999px;
+    box-shadow: 0 3px 0 rgba(70, 72, 160, 0.2), 0 6px 14px rgba(70, 72, 160, 0.14);
+    pointer-events: auto;
+    transition: filter $dur-fast ease-out;
+
+    small { font-size: $fs-xs; font-weight: $fw-bold; opacity: 0.75; }
+    b { overflow: hidden; font-size: $fs-sm; text-overflow: ellipsis; }
+    &:hover { filter: brightness(1.04); }
+    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
+    @include mq(lg) { height: 2.7rem; line-height: calc(2.7rem - 6px); b { font-size: $fs-md; } }
+    // Beside the level pill in a small window: the name alone.
+    @media (max-width: 1300px) { padding: 0 $sp-3; small { display: none; } }
+  }
+
   &__status {
     display: flex;
     align-items: center;

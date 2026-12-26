@@ -1,72 +1,51 @@
-// Transaction history. Owns `.history*` inside [data-screen="history"].
+// Transaction history: a group per day. Owns `.history*` inside [data-screen="history"].
 @use '../core' as *;
 
 [data-screen='history'] {
   display: grid;
   gap: $sp-3;
 
-  .history__list {
-    display: grid;
-    gap: $sp-2;
-  }
+  .history__list { display: grid; margin: 0; padding: 0; list-style: none; }
 
   .history__row {
     display: grid;
-    grid-template-columns: auto 1fr auto auto;
+    grid-template-columns: 2.75rem minmax(0, 1fr) 3.25rem minmax(6.5rem, auto);
     gap: $sp-3;
     align-items: center;
-    padding: $sp-2 $sp-3;
-    font-size: $fs-sm;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-radius: $radius-card;
+    min-height: 3.25rem;
+    padding: $sp-1 $sp-2;
+
+    & + & { border-top: 2px dashed $pu-line; }
   }
 
-  .history__sign {
+  .history__pic {
     display: grid;
     place-items: center;
-    width: 1.8rem;
-    height: 1.8rem;
-    font-weight: $fw-bold;
-    color: #fff;
+    width: 2.75rem;
+    height: 2.75rem;
+    background: $pu-paper;
+    border: 2px solid $pu-line;
     border-radius: 50%;
-
-    &.is-plus {
-      background: $c-success;
-    }
-
-    &.is-minus {
-      background: $c-danger;
-    }
-
-    &.is-zero {
-      background: $c-text-muted;
-    }
   }
 
-  .history__label {
-    font-weight: $fw-bold;
-    color: $c-wood-dark;
-  }
-
-  .history__at {
-    color: $c-text-muted;
-  }
+  .history__art { width: 2rem; height: 2rem; object-fit: contain; }
+  .history__what { display: grid; line-height: 1.25; }
+  .history__detail { font-size: 0.85rem; color: $pu-ink-soft; }
+  .history__at { font-size: $fs-sm; font-variant-numeric: tabular-nums; color: $pu-ink-soft; text-align: right; }
 
   .history__amount {
-    font-weight: $fw-bold;
-    text-align: right;
+    display: inline-flex;
+    gap: $sp-1;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 1.05rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
 
-    &.is-plus {
-      color: $c-success;
-    }
-
-    &.is-minus {
-      color: $c-danger;
-    }
-
-    &.is-zero {
-      color: $c-text-muted;
-    }
+    &.is-plus { color: $pu-good; }
+    &.is-minus { color: $pu-bad; }
+    &.is-zero { color: $pu-ink-soft; }
   }
+
+  .history__coin { width: 1.4rem; height: 1.4rem; object-fit: contain; }
 }

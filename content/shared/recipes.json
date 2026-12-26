@@ -34,7 +34,7 @@
     },
     {
       "id": "recipe_potion_healing",
-      "nameVi": "Healing Potion",
+      "nameVi": "Thuốc Hồi Phục",
       "building": "cauldron",
       "inputs": { "item_flower_rainbow_rose": 1, "item_pure_water": 1 },
       "outputs": { "item_potion_healing": 1 },
@@ -42,7 +42,7 @@
     },
     {
       "id": "recipe_potion_mood",
-      "nameVi": "Potion Vui Vẻ",
+      "nameVi": "Thuốc Vui Vẻ",
       "building": "cauldron",
       "inputs": { "item_flower_cloud_daisy": 2, "item_flower_dandelion": 1, "item_pure_water": 1 },
       "outputs": { "item_potion_mood": 1 },
@@ -50,7 +50,7 @@
     },
     {
       "id": "recipe_potion_mood_night",
-      "nameVi": "Potion Vui Vẻ (Huệ Trăng)",
+      "nameVi": "Thuốc Vui Vẻ (Huệ Trăng)",
       "building": "cauldron",
       "inputs": { "item_flower_moon_lily": 1, "item_pure_water": 1 },
       "outputs": { "item_potion_mood": 1 },
@@ -58,7 +58,7 @@
     },
     {
       "id": "recipe_potion_battle",
-      "nameVi": "Potion Chiến Đấu",
+      "nameVi": "Thuốc Chiến Đấu",
       "building": "cauldron",
       "inputs": { "item_flower_star_orchid": 1, "item_flower_dream_bell": 1, "item_pure_water": 1 },
       "outputs": { "item_potion_battle": 1 },

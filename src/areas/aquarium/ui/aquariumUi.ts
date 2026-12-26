@@ -27,7 +27,7 @@ import { aquariumOf, hasAquarium } from '../logic/save/lens';
 import type { AquariumPick } from '../scene/AquariumScene';
 import { BAR_ART, HUD_ART } from '../logic/art';
 import { createAquariumDialogs } from './aquariumDialogs';
-import { barVm, feedAllRun, hudVm, type AquariumRun } from './aquariumVm';
+import { barVm, feedAllRun, hudVm, tankCount, type AquariumRun } from './aquariumVm';
 
 export interface AquariumUiDeps {
   world: Pick<GameStore, 'getSnapshot' | 'subscribe' | 'dispatch'>;
@@ -93,6 +93,8 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
       'div',
       { class: 'aquarium-ui__inner' },
       hudPills(hudPill(AREA_HUD_ART.coin, v.coins, vi.aquarium.coins), hudPill(HUD_ART.water, v.waterText, vi.aquarium.hud.waterLabel), hudLevel(v)),
+      // The place's name (one per tank level) at the top centre, where the Garden shows its zone; it opens the tank card.
+      el('button', { class: 'aquarium-ui__place', attrs: { type: 'button', title: vi.aquarium.tankTitle }, on: { click: () => dialogs.openTank() } }, el('small', { text: v.placeLevel }), el('b', { text: v.placeName })),
       hudNav(vi.aquarium.title, [
         { icon: HUD_ART.plaza, label: vi.aquarium.plaza, onClick: d.leave },
         { icon: HUD_ART.menu, label: vi.aquarium.menu, onClick: () => d.openPanel('menu') },
@@ -118,7 +120,7 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
     const a = aquariumOf(w);
     return areaDock({
       prefix: 'aquarium-ui',
-      toggle: { control: dockToggle, vm: { art: DOCK_OPEN_ART.aquarium, label: vi.dock.open, alert: aquariumDockAlert({ fish: a.fish, water: a.tank.water, scales: a.tank.scales }), badge: `${a.fish.length}/${tankCapacity(a.tank.level)}` } },
+      toggle: { control: dockToggle, vm: { art: DOCK_OPEN_ART.aquarium, label: vi.dock.open, alert: aquariumDockAlert({ fish: a.fish, water: a.tank.water, scales: a.tank.scales }), badge: tankCount(a.fish.length, tankCapacity(a.tank.level)) } },
       lead: status,
       groups: [
         {
@@ -170,7 +172,6 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
     const w = world();
     if (!w || !active) return;
     if (p.kind === 'fish') return dialogs.openFish(p.id);
-    if (p.kind === 'tank') return dialogs.openTank();
     if (p.kind === 'dock') return dialogs.openFishing();
     if (p.kind === 'shop') return dialogs.openShop();
     if (p.kind === 'scales') return void dispatch((s, c) => collectScales(s, {}, c));

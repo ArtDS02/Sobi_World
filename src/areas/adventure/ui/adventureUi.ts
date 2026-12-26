@@ -9,7 +9,8 @@ import type { GameStore } from '../../../core/world/gameStore';
 import type { PanelId } from '../../../ui/components/popup';
 import { el, patch } from '../../../ui/dom';
 import { battleAct } from '../logic/actions/battle';
-import { engage, interact, moveTo, takeExit } from '../logic/actions/explore';
+import { engage, interact, moveTo } from '../logic/actions/explore';
+import { portalLit } from '../logic/actions/trip';
 import { ZONE_LIST } from '../logic/config/content';
 import { adventureOf, hasAdventure } from '../logic/save/lens';
 import type { AdventureSceneState, SceneReport } from '../scene/sceneState';
@@ -18,7 +19,7 @@ import { createAdventureDialogs } from './adventureDialogs';
 import type { BattleStageState } from '../scene/battle/BattleScene';
 import { playingStep, stepRemaining } from './battleFxView';
 import type { BattleSound, CueSound } from './battlePlan';
-import { measureStage } from './battleStageVm';
+import { measureStage, stageNeeds } from './battleStageVm';
 import { choose } from './battleCommand';
 import { renderBattle } from './battleView';
 import { battleVm } from './battleVm';
@@ -29,6 +30,8 @@ import { exploreScreen } from './exploreHudVm';
 import { drawExplore, renderDone, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
 import { ReviewMinimap } from './reviewMinimap';
+import { createMapWays } from './mapWays';
+import { createFightMist } from './fightMist';
 import { reviewSceneReader, sceneVm } from './sceneVm';
 import { trialMap } from '../logic/config/reviewScope';
 import { dragScroll, keepScroll, slideTurns, type UiState, type ViewCtx } from './viewKit';
@@ -65,7 +68,7 @@ export interface AdventureUiDeps {
   stage?: boolean;
 }
 
-export type AdventureSound = BattleSound | 'adv_teleport' | 'adv_victory' | 'adv_exp_fill' | 'level_up';
+export type AdventureSound = BattleSound | 'adv_whoosh' | 'adv_teleport' | 'adv_victory' | 'adv_exp_fill' | 'level_up';
 
 export interface AdventureUi {
   setActive(active: boolean): void;
@@ -90,8 +93,7 @@ const AUTO_MS = 900;
 
 export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   const [hud, main, dialogHost] = [el('div', { class: 'adventure-ui__hud a-hud' }), el('div', { class: 'adventure-ui__main' }), el('div', { class: 'app__dialogs' })];
-  d.host.classList.add('adventure-ui');
-  d.host.append(hud, main, dialogHost);
+  d.host.classList.add('adventure-ui'); d.host.append(hud, main, dialogHost);
   // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
   const hudFx = createExploreHudFx(d.host, () => render(), d.now, () => active && !dialogs.isOpen() && !d.modalOpen?.() && !!d.input && [...d.input.held()].some((c) => c.startsWith('move')));
   let active = false, busy = false;
@@ -107,13 +109,13 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
 
   const hudMenu = createHudMenu({ doc: d.host.ownerDocument, state, rerender: () => render(), leave: d.leave, openPanel: d.openPanel });
   const world = (): WorldSave | null => ((s) => (s.status === 'ready' && s.save && hasAdventure(s.save) ? s.save : null))(d.world.getSnapshot());
-  const dispatch = (run: AdventureRun): Promise<unknown> => {
+  const mist = createFightMist({ world, now: d.now, on: () => active && !!d.stage, reduce: reduceNow, redraw: () => render() });
+  const dispatch = (run: AdventureRun, fights = false): Promise<unknown> => {
     busy = true;
-    return Promise.resolve(d.world.dispatch(run)).finally(() => {
-      busy = false;
-    });
+    return mist.around(run, fights, () => Promise.resolve(d.world.dispatch(run))).finally(() => (busy = false));
   };
-  const dialogs = createAdventureDialogs({ host: dialogHost, world, now: d.now, dispatch: (run) => void dispatch(run), roster: d.roster, position: () => lastPos });
+  const dialogs = createAdventureDialogs({ host: dialogHost, world, now: d.now, dispatch: (run) => void dispatch(run), roster: d.roster, goThrough: (to) => lastPos && void ways.portal(to, lastPos) });
+  const ways = createMapWays({ host: d.host, world, dispatch, reduce: reduceNow, sound: d.sound });
   const ctxFor = (w: WorldSave): ViewCtx => ({
     world: w,
     now: d.now(),
@@ -123,9 +125,9 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     dispatch: (run) => void dispatch(run),
     dispatchThen: (first, then) => void dispatch(first).then(() => dispatch(then)),
     give: d.give,
-    openSheet: (key) => dialogs.openSheet(key),
+    openSheet: (key, tab) => dialogs.openSheet(key, tab),
     openPortal: () => dialogs.openPortal(),
-    openWorkshop: () => dialogs.openWorkshop(),
+    openWorkshop: (tab) => dialogs.openWorkshop(tab),
     openSkillBook: () => dialogs.openSkillBook(),
     hudMenu,
     hudShow: (mapId, eventKey, team) => hudFx.show(active, mapId, eventKey, team),
@@ -171,6 +173,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     if (report) playBoard(main, d.sound, reduceNow());
     main.scrollTop = top;
     dialogs.follow(w);
+    ways.follow(active);
   }
   const off = d.world.subscribe(render); const offDrag = typeof window !== 'undefined' ? dragScroll(d.host) : () => {};
   render();
@@ -210,7 +213,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     },
     engage(groupId, pos) {
       lastPos = pos;
-      if (exploring() && !busy && !dialogs.isOpen()) void dispatch((w, c) => engage(w, { ...pos, groupId, quick: state.quick }, c));
+      if (exploring() && !busy && !dialogs.isOpen() && !ways.busy()) void dispatch((w, c) => engage(w, { ...pos, groupId, quick: state.quick }, c), true);
     },
     focus(thingId) {
       state.focus = thingId;
@@ -219,21 +222,17 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     use(thingId, pos) {
       lastPos = pos;
       const w = exploring();
-      if (!w || busy) return;
+      if (!w || busy || ways.busy()) return;
       const map = adventureOf(w).run!.mapId;
-      if (thingId === map) {
-        dialogs.openPortal();
-        return;
-      }
+      // A portal still asleep does nothing: the prompt already says which boss keeps it.
+      if (thingId === map) return void (portalLit(w, adventureOf(w), map) && dialogs.openPortal());
       void dispatch((ww, c) => interact(ww, { ...pos, id: thingId }, c));
     },
-    warp() {
-      d.sound?.('adv_teleport');
-    },
-    marks: (m) => hudFx.mark(m),
+    settled: (mapId) => (ways.settled(mapId), mapId && mist.whole(false)),
+    marks: (m) => (hudFx.mark(m), mist.mark(m)),
     exit(exitId, pos) {
       lastPos = pos;
-      if (exploring()) void dispatch((w, c) => takeExit(w, { ...pos, exitId }, c));
+      if (exploring()) void ways.exit(exitId, pos);
     },
   };
 
@@ -279,12 +278,12 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     guideShape: () => { const w = world(); return active && !!w && exploreScreen(adventureOf(w).run) ? 'compact' : false; },
     toggleHud,
     autoStep,
-    sceneState: () => (active ? readScene(world(), d.now(), dialogs.isOpen() || (d.paused?.() ?? false), state.zoneId) : null),
+    sceneState: () => (active ? readScene(world(), d.now(), dialogs.isOpen() || ways.busy() || mist.busy() || (d.paused?.() ?? false), state.zoneId) : null),
     scene,
     battleStage: () => {
       if (!active) return null;
       const units = battleOn ? measureStage(main, stageCache, drawn, d.host) : [];
-      return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound };
+      return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound, needs: battleOn ? stageNeeds(world(), d.now()) : null, whole: () => mist.whole(true) };
     },
     dispose: () => {
       off(); offDrag(); stop?.();
@@ -292,6 +291,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       d.keys?.removeEventListener('keydown', onKey);
       offHide?.();
       hudMenu.dispose();
+      ways.follow(false); mist.dispose();
       dialogs.close();
     },
   };

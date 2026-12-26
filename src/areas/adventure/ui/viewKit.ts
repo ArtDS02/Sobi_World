@@ -38,6 +38,9 @@ export interface UiState {
   /** Camp: the element the companions are filtered by (null = all) and the name searched for. */
   filter: Element | null;
   search: string;
+  /** Camp: the class the companions are filtered by (none = all) and how they are sorted (none = by level). */
+  crewClass?: ClassId | null;
+  crewSort?: 'level' | 'sp' | 'name';
   /** Camp: the legend picture is open. Battle: the log is open. */
   legend: boolean;
   log: boolean;
@@ -56,10 +59,11 @@ export interface ViewCtx {
   /** Runs `first`, then `then` (the summary's "take the reward"). */
   dispatchThen(first: AdventureRun, then: AdventureRun): void;
   give: (world: WorldSave, gift: CreatureGift, ctx: ActionContext) => GiftResult;
-  openSheet(key: string): void;
+  /** A companion's profile, on its first tab or on its skill tree. */
+  openSheet(key: string, tab?: 'stats' | 'tree'): void;
   openPortal(): void;
   /** The Adventure Shop and the Forge (adventure-big-update-1 §17). */
-  openWorkshop(): void;
+  openWorkshop(tab?: 'shop' | 'forge'): void;
   /** The skill book: every skill by group, element, class and rank. */
   openSkillBook(): void;
   /** The exploration HUD's Menu list (open flag in `state.hudMenu`). */
@@ -75,6 +79,12 @@ export interface ViewCtx {
   /** Local time minus UTC (ms): the game day the Rift's rule follows. */
   dayOffsetMs: number;
 }
+
+const LATEST = new WeakMap<UiState, ViewCtx>();
+
+/** Remembers the context of the last draw: pieces kept on screen between two draws (`data-parts`) act on it, never on an old world. */
+export const remember = (ctx: ViewCtx): void => void LATEST.set(ctx.state, ctx);
+export const live = (ctx: ViewCtx): ViewCtx => LATEST.get(ctx.state) ?? ctx;
 
 export const bar = (percent: number, kind: string, label?: string) =>
   el(
@@ -133,14 +143,19 @@ export function statusChip(s: StatusVm): HTMLElement {
   );
 }
 
-/** Keeps the horizontal scroll of the rows marked `data-keep-scroll` across a redraw (the markup is replaced). */
+/** Keeps the scroll of the lists marked `data-keep-scroll` and the keyboard focus (`data-focus`) across a redraw (markup is replaced). */
 export function keepScroll(host: HTMLElement, redraw: () => void): void {
-  const before = new Map([...host.querySelectorAll<HTMLElement>('[data-keep-scroll]')].map((n) => [n.dataset.keepScroll!, n.scrollLeft]));
+  const before = new Map([...host.querySelectorAll<HTMLElement>('[data-keep-scroll]')].map((n) => [n.dataset.keepScroll!, [n.scrollLeft, n.scrollTop]]));
+  const active = host.ownerDocument.activeElement;
+  const focus = active instanceof HTMLElement && host.contains(active) ? active.dataset.focus : undefined;
   redraw();
   for (const n of host.querySelectorAll<HTMLElement>('[data-keep-scroll]')) {
-    const x = before.get(n.dataset.keepScroll!);
+    const [x, y] = before.get(n.dataset.keepScroll!) ?? [0, 0];
     if (x) n.scrollLeft = x;
+    if (y) n.scrollTop = y;
   }
+  if (!focus || active?.isConnected) return;
+  [...host.querySelectorAll<HTMLElement>('[data-focus]')].find((n) => n.dataset.focus === focus)?.focus({ preventScroll: true });
 }
 
 /** A round wooden button with a decorative icon and its words under it (the map HUD, the battle's Auto / x2). */

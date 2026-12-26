@@ -1,6 +1,7 @@
 // What the Aquarium's dialogs share: the button that says why it is off, the need bar, and the "live" dialog — one
 // open at a time, its body rebuilt from the world on every change so its numbers stay true.
 import { openDialog } from '../../../ui/components/dialog';
+import { art } from '../../../ui/components/icon';
 import type { UiIcon } from '../../../core/config/assetIds';
 import { mulberry32, type Rng } from '../../../core/rng';
 import { el, patch } from '../../../ui/dom';
@@ -11,17 +12,21 @@ import { vi } from '../../../i18n/vi';
 import type { AquariumRun, ButtonVm } from './aquariumVm';
 
 /** A button that always says why it is off. */
-export function actionButton(vm: ButtonVm, onClick: () => void, variant = ''): HTMLElement {
+export function actionButton(vm: ButtonVm, onClick: () => void, variant = '', picture?: string): HTMLElement {
   const off = vm.reason !== null;
   return el(
     'span',
     { class: 'c-action' },
-    el('button', {
-      class: `c-button ${variant}`.trim(),
-      text: vm.label,
-      attrs: { type: 'button', ...(off ? { disabled: '', 'aria-disabled': 'true' } : {}) },
-      on: { click: () => !off && onClick() },
-    }),
+    el(
+      'button',
+      {
+        class: `c-button ${variant}`.trim(),
+        attrs: { type: 'button', ...(off ? { disabled: '', 'aria-disabled': 'true' } : {}) },
+        on: { click: () => !off && onClick() },
+      },
+      picture ? art(picture, 'c-icon') : null,
+      vm.label,
+    ),
     off ? el('span', { class: 'c-action__reason', text: vm.reason ?? '' }) : null,
   );
 }

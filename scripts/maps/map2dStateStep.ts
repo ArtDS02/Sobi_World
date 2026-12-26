@@ -36,23 +36,12 @@ async function count(api: StateApi, page: Page) {
   const have = await things(page);
   const foes = ((await page.evaluate('window.map2dGame.objects()')) as { foes: unknown[] }).foes.length;
   const by = (kind: string) => have.filter((t) => t.kind === kind).length;
-  const want = { groups: map.groups.length, chests: map.chests.length, gates: map.gates.length, exits: map.exits.length, portals: 1, springs: map.springs.length, npcs: map.npcs.length, lore: map.lore.length, landmarks: map.props.length, covers: map.covers.length };
+  const want = { groups: map.groups.length, chests: map.chests.length, gates: map.gates.length, exits: map.exits.length, portals: 0, springs: map.springs.length, npcs: map.npcs.length, lore: map.lore.length, landmarks: map.props.length, covers: map.covers.length };
   const covers = pack.pieces.some((p) => p.hiddenCover) && pack.hiddenArea.length > 2 ? 1 : 0;
   const got = { groups: foes, chests: by('chest'), gates: by('gate'), exits: by('exit'), portals: by('portal'), springs: by('spring'), npcs: by('npc'), lore: by('lore'), landmarks: by('prop'), covers };
-  const fixed = { groups: 12, chests: 3, gates: 2, exits: 3, portals: 1, springs: 1, npcs: 1, lore: 1, landmarks: 1, covers: 1 };
+  const fixed = { groups: 12, chests: 3, gates: 2, exits: 3, portals: 0, springs: 1, npcs: 1, lore: 1, landmarks: 1, covers: 1 };
   const shown = have.filter((t) => !t.piece).every((t) => t.visible);
   api.report('U5h_C2_count', JSON.stringify(want) === JSON.stringify(got) && JSON.stringify(want) === JSON.stringify(fixed) && shown, { want, got, allPicturesShown: shown });
-}
-
-/** P10 off: the portal's picture dark. Returns the spot and the picture the "on" look is compared with. */
-async function portalOff(api: StateApi, page: Page) {
-  const { map, pack } = api.deep;
-  const [x, y] = pack.objects!.find((o) => o.kind === 'portal')!.chan;
-  const at = standNear(map, { x: x + 90, y });
-  const off = await look(api, page, at, 'p10_portal_off');
-  const t = await thingOf(page, 'portal', map.id);
-  api.report('P10_off', t?.state === 'off' && t.visible, { state: t?.state, at: [Math.round(at.x), Math.round(at.y)], savedPortals: lists(api.env).portals });
-  return { at, png: off.png, s: off.s };
 }
 
 /** The walk into the hidden area: the strip of frames, then P4 (700 ms), the pair that shows the chest, and the chest opened. */
@@ -179,10 +168,9 @@ export async function stateStep(api: StateApi) {
   await waitInPage(page, 'window.map2dGame.things().length > 0', 8000);
   await api.hud(page, false);
   await count(api, page);
-  const off = await portalOff(api, page);
   await cover(api, page);
   for (const g of GATES) await gate(api, page, g);
   page = await reload(api);
-  await exitsAndClassic(api, page, off);
+  await exitsAndClassic(api, page);
   writeFileSync(join(api.env.out, 'u5h_lists.json'), JSON.stringify(lists(api.env)));
 }

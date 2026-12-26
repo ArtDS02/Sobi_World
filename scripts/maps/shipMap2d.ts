@@ -6,6 +6,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { bindPack } from '../../src/areas/adventure/logic/map2d/bind';
+import { trimPack, type RawPack } from './trimPack';
 import { packFiles, parsePack } from '../../src/areas/adventure/logic/map2d/pack';
 
 const FROM = 'art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09';
@@ -19,7 +20,7 @@ for (const map of Object.values(MAPS)) {
   const folder = join(FROM, map.id, 'web');
   // The maps joined to one of the maps of decision 101 have their whole ground and exits in the second file.
   const scene = ['scene-review.json', 'scene.json'].map((n) => join(folder, n)).find(existsSync)!;
-  const raw: unknown = JSON.parse(readFileSync(scene, 'utf8'));
+  const raw = trimPack(JSON.parse(readFileSync(scene, 'utf8')) as RawPack, map);
   const parsed = parsePack(raw);
   if (!parsed.ok) throw new Error(`${map.id}: ${parsed.reason}`);
   const bound = bindPack(parsed.pack, map);

@@ -4,23 +4,23 @@
 // what a click does, and every number, comes from the app through GardenSceneDeps (never the store or another Area). The zone on screen is the UI's choice (viewedZone).
 import * as Phaser from 'phaser';
 import type { WorldRect } from '../../../systems/layout/camera';
-import { vi } from '../../../i18n/vi';
 import { itemArtId } from '../../../core/config/assetIds';
 import { fitCamera } from '../../../ui/world/fitCamera';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys'; import { artKey, isLateArt } from '../../../ui/world/lateArt';
-import { GARDEN_BACKDROP_ART, SPRINKLER_ART } from '../logic/art';
-import { CROPS, GB, PLOTS_PER_ZONE, type BuildingId } from '../logic/config/content';
-import type { SceneState, WorkshopView } from '../logic/derived';
+import { GARDEN_BACKDROP_ART } from '../logic/art';
+import { CROPS, PLOTS_PER_ZONE } from '../logic/config/content';
+import type { SceneState } from '../logic/derived';
 import { onViewedZone, viewedZone } from '../viewedZone';
 import { GardenDrone } from './gardenDrone';
 import { GardenField } from './gardenField';
 import { harvestFly, mist, ripenSparkle, sprayBurst } from './gardenFx';
-import { NameTip } from '../../../ui/world/nameTip';
 import { GardenLife } from './gardenLife';
+import { GardenEnv } from './gardenEnv';
+import type { EnvState } from '../../../ui/world/env/envState';
 import { watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
-import { skinBackdropArt, skinBuildingArt, skinTheme } from '../../../core/config/plotSkins';
-import { gardenBuildingTint, shadeBuildings, themeBuildings } from './gardenSkin';
+import { skinBackdropArt, skinTheme } from '../../../core/config/plotSkins';
+import { GardenWorkshops } from './gardenWorkshops';
 import { paintBackdrop } from '../../../ui/world/skinBackdrop';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
 import type { AreaVfx } from '../../../core/events';
@@ -35,22 +35,22 @@ export interface GardenSceneDeps {
   onPick: (pick: GardenPick) => void;
   reduceMotion: () => boolean;
   effects: () => 'off' | 'light' | 'full'; // the effects intensity (decision 057, B8)
+  env: () => EnvState; // season, weather and the light of the hour (ui/world/env)
   /** A panel or dialog covers the world: clicks on the canvas are ignored. */
   paused: () => boolean;
 }
 
 type Img = Phaser.GameObjects.Image;
-type Place = BuildingId | 'sprinkler';
 const KEY = (id: string, textures: Phaser.Textures.TextureManager) => (textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
 
 export class GardenScene extends Phaser.Scene {
   private field!: GardenField;
-  private workshops = new Map<Place, { img: Img; badge: Phaser.GameObjects.Text; scale: number }>();
-  /** The plain art of each building and the skin of the zone on screen (decision 056). */
-  private plainArt = new Map<Place, string>();
+  private workshops!: GardenWorkshops;
+  /** The skin of the zone on screen (decision 056). */
   private zoneSkin: string | null = null;
   private backdrop!: Img;
-  private tip!: NameTip;
+  /** The part of the world the window shows. */
+  private view: WorldRect = { x: 0, y: 0, width: GARDEN_DESIGN.width, height: GARDEN_DESIGN.height };
   private shown = '';
   /** The rank scenery of the zone on screen (decision 056). */
   private scenery!: RankLook;
@@ -58,6 +58,7 @@ export class GardenScene extends Phaser.Scene {
   private zone = 0;
   private moving = false;
   private drone!: GardenDrone;
+  private env!: GardenEnv;
   private turn = 0;
   /** Images whose art is fixed: re-pointed when their texture arrives after the scene was built (slow first load). */
   private fixedArt: [Img, string][] = [];
@@ -73,13 +74,25 @@ export class GardenScene extends Phaser.Scene {
     fitCamera(this, GARDEN_DESIGN, (view) => this.coverView(view));
     this.scenery = new RankLook(this, GARDEN_SCENERY, (x, y, id) => this.fixed(x, y, id), { design: GARDEN_DESIGN, field: GARDEN_FRAME, depth: 3200, area: 'garden' });
     this.field = new GardenField(this, { paused: () => this.deps.paused(), onSlot: (slot) => this.pickSlot(slot) });
-    this.tip = new NameTip(this, GARDEN_VIEW.depth.badge - 1);
     this.drone = new GardenDrone(this, this.field, () => this.deps.reduceMotion());
-    this.makeBuilding('mill', GB.buildings.mill.art, v.mill, vi.garden.mill);
-    this.makeBuilding('composter', GB.buildings.composter.art, v.composter, vi.garden.composter);
-    this.makeBuilding('sprinkler', SPRINKLER_ART, v.sprinkler, vi.garden.sprinkler);
-    this.plainArt.set('mill', GB.buildings.mill.art).set('composter', GB.buildings.composter.art); // no shop stall: it opens from the right-hand menu (decision 057)
+    this.workshops = new GardenWorkshops(this, {
+      fixed: (x, y, id) => this.fixed(x, y, id),
+      paused: () => this.deps.paused(),
+      reduceMotion: () => this.deps.reduceMotion(),
+      onPick: (building) => this.deps.onPick({ kind: 'building', building }),
+    });
     new GardenLife(this, () => this.deps.reduceMotion());
+    this.env = new GardenEnv(this, {
+      read: () => this.deps.env(),
+      motion: () => ({ mode: this.deps.effects(), still: this.deps.reduceMotion() }),
+      backdrop: this.backdrop,
+      skin: () => this.zoneSkin,
+      buildings: () => this.workshops.images(),
+      field: this.field,
+      busy: () => this.moving,
+      mill: this.workshops.image('mill'),
+    });
+    this.workshops.place(this.backdrop, this.view);
     this.zone = Math.max(0, viewedZone());
     this.input.on(Phaser.Input.Events.POINTER_DOWN, (_p: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => void (!this.deps.paused() && over.length === 0 && this.deps.onPick({ kind: 'ground' })));
     // The harvest hand over a crop that can be picked (decision 057, B3).
@@ -88,12 +101,13 @@ export class GardenScene extends Phaser.Scene {
     const onTexture = (key: string) => {
       for (const [img, id] of this.fixedArt) if (textureKey(id) === key) img.setTexture(key);
       this.sync(true);
-      if (isLateArt(key)) this.coverView(this.viewNow());
+      if (isLateArt(key)) this.coverView(this.view);
     };
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.textures.off(Phaser.Textures.Events.ADD, onTexture);
       offZone();
+      this.env.destroy();
     });
     this.events.on(Phaser.Scenes.Events.WAKE, () => this.sync(true));
     this.events.on(Phaser.Scenes.Events.SLEEP, () => this.drone.reset());
@@ -102,11 +116,13 @@ export class GardenScene extends Phaser.Scene {
     this.sync(true);
   }
 
-  override update(time: number) {
+  override update(time: number, delta: number) {
     this.sync(false);
-    this.scenery.update(time, true, this.deps.reduceMotion(), this.deps.effects());
-    if (this.deps.reduceMotion()) this.field.rest();
-    else this.field.sway(time);
+    this.env.update(delta, this.view);
+    const still = this.deps.reduceMotion();
+    this.scenery.update(time, this.env.kit.lampLevel > 0.5, still, this.deps.effects());
+    if (still) this.field.rest();
+    else this.field.sway(this.env.kit.wind);
   }
 
   /** The upgrade effect of the FeedbackDirector on the zone on screen (decision 057, B6). */
@@ -134,58 +150,19 @@ export class GardenScene extends Phaser.Scene {
     g.fillStyle(sky.bottom, 1).fillRect(-bleed, height * 0.55, width + bleed * 2, height + bleed);
   }
 
-  private viewNow(): WorldRect {
-    const cam = this.cameras.main;
-    return { x: cam.worldView.x, y: cam.worldView.y, width: cam.worldView.width, height: cam.worldView.height };
-  }
-
   /** The backdrop covers whatever part of the world the screen shows (wide screens see more of its sides). */
   private coverView(view: WorldRect) {
+    this.view = view;
     const { width, height } = GARDEN_VIEW.backdrop;
     const s = Math.max(view.width / width, view.height / height, GARDEN_DESIGN.height / height);
     this.backdrop.setDisplaySize(width * s, height * s).setPosition(view.x + view.width / 2, view.y + view.height / 2);
+    this.workshops?.place(this.backdrop, view);
   }
 
   private pickSlot(slot: number) {
     const state = this.deps.read();
     const index = plotIndex(this.zone, slot);
     this.deps.onPick(state && index < state.plots.length ? { kind: 'plot', index } : { kind: 'locked' });
-  }
-
-  private makeBuilding(id: Place, art: string, at: { x: number; y: number; scale: number }, name: string) {
-    const v = GARDEN_VIEW;
-    const img = this.fixed(at.x, at.y, art).setOrigin(0.5, 1).setScale(at.scale).setDepth(v.depth.building + at.y * 0.01);
-    img.setInteractive({ useHandCursor: true, pixelPerfect: true, alphaTolerance: 20 });
-    img.on(Phaser.Input.Events.POINTER_DOWN, () => !this.deps.paused() && this.deps.onPick({ kind: 'building', building: id }));
-    const swell = (on: boolean) => {
-      this.tweens.killTweensOf(img);
-      const base = this.workshops.get(id)?.scale ?? at.scale;
-      const scale = on ? base * v.hover.swell : base;
-      if (this.deps.reduceMotion()) img.setScale(scale);
-      else this.tweens.add({ targets: img, scale, duration: v.hover.ms, ease: 'Quad.easeOut' });
-    };
-    img.on(Phaser.Input.Events.POINTER_OVER, () => {
-      if (this.deps.paused()) return;
-      swell(true);
-      this.tip.show(name, img.x, img.y - img.displayHeight);
-    });
-    img.on(Phaser.Input.Events.POINTER_OUT, () => {
-      swell(false);
-      this.tip.hide();
-    });
-    const badge = this.add
-      .text(at.x + img.displayWidth * 0.36, at.y - img.displayHeight * 0.86, '', {
-        fontFamily: v.label.fontFamily,
-        fontSize: `${v.badge.fontPx}px`,
-        fontStyle: 'bold',
-        color: v.badge.color,
-        backgroundColor: v.badge.background,
-        padding: { x: 12, y: 2 },
-      })
-      .setOrigin(0.5)
-      .setDepth(v.depth.badge)
-      .setVisible(false);
-    this.workshops.set(id, { img, badge, scale: at.scale });
   }
 
   /** The UI chose another zone: the field slides there (at once when motion is reduced or on first look). */
@@ -210,10 +187,9 @@ export class GardenScene extends Phaser.Scene {
   /** A burst from the sprinkler's head while it is built (it waters on its own). */
   private spray() {
     const state = this.deps.read();
-    const s = this.workshops.get('sprinkler');
-    if (!state || !s || state.sprinkler <= 0 || this.deps.reduceMotion() || !this.sys.isActive()) return;
+    if (!state || state.sprinkler <= 0 || this.deps.reduceMotion() || !this.sys.isActive()) return;
     this.turn += 0.9;
-    sprayBurst(s.img, state.sprinkler, this.turn, this.deps.effects());
+    sprayBurst(this.workshops.image('sprinkler'), state.sprinkler, this.turn, this.deps.effects());
   }
 
   /** A light mist on a few plots of the zone on screen that the sprinkler keeps watered. */
@@ -243,23 +219,21 @@ export class GardenScene extends Phaser.Scene {
       state.composter,
       state.zoneRanks[this.zone],
       state.zoneSkins[this.zone],
+      this.deps.env().weather === 'rainy',
     ]);
     if (!force && key === this.shown) return;
     this.shown = key;
     const calm = this.deps.reduceMotion() || this.moving;
     this.drone.check(state, this.zone, this.moving);
     const { harvested, ripened } = this.field.changes(this.zone, state.plots);
-    this.field.draw(this.zone, state.plots, state.zoneSkins[this.zone] ?? null);
+    this.field.draw(this.zone, state.plots, state.zoneSkins[this.zone] ?? null, this.deps.env().weather === 'rainy');
     const theme = skinTheme(state.zoneSkins[this.zone]);
     paintBackdrop(this.backdrop, GARDEN_BACKDROP_ART, skinBackdropArt(state.zoneSkins[this.zone], 'garden'), state.zoneSkins[this.zone], GARDEN_VIEW.zoneTints[this.zone] ?? 0xffffff, { group: this.zone, mode: this.deps.effects(), still: this.deps.reduceMotion() || this.moving });
     this.scenery.draw(this.zone, state.zoneRanks[this.zone] ?? 1, theme);
     if (!calm) this.celebrate(harvested, ripened);
     this.zoneSkin = state.zoneSkins[this.zone] ?? null;
-    themeBuildings(this.textures, this.workshops, this.plainArt, this.zoneSkin);
-    this.drawSprinkler(state.sprinkler);
-    this.setWorkshop('mill', state.mill);
-    this.setWorkshop('composter', state.composter);
-    shadeBuildings(this.workshops.values());
+    this.workshops.draw(state, this.zoneSkin);
+    this.workshops.place(this.backdrop, this.view);
   }
 
   /** Harvested crops fly to the bag; crops that just ripened hop and sparkle. */
@@ -273,27 +247,5 @@ export class GardenScene extends Phaser.Scene {
       const c = this.field.centre(slot);
       ripenSparkle(this, c.x, c.y - 40);
     }
-  }
-
-  /** The sprinkler's look for its level: its own art when painted, else the base art a little bigger per level. */
-  private drawSprinkler(level: number) {
-    const s = this.workshops.get('sprinkler');
-    if (!s) return;
-    const v = GARDEN_VIEW;
-    const own = `${SPRINKLER_ART}_l${level}`;
-    const themed = skinBuildingArt(SPRINKLER_ART, this.zoneSkin, 'garden');
-    const painted = themed === SPRINKLER_ART && level >= 2 && this.textures.exists(textureKey(own));
-    s.img.setTexture(KEY(painted ? own : themed, this.textures));
-    s.img.setPosition(v.sprinkler.x - (painted || themed !== SPRINKLER_ART ? v.sprinklerTierInset : 0), v.sprinkler.y + (themed !== SPRINKLER_ART ? v.sprinklerSkinDrop : 0)).setTint(gardenBuildingTint(level > 0));
-    s.scale = v.sprinkler.scale * (painted ? 1 : 1 + Math.max(0, level - 1) * v.sprinklerGrow);
-    if (!this.tweens.isTweening(s.img)) s.img.setScale(s.scale);
-  }
-
-  private setWorkshop(id: BuildingId, view: WorkshopView) {
-    const w = this.workshops.get(id);
-    if (!w) return;
-    w.img.setTint(gardenBuildingTint(view.built));
-    const text = view.ready > 0 ? `✓ ${view.ready}` : view.busy ? '…' : '';
-    w.badge.setText(text).setBackgroundColor(view.ready > 0 ? GARDEN_VIEW.badge.readyBackground : GARDEN_VIEW.badge.background).setVisible(text !== '');
   }
 }

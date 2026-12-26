@@ -130,10 +130,10 @@ async function tour(app: ElectronApplication) {
 
   await step('Trại', async () => {
     await shot(page, '01_lobby', 'camp_default', 'Trại Phiêu Lưu', 'mặc định', 'Sảnh → cửa Adventure');
-    await button(page, 'Chín First Guardians').click();
+    await button(page, 'Chín Thủ hộ đầu tiên').click();
     await pause(page, 400);
-    await shot(page, '01_lobby', 'camp_legend', 'Trại Phiêu Lưu', 'bật tranh Chín First Guardians', 'Trại → nút "Chín First Guardians"');
-    await button(page, 'Chín First Guardians').click();
+    await shot(page, '01_lobby', 'camp_legend', 'Trại Phiêu Lưu', 'bật tranh Chín Thủ hộ đầu tiên', 'Trại → nút "Chín First Guardians"');
+    await page.keyboard.press('Escape');
     await page.locator('.adventure-ui__filters button').nth(3).click();
     await pause(page, 300);
     await shot(page, '01_lobby', 'camp_filter_element', 'Trại Phiêu Lưu', 'lọc theo hệ', 'Trại → chip hệ thứ 3');

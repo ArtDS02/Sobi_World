@@ -7,8 +7,7 @@ import type { SeasonId } from '../core/config/seasons';
 import { PLAZA_LAYOUT } from '../areas/plaza/logic/config/content';
 import { plazaDoors, portalViews, stationViews, type PortalView } from '../areas/plaza/logic/portals';
 import { PlazaScene, PLAZA_SCENE_KEY } from '../areas/plaza/scene/PlazaScene';
-import { AudioManager, audioTracks, type AudioClip } from '../areas/farm/scene/audio/AudioManager';
-import { createLoopClip } from '../areas/farm/scene/audio/loopClip';
+import { createGameAudio } from './gameAudio';
 import { createFarmView, type FarmView } from '../areas/farm/scene/farmView';
 import { noEffects } from '../areas/farm/scene/feedback/effects';
 import { createFeedbackDirector, type FeedbackDirector } from '../areas/farm/scene/feedback/FeedbackDirector';
@@ -37,7 +36,7 @@ import { farmStore } from '../areas/farm/store';
 import { GardenScene, GARDEN_SCENE_KEY } from '../areas/garden/scene/GardenScene';
 import { bindGardenStage } from '../areas/garden/stage';
 import { createAreaOverlays } from './areaOverlays';
-import { createWorldSky } from './worldSky';
+import { createWorldSky } from './worldSky'; import { createWorldEnv } from './worldEnv';
 import { createStoryFlow, filmsWanted } from './storyFlow';
 import { createSoundscape } from './soundscape';
 import { vi } from '../i18n/vi';
@@ -141,7 +140,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     reduceMotion: () => store.getSnapshot().save?.settings.reduceMotion ?? false, effects: () => store.getSnapshot().save?.settings.effects ?? 'full',
     paused: () => root.inert || (app?.isModalOpen() ?? false),
     denied: () => director?.denied(),
-    weatherScope: sky.weatherScope,
+    weatherScope: sky.weatherScope, env: createWorldEnv({ save: () => world.getSnapshot().save, now: () => clock.now(), preview: () => farmView?.previews() ?? { phase: devPhase, season: devSeason } }),
   };
   const flow = createAreaFlow({
     plaza: {
@@ -158,17 +157,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     },
   });
   // §12: the desktop shell allows autoplay; the browser build waits for the first gesture.
-  let waves: AudioContext | null = null; // made at the first loop: the music and weather loops repeat without a gap (loopClip.ts)
-  const audio = new AudioManager(audioTracks(assets.registry), {
-    createClip: (url, loop): AudioClip => (loop && typeof AudioContext === 'function' ? createLoopClip(url, { context: () => (waves ??= new AudioContext()) }) : new Audio(url)),
-    settings: () => store.getSnapshot().save?.settings ?? null,
-    unlocked: platform.kind === 'desktop',
-    every: (fn, ms) => {
-      const id = window.setInterval(fn, ms);
-      return () => window.clearInterval(id);
-    },
-    ...(import.meta.env.DEV ? { warn: (m: string) => console.warn(m) } : {}),
-  });
+  const { audio, controls: sound } = createGameAudio({ assets: assets.registry, store, settings, unlocked: platform.kind === 'desktop' });
   const soundscape = createSoundscape({ audio, world: () => world.getSnapshot().save, place: () => flow.current(), now: () => clock.now() });
   store.subscribe(() => {
     sky.show();
@@ -176,8 +165,9 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     showDevFps?.(); story.wake();
   });
   const story = createStoryFlow({
-    game: root, world, place: () => flow.current(), assetUrl: (id, key) => assets.registry.url(id, key), logError: platform.logError,
+    game: root, world, now: () => clock.now(), place: () => flow.current(), assetUrl: (id, key) => assets.registry.url(id, key), logError: platform.logError,
     calm: () => launched && plazaUp && !host.paused() && !overlays.adventureUi.battleStage()?.active,
+    sound: sound.film,
     quiet: () => { const resume = input.suspend(); audio.hush(true); return () => (resume(), audio.hush(false)); },
     enabled: !trial && filmsWanted(location.search, navigator.webdriver),
   });
@@ -208,7 +198,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         return gap && need ? { name: gap.manifest.name.vi, level: need.need } : null;
       },
     },
-    displayChoice,
+    displayChoice, sound,
     leave: () => void flow.go(PLAZA_ID),
     goPlace: (place) => void flow.go(place), replayFilm: (id, onEnd) => story.replay(id, onEnd),
     plaza: { doors: () => (plazaUp ? plazaDoors(portals()) : []), denied: () => director?.denied() },
@@ -233,6 +223,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       const garden = new GardenScene({
         read: () => overlays.gardenUi.sceneState(),
         onPick: (pick) => overlays.gardenUi.pick(pick),
+        env: () => host.env(),
         reduceMotion: () => host.reduceMotion(), effects: () => host.effects(),
         paused: () => host.paused(),
       });
@@ -241,13 +232,14 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       const cloud = new CloudScene({
         read: () => overlays.cloudUi.sceneState(),
         onPick: (pick) => overlays.cloudUi.pick(pick),
+        env: () => host.env(),
         reduceMotion: () => host.reduceMotion(), effects: () => host.effects(), paused: () => host.paused(),
       });
       vfxScenes.push(adventure, cloud, garden);
       farmView = createFarmView(
         stage,
         {
-          store, deferPigFallbacks: !!trial,
+          store, env: () => host.env(), deferPigFallbacks: !!trial,
           assets: assets.registry,
           now: () => clock.now(),
           onPick,

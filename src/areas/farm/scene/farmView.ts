@@ -6,6 +6,7 @@ import type { AssetRegistry } from '../../../core/assets/registry';
 import type { FarmAction } from './config/layout';
 import type { DayPhase } from '../../../core/config/dayNight';
 import type { SeasonId } from '../../../core/config/seasons';
+import type { EnvPreview, EnvState } from '../../../ui/world/env/envState';
 import type { FarmStore } from '../store';
 import { phaserConfig, SCENE_KEYS } from './config/phaser';
 import { bindFarmStage } from '../stage';
@@ -19,6 +20,8 @@ export interface FarmDeps {
   store: FarmStore;
   assets: AssetRegistry;
   now: () => number;
+  /** Season, weather and light of the hour (WorldHost.env): what the environment kit draws. */
+  env: () => EnvState;
   /** Every canvas click: a pig, a world object with an `action`, or empty ground. */
   onPick: (pick: FarmPick) => void;
   /** The scene to open once loaded: the plaza on a normal start (the app decides). */
@@ -55,6 +58,8 @@ export interface FarmView {
   previewPhase(phase: DayPhase | null): void;
   /** Season preview (dev / admin only): a season, or null to follow the local calendar again. */
   previewSeason(season: SeasonId | null): void;
+  /** The previews in force (dev / admin), for the other scenes' sky. */
+  previews(): EnvPreview;
   /**
    * Shows another scene of the canvas (the plaza ↔ an Area): the scene on screen goes to sleep, this one is
    * started (first time) or woken. `data.from` = the place just left.
@@ -148,6 +153,7 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
       bridge.seasonPreview = season;
       bridge.refresh();
     },
+    previews: () => ({ phase: bridge.phasePreview, season: bridge.seasonPreview }),
     showScene,
     sleepScene,
     afterSceneRender(key, ready, progress) {

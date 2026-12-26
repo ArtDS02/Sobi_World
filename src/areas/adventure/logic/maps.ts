@@ -1,10 +1,11 @@
-// The exploration areas as a grid (spec §3): which tiles block (walls, water, the footprint of every prop and thing, closed gates), the
-// walkable world for the walker, the things one can reach and use, where a group stands (it never walks), and the checks every
+// The exploration areas as a grid (spec §3): which tiles block (walls, water, the footprint of every prop and thing, closed gates; the
+// walker's own finer ground is ground.ts), the things one can reach and use, where a group stands (it never walks), and the checks every
 // area must pass (§3.10): everything reachable, no chest in a dead corner, the main road never behind an element gate, footprints
 // inside the area and never on top of each other. Pure.
-import type { Rect, Vec, Walkable } from '../../../systems/character';
-import { AB, DECOR, MAPS, PROPS, type AreaMap, type MapGroup } from './config/content';
+import type { Vec } from '../../../systems/character';
+import { DECOR, MAPS, PROPS, type AreaMap, type MapGroup } from './config/content';
 import { guardIssues } from './guardIssues';
+import { keeperOf } from './keeper';
 import { sceneryBlocks } from './scenery';
 
 export const WALK_TILES = new Set(['.', ',', '=', '^', 's', 'c']);
@@ -21,7 +22,7 @@ export interface Thing {
   h: number;
 }
 
-/** Every usable thing of an area (portal id = the area's id). */
+/** Every usable thing of an area (portal id = the area's id; only an area with a boss has one). */
 export function thingsOf(map: AreaMap): Thing[] {
   const one = (kind: ThingKind) => (t: { id: string; x: number; y: number }): Thing => ({ id: t.id, kind, x: t.x, y: t.y, w: 1, h: 1 });
   return [
@@ -33,7 +34,7 @@ export function thingsOf(map: AreaMap): Thing[] {
     ...map.npcs.map(one('npc')),
     ...map.lore.map(one('lore')),
     ...(map.shrine ? [{ id: map.shrine.id, kind: 'shrine' as const, x: map.shrine.x, y: map.shrine.y, w: 2, h: 2 }] : []),
-    { id: map.id, kind: 'portal', x: map.portal.x, y: map.portal.y, w: 2, h: 2 },
+    ...(map.portal ? [{ id: map.id, kind: 'portal' as const, x: map.portal.x, y: map.portal.y, w: 2, h: 2 }] : []),
     ...map.exits.map((e): Thing => ({ id: e.id, kind: 'exit', x: e.x, y: e.y, w: e.w, h: e.h })),
   ];
 }
@@ -67,25 +68,7 @@ export const tileCenter = (map: AreaMap, x: number, y: number): Vec => ({ x: (x 
 /** The tile under a point. */
 export const tileAt = (map: AreaMap, p: Vec): { x: number; y: number } => ({ x: Math.floor(p.x / map.tile), y: Math.floor(p.y / map.tile) });
 
-/** The ground the walker may stand on: the area, minus its blocked tiles (merged into rows of rectangles). */
-export function walkableOf(map: AreaMap, opened: ReadonlySet<string> = new Set(), closed: readonly Pick<Thing, 'x' | 'y' | 'w' | 'h'>[] = []): Walkable {
-  const blocked = blockedTiles(map, opened, closed);
-  const t = map.tile;
-  const obstacles: Rect[] = [];
-  for (let y = 0; y < map.rows; y += 1) {
-    let x = 0;
-    while (x < map.cols) {
-      if (!blocked[y * map.cols + x]) {
-        x += 1;
-        continue;
-      }
-      const start = x;
-      while (x < map.cols && blocked[y * map.cols + x]) x += 1;
-      obstacles.push({ x: start * t, y: y * t, width: (x - start) * t, height: t });
-    }
-  }
-  return { bounds: { x: 0, y: 0, width: map.cols * t, height: map.rows * t }, obstacles, halfW: AB.explore.feetHalfWidth, halfH: AB.explore.feetHalfHeight };
-}
+export { walkableOf } from './ground';
 
 /** Tiles reachable on foot from `from` (4-neighbour). */
 export function reachableTiles(map: AreaMap, from: { x: number; y: number }, opened: ReadonlySet<string> = new Set()): Set<number> {
@@ -148,6 +131,7 @@ export type MapIssueCode =
   | 'groupStuck'
   | 'notBehindGuardian'
   | 'behindGate'
+  | 'portalAlone'
   | 'coverOutside'
   | 'coverEmpty'
   | 'coverHides'
@@ -232,8 +216,10 @@ export function mapIssues(map: AreaMap, others: readonly AreaMap[] = Object.valu
   for (const e of map.exits)
     if (e.lock === 'guardian' && (!guardian || fromSpawn(e.x + (e.w - 1) / 2, e.y + (e.h - 1) / 2) < fromSpawn(guardian.x, guardian.y)))
       say('notBehindGuardian', { kind: 'exit', id: e.id }, `gate ${e.id} is not behind the guardian`, tile(e), guardian ? { kind: 'group', id: guardian.id } : undefined);
-  // The main road never needs an element gate: exits, the portal, the guardians and the boss with every gate shut.
-  for (const t of thingsOf(map)) if ((t.kind === 'exit' || t.kind === 'portal') && !usableFrom(map, t, shut)) say('behindGate', { kind: t.kind, id: t.id }, `${t.kind} ${t.id} is behind an element gate`, tile(t));
+  // The main road never needs an element gate: exits, the guardians, the boss; the portal is behind one only when its keeper is.
+  const keeper = keeperOf(map);
+  if (!!keeper !== !!map.portal) say('portalAlone', { kind: 'portal', id: map.id }, keeper ? `the boss ${keeper.id} keeps no portal` : 'the portal has no boss to keep it', map.portal && tile(map.portal));
+  for (const t of thingsOf(map)) if ((t.kind === 'exit' || (t.kind === 'portal' && keeper && shut.has(idx(map, keeper)))) && !usableFrom(map, t, shut)) say('behindGate', { kind: t.kind, id: t.id }, `${t.kind} ${t.id} is behind an element gate`, tile(t));
   for (const g of map.groups) if ((g.kind === 'elite' || g.kind === 'boss') && !shut.has(idx(map, g))) say('behindGate', { kind: 'group', id: g.id }, `${g.kind} ${g.id} is behind an element gate`, tile(g));
   // A cover hides a place one can walk into, never the way in, the portal, an exit or a guardian (decision 045: a hidden place may
   // have its own watchers and rare ones).
@@ -245,7 +231,7 @@ export function mapIssues(map: AreaMap, others: readonly AreaMap[] = Object.valu
     for (let y = c.y; y < c.y + c.h; y += 1) for (let x = c.x; x < c.x + c.w; x += 1) if (open.has(idx(map, { x, y }))) walkable += 1;
     if (walkable === 0) say('coverEmpty', cover, `cover ${c.id} hides no ground one can reach`, tile(c));
     if (inside(map.spawn.x, map.spawn.y)) say('coverHides', cover, `cover ${c.id} hides the spawn`, tile(map.spawn), spawn);
-    if (inside(map.portal.x, map.portal.y, 2, 2)) say('coverHides', cover, `cover ${c.id} hides the portal`, tile(map.portal), { kind: 'portal', id: map.id });
+    if (map.portal && inside(map.portal.x, map.portal.y, 2, 2)) say('coverHides', cover, `cover ${c.id} hides the portal`, tile(map.portal), { kind: 'portal', id: map.id });
     for (const e of map.exits) if (inside(e.x, e.y, e.w, e.h)) say('coverHides', cover, `cover ${c.id} hides exit ${e.id}`, tile(e), { kind: 'exit', id: e.id });
     for (const g of map.groups) if ((g.kind === 'elite' || g.kind === 'boss') && inside(g.x, g.y)) say('coverHides', cover, `cover ${c.id} hides guardian ${g.id}`, tile(g), { kind: 'group', id: g.id });
   }

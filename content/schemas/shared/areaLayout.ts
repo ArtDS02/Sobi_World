@@ -53,9 +53,9 @@ function areaLayoutSchema(required: SpotSpec, optional: SpotSpec = {}) {
     });
 }
 
-export const CLOUD_SPOTS = { field: ['stepX', 'stepY'], spring: ['scale'], cauldron: ['scale'], title: [], tierUp: [], tierDown: [], bird: [] } as const satisfies SpotSpec;
+export const CLOUD_SPOTS = { field: ['stepX', 'stepY'], spring: ['scale'], cauldron: ['scale'], bird: [] } as const satisfies SpotSpec;
 export const GARDEN_SPOTS = { field: ['stepX', 'stepY'], mill: ['scale'], composter: ['scale'], sprinkler: ['scale'] } as const satisfies SpotSpec;
-export const AQUARIUM_SPOTS = { eggs: [], scales: [], shop: [], plaque: [], dock: ['width', 'height'] } as const satisfies SpotSpec;
+export const AQUARIUM_SPOTS = { eggs: [], scales: [], shop: [], dock: ['width', 'height'] } as const satisfies SpotSpec;
 /** Only where the place has them (a rod that is not painted in the backdrop, a bite mark of its own). */
 export const AQUARIUM_OPTIONAL_SPOTS = { rod: ['scale'], bite: [] } as const satisfies SpotSpec;
 

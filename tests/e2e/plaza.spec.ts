@@ -67,7 +67,7 @@ test('key settings: only the keys that do something are listed; a rebound key is
     // A key another control uses is refused.
     await page.getByRole('button', { name: 'Túi đồ: Phím chính' }).click();
     await page.keyboard.press('KeyC');
-    await expect(page.locator('.keys__message')).toContainText('Codex');
+    await expect(page.locator('.keys__message')).toContainText('Bộ sưu tập');
     // A free key works.
     await page.getByRole('button', { name: 'Túi đồ: Phím chính' }).click();
     await page.keyboard.press('KeyB');

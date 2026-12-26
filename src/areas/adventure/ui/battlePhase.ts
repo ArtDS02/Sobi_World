@@ -4,13 +4,6 @@
 import type { StepMark } from './battleMotion';
 import { phaseBefore } from './motionProfiles';
 
-/** Where the others of a giant boss's group stand (% of the field): past its far side, so it does not hide them. */
-export const ESCORT_SPOTS = [
-  { x: 91, y: 77 },
-  { x: 90, y: 94 },
-  { x: 92, y: 59 },
-] as const;
-
 /** How long the transformation pose is held after the mark (ms, normal speed). */
 export const TRANSFORM_MS = 900;
 

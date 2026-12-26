@@ -1,6 +1,6 @@
 // A battle on the trip (spec §14–§16): the current ally acts (or Auto chooses), the enemies answer; fleeing from a normal group; the end
-// of a battle — HP, MP and Rage carry on, the rewards (more for a group wearing a variant, less for a quick win), the area's guardian
-// lights its portal, the zone boss clears the zone (its chest, SP for every fighter's first time), a loss ends the trip. A golden group
+// of a battle — HP, MP and Rage carry on, the rewards (more for a group wearing a variant, less for a quick win), the area's boss
+// wakes its portal, the zone boss clears the zone (its chest, SP for every fighter's first time), a loss ends the trip. A golden group
 // runs away when its rounds are over; a Rift floor settles in rift.ts (decision 039).
 import type { ErrorCode } from '../../../../core/config/errors';
 import { hashSeed, mulberry32 } from '../../../../core/rng';
@@ -11,6 +11,7 @@ import type { BattleAction, BattleState } from '../../../../systems/combat/types
 import { titlesOf } from '../bonds';
 import { AB, BATTLE_ITEMS, COMBAT_CONTEXT, ENEMIES, LOOT_TABLES, MAPS, type Affix } from '../config/content';
 import { addCount, enemyIdOf, playEnemies, randInt, rollTable } from '../encounter';
+import { keeperOf } from '../keeper';
 import { foeReward, groupNow, staysBeaten, zonePurified } from '../foes';
 import { affixOfTags } from '../variants';
 import { countOf, credit, runAdventure, take, type AdventureResult } from './kit';
@@ -85,7 +86,8 @@ export function settleBattle(st: Step, battle: BattleState, share = 1) {
   // A guardian, a boss, a subboss or a special group is beaten for good, and gives its gift now (adventure-big-update-1 §12–§13,
   // decision 045).
   const gift: Record<string, number> = {};
-  if (staysBeaten(group) && !st.a.beaten.includes(key)) {
+  const firstFall = staysBeaten(group) && !st.a.beaten.includes(key);
+  if (firstFall) {
     st.a = { ...st.a, beaten: [...st.a.beaten, key] };
     for (const [id, n] of Object.entries(group.gift ?? {})) {
       addCount(run.loot, id, n);
@@ -94,8 +96,8 @@ export function settleBattle(st: Step, battle: BattleState, share = 1) {
   }
   st.events.push({ type: 'ADVENTURE_BATTLE_WON', zoneId: run.zoneId, boss, elite, enemies: enemies.length, exp, coins, quick: share < 1, affix: affix?.id ?? null, gems });
   cheer(st, staysBeaten(group) || !!affix?.escapeAfterRounds);
-  if ((boss || elite) && !st.a.activePortals.includes(map.id)) {
-    st.a = { ...st.a, activePortals: [...st.a.activePortals, map.id] };
+  if (firstFall && map.portal && keeperOf(map)?.id === group.id) {
+    if (!st.a.activePortals.includes(map.id)) st.a = { ...st.a, activePortals: [...st.a.activePortals, map.id] };
     st.events.push({ type: 'ADVENTURE_PORTAL_ACTIVATED', mapId: map.id });
   }
   if (elite) run.lastEvent = { kind: 'elite', id: group.id };

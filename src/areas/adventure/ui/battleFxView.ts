@@ -35,6 +35,18 @@ const playing: PlayingStep = { key: '', at: 0, fx: { floaters: [], banner: null,
 /** The step on screen now (the battle stage reads it every frame). */
 export const playingStep = (): Readonly<PlayingStep> => playing;
 
+/** A battle opened behind the mist (fightMist.ts) waits with its first step, however long its pictures take. */
+const FAR_MS = 3_600_000;
+let held = false;
+export const holdEntrance = (on: boolean) => void (held = on);
+/** The mist begins to clear: the fighters come in now. */
+export function startEntrance() {
+  held = false;
+  if (!playing.enter) return;
+  playing.at = clock() + ENTER_MS;
+  playing.shown = -ENTER_MS;
+}
+
 const clock = () => (typeof performance !== 'undefined' ? performance.now() : 0);
 
 /** The effects of the step that produced `run.log`; `fast` (the battle's x2) is read when the step first shows. */
@@ -49,7 +61,7 @@ export function stepEffects(
     const first = run.log[0] as { type: string; round?: number } | undefined;
     playing.key = key;
     playing.enter = !!run.battle && first?.type === 'round' && first.round === 1;
-    playing.at = now + (playing.enter ? ENTER_MS : 0);
+    playing.at = now + (playing.enter ? ENTER_MS + (held ? FAR_MS : 0) : 0);
     playing.motion = stepMotion(battle, run.log, fast);
     playing.fx = stepFx(battle, run.log, playing.motion.eventAt);
     playing.shown = Math.round(now - playing.at);

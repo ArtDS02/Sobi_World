@@ -2,7 +2,7 @@
 import { breakdown, breakdownRow, totalPill } from '../../../ui/components/breakdown';
 import { useCozyFrame } from '../../../ui/components/dialog';
 import { art, icon } from '../../../ui/components/icon';
-import { careColumns } from '../../../ui/components/popupParts';
+import { careColumns, itemPicture } from '../../../ui/components/popupParts';
 import type { UiIcon } from '../../../core/config/assetIds';
 import { el } from '../../../ui/dom';
 import { formatInt, t } from '../../../i18n/format';
@@ -20,7 +20,7 @@ function fishNeed(text: string, percent: number, iconName: UiIcon, tone = ''): H
   return el(
     'div',
     { class: 'fish-card__need' },
-    el('span', { class: 'fish-card__label' }, icon(iconName), cut < 0 ? text : text.slice(0, cut).trim()),
+    el('span', { class: 'fish-card__label' }, icon(iconName), cut < 0 ? text : text.slice(0, cut).replace(/:\s*$/, '')),
     cut < 0 ? null : el('span', { class: 'fish-card__value', text: text.slice(cut) }),
     el('span', { class: 'c-bar', attrs: { role: 'progressbar', 'aria-valuenow': String(percent) } }, el('span', { class: `c-bar__fill ${tone}`.trim(), attrs: { style: `width: ${percent}%` } })),
   );
@@ -78,15 +78,15 @@ export function fishDialogs(k: DialogKit) {
         close();
         return null;
       }
-      const care = (vm: Parameters<typeof actionButton>[0], run: () => void) => actionButton(vm, run, 'c-button--ghost');
+      const care = (vm: Parameters<typeof actionButton>[0], picture: string, run: () => void) => actionButton(vm, run, 'c-button--ghost', picture);
       // Feeding is the one main button; the rest, and the sale at the end, are secondary.
       const buttons = [
-        actionButton(card.feed, () => k.run((s, c) => feedFish(s, { fishIds: [fishId] }, c))),
-        care(card.feedFavorite, () => k.run((s, c) => feedFish(s, { fishIds: [fishId], itemId: card.favorite.itemId }, c))),
-        care(card.pet, () => k.run((s, c) => petFish(s, { fishId }, c))),
-        care(card.treat, () => k.run((s, c) => treatFish(s, { fishId }, c))),
-        ...card.potions.map((potion) => care(potion, () => k.run((s, c) => useFishPotion(s, { fishId, itemId: potion.itemId }, c)))),
-        care(card.sell, () => openSell(fishId)),
+        actionButton(card.feed, () => k.run((s, c) => feedFish(s, { fishIds: [fishId] }, c)), '', 'ui_btn_feed'),
+        care(card.feedFavorite, itemPicture(card.favorite.itemId), () => k.run((s, c) => feedFish(s, { fishIds: [fishId], itemId: card.favorite.itemId }, c))),
+        care(card.pet, 'ui_icon_happiness', () => k.run((s, c) => petFish(s, { fishId }, c))),
+        care(card.treat, 'ui_btn_heal', () => k.run((s, c) => treatFish(s, { fishId }, c))),
+        ...card.potions.map((potion) => care(potion, itemPicture(potion.itemId), () => k.run((s, c) => useFishPotion(s, { fishId, itemId: potion.itemId }, c)))),
+        care(card.sell, 'ui_icon_gold', () => openSell(fishId)),
       ];
       // Two columns: who the fish is on the left; how it is and what to do for it on the right.
       return el(
@@ -96,7 +96,7 @@ export function fishDialogs(k: DialogKit) {
           'div',
           { class: 'fish-card__portrait' },
           el('div', { class: 'fish-card__stage' }, art(card.art, 'aquarium-dialog__portrait', card.speciesName)),
-          el('p', { class: 'c-dialog__strong fish-card__name', text: `${card.name} · ${card.speciesName}` }),
+          el('p', { class: 'c-dialog__strong fish-card__name', text: card.name === card.speciesName ? card.name : `${card.name} · ${card.speciesName}` }),
           el('p', { class: 'fish-card__chip', text: `${card.stageText} · ${card.genderText} · ${card.generation}` }),
           el('p', { class: `fish-card__chip fish-card__health${card.health.state === 'healthy' ? '' : ' aquarium-dialog__ill'}`, text: card.health.text }),
           card.parents ? el('p', { class: 'c-dialog__hint', text: card.parents }) : null,

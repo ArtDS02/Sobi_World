@@ -2,6 +2,7 @@
 // groups, chests, nodes, gates, covers, puzzles, springs, travellers, lore, shrine, props), hit-testing, moving / resizing / removing /
 // duplicating them, and the ground tools — brush lines, rectangles, flood fill, elevation. Coordinates are always the game's own tiles:
 // the editor's zoom only changes the drawing. Undo / redo keep whole copies of the area (an area is a few kB).
+import { keeperOf } from '../../src/areas/adventure/logic/keeper';
 import { DEFAULT_SPAWN } from '../../content/schemas/adventure/maps';
 import type { AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { DECOR, PROPS } from '../../src/areas/adventure/logic/config/content';
@@ -84,7 +85,7 @@ export function objectsOf(map: AreaMap): EditObj[] {
   map.props.forEach((p, i) => add('props', String(i), p.x, p.y, PROPS[p.prop]?.w ?? 1, PROPS[p.prop]?.h ?? 1));
   for (const e of map.exits) add('exits', e.id, e.x, e.y, e.w, e.h);
   for (const g of map.gates) add('gates', g.id, g.x, g.y, g.w, g.h);
-  add('portal', map.id, map.portal.x, map.portal.y, 2, 2);
+  if (map.portal) add('portal', map.id, map.portal.x, map.portal.y, 2, 2);
   if (map.shrine) add('shrine', map.shrine.id, map.shrine.x, map.shrine.y, 2, 2);
   for (const kind of ['chests', 'nodes', 'puzzles', 'springs', 'npcs', 'lore', 'groups'] as const) for (const r of rowsOf(map, kind)) add(kind, r.id, r.x, r.y);
   addDecor((m) => m === 'occluder');
@@ -150,7 +151,8 @@ export const publishedIds = (published: AreaMap | undefined): Set<string> => (pu
 
 /** Why an object cannot be removed, or null when it can (`landedOn` = named spawns exits of other areas land on). */
 export function cannotRemove(ref: ObjRef, map: AreaMap, published: AreaMap | undefined, landedOn: ReadonlySet<string> = new Set()): string | null {
-  if (ref.kind === 'spawn' || ref.kind === 'portal') return 'Điểm mặc định và cổng dịch chuyển luôn có, chỉ dời được';
+  if (ref.kind === 'spawn') return 'Điểm mặc định luôn có, chỉ dời được';
+  if (ref.kind === 'portal') return keeperOf(map) ? 'Khu có trùm luôn có cổng dịch chuyển, chỉ dời được' : null;
   if (ref.kind === 'spawns' && landedOn.has(ref.id)) return `Có lối ra đang tới điểm ${ref.id}: đổi điểm tới của lối đó trước`;
   if (ref.kind === 'exits') return 'Lối ra sửa / xoá ở hộp "Lối ra" (có kiểm tra lối về)';
   const kept = publishedIds(published);
@@ -169,14 +171,16 @@ export function removeObjects(map: AreaMap, refs: readonly ObjRef[], published: 
     const no = cannotRemove(ref, map, published, landedOn);
     if (no) why.push(no);
     else if (ref.kind === 'shrine') delete map.shrine;
+    else if (ref.kind === 'portal') delete map.portal;
     else if (ref.kind === 'scenery') {
       map.scenery = map.scenery?.filter((d) => d.id !== ref.id);
       if (map.scenery?.length === 0) delete map.scenery;
     }
-    else if (ref.kind !== 'spawn' && ref.kind !== 'portal') {
+    else if (ref.kind !== 'spawn') {
       const list = map[ref.kind] as Row[] | undefined;
       if (list) (map as unknown as Record<string, Row[]>)[ref.kind] = list.filter((r) => r.id !== ref.id);
       if (ref.kind === 'spawns' && map.spawns?.length === 0) delete map.spawns;
+      if (!keeperOf(map)) delete map.portal; // the portal goes with the boss that kept it
     }
   }
   return why;
@@ -204,6 +208,8 @@ export function addRow(map: AreaMap, kind: Addable, row: Row & Record<string, un
   copy.id = freeId(prefix, `${stem}_${list.length + 1}`, new Set([...taken, DEFAULT_SPAWN, ...list.map((r) => r.id)]));
   taken.add(copy.id);
   list.push(copy);
+  // A boss brings its portal (owner, 1.1): beside it, to be moved where it looks right.
+  if (keeperOf(map)) map.portal ??= { x: Math.min(at.x + 2, map.cols - 3), y: Math.max(1, at.y - 1) };
   return { kind, id: copy.id };
 }
 

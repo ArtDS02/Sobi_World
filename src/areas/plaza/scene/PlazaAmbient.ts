@@ -1,6 +1,6 @@
 // Everything in the plaza that moves by itself (spec §3.1: a living world, never in the way): drifting clouds in depth bands,
-// the sea's foam, the fountain's drops landing in rings, the portal's breathing glow and its stars swirling up, signs swaying,
-// lamps breathing, butterflies, animals, sunlit specks over the square, and the stars of a hovered door. Built from the scene's
+// the fountain's drops landing in rings, the portal's breathing glow and its stars swirling up, signs swaying, butterflies,
+// animals, and the stars of a hovered door. (Light, lamps, wind and weather: plazaEnv.ts; the sea: PlazaSea.ts.) Built from the scene's
 // drawn placements; it owns what it creates and releases it in `destroy`. A hovered door wakes up (`setNear`). The player's
 // effects level thins the pieces (off: none, light: about half, no twinkle below full); with reduced motion it all stands still.
 // Moving pieces and glows run from the frame delta (not tweens), so a stepped frame loop draws the same frames.
@@ -16,7 +16,7 @@ import { Butterflies, idleAnimal } from './ambientLife';
 import { Clouds, Shore } from './ambientSky';
 import { makeSign, type Sign } from './plazaSigns';
 import { PLAZA_AMBIENT } from './ambientConfig';
-import { breath, doorSpark, dustSpeck, fountainDrop, portalSpark, scaled, spawnEvery, type Box, type Piece } from './plazaFxRules';
+import { breath, doorSpark, fountainDrop, portalSpark, scaled, spawnEvery, type Box, type Piece } from './plazaFxRules';
 import { PlazaParticles } from './plazaParticles';
 
 export interface DrawnPlacement {
@@ -52,7 +52,6 @@ interface Emitter {
 
 const SEED = 7919;
 const PREWARM_MS = 3000;
-const DUST_DEPTH = 5_000;
 
 export class PlazaAmbient {
   private readonly rng = fxRng(SEED);
@@ -61,9 +60,8 @@ export class PlazaAmbient {
   private readonly shore: Shore | null;
   private readonly particles: PlazaParticles;
   private butterflies: Butterflies | null = null;
+  private butterfliesOut = true;
   private readonly signs: Sign[] = [];
-  private readonly lamps: { glow: Phaser.GameObjects.Image; scale: number; phase: number }[] = [];
-  private lampAlpha = 0;
   private readonly tweens: Phaser.Tweens.Tween[] = [];
   private readonly emitters: Emitter[] = [];
   private portalEmitter: Emitter | null = null;
@@ -85,12 +83,11 @@ export class PlazaAmbient {
     ensureFxTextures(scene);
     this.particles = new PlazaParticles(scene);
     this.clouds = new Clouds(scene, deps.layout);
-    this.shore = new Shore(scene, deps.layout, !deps.painted);
+    this.shore = deps.painted ? null : new Shore(scene, deps.layout);
     for (const d of drawn) {
       const door = d.p.portal ?? (d.p.station ? stationDoorId(d.p.station) : undefined);
       if (door && !d.p.sign) this.doors.set(door, { box: d.bounds, depth: d.img.depth + 2 });
       if (d.p.sign) this.signs.push(makeSign(scene, d, deps, this.random));
-      if (d.p.glow) this.makeLamp(d);
       if (d.p.idle) this.tweens.push(idleAnimal(scene, d.img, d.p.idle, this.random));
       if (d.p.id === 'prop_fountain') this.makeFountain(d);
       if (d.p.portal === 'portal_gate') this.makePortal(d);
@@ -98,7 +95,6 @@ export class PlazaAmbient {
         this.butterflies = new Butterflies(scene, d.bounds, d.img.depth + 1, this.random);
       }
     }
-    this.makeDust();
     this.hoverEmitter = { fullMs: PLAZA_AMBIENT.hover.everyMs, acc: 0, n: 0, depth: 0, make: () => this.hoverPiece() };
     this.applyLevel(deps.calm(), deps.effects());
     // Start with the air already alive (no empty first seconds).
@@ -110,7 +106,7 @@ export class PlazaAmbient {
     const mode = this.deps.effects();
     if (calm !== this.wasCalm || mode !== this.mode) this.applyLevel(calm, mode);
     if (calm) return;
-    this.clouds.update(dtMs, this.deps.layout.designSize.width);
+    this.clouds.update(dtMs, this.scene.cameras.main.worldView);
     this.butterflies?.update(dtMs, this.random);
     this.tick(dtMs);
   }
@@ -147,13 +143,6 @@ export class PlazaAmbient {
     });
   }
 
-  /** The day's light: how much the lamps shine (0..1). */
-  setLampLevel(level: number) {
-    const L = PLAZA_AMBIENT.lamps;
-    this.lampAlpha = L.alpha[0] + (L.alpha[1] - L.alpha[0]) * level;
-    this.drawLamps();
-  }
-
   destroy() {
     this.clouds.destroy();
     this.shore?.destroy();
@@ -165,7 +154,6 @@ export class PlazaAmbient {
       this.scene.tweens.killTweensOf(s.box);
       s.box.destroy();
     }
-    for (const l of this.lamps) l.glow.destroy();
     this.portalGlow?.destroy();
   }
 
@@ -188,13 +176,20 @@ export class PlazaAmbient {
     this.drawGlows();
   }
 
+  /** Butterflies stay home in winter and in rain. */
+  setButterflies(out: boolean) {
+    if (out === this.butterfliesOut) return;
+    this.butterfliesOut = out;
+    this.butterflies?.setVisible(out && !this.wasCalm);
+  }
+
   private applyLevel(calm: boolean, mode: EffectsMode) {
     this.wasCalm = calm;
     this.mode = mode;
     this.level = fxScale(mode, calm);
     this.particles.setTwinkle(this.level.twinkle);
     if (calm || this.level.particles <= 0) this.particles.clear();
-    this.butterflies?.setVisible(!calm);
+    this.butterflies?.setVisible(this.butterfliesOut && !calm);
     for (const t of this.tweens) {
       if (calm) t.pause();
       else t.resume();
@@ -206,7 +201,7 @@ export class PlazaAmbient {
     this.drawGlows();
   }
 
-  /** The portal glow breathes (4–6 s) and the lamps breathe slowly; a faint flicker only at full; all still without "breathe". */
+  /** The portal glow breathes (4–6 s); still without "breathe". */
   private drawGlows() {
     const moving = this.level.breathe && !this.wasCalm;
     if (this.portalGlow) {
@@ -214,17 +209,6 @@ export class PlazaAmbient {
       const b = moving ? breath(this.time, P.glowPeriodMs) : 0.5;
       // Effects off: no glow at all; reduced motion: a still glow.
       this.portalGlow.setVisible(this.level.light > 0).setAlpha(P.glowAlpha[0] + (P.glowAlpha[1] - P.glowAlpha[0]) * b);
-    }
-    this.drawLamps();
-  }
-
-  private drawLamps() {
-    const L = PLAZA_AMBIENT.lamps;
-    const moving = this.level.breathe && !this.wasCalm;
-    for (const l of this.lamps) {
-      const b = moving ? breath(this.time, L.breatheMs, l.phase) : 0.5;
-      const flicker = moving && this.level.twinkle ? 1 - L.flicker * breath(this.time, 1000 / L.flickerHz, l.phase * 2.3) : 1;
-      l.glow.setScale(l.scale * (1 + L.breathe * (b - 0.5))).setAlpha(this.lampAlpha * flicker).setVisible(this.lampAlpha > 0.01);
     }
   }
 
@@ -238,27 +222,6 @@ export class PlazaAmbient {
     if (!this.near || this.near === 'portal_gate') return null;
     const door = this.doors.get(this.near);
     return door ? doorSpark(this.rng, door.box) : null;
-  }
-
-  private makeDust() {
-    const D = PLAZA_AMBIENT.dust;
-    const { width, height } = this.deps.layout.designSize;
-    const areas: Box[] = D.areas.map((a) => ({ x: a.x * width, y: a.y * height, width: a.width * width, height: a.height * height }));
-    this.emitters.push({ fullMs: D.everyMs, acc: 0, n: 0, depth: DUST_DEPTH, make: (n) => dustSpeck(this.rng, areas[n % areas.length]!, n) });
-  }
-
-  private makeLamp(d: DrawnPlacement) {
-    const L = PLAZA_AMBIENT.lamps;
-    const glow = this.scene.add
-      .image(d.bounds.x + d.bounds.width / 2, d.bounds.y + d.bounds.height * 0.16, SOFT_GLOW)
-      .setTint(L.glowColor)
-      .setBlendMode(Phaser.BlendModes.ADD)
-      .setDisplaySize(L.radius * 2, L.radius * 2)
-      // Over the evening tint: a lamp gives light, the night must not dim its own glow.
-      .setDepth(PLAZA_AMBIENT.light.depth + 1)
-      .setAlpha(0)
-      .setVisible(false);
-    this.lamps.push({ glow, scale: glow.scale, phase: this.random() * Math.PI * 2 });
   }
 
   private makeFountain(d: DrawnPlacement) {

@@ -76,7 +76,7 @@ export function tankDialogs(k: DialogKit) {
           ? el('div', { class: 'aquarium-dialog' }, upgradeCard(vm.upgradeInfo, actionButton(vm.upgrade, () => k.run((s, c) => upgradeTank(s, {}, c)), 'c-button--ghost')), el('p', { class: 'c-dialog__hint', text: vi.aquarium.upgradeHint }))
           : el('p', { class: 'c-dialog__hint', text: vm.maxText ?? '' }),
       );
-    }, (body) => useCozyFrame(body, { closeOnly: true, picture: 'bld_fish_dock' }));
+    }, (body) => useCozyFrame(body, { closeOnly: true, picture: 'ui_area_aquarium' }));
   }
 
   function openBreed() {

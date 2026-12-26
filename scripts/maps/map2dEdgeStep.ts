@@ -9,7 +9,7 @@ import { RAMP_PX } from '../../src/areas/adventure/logic/map2d/edge';
 import { tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
 import type { AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { canStand } from '../../src/systems/character';
-import type { ThingReport } from '../../src/areas/adventure/scene/map2d/stateLayer';
+import type { SignReport } from '../../src/areas/adventure/scene/exitSigns';
 import type { Map2dState } from '../../src/areas/adventure/scene/map2d/map2dRenderer';
 import { gameState, placeAt, stripJump, type Box, type Deep, type Point } from './map2dDeepKit';
 import { bodiesOut, push, topScan, walkIn } from './map2dWalkIn';
@@ -83,12 +83,12 @@ async function edgesOf(api: EdgeApi, page: Page) {
 
 /** The words over a locked exit, when they show: whole inside the picture on screen and clear of the page's bell. */
 async function wordsClear(page: Page, s: Map2dState, deep: Deep) {
-  const things = (await page.evaluate('window.map2dGame.things()')) as ThingReport[];
+  const things = (await page.evaluate('window.map2dGame.signs()')) as SignReport[];
   const bell = (await page.evaluate("(() => { const r = document.querySelector('.notices__bell')?.getBoundingClientRect(); return r && { left: r.left, top: r.top, right: r.right, bottom: r.bottom }; })()")) as Box | null;
   const g = gapsOf(s, deep);
-  const shown = things.filter((t) => t.wordsBox).map((t) => {
+  const shown = things.map((t) => {
     const k = s.screenPerPx;
-    const b = { left: s.view.left + (t.wordsBox!.left - s.view.x) * k, right: s.view.left + (t.wordsBox!.right - s.view.x) * k, top: s.view.top + (t.wordsBox!.top - s.view.y) * k, bottom: s.view.top + (t.wordsBox!.bottom - s.view.y) * k };
+    const b = { left: s.view.left + (t.box.left - s.view.x) * k, right: s.view.left + (t.box.right - s.view.x) * k, top: s.view.top + (t.box.top - s.view.y) * k, bottom: s.view.top + (t.box.bottom - s.view.y) * k };
     const whole = b.left >= Math.max(g.picture.left, g.canvas.left) && b.right <= Math.min(g.picture.right, g.canvas.right) && b.top >= Math.max(g.picture.top, g.canvas.top) && b.bottom <= Math.min(g.picture.bottom, g.canvas.bottom);
     const underBell = !!bell && b.left < bell.right && b.right > bell.left && b.top < bell.bottom && b.bottom > bell.top;
     return { id: t.id, text: t.words, box: [b.left, b.top, b.right, b.bottom].map(Math.round), whole, underBell };

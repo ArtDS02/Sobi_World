@@ -1,8 +1,9 @@
-// The accessibility and language sections of the settings screen (GĐ13): text size, easy-to-see colors,
-// screen shake and language. The choices live in settings.json (core/settings) and apply to every Area.
+// The display, map and language groups of the settings screen (GĐ13): text size, easy-to-see colors,
+// screen shake, map style and language. The choices live in settings.json (core/settings) and apply to every Area.
 import { COLOR_MODES, LANGUAGE_IDS, MAP_QUALITIES, HUD_SCALES, MAP_VIEWS, TEXT_SIZES, type DisplayPrefs } from '../../core/settings/settings';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
+import { group } from './group';
 
 export interface DisplayChoice {
   current(): DisplayPrefs;
@@ -14,6 +15,7 @@ export interface DisplayChoice {
   subscribe(fn: () => void): () => void;
 }
 
+/** A row of one-of-many: its name, then the choices side by side. */
 function options<T extends string>(
   label: string,
   ids: readonly T[],
@@ -25,14 +27,14 @@ function options<T extends string>(
   return el(
     'div',
     { class: 'settings__toggle', data: { setting: key } },
-    el('span', { class: 'settings__label', text: label }),
+    label === vi.settings.language ? null : el('span', { class: 'settings__label', text: label }), // its group already says it
     el(
       'div',
       { class: 'settings__choices', attrs: { role: 'radiogroup', 'aria-label': label } },
       ...ids.map((id) =>
         el('button', {
-          class: `c-button${id === current ? '' : ' c-button--ghost'}`,
           text: names[id],
+          data: { focus: `${key}-${id}` },
           attrs: { type: 'button', role: 'radio', 'aria-checked': String(id === current), 'data-value': id },
           on: { click: () => pick(id) },
         }),
@@ -50,40 +52,53 @@ function hudScaleRow(prefs: DisplayPrefs, choice: DisplayChoice): HTMLElement {
   return options(s.hudScale, ids, s.hudScales, String(prefs.hudScale) as ScaleId, (v) => choice.choose('hudScale', Number(v) as DisplayPrefs['hudScale']), 'hudScale');
 }
 
-export function renderDisplaySettings(choice: DisplayChoice): HTMLElement[] {
+/** An on / off row: a real switch. */
+export function switchRow(key: string, label: string, on: boolean, flip: () => void): HTMLElement {
+  return el(
+    'div',
+    { class: 'settings__toggle settings__toggle--switch', data: { setting: key } },
+    el('span', { class: 'settings__label', text: label }),
+    el('button', {
+      class: 'settings__switch',
+      data: { focus: key },
+      text: on ? vi.settings.on : vi.settings.off,
+      attrs: { type: 'button', role: 'switch', 'aria-checked': String(on), 'aria-label': label },
+      on: { click: flip },
+    }),
+  );
+}
+
+const hint = (text: string, cls = '') => el('p', { class: `settings__hint${cls}`, text });
+
+/** The map's group, the display group (`more`: rows of the caller's own that belong there) and the language. */
+export function renderDisplaySettings(choice: DisplayChoice, ...more: HTMLElement[]): HTMLElement[] {
   const prefs = choice.current();
   const s = vi.settings;
-  const access = el(
-    'section',
-    { class: 'settings__section', data: { section: 'access' } },
-    el('h3', { class: 'settings__heading', text: s.access }),
-    options(s.textSize, TEXT_SIZES, s.textSizes, prefs.textSize, (v) => choice.choose('textSize', v), 'textSize'),
-    options(s.colorMode, COLOR_MODES, s.colorModes, prefs.colorMode, (v) => choice.choose('colorMode', v), 'colorMode'),
-    el(
-      'div',
-      { class: 'settings__toggle', data: { setting: 'screenShake' } },
-      el('span', { class: 'settings__label', text: s.screenShake }),
-      el('button', {
-        class: `c-button${prefs.screenShake ? '' : ' c-button--ghost'}`,
-        text: prefs.screenShake ? s.on : s.off,
-        attrs: { type: 'button', role: 'switch', 'aria-checked': String(prefs.screenShake), 'aria-label': s.screenShake },
-        on: { click: () => choice.choose('screenShake', !prefs.screenShake) },
-      }),
+  return [
+    group(
+      s.maps,
+      { data: { section: 'maps' }, picture: 'ui_icon_adv_map' },
+      options(s.mapView, MAP_VIEWS, s.mapViews, prefs.mapView, (v) => choice.choose('mapView', v), 'mapView'),
+      options(s.mapQuality, MAP_QUALITIES, s.mapQualities, prefs.mapQuality, (v) => choice.choose('mapQuality', v), 'mapQuality'),
+      choice.mapSlow?.() ? hint(s.mapSlow) : null,
+      hudScaleRow(prefs, choice),
+      hint(s.hudScaleHint),
     ),
-    el('p', { class: 'settings__hint', text: s.shakeHint }),
-    options(s.mapView, MAP_VIEWS, s.mapViews, prefs.mapView, (v) => choice.choose('mapView', v), 'mapView'),
-    options(s.mapQuality, MAP_QUALITIES, s.mapQualities, prefs.mapQuality, (v) => choice.choose('mapQuality', v), 'mapQuality'),
-    hudScaleRow(prefs, choice),
-    el('p', { class: 'settings__hint', text: s.hudScaleHint }),
-    choice.mapSlow?.() ? el('p', { class: 'settings__hint', text: s.mapSlow }) : null,
-    choice.saveFailed() ? el('p', { class: 'settings__hint settings__hint--error', text: s.settingsSaveError }) : null,
-  );
-  const language = el(
-    'section',
-    { class: 'settings__section', data: { section: 'language' } },
-    el('h3', { class: 'settings__heading', text: s.language }),
-    options(s.language, LANGUAGE_IDS, s.languages, prefs.language, (v) => choice.choose('language', v), 'language'),
-    el('p', { class: 'settings__hint', text: s.languageHint }),
-  );
-  return [access, language];
+    group(
+      s.display,
+      { data: { section: 'access' }, picture: 'ui_icon_weather_rainbow' },
+      options(s.textSize, TEXT_SIZES, s.textSizes, prefs.textSize, (v) => choice.choose('textSize', v), 'textSize'),
+      options(s.colorMode, COLOR_MODES, s.colorModes, prefs.colorMode, (v) => choice.choose('colorMode', v), 'colorMode'),
+      ...more,
+      switchRow('screenShake', s.screenShake, prefs.screenShake, () => choice.choose('screenShake', !prefs.screenShake)),
+      hint(s.shakeHint),
+      choice.saveFailed() ? hint(s.settingsSaveError, ' settings__hint--error') : null,
+    ),
+    group(
+      s.language,
+      { data: { section: 'language' }, picture: 'ui_hud_hub' },
+      options(s.language, LANGUAGE_IDS, s.languages, prefs.language, (v) => choice.choose('language', v), 'language'),
+      hint(s.languageHint),
+    ),
+  ];
 }

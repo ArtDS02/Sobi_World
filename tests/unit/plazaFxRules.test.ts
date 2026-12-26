@@ -6,7 +6,6 @@ import { PLAZA_AMBIENT } from '../../src/areas/plaza/scene/ambientConfig';
 import {
   cloudLook,
   doorSpark,
-  dustSpeck,
   envelope,
   fallMs,
   fountainDrop,
@@ -62,8 +61,6 @@ describe('plaza fx rules', () => {
     const b = doorSpark(rng, gate, 200);
     expect(pose(a, 10, false)).not.toBeNull();
     expect(pose(b, b.ageMs + 10, false)).toBeNull();
-    const specks = Array.from({ length: 9 }, (_, n) => dustSpeck(rng, gate, n));
-    expect(specks.filter((p) => p.tex === FX_SPARK4).length).toBe(2);
   });
 
   it('twinkle only moves the alpha when allowed', () => {

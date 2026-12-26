@@ -1,0 +1,203 @@
+// The dashed group of a popup (src/ui/components/group.ts) and the volume mixer (soundMixer.ts), used by the settings screen and the
+// top bar's speaker.
+@use 'tokens' as *;
+@use 'popupKit' as *;
+
+$group-paper: mix($pu-ivory, $pu-paper, 75%);
+
+.c-group {
+  position: relative;
+  display: grid;
+  gap: $sp-3;
+  align-content: start;
+  min-width: 0;
+  margin: 0.85rem 0 0; // room for the name that stands on the line
+  padding: 1.35rem $sp-3 $sp-3;
+  color: $pu-ink;
+  text-align: left;
+  background: $group-paper;
+  border: 2px dashed $pu-honey;
+  border-radius: 1.15rem;
+
+  &__title,
+  &__aside {
+    position: absolute;
+    top: -0.95rem;
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    max-width: calc(100% - 2 * #{$sp-4});
+    height: 1.8rem;
+    margin: 0;
+    padding: 0 $sp-3;
+    white-space: nowrap;
+    background: linear-gradient($pu-paper calc(0.95rem - 1px), $group-paper calc(0.95rem - 1px)); // cuts the dashed line
+    border-radius: 0.5rem;
+  }
+
+  &__title {
+    left: $sp-4;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: $pu-wood-deep;
+  }
+
+  &__aside {
+    right: $sp-4;
+    padding: 0 $sp-3;
+    font-size: 0.85rem;
+    font-weight: $fw-bold;
+    font-variant-numeric: tabular-nums;
+    color: $pu-ink;
+    background: $pu-reward;
+    border-radius: 9999px;
+  }
+
+  &__picture {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+  }
+}
+
+.mixer {
+  display: grid;
+  gap: $sp-1;
+
+  &__row {
+    display: grid;
+    grid-template-columns: 2rem minmax(5.5rem, auto) 2.75rem minmax(6rem, 1fr) 3.25rem;
+    gap: $sp-2;
+    align-items: center;
+    min-height: 3rem;
+  }
+
+  &__art {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+  }
+
+  &__name { font-weight: $fw-bold; }
+
+  &__mute {
+    display: grid;
+    place-items: center;
+    width: $sp-touch-min;
+    height: $sp-touch-min;
+    padding: 0;
+    cursor: pointer;
+    background: none;
+    border: 2px solid transparent;
+    border-radius: 50%;
+
+    .c-icon { width: 1.75rem; height: 1.75rem; }
+
+    &:hover { background: $pu-reward; border-color: $pu-line; }
+  }
+
+  &__number {
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+
+  // Muted: grey track and pale number; the crossed speaker says it too.
+  &__row.is-muted {
+    .mixer__slider { --track: #cbbda6; }
+    .mixer__number { color: $pu-ink-soft; opacity: 0.7; }
+  }
+
+  &__mute:focus-visible,
+  &__slider:focus-visible { outline: $focus-ring solid $pu-chestnut; outline-offset: 2px; }
+
+  &__slider {
+    --track: #{$pu-action};
+
+    width: 100%;
+    height: 1.9rem;
+    margin: 0;
+    cursor: pointer;
+    background: none;
+    border-radius: 9999px;
+    appearance: none;
+
+    &::-webkit-slider-runnable-track {
+      height: 0.8rem;
+      // The knob's middle travels between its own half widths: the fill ends under it at every value.
+      background: linear-gradient(var(--track), var(--track)) no-repeat 0 / calc(0.8rem + (100% - 1.6rem) * var(--fill-n)), #efdcb8;
+      border-radius: 9999px;
+      box-shadow: inset 0 2px 2px rgba($pu-chestnut, 0.16);
+    }
+
+    &::-webkit-slider-thumb {
+      width: 1.6rem;
+      height: 1.6rem;
+      margin-top: -0.4rem;
+      background: #fff;
+      border: 4px solid var(--track);
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba($pu-chestnut, 0.35);
+      appearance: none;
+    }
+
+    &:hover::-webkit-slider-thumb { background: #fff3f5; }
+  }
+}
+
+// ---- The speaker beside the notice bell (soundButton.ts) ---------------------------------------------------------
+.quick-sound {
+  position: absolute;
+  top: 5.8rem;
+  right: calc(#{$sp-3} + 2.9rem + 0.6rem); // left of the bell
+  z-index: 6;
+
+  // The map and the fight have their own full screens there.
+  .app.is-adventure & { display: none; }
+
+  &__btn {
+    display: grid;
+    place-items: center;
+    width: 2.9rem;
+    height: 2.9rem;
+    cursor: pointer;
+    background: linear-gradient(180deg, #a98bdf, #7f63b8);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 3px 0 #5b4590, 0 4px 10px rgb(60 40 110 / 25%);
+
+    .c-icon { width: 1.9rem; height: 1.9rem; }
+    &:hover { filter: brightness(1.08); }
+    &:focus-visible { outline: $focus-ring solid $pu-action; outline-offset: 2px; }
+  }
+
+  &__card {
+    position: absolute;
+    top: calc(100% + 0.6rem);
+    right: 0;
+    display: grid;
+    gap: $sp-2;
+    width: min(27rem, calc(100vw - 8rem));
+    padding: $sp-3 $sp-4;
+    color: $pu-ink;
+    background: $pu-paper;
+    border: 3px solid $pu-honey;
+    border-radius: 1.25rem;
+    box-shadow: inset 0 0 0 3px $pu-line, $pu-shadow;
+  }
+
+  &__more {
+    @include pu-btn-ghost;
+
+    justify-self: center;
+    min-height: $sp-touch-min;
+    padding: 0 $sp-6;
+    font: inherit;
+    font-weight: $fw-bold;
+    cursor: pointer;
+    border-radius: 9999px;
+  }
+}
+
+// The coin and the gem stand low in their files: lifted to the middle of the words beside them.
+:is(.c-pay, .market__price, .history__amount, .c-shop, .c-cost) img:is([src*='ui_icon_coin'], [src*='ui_icon_gem']) { translate: 0 -15%; }

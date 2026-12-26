@@ -13,7 +13,9 @@ import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { NameTip } from '../../../ui/world/nameTip';
 import { followContactShadow } from '../../../ui/world/contactShadow';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
-import { CLOUD_VIEW } from './cloudView';
+import type { WorldRect } from '../../../systems/layout/camera';
+import { PLOTS_PER_TIER } from '../logic/config/content';
+import { CLOUD_DESIGN, CLOUD_VIEW, plotCentre } from './cloudView';
 
 type Img = Phaser.GameObjects.Image;
 export type BuildingId = 'spring' | 'cauldron';
@@ -32,6 +34,8 @@ interface Building {
   shadow: Img;
   badge: Badge;
   scale: number;
+  /** Its foot in a 16:9 window (design px). */
+  home: { x: number; y: number };
 }
 
 export class CloudBuildings {
@@ -55,7 +59,6 @@ export class CloudBuildings {
     this.plain.set('spring', CLOUD_BUILDING_ART.spring).set('cauldron', CLOUD_BUILDING_ART.cauldron);
   }
 
-  /** Counters, the unbuilt cauldron's grey, and the brewing swell. */
   /** The buildings in the theme of the skin the cloud tier on screen wears (the plain ones when it has none or none are delivered). */
   setSkin(skin: string | null | undefined) {
     for (const [id, b] of this.list) {
@@ -66,6 +69,12 @@ export class CloudBuildings {
     }
   }
 
+  /** The picture of a building (its light and glitter follow it). */
+  image(id: BuildingId): Img {
+    return this.list.get(id)!.img;
+  }
+
+  /** Counters, the unbuilt cauldron's grey, and the brewing swell. */
   draw(state: SceneState, skin?: string | null) {
     this.setSkin(skin);
     const spring = this.list.get('spring');
@@ -91,7 +100,23 @@ export class CloudBuildings {
       .setOrigin(0.5)
       .setDepth(v.depth.badge + 1);
     const shadow = this.scene.add.image(at.x, at.y, FALLBACK_PROP_KEY).setDepth(img.depth - 0.001).setVisible(false);
-    this.list.set(id, { img, shadow, badge: { box, text }, scale: at.scale });
+    this.list.set(id, { img, shadow, badge: { box, text }, scale: at.scale, home: { x: at.x, y: at.y } });
+  }
+
+  /** Stands both on the grass banks painted for them: in a window that is not 16:9 the backdrop grows round the field. */
+  place(backdrop: Img, view: WorldRect) {
+    const centre = plotCentre(Math.floor(PLOTS_PER_TIER / 2));
+    // At rest the backdrop is already a little taller than the frame (room for the tier change).
+    const k = backdrop.displayHeight / (CLOUD_DESIGN.height + CLOUD_VIEW.tierMove.sky * 2);
+    for (const [id, b] of this.list) {
+      const half = b.img.displayWidth / 2 + 6;
+      const x = Math.max(view.x + half, centre.x + (b.home.x - centre.x) * k);
+      b.img.setPosition(x, centre.y + (b.home.y - centre.y) * k);
+      const side = id === 'cauldron' ? -0.34 : 0.34;
+      b.badge.box.setPosition(x + b.img.displayWidth * side, b.img.y - b.img.displayHeight * 0.8);
+      b.badge.text.setPosition(b.badge.box.x, b.badge.box.y);
+      if (b.shadow.visible) b.shadow.setPosition(b.img.x, b.img.y);
+    }
   }
 
   /** While `target` is hovered, its name shows and its building answers now and every 1.1 s (no answer when motion is reduced). */

@@ -1,8 +1,9 @@
 // The field of one zone (decision 028): 24 plot slots on the lawn, the crops growing on them, bending on their stem in a breeze.
 // The whole field is one container, so changing zone slides it out sideways and the next zone in. Draws and reports clicks.
 import * as Phaser from 'phaser';
-import { breezeAt } from '../../../systems/animation';
 import { BentPlant } from '../../../ui/world/bentPlant';
+import type { WindField } from '../../../ui/world/env/windField';
+import { bendInWind } from '../../../ui/world/windBend';
 import { canHarvest } from '../../../ui/world/harvestCursor';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { opaqueSize } from '../../../ui/world/opaqueSize';
@@ -123,8 +124,13 @@ export class GardenField {
     if (s?.crop.visible) this.scene.tweens.add({ targets: s.crop, scaleY: s.scale * GARDEN_VIEW.ripen.hop, duration: 160, yoyo: true, ease: 'Quad.easeOut' });
   }
 
-  /** Draws zone `zone` of the garden. */
-  draw(zone: number, plots: readonly PlotView[], skin: string | null = null) {
+  /** The bed pictures on screen (the snow settles on their frames). */
+  beds(): Img[] {
+    return this.slots.flatMap((s) => (s.soil.visible ? [s.soil] : []));
+  }
+
+  /** Draws zone `zone` of the garden; `rain` darkens the soil it falls on. */
+  draw(zone: number, plots: readonly PlotView[], skin: string | null = null, rain = false) {
     const key = (id: string) => (this.scene.textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
     const owned = Math.min(PLOTS_PER_ZONE, Math.max(0, plots.length - zone * PLOTS_PER_ZONE));
     const drawn = slotsToDraw(owned, PLOTS_PER_ZONE);
@@ -139,8 +145,8 @@ export class GardenField {
         return void s.crop.setVisible(false);
       }
       // A skin has one bed: watered shows as a slightly darker tint of it, so every bed of the zone keeps the same shape.
-      if (skin) s.soil.setTexture(key(skinArtId(skin, 'soil'))).setTint(view.watered ? GARDEN_VIEW.skinWetTint : 0xffffff);
-      else s.soil.setTexture(key(view.watered ? PLOT_ART.wet : PLOT_ART.soil)).setTint(0xffffff);
+      if (skin) s.soil.setTexture(key(skinArtId(skin, 'soil'))).setTint(view.watered || rain ? GARDEN_VIEW.skinWetTint : 0xffffff);
+      else s.soil.setTexture(key(view.watered ? PLOT_ART.wet : PLOT_ART.soil)).setTint(rain && !view.watered ? GARDEN_VIEW.rainSoilTint : 0xffffff);
       followContactShadow(s.shadow, s.soil, GARDEN_VIEW.bedShadowReach);
       const crop = view.cropId ? CROPS[view.cropId] : undefined;
       if (!crop) return void s.crop.setVisible(false);
@@ -196,16 +202,16 @@ export class GardenField {
   }
 
   /**
-   * Crops bend on their stem in the breeze (`GARDEN_VIEW.bend`) and keep their size: no breathing, ripe or not (owner,
-   * 2026-11-26). Without WebGL a crop tilts whole instead.
+   * Crops bend on their stem in the scene's one wind (`GARDEN_VIEW.bend`: the lean of a full gust) and keep their size: no
+   * breathing, ripe or not (owner, 2026-11-26). A gust runs over the field bed after bed. Without WebGL a crop tilts whole.
    */
-  sway(time: number) {
+  sway(wind: WindField) {
     const b = GARDEN_VIEW.bend;
     this.slots.forEach((p, k) => {
       if (!p.stage) return void p.bent?.off();
-      const { phase, gust } = breezeAt(time, k, GARDEN_VIEW.sway);
-      if (p.bent) p.bent.draw(Phaser.Math.DegToRad(b[p.stage]) * gust, phase, b);
-      else if (!this.scene.tweens.isTweening(p.crop)) p.crop.setAngle(Math.sin(phase) * GARDEN_VIEW.sway[p.stage] * gust);
+      const { amp, phase } = bendInWind(wind.at(p.crop.x, p.crop.y), wind.time, k, b[p.stage], b.lag);
+      if (p.bent) p.bent.draw(Phaser.Math.DegToRad(amp), phase, b);
+      else if (!this.scene.tweens.isTweening(p.crop)) p.crop.setAngle(Math.sin(phase - b.lag) * amp * 0.6);
     });
   }
 

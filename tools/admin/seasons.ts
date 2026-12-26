@@ -71,7 +71,7 @@ function fxHtml() {
       <label class="field"><span>Mật độ chung (0…${L.densityMax})</span><input type="number" min="0" max="${L.densityMax}" step="0.1" data-global="density" value="${d.density}" /></label>
     </div>
     <div class="table-wrap"><table class="table"><thead><tr><th>Mùa</th><th>Hiệu ứng</th><th>Khi nào</th><th>Bật</th><th>Mật độ ×</th><th>Tốc độ sinh ×</th><th>Tối đa cùng lúc</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="muted">Ngày / đêm lấy từ đồng hồ ngày-đêm của game (đom đóm chỉ có đêm hè, tia nắng / bụi nắng chỉ ban ngày). Hiệu ứng là sprite PNG trong suốt (<code>npm run art:season-fx</code>), không bấm được, không ảnh hưởng heo / va chạm / camera; tắt hẳn khi người chơi bật "Giảm chuyển động".</p>`;
+    <p class="muted">Bảng này chỉ còn bướm; lá, cánh hoa, tuyết, mưa, sương, tia nắng, đom đóm và gió là bộ hiệu ứng chung của mọi khu (<code>src/ui/world/env</code>). "Bật" và "Mật độ chung" ở trên cũng áp cho lá rơi, đom đóm, tia nắng của Farm. Không bấm được, không ảnh hưởng heo / va chạm / camera; tắt khi người chơi bật "Giảm chuyển động".</p>`;
 }
 
 export function renderSeasons(root: HTMLElement, rerender: () => void) {

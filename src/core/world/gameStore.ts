@@ -20,7 +20,7 @@ export type { PageLike, StoreDeps, WorldAdvance } from './storeDeps';
 
 /** Every dependency is injected (app/gameStore.ts fills the browser defaults). */
 export function createWorldStore(deps: StoreDeps) {
-  let snapshot: StoreSnapshot = { status: 'loading', save: null, readOnly: false, loadSource: null, saveError: false, clockRewound: false, repairedAreas: [] };
+  let snapshot: StoreSnapshot = { status: 'loading', save: null, readOnly: false, loadSource: null, saveError: false, clockRewound: false, repairedAreas: [], opened: 0 };
   const subscribers = new Set<(s: StoreSnapshot) => void>();
   const listen = <F>(set: Set<F>, fn: F) => (set.add(fn), () => void set.delete(fn));
   const eventListeners = new Set<EventListener>();
@@ -160,7 +160,7 @@ export function createWorldStore(deps: StoreDeps) {
 
   function becomeReady(save: WorldSave, loadSource: LoadSource | null) {
     lastPersistAt = deps.clock.now();
-    set({ status: 'ready', save, loadSource });
+    set({ status: 'ready', save, loadSource, opened: snapshot.opened + 1 });
     tick('catchup'); // away catch-up; its events build the away summary (§9.5)
     if (!deps.page || deps.page.isVisible()) startLoop();
   }

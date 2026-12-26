@@ -15,6 +15,7 @@ import type { InstanceGuard, LoadResult, SaveStorage } from '../../src/core/save
 import type { FarmGame } from '../../src/areas/farm/logic/types';
 import { pigVisualState } from '../../src/areas/farm/scene/state/pigVisualState';
 import { wanderTarget } from '../../src/areas/farm/scene/state/wander';
+import { bareYard } from '../../src/areas/farm/scene/state/yard';
 import { overlayLayout } from '../../src/areas/farm/scene/view/overlayLayout';
 import { pigView, sleepLook } from '../../src/areas/farm/scene/view/pigView';
 import { makePig } from './pigFactory';
@@ -154,7 +155,7 @@ describe('the visual layer never writes the save', () => {
       for (const pig of save.pigs) {
         const v = pigView(pig, clock.now(), layout, reg);
         pigVisualState(v.care, clock.now(), null, s % 3 === 0 ? 'nap' : 'walk');
-        wanderTarget(pig.id, s, layout, [{ x: v.x, y: v.y }]);
+        wanderTarget(pig.id, s, bareYard(layout), { x: v.x, y: v.y });
         sleepLook(v, () => s % 2 === 0);
       }
     }

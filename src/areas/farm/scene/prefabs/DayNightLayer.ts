@@ -1,21 +1,16 @@
-// Day / night presentation on the farm (DN): the sky under the backdrop (gradient, the night sky of
-// NightSky.ts — stars and moon —, optional painted sky art), one multiply-tinted rectangle over the world (ambient light), a warm
-// additive glow over clickable buildings and the shadow strength. Draws only; the phase comes from
+// The farm's sky of the hour (DN), under the backdrop: a gradient (or painted sky art) and the strength of the soft shadows. The light
+// over the land, the lamps, the stars and the moon belong to the environment kit (ui/world/env, FarmEnv.ts). Draws only; the phase comes from
 // DayNightDirector. No per-frame work: a look is applied once, or per frame only while it tweens.
 import * as Phaser from 'phaser';
 import { DAY_NIGHT_VIEW, SKY_ART, type PhaseLook } from '../../../../core/config/dayNight';
-import { FARM_VIEW } from '../config/farmView';
 import type { DayBlend } from '../../../../core/engine/dayNight';
 import { mixLook, sameLook } from '../../../../core/engine/dayNight';
 import { SKY_BOTTOM_Y } from '../view/backdropPaint';
 import type { WorldRect } from '../view/farmCamera';
 import { paintSkyGradient } from '../view/skyPaint';
 import { textureKey } from '../view/textureKeys';
-import { NightSky, type NightLevel } from './NightSky';
 
 const SKY_KEY = 'dn_sky';
-const GLOW_KEY = 'dn_glow';
-const GLOW_PX = 128;
 /** Registry key read by FeetShadow (pig shadows follow the light too). */
 export const SHADOW_LIGHT_KEY = 'dn_shadow';
 
@@ -26,9 +21,6 @@ interface Shadow {
 export class DayNightLayer {
   private sky: Phaser.GameObjects.Image | null = null;
   private readonly art: Phaser.GameObjects.Image[] = [];
-  private readonly night: NightSky;
-  private readonly ambient: Phaser.GameObjects.Rectangle;
-  private readonly glows: Phaser.GameObjects.Image[] = [];
   private readonly shadows: Shadow[] = [];
   private rect: WorldRect | null = null;
   private look: PhaseLook | null = null;
@@ -36,54 +28,17 @@ export class DayNightLayer {
   private target: PhaseLook | null = null;
   private tween: Phaser.Tweens.Tween | null = null;
 
-  /** True while a phase change tweens (the stars then appear one by one). */
-  private fading = false;
+  constructor(private readonly scene: Phaser.Scene) {}
 
-  constructor(
-    private readonly scene: Phaser.Scene,
-    /** The player's effects level and reduce motion (star count, twinkle, halo breath). */
-    level: () => NightLevel = () => ({ mode: 'full', still: false }),
-  ) {
-    const V = DAY_NIGHT_VIEW;
-    makeGlowTexture(scene);
-    this.night = new NightSky(scene, GLOW_KEY, level);
-    this.ambient = scene.add
-      .rectangle(0, 0, 1, 1, 0xffffff)
-      .setOrigin(0)
-      .setBlendMode(Phaser.BlendModes.MULTIPLY)
-      .setDepth(FARM_VIEW.OVERLAY_DEPTH - V.ambientDepthBelowOverlay)
-      .setVisible(false);
-  }
-
-  /** The painted view rect changed (resize): resize the sky, re-scatter the stars. */
+  /** The painted view rect changed (resize): resize the sky. */
   setView(rect: WorldRect) {
     this.rect = rect;
-    this.ambient.setPosition(rect.x, rect.y).setSize(rect.width, rect.height);
-    this.night.setView(rect);
     for (const img of this.art)
       img.setPosition(rect.x, rect.y).setDisplaySize(rect.width, SKY_BOTTOM_Y - rect.y);
     this.sky?.destroy();
     this.sky = null;
     if (this.scene.textures.exists(SKY_KEY)) this.scene.textures.remove(SKY_KEY);
     if (this.look) this.paint(this.look);
-  }
-
-  /** Warm window glow over a lit building (litActions; shown at night, scaled to the art). */
-  addLight(img: Phaser.GameObjects.Image, action: string | undefined) {
-    if (!action || !DAY_NIGHT_VIEW.litActions.includes(action)) return;
-    const g = DAY_NIGHT_VIEW.glow;
-    const glow = this.scene.add
-      .image(
-        img.x,
-        img.y - img.displayHeight * img.originY + img.displayHeight * g.centerY,
-        GLOW_KEY,
-      )
-      .setDisplaySize(img.displayWidth * g.width, img.displayHeight * g.height)
-      .setTint(g.color)
-      .setBlendMode(Phaser.BlendModes.ADD)
-      .setDepth(FARM_VIEW.OVERLAY_DEPTH - DAY_NIGHT_VIEW.glowDepthBelowOverlay)
-      .setAlpha(0);
-    this.glows.push(glow);
   }
 
   /** A static soft shadow whose strength follows the light. */
@@ -114,7 +69,6 @@ export class DayNightLayer {
 
   /** Shows `look`, tweened over `ms` from the one on screen (instant when ms = 0 or first). */
   show(look: PhaseLook, ms: number) {
-    this.night.refresh();
     if (this.target && sameLook(this.target, look)) return;
     this.target = look;
     const from = this.look;
@@ -130,11 +84,7 @@ export class DayNightLayer {
       t: 1,
       duration: ms,
       ease: 'Sine.easeInOut',
-      onUpdate: () => {
-        this.fading = true;
-        this.paint(mixLook(from, look, counter.t));
-        this.fading = false;
-      },
+      onUpdate: () => this.paint(mixLook(from, look, counter.t)),
       onComplete: () => {
         this.tween = null;
         this.paint(look);
@@ -145,10 +95,6 @@ export class DayNightLayer {
   private paint(look: PhaseLook) {
     this.look = look;
     this.paintSky(look);
-    this.night.setAlpha(look.stars, look.moon, this.fading);
-    this.ambient.setFillStyle(look.ambient).setVisible(look.ambient !== 0xffffff);
-    const glowAlpha = look.lights * DAY_NIGHT_VIEW.glow.alpha;
-    for (const g of this.glows) g.setAlpha(glowAlpha).setVisible(glowAlpha > 0.01);
     const shadow = Math.min(1, look.shadow);
     for (const s of this.shadows) s.setAlpha(shadow);
     this.scene.registry.set(SHADOW_LIGHT_KEY, shadow);
@@ -179,23 +125,6 @@ export class DayNightLayer {
 
   destroy() {
     this.tween?.remove();
-    this.night.destroy();
     if (this.scene.textures.exists(SKY_KEY)) this.scene.textures.remove(SKY_KEY);
   }
-}
-
-/** A soft white radial blob, tinted warm per glow. */
-function makeGlowTexture(scene: Phaser.Scene) {
-  if (scene.textures.exists(GLOW_KEY)) return;
-  const tex = scene.textures.createCanvas(GLOW_KEY, GLOW_PX, GLOW_PX);
-  if (!tex) return;
-  const ctx = tex.getContext();
-  const r = GLOW_PX / 2;
-  const g = ctx.createRadialGradient(r, r, 0, r, r, r);
-  g.addColorStop(0, 'rgba(255,255,255,1)');
-  g.addColorStop(0.45, 'rgba(255,255,255,0.55)');
-  g.addColorStop(1, 'rgba(255,255,255,0)');
-  ctx.fillStyle = g;
-  ctx.fillRect(0, 0, GLOW_PX, GLOW_PX);
-  tex.refresh();
 }

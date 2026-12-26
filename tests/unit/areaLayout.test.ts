@@ -18,9 +18,7 @@ describe('the positions the game shipped with did not move', () => {
     expect(CLOUD_VIEW.spring).toEqual({ x: 298, y: 387, scale: 0.9 }); // moved onto the grass pad (ui-update-01 U3, measured by scripts/measure/cloudBuildings.ts)
     expect(CLOUD_VIEW.cauldron).toEqual({ x: 257, y: 639, scale: 0.82 });
     expect('springLabel' in CLOUD_VIEW || 'cauldronLabel' in CLOUD_VIEW).toBe(false); // the name planks are gone (ui-update-01 U3)
-    expect(CLOUD_VIEW.title).toEqual({ x: 800, y: 680, width: 480, height: 183 });
-    expect(CLOUD_VIEW.tierUp).toEqual({ x: 1074, y: 686 });
-    expect(CLOUD_VIEW.tierDown).toEqual({ x: 526, y: 686 });
+    expect('title' in CLOUD_VIEW || 'tierUp' in CLOUD_VIEW).toBe(false); // the banner is gone: the tier's name is a pill of the HUD
     expect(CLOUD_VIEW.bird).toMatchObject({ x: 1257, y: 118, size: 116 });
     expect(CLOUD_FRAME).toEqual({ x: 464, y: 236, width: 804, height: 364, depth: 7 });
     expect(plotCentre(6)).toEqual({ x: 554 + 156, y: 306 + 112 });
@@ -41,18 +39,17 @@ describe('the positions the game shipped with did not move', () => {
     expect(first.eggs).toEqual({ x: 480, y: 578 });
     expect(first.scales).toEqual({ x: 1110, y: 598 });
     expect(first.shop).toEqual({ x: 1370, y: 735, art: 'bld_shop_aquarium' });
-    expect(first.plaque).toEqual({ x: 800, y: 643 });
     expect(first.rod).toBeNull();
     expect(first.bite).toEqual({ x: 1585, y: 470, kind: 'ripple' });
     expect(first.dock).toEqual({ x: 1565, y: 380, width: 180, height: 260 });
-    expect(AQUARIUM_PLACES[1]!.rod).toEqual({ x: 1520, y: 318, scale: 0.85 });
+    expect(AQUARIUM_PLACES[1]!.rod).toEqual({ x: 1440, y: 318, scale: 0.85 });
     expect(AQUARIUM_PLACES[1]!.bite).toBeNull();
-    expect(AQUARIUM_PLACES[3]!.dock).toEqual({ x: 1540, y: 190, width: 190, height: 250 });
+    expect(AQUARIUM_PLACES[3]!.dock).toEqual({ x: 1490, y: 190, width: 190, height: 250 });
     const deep = AQUARIUM_PLACES[4]!;
     expect(deep.rod).toBeNull();
     expect(deep.bite).toEqual({ x: 1485, y: 238, kind: 'glow' });
     expect(deep.shop).toEqual({ x: 1340, y: 790, art: 'bld_shop_aquarium_sea' });
-    expect(deep.water).toEqual({ left: 290, right: 1340, top: 245, bottom: 620 });
+    expect(deep.water).toEqual({ left: 130, right: 1460, top: 120, bottom: 700 });
   });
 
   it('the right-hand menu sits where it did', () => {
@@ -70,7 +67,7 @@ describe('schema', () => {
   });
 
   it('the Cloud file has no label-plank spots, and the schema refuses them', () => {
-    expect(Object.keys(cloudRaw.views[0]!.spots).sort()).toEqual(['bird', 'cauldron', 'field', 'spring', 'tierDown', 'tierUp', 'title']);
+    expect(Object.keys(cloudRaw.views[0]!.spots).sort()).toEqual(['bird', 'cauldron', 'field', 'spring']);
     const old = clone(cloudRaw) as { views: { spots: Record<string, unknown> }[] };
     old.views[0]!.spots.springLabel = { x: 284, y: 440 };
     expect(cloudLayoutFileSchema.safeParse(old).success).toBe(false);
@@ -154,7 +151,7 @@ describe('admin editing (pure)', () => {
   });
 
   it('nudges by whole pixels', () => {
-    expect(nudgeSpot(file, 0, 'title', -10, 1).views[0]!.spots.title).toEqual({ x: 790, y: 681 });
+    expect(nudgeSpot(file, 0, 'bird', -10, 1).views[0]!.spots.bird).toEqual({ x: 1247, y: 119 });
   });
 
   it('typed numbers: only fields the spot has, never NaN, sizes and scales stay positive', () => {

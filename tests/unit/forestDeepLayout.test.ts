@@ -47,7 +47,6 @@ describe('Deep Forest layout', () => {
         'exit_f2_south',
         'exit_f2_west',
         'lore_f2_pond',
-        'map_forest_deep',
         'npc_f2_shrine',
         'spring_f2',
       ].sort(),

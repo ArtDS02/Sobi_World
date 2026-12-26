@@ -34,3 +34,12 @@ nằm trong git; bản sao 25/12/2026 ở `D:\Sobi_World_Backup\cutscene-2026-12
 - Xem lại: Menu → "Phim kể chuyện" (`src/ui/story/library*.ts`). Phim chưa tới chỉ hiện "???". Xem lại không ghi save.
 - Vật dán đè hoặc lơ lửng trong tranh nguồn đã sửa ở nhiều phim, nên khác video gốc có chủ ý. `story_clock` che một hình chạm giống nhân vật của hãng khác.
 - 11 cảnh kết vẫn để ngoài bản 1.0.
+
+## Cập nhật 1.1 (2026-12-26): phim không bao giờ chiếu dồn, có màn sương
+Thay điểm 3, một phần điểm 4 và điểm 6 ở trên.
+- **Gốc lỗi "chiếu liên tục"**: bước ghi "đã qua" khi mở save chỉ chạy một lần cho mỗi thế giới, và bị bỏ mất khi file save đổi lúc game đang mở (kho từ chối hành động) hoặc khi nhập lại save của cùng thế giới. Sau đó luật nhìn vào save, thấy khu đã hạ trùm, nên gọi phim cũ.
+- **Luật mới** (`core/story/rules.ts`): phim chỉ được gọi bởi đúng hành động vừa xảy ra trong phiên này (so trước và sau hành động). Mở save bằng cách nào cũng đưa mọi phim đã qua và mọi phim đang chờ vào danh sách, trừ phim mở đầu của thế giới chưa làm gì. `StoreSnapshot.opened` đếm số lần mở save.
+- Mỗi lúc nhiều nhất một phim; cách phim trước 4 phút (phim ở Trại: 1 phút). Phim phải nhường thì đợi dịp cùng loại lần sau; chờ quá 2 phim thì phim cũ nhất vào danh sách.
+- Hệ quả: thoát game khi phim còn chờ thì phim đó vào danh sách, không tự chiếu ở phiên sau.
+- "Bỏ qua" (hoặc Esc) về game ngay; câu tóm tắt chỉ còn trong danh sách phim và khi tranh lỗi.
+- Vào và ra phim đi qua màn sương `ui/components/mistTransition.ts`; giảm chuyển động hoặc tắt hiệu ứng thì chỉ mờ dần. Nhạc nhỏ dần thay vì ngắt.

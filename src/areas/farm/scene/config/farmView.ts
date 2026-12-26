@@ -13,9 +13,6 @@ export const FARM_VIEW = {
   /** Overlay (fx_*) size at pig scale 1, and the gap between stacked overlays. */
   FX_DISPLAY_PX: 64,
   FX_STACK_GAP_PX: 8,
-  /** Pigs are spread over the walk area by slot (golden-ratio sequence) and id hash. */
-  PIG_SPREAD_STEP: 0.618034,
-  PIG_SPREAD_OFFSET: 0.1,
   /** Default origin of a placement without originX / originY: centre bottom (DECISIONS R04-2). */
   PLACEMENT_ORIGIN: { x: 0.5, y: 1 },
   /** Depth bands: layers 0–3 below every actor, layer 4 sorted by Y (px), layer 5 above all. */
@@ -45,12 +42,9 @@ export const FARM_VIEW = {
     padY: 3,
     depthAbove: 0.1,
   },
-  /**
-   * Pig name plate under the feet (U05): it never covers a pig — pigs further front are drawn over
-   * it, pigs behind are above it on screen. Plates that collide shift down by a row.
-   */
+  /** Pig name plate under the feet of the hovered and the selected pig (U05, update 1.1). */
   NAMEPLATE: {
-    fontPx: 17,
+    fontPx: 21,
     gapPx: 4,
     padX: 7,
     padY: 1,
@@ -59,21 +53,42 @@ export const FARM_VIEW = {
     /** Text only (no plate): deep pink, thin white outline + soft shadow so it reads on grass. */
     color: '#c94d69',
     stroke: '#ffffff',
-    strokePx: 3,
+    strokePx: 5,
     shadow: { x: 0, y: 1, color: 'rgba(59, 42, 38, 0.3)', blur: 2 },
-    depthAbove: 0.2,
   },
-  /** Visual-only strolls inside layout.walkArea (spec §11). Radius is normalised to width. */
+  /** The pigs' yard (state/yard.ts): margins of the free ground, and what a prop takes of it. */
+  YARD: {
+    left: 60,
+    right: 60,
+    top: 412,
+    bottom: 14,
+    /** Kept free beside a prop, in front of it, and behind it (share of its width). */
+    sidePx: 26,
+    frontPx: 16,
+    depth: 0.68,
+    /** A px towards the back counts this much more than a px aside. */
+    rowWeight: 1.65,
+    /** Room between pigs [crowd, few], how many still have the full room and size, the smallest size of a crowd. */
+    gapPx: [74, 150],
+    roomFor: 26,
+    minScale: 0.66,
+  },
+  /** Visual-only strolls over the yard (spec §11). */
   WANDER: {
     /** Vertical moves are slower than horizontal ones (perspective). */
     ySpeed: 0.8,
-    speedPx: 70,
-    minWalkMs: 600,
-    /** A target closer than this to another pig's spot is re-rolled (names never stack). */
-    minGapPx: 120,
-    /** Speed of the push apart between standing pigs closer than minGapPx (px per second). */
-    pushPx: 40,
-    tries: 8,
+    speedPx: 62,
+    minWalkMs: 700,
+    /** The longest pleasant stroll. */
+    maxWalkPx: 420,
+    /** Start and stop of a walk (ms), one step (px of ground), its hop (px) and rocking (degrees). */
+    easeMs: 420,
+    stepPx: 34,
+    hopPx: 4.5,
+    rockDeg: 2.2,
+    /** Speed of the push apart between pigs standing too close (px per second). */
+    pushPx: 36,
+    tries: 14,
   },
   /** Ambient motion (R12A), off with reduceMotion. Speeds in design px per second. */
   AMBIENT: {
@@ -116,6 +131,7 @@ export const FARM_VIEW = {
     flowerCore: '#f7b733',
   },
   /** Soft shadow under every world object and pig, relative to its display width. */
+  PIG_SHADOW: { width: 1, height: 0.2, color: 0x33463a, alpha: 0.42 },
   SHADOW: { width: 0.78, height: 0.14, color: 0x3b5a2a, alpha: 0.18 },
   /** Hover "boing" on clickable objects (scale pulse), off with reduceMotion. */
   HOVER: { scaleX: 1.05, scaleY: 0.95, ms: 140 },

@@ -8,6 +8,7 @@ import { FARM_ACTIONS, FARM_LAYOUT } from '../../src/areas/farm/scene/config/lay
 import { layoutFileSchema } from '../../content/schemas/farm/layout';
 import { FARM_VIEW } from '../../src/areas/farm/scene/config/farmView';
 import { pigScale, pigSpot, pigView } from '../../src/areas/farm/scene/view/pigView';
+import { bareYard } from '../../src/areas/farm/scene/state/yard';
 import { groundLineY, placementDepth, placementView } from '../../src/areas/farm/scene/view/sceneLayout';
 import {
   farmLoadList,
@@ -28,18 +29,13 @@ const reg = createAssetRegistry(manifest());
 const layout = FARM_LAYOUT;
 
 describe('pigView (spec §11.2)', () => {
-  it('idle pig: own species texture, feet inside the walk area, depth = y', () => {
+  it('idle pig: own species texture, feet on free ground of the yard, depth = y', () => {
     const v = pigView(makePig(), 0, layout, reg);
     expect(v.textureId).toBe('pig_classic');
     expect(v.fallbackId).toBe(fallbackPigKey('PIG_EARTH_PINK'));
     expect(v.visualState).toBe('idle');
     expect(v.overlays).toEqual([]);
-    const w = layout.walkArea;
-    const { width, height } = layout.designSize;
-    expect(v.x).toBeGreaterThanOrEqual(w.x * width);
-    expect(v.x).toBeLessThanOrEqual((w.x + w.width) * width);
-    expect(v.y).toBeGreaterThanOrEqual(w.y * height);
-    expect(v.y).toBeLessThanOrEqual((w.y + w.height) * height);
+    expect(bareYard(layout).free(v)).toBe(true);
     expect(v.depth).toBe(v.y);
   });
 

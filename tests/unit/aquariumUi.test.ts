@@ -11,7 +11,7 @@ import { sceneState } from '../../src/areas/aquarium/logic/derived';
 import { AQUARIUM_EVENT_TYPES, type AquariumEvent } from '../../src/areas/aquarium/logic/events';
 import { rewindAquarium, rewindAquariumInWorld } from '../../src/areas/aquarium/logic/rewind';
 import { aquariumOf, withAquarium } from '../../src/areas/aquarium/logic/save/lens';
-import { AQUARIUM_DESIGN, AQUARIUM_PLACES, AQUARIUM_VIEW, aquariumPlace, eggSpot, fishIcon, fishScale } from '../../src/areas/aquarium/scene/aquariumView';
+import { AQUARIUM_DESIGN, AQUARIUM_PLACES, AQUARIUM_VIEW, aquariumPlace, eggSpot, fishMark, fishScale } from '../../src/areas/aquarium/scene/aquariumView';
 import { barVm, bagVm, breedablePairs, hudVm, tankVm } from '../../src/areas/aquarium/ui/aquariumVm';
 import { dockVm } from '../../src/areas/aquarium/ui/dockVm';
 import { biteLeft, biteTimes, depthOf, earlyPull, fightOver, powerAt, reactionOf, ROD, rodScore, shadowGap, shadowOf, startFight, stepFight } from '../../src/areas/aquarium/ui/fishingGame';
@@ -132,7 +132,7 @@ describe('the tank, the dock, the bag, breeding', () => {
   it('the tank card: capacity, water, scales, eggs and the next level with what it takes', () => {
     const w = base([fish()], {}, 100_000);
     const v = tankVm(w, NOON, 0);
-    expect(v.levelText).toBe('Bể cấp 1: chứa 5 cá (1/5)');
+    expect(v.levelText).toBe('Bể cấp 1: chứa 5 cá, đang có 1');
     expect(v.waterState).toBe('Nước trong veo');
     expect(v.upgrade?.reason).toBeNull();
     expect(v.upgradeInfo?.title).toContain('cấp 2');
@@ -271,9 +271,9 @@ describe('the scene', () => {
   it('a fish grows on screen, shows its needs as an icon, and the eggs lie on the sand inside the tank', () => {
     expect(fishScale(0)).toBeLessThan(fishScale(50));
     expect(fishScale(100)).toBeCloseTo(0.6, 9);
-    expect(fishIcon({ sick: true, hunger: 90 })).toBe('🤒');
-    expect(fishIcon({ sick: false, hunger: 10 })).toBe('🍽');
-    expect(fishIcon({ sick: false, hunger: 90 })).toBe('');
+    expect(fishMark({ sick: true, hunger: 90 })).toBe('sick');
+    expect(fishMark({ sick: false, hunger: 10 })).toBe('hungry');
+    expect(fishMark({ sick: false, hunger: 90 })).toBeNull();
     // Every tank level has its own painted place: the eggs lie under the water, everything clickable is on the backdrop.
     const { offsetX, width, height } = AQUARIUM_VIEW.backdrop;
     expect(AQUARIUM_PLACES.length).toBeGreaterThanOrEqual(AB.tank.levels.length);
@@ -286,7 +286,7 @@ describe('the scene', () => {
         expect(y).toBeGreaterThan(place.water.bottom);
       }
       expect(place.water.right).toBeLessThan(AQUARIUM_DESIGN.width);
-      for (const spot of [place.plaque, place.scales, place.dock, ...(place.bite ? [place.bite] : [])]) {
+      for (const spot of [place.scales, place.dock, ...(place.bite ? [place.bite] : [])]) {
         expect(spot.x + offsetX).toBeGreaterThan(0);
         expect(spot.x + offsetX).toBeLessThan(width);
         expect(spot.y).toBeLessThan(height);

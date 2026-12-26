@@ -20,7 +20,7 @@ import type { HealthStage } from '../../../systems/health/disease';
 import { pigQuality } from '../logic/pricing';
 import { QUALITY_RULES } from '../../../systems/quality/quality';
 import type { Pig, FarmGame } from '../logic/types';
-import { formatDateTime, formatDec, formatDuration, formatInt, t } from '../../../i18n/format';
+import { formatDec, formatDuration, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 
 export interface TopBarVm {
@@ -58,14 +58,12 @@ function alertVm(save: FarmGame, now: number): TopBarVm['alert'] {
 
 export function topBarVm(save: FarmGame, now = Math.max(0, ...save.pigs.map((p) => p.lastTickedAt))): TopBarVm {
   const { xp, gold } = save.player;
-  const { level, floor, next: nextXp, percent: xpProgress } = levelProgress(xp, WORLD_LEVELS);
-  const next = nextXp ?? floor; // displays as capped (§8.16): the bar reads full at the top level
-  const shownXp = nextXp === null ? floor : xp;
+  const { level, next: nextXp, percent: xpProgress } = levelProgress(xp, WORLD_LEVELS);
   const { food, capacity } = save.trough;
   return {
     level: t(vi.hud.level, { level }),
     levelNumber: level,
-    xp: t(vi.hud.xp, { current: formatInt(shownXp), next: formatInt(next) }),
+    xp: nextXp === null ? vi.plazaBar.levelMax : t(vi.hud.xp, { current: formatInt(xp), next: formatInt(nextXp) }), // capped at the top level (§8.16)
     xpProgress,
     gold: t(vi.hud.gold, { amount: formatInt(gold) }),
     goldAmount: formatInt(gold),
@@ -184,25 +182,6 @@ export function pigPanelVm(pig: Pig, now: number, decorBonus = 0): PigPanelVm {
 export function signedGold(amount: number): string {
   const sign = amount > 0 ? '+' : amount < 0 ? '-' : '';
   return t(vi.hud.gold, { amount: `${sign}${formatInt(Math.abs(amount))}` });
-}
-
-export interface HistoryRowVm {
-  id: string;
-  label: string;
-  amount: string;
-  tone: 'plus' | 'minus' | 'zero';
-  at: string;
-}
-
-/** Transactions newest first (the save keeps them newest first, at most 200; DECISIONS Q7). */
-export function historyVm(save: FarmGame): HistoryRowVm[] {
-  return save.transactions.map((tx) => ({
-    id: tx.id,
-    label: vi.history[tx.type],
-    amount: signedGold(tx.amount),
-    tone: tx.amount > 0 ? 'plus' : tx.amount < 0 ? 'minus' : 'zero',
-    at: formatDateTime(tx.at),
-  }));
 }
 
 export interface ClockVm {

@@ -49,6 +49,13 @@ bản cuối U7 (2026-12-05). Map sau không được kém Rừng Sâu ở bất
 14. **Nhìn sao đi vậy.** Vật chắn, cổng phủ hết bề ngang phần đường **trong tranh**, không chỉ số ô của lối ra. Ô game chặn thì
     tranh hoặc vật phải cho thấy là chặn; khu che phủ hết bãi trống bên dưới và liền với rừng quanh nó.
 
+15. **Chặn thì phải thấy, trông trống thì phải đi được.** Chỗ đi trong game lấy từ `content/adventure/walk.json` (ô 10 px, cắt
+    theo tranh: chân cây chứ không phải tán, mặt cầu đi được trọn bề rộng). `terrain` trong `maps.json` chỉ còn là bản
+    quy hoạch. Đổi `terrain`, cổng, lính gác, vật hay gói map thì chạy lại `walkPlugs.py` → `walkGrid.py` → `walkAudit.py`
+    (`scripts/maps/`), rồi mở ảnh chồng xem đỏ (chặn mà trống), xanh (đi được mà có vật), lam nhạt (phần cổng, lính gác giữ).
+16. **Quái còn sống là vật chắn** theo cỡ chân vẽ (`logic/foeBody.ts`), kể cả đang ngủ; hạ rồi thì mở. Phần lối lính gác giữ
+    ngoài thân nó phải mọc tinh thể tha hóa (`scene/map2d/guardLine.ts`). `adventureWalkers.test.ts` đi thử cả 41 map.
+
 # 2. HÌNH ẢNH ĐẠT CHUẨN (mức Rừng Sâu)
 | Mục | Mức phải đạt | Cách làm (chi tiết) |
 |---|---|---|
@@ -163,6 +170,7 @@ Chi tiết và nguyên nhân: LESSONS §6. Trước khi gửi chủ dự án, tr
 - Bắt đầu đi có khung > 25 ms không? Lượt đo có đúng GPU, cắm sạc, CPU bình thường không?
 
 # CHANGELOG
+- **1.4 — 2026-12-26**: luật 15 (chỗ chặn phải thấy được, lưới `walk.json`), luật 16 (quái chắn đường).
 - **1.0 — 2026-12-05**: bản đầu, rút từ Rừng Sâu 2D (U5a–U7) sau khi chủ dự án nhận bản cuối.
 - **1.1 — 2026-12-05**: §5 bước 0: báo chủ dự án để Codex tạo ảnh trước khi làm map mới.
 - **1.2 — 2026-12-05**: luật 12: mọi map mặt đất nối khớp trên đại bản đồ (`docs/maps/atlas/`).

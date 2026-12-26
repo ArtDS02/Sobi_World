@@ -14,7 +14,7 @@ import { formatTime } from '../../src/i18n/format';
 import { vi } from '../../src/i18n/vi';
 import { type CatchupInfo } from '../../src/app/gameStore';
 import { awayVm } from '../../src/areas/farm/ui/awayVm';
-import { backupsVm, creditLines, exportReminderDue } from '../../src/areas/farm/ui/settingsVm';
+import { backupsVm, creditGroups, exportReminderDue } from '../../src/areas/farm/ui/settingsVm';
 import { tutorialVm } from '../../src/areas/farm/ui/tutorialVm';
 import { ctx, expectOk, farm } from './actionKit';
 import { makePig } from './pigFactory';
@@ -126,8 +126,8 @@ describe('settings view-model (spec §9.3)', () => {
     const manifest = {
       audio: [{ id: 'music_farm', credit: 'Ai đó', license: 'CC0' }, { id: 'ui_click' }],
       layout: {},
-    } as unknown as Parameters<typeof creditLines>[0];
-    expect(creditLines(manifest)).toEqual(['music_farm: Ai đó (CC0)']);
+    } as unknown as Parameters<typeof creditGroups>[0];
+    expect(creditGroups(manifest)).toEqual([{ title: 'Âm thanh (1)', lines: ['music_farm: Ai đó (CC0)'] }]);
   });
 });
 
@@ -239,6 +239,7 @@ describe('FeedbackDirector: long catch-up → away summary instead of toasts', (
           saveError: false,
           clockRewound: false,
           repairedAreas: [],
+          opened: 1,
         }),
         subscribe: () => () => {},
         onEvents: (fn) => ((listener = fn as typeof listener), () => {}),

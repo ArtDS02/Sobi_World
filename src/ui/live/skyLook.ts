@@ -3,9 +3,14 @@
 //   one near layer, full = far, mid and near; fog keeps at most two soft bands (design §G.1); reduce motion keeps them, still.
 // - skyClip: where the weather may show in the Area on screen (its scope): cut off below a line (the water surface of an
 //   aquarium place) with a soft edge, or nothing at all, tint included (the deep sea).
-// - seasonSnowDamp: the farm's own winter snow thins while the weather snows too, so two thick snow layers never stack.
 import type { EffectsMode } from '../../systems/animation/rankAtmosphere';
 import type { WeatherId } from '../../systems/weather/weather';
+
+/**
+ * Places whose scene draws the weather itself (ui/world/env): the DOM overlay shows nothing there, only the chips. A place is added
+ * here in the same change that gives its scene an EnvKit (names: `Place` of the shell; 'area' is the farm).
+ */
+export const KIT_WEATHER_PLACES: ReadonlySet<string> = new Set(['plaza', 'area', 'garden', 'cloud', 'aquarium']);
 
 export type SkyBand = 'far' | 'mid' | 'near';
 
@@ -62,8 +67,3 @@ export const skyClip = (scope: SkyScope | null | undefined): SkyClip => {
   const solid = Math.max(0, line - SKY_CLIP_FEATHER);
   return { suppressed: false, mask: `linear-gradient(to bottom, #000 ${solid}px, transparent ${line}px)` };
 };
-
-/** How much of the farm's season particles show: half in winter while the weather snows, else all (design §G.1). */
-export const WEATHER_SNOW_DAMP = 0.5;
-export const seasonSnowDamp = (season: string | null, weather: WeatherId | null): number =>
-  season === 'winter' && weather === 'snowy' ? WEATHER_SNOW_DAMP : 1;

@@ -1,6 +1,6 @@
 // Where a pig stands and how it poses (spec §11, art standard §2.4, §3). It executes what the pig's
 // brain decides (DECISIONS PL-1): walk to a point, stop, rest poses (fall asleep → sleep → wake up),
-// look around; plus idle breathing, walk squash/stretch and the 120 ms turn. reduceMotion turns
+// look around; plus idle breathing, the steps of a walk and the 120 ms turn. reduceMotion turns
 // the tweens off. No timers of its own and nothing reaches the store or the save; the position
 // lives only in this object.
 import * as Phaser from 'phaser';
@@ -9,14 +9,18 @@ import { PIG_LIFE } from '../../logic/config/pigLife';
 import { playRestPose } from '../fx/restPoses';
 import type { PigMotion } from '../state/pigVisualState';
 import { isAwake, type PigRestState } from '../state/sleepCycle';
-import { clampToEllipse, facesLeft, insideEllipse, walkDistance, walkMs } from '../state/wander';
-import { hashId, type FarmLayout } from '../view/pigView';
+import { facesLeft, steady, walkDistance, walkMs } from '../state/wander';
+import type { Yard } from '../state/yard';
+import { FARM_VIEW } from '../config/farmView';
+import { hashId } from '../view/pigView';
 
-/** Pose multipliers on top of the pig's scale: breathing / squash (bx, by) and the turn (turn). */
+/** Pose on top of the pig's scale: breathing / squash (bx, by), the turn (turn), the hop of a step (px) and its rocking (degrees). */
 export interface Pose {
   bx: number;
   by: number;
   turn: number;
+  hop: number;
+  rock: number;
 }
 
 type PoseKind = 'idle' | 'walk' | 'still' | 'rest';
@@ -25,7 +29,7 @@ export class PigMover {
   /** Feet position in design px; null until the first view is applied. */
   pos: { x: number; y: number } | null = null;
   facingLeft = false;
-  readonly pose: Pose = { bx: 1, by: 1, turn: 1 };
+  readonly pose: Pose = { bx: 1, by: 1, turn: 1, hop: 0, rock: 0 };
   /** Where the pig is heading (its feet position while it stands). */
   dest: { x: number; y: number } | null = null;
   private walk: Phaser.Tweens.Tween | null = null;
@@ -40,7 +44,7 @@ export class PigMover {
   constructor(
     private readonly scene: Phaser.Scene,
     private readonly pigId: string,
-    private readonly layout: FarmLayout,
+    private readonly yard: () => Yard,
     /** Re-lay the sprite after any change. */
     private readonly onChange: () => void,
     /** Selected, interacting or leaving: a walk pauses until this turns false. */
@@ -73,20 +77,40 @@ export class PigMover {
     this.anchored = false;
     this.dest = { ...to };
     this.face(facesLeft(pos.x, to.x, this.facingLeft));
+    const W = FARM_VIEW.WANDER;
+    const from = { ...pos };
+    const duration = walkMs(walkDistance(to.x - pos.x, to.y - pos.y)) / Math.max(0.1, speed);
+    const edge = Math.min(0.4, W.easeMs / duration);
     this.walk = this.scene.tweens.add({
       targets: pos,
       x: to.x,
       y: to.y,
-      duration: walkMs(walkDistance(to.x - pos.x, to.y - pos.y)) / Math.max(0.1, speed),
-      ease: 'Sine.easeInOut',
-      onUpdate: this.onChange,
+      duration,
+      ease: (t: number) => steady(t, edge),
+      onUpdate: () => {
+        this.stride(Math.hypot(pos.x - from.x, pos.y - from.y), Math.hypot(to.x - pos.x, to.y - pos.y));
+        this.onChange();
+      },
       onComplete: () => {
         this.walk = null;
-        this.anchored = !insideEllipse(this.layout, pos) || this.restState !== 'IDLE';
+        this.anchored = !this.yard().free(pos) || this.restState !== 'IDLE';
         this.refresh();
       },
     });
     this.refresh();
+  }
+
+  /** The steps of a walk, from the ground covered: a small hop, a little squash on landing, a rocking from side to side; both ends rest. */
+  private stride(gone: number, left: number) {
+    if (this.poseKind !== 'walk') return;
+    const W = FARM_VIEW.WANDER;
+    const t = (gone / W.stepPx) * Math.PI;
+    const k = Math.min(1, gone / W.stepPx, left / W.stepPx);
+    const up = Math.abs(Math.sin(t));
+    this.pose.hop = W.hopPx * up * k;
+    this.pose.rock = W.rockDeg * Math.sin(t) * k;
+    this.pose.by = 1 + (up - 0.5) * 0.045 * k;
+    this.pose.bx = 1 - (up - 0.5) * 0.03 * k;
   }
 
   /** Stop where it is (or stay at the walk target it reached). */
@@ -137,7 +161,7 @@ export class PigMover {
   /** Pushed by a crowded neighbour (separation): only while standing free in the walk area. */
   nudge(dx: number, dy: number) {
     if (!this.pos || this.walk || this.anchored || this.restState !== 'IDLE') return;
-    this.pos = clampToEllipse(this.layout, { x: this.pos.x + dx, y: this.pos.y + dy });
+    this.pos = this.yard().clamp({ x: this.pos.x + dx, y: this.pos.y + dy });
     this.dest = { ...this.pos };
     this.onChange();
   }
@@ -156,7 +180,7 @@ export class PigMover {
 
   /**
    * Pause a walk while the pig is held, resume when it is free again. Pose: neutral during an
-   * interaction, squash while walking, otherwise breathing (sick and pregnant pigs too).
+   * interaction, steps while walking, otherwise breathing (sick and pregnant pigs too).
    */
   refresh() {
     const blocked = this.paused() || this.reduceMotion();
@@ -207,7 +231,7 @@ export class PigMover {
     });
   }
 
-  /** idle: slow breathing; walk: squash / stretch; still: neutral (an interaction plays). */
+  /** idle: slow breathing; walk: the steps (stride); still: neutral (an interaction plays). */
   private setPose(kind: PoseKind) {
     if (kind === this.poseKind) return;
     this.poseKind = kind;
@@ -215,6 +239,8 @@ export class PigMover {
     this.poseTween = null;
     this.pose.bx = 1;
     this.pose.by = 1;
+    this.pose.hop = 0;
+    this.pose.rock = 0;
     const P = FEEDBACK.POSE;
     if (kind === 'idle') {
       this.poseTween = this.scene.tweens.add({
@@ -223,17 +249,6 @@ export class PigMover {
         bx: 1 - P.breathe.amount / 2,
         duration: P.breathe.ms,
         delay: hashId(this.pigId) % P.breathe.ms, // pigs do not breathe in unison
-        yoyo: true,
-        repeat: -1,
-        ease: 'Sine.easeInOut',
-        onUpdate: this.onChange,
-      });
-    } else if (kind === 'walk') {
-      this.poseTween = this.scene.tweens.add({
-        targets: this.pose,
-        bx: P.squash.x,
-        by: P.squash.y,
-        duration: P.squash.ms,
         yoyo: true,
         repeat: -1,
         ease: 'Sine.easeInOut',

@@ -5,7 +5,8 @@ import type { AreaMap } from '../config/content';
 import { thingsOf } from '../maps';
 import type { ObjectKind, Pack, PackObject } from './pack';
 
-/** The states a pack must picture, by kind. Same table as STATES in scripts/art/map2d/objects.py. */
+/** The states a pack pictures, by kind; it must have every one of them, but for an exit: a path that only goes on off the edge has no
+ * picture, one with a barrier across it has that (`locked`). Same table as STATES in scripts/art/map2d/objects.py. */
 export const REQUIRED_STATES = {
   chest: ['closed', 'open'],
   gate: ['closed', 'open'],
@@ -63,6 +64,7 @@ export function bindPack(pack: Pack, map: AreaMap): BindResult {
     pictures.set(o.file, { kind: o.kind, id: o.id, state: o.state });
   }
   for (const o of wanted) {
+    if (o.kind === 'exit') continue;
     const missing = REQUIRED_STATES[o.kind].find((s) => !objects.get(objectKey(o.kind, o.id))?.has(s));
     if (missing !== undefined) return refuse(`objects: ${o.kind} '${o.id}' misses the state '${missing}'`);
   }

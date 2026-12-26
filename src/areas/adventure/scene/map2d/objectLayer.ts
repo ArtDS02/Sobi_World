@@ -16,8 +16,9 @@ import { groupPosition, thingsOf } from '../../logic/maps';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
 import { foeInReach } from '../foeTouch';
 import { chestSparkle, fadeLabel, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from '../foeMarks';
-import { growthMarks, placeGrowth, pulseGrowth } from './foeGrowth';
+import { crystal, growthMarks, placeGrowth, pulseGrowth } from './foeGrowth';
 import { foeHalo, type FoeHalo } from './foeHalo';
+import { guardLine, placeLine } from './guardLine';
 import { ensureBlob } from '../mapDepthKit';
 import { MIMIC_ART } from '../mapKit';
 import { CORRUPTION_TINT } from '../mapView';
@@ -153,6 +154,11 @@ export class ObjectLayer {
         view.zzz?.setDepth(at.y + 1);
         view.shadow.img.setDepth(at.y - 1.6);
         placeGrowth(view.marks, at, view.img.displayWidth, view.img.displayHeight, view.face);
+        // What a guard holds besides its own feet is grown shut, and opens with it.
+        const row = this.map.groups.find((m) => m.id === g.id);
+        const line = row ? placeLine(guardLine(this.map, row, g.art), (size) => crystal(this.scene, at, size, this.pack.width)) : [];
+        if (line.length) view.marks = { veins: view.marks.veins, spikes: [...view.marks.spikes, ...line] };
+        delete view.parts;
       }
       this.place(view, g, at, pos, time, dt, still, g.id !== reach);
     }

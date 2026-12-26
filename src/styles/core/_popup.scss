@@ -114,8 +114,7 @@
   }
 
   // One-of-many rows: each shows a picture; none of them is "the" primary button.
-  .c-dialog__choices,
-  .adventure-portal {
+  .c-dialog__choices {
     padding-bottom: $sp-1;
   }
 
@@ -209,15 +208,10 @@
 
   // The body, and the wrapper a self-redrawing dialog puts inside it, space their parts the same way.
   > .c-dialog__body,
-  > .c-dialog__body > [class$='-dialog'],
-  > .c-dialog__body > .adventure-portal {
+  > .c-dialog__body > [class$='-dialog'] {
     display: grid;
     gap: $sp-3;
     align-content: start;
-  }
-
-  > .c-dialog__body > .adventure-portal {
-    gap: $sp-2;
   }
 }
 
@@ -573,12 +567,7 @@
 }
 
 // Some popups are farm windows, not dialogs: same frame and plaque.
-.c-window[data-panel='well'],
-.c-window[data-panel='tech'],
-.c-window[data-panel='shop'],
-.c-window[data-panel='merchant'],
-.c-window[data-panel='inventory'],
-.c-window[data-panel='pig'] {
+.c-window[data-panel] {
   .c-window__panel {
     @include cozy-frame;
     color: $pu-ink;
@@ -1015,48 +1004,6 @@
       font-size: 1.1rem;
       font-weight: $fw-bold;
       color: $pu-ink-soft;
-    }
-  }
-}
-
-.c-window[data-panel='merchant'] {
-  .live {
-    display: grid;
-    gap: $sp-3;
-    text-align: center;
-
-    p,
-    h3,
-    h4 {
-      margin: 0;
-    }
-  }
-
-  .live__offers {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
-    gap: $sp-3;
-    padding: 0;
-    margin: 0;
-    list-style: none;
-  }
-
-  .live__offer {
-    display: flex;
-    flex-direction: column;
-    gap: $sp-2;
-    padding: $sp-3;
-    background: $pu-ivory;
-    border: 2px solid $pu-line;
-    border-radius: $radius-card;
-    box-shadow: 0 3px 0 $pu-line;
-
-    > .c-action {
-      margin-top: auto;
-    }
-
-    .c-button {
-      width: 100%;
     }
   }
 }

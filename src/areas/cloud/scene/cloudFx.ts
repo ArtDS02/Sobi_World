@@ -46,28 +46,21 @@ export interface Drift {
 export const makeDrifts = (make: (x: number, y: number, art: string) => Img): Drift[] =>
   CLOUD_VIEW.drift.map((def) => ({ def, img: make(0, def.y, def.art).setScale(def.scale).setAlpha(def.alpha).setDepth(CLOUD_VIEW.depth.drift) }));
 
-/** Speed of the far band of drifting clouds, design px / s; the near band goes twice as fast (depth: far : near = 1 : 2). */
-const DRIFT_FAR_PX = 9;
+/** Share of the wind's way the far band of drifting clouds takes; the near band goes twice as fast (depth: far : near = 1 : 2). */
+const DRIFT_FAR = 0.35;
 
 /** The depth band of a drifting cloud: the small high ones are far, the big low one near. */
 const nearDrift = (def: Drift['def']) => def.scale >= 0.6;
 
 /** Each drifting cloud crosses the visible sky and comes back on the other side: the far band slowly, the near one twice as fast. */
-export function moveDrifts(drifts: Drift[], view: WorldRect, time: number) {
+export function moveDrifts(drifts: Drift[], view: WorldRect, carriedPx: number) {
   for (const { img, def } of drifts) {
     const span = view.width + img.displayWidth;
     // Its own small speed difference inside the band (from its configured period) keeps two clouds of a band out of step.
-    const px = DRIFT_FAR_PX * (nearDrift(def) ? 2 : 1) * (160 / def.seconds);
-    const f = ((time / 1000) * (px / span) + def.start) % 1;
+    const px = DRIFT_FAR * (nearDrift(def) ? 2 : 1) * (160 / def.seconds);
+    const f = (carriedPx * (px / span) + def.start) % 1;
     img.setX(view.x - img.displayWidth / 2 + f * span).setData('fxBand', nearDrift(def) ? 'near' : 'far');
   }
-}
-
-/** Period and phase of the n-th idle motion: spread so no two objects move in step. */
-function idleTiming(n: number): { duration: number; delay: number } {
-  const [lo, hi] = CLOUD_VIEW.idle.bobMs;
-  const f = (n * 0.618) % 1;
-  return { duration: Math.round(lo + (hi - lo) * f), delay: Math.round(f * hi) };
 }
 
 /** A brightness control (WebGL only; null on the canvas renderer), neutral until hovered. */
@@ -80,18 +73,6 @@ export function setBright(fx: Phaser.FX.ColorMatrix | null, on: boolean) {
   if (!fx) return;
   if (on) fx.brightness(CLOUD_VIEW.hover.brighten);
   else fx.reset();
-}
-
-/** Hover on a plank or an arrow: it presses up (a small swell from its current scale); no glow. */
-export function pressable(scene: Phaser.Scene, img: Img, opts: { paused: () => boolean; reduceMotion: () => boolean }) {
-  const h = CLOUD_VIEW.hover;
-  const base = { x: img.scaleX, y: img.scaleY };
-  const to = (k: number) => {
-    if (opts.reduceMotion()) return void img.setScale(base.x * k, base.y * k);
-    scene.tweens.add({ targets: img, scaleX: base.x * k, scaleY: base.y * k, duration: h.ms, ease: 'Sine.easeOut' });
-  };
-  img.on(Phaser.Input.Events.POINTER_OVER, () => !opts.paused() && to(h.swell));
-  img.on(Phaser.Input.Events.POINTER_OUT, () => to(1));
 }
 
 /** Code-drawn texture of the scene's caterpillar (K backend, no files); the water / bubble effects use the shared fx shapes. */
@@ -143,12 +124,6 @@ export function bubbles(scene: Phaser.Scene, x: number, y: number, scale: Effect
   playPieces({ scene, at: { x, y }, pieces: planBubbles(nextRng(2), n, 60, 0xa889e6, 0x8a64d6), depth: CLOUD_VIEW.depth.building + 20 });
 }
 
-/** A slow up-and-down float; `n` picks its own period and phase. */
-export function floatIdle(scene: Phaser.Scene, targets: Phaser.GameObjects.GameObject[], px: number, n: number) {
-  const { duration, delay } = idleTiming(n);
-  scene.tweens.add({ targets, y: `-=${px}`, duration, delay, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
-}
-
 /** A round counter over a building: a white-rimmed pill and its text. */
 export interface Badge {
   box: Phaser.GameObjects.Graphics;
@@ -185,16 +160,14 @@ export interface TierMove {
   field: Phaser.GameObjects.Container;
   backdrop: Img;
   veil: Img[];
-  title: Phaser.GameObjects.Text;
   /** +1 going up, −1 going down. */
   dir: number;
-  /** Puts the new tier on screen (called while the clouds cover the field); returns the title's resting scale. */
-  swap: () => number;
+  /** Puts the new tier on screen (called while the clouds cover the field). */
+  swap: () => void;
   done: () => void;
 }
 
 const sineIn = (u: number) => 1 - Math.cos((u * Math.PI) / 2), sineOut = (u: number) => Math.sin((u * Math.PI) / 2), sineInOut = (u: number) => (1 - Math.cos(u * Math.PI)) / 2;
-const backOut = (u: number) => 1 + 2.70158 * (u - 1) ** 3 + 1.70158 * (u - 1) ** 2;
 const clamp01 = (u: number) => Math.min(1, Math.max(0, u));
 
 // Two thin bands of wisps sweeping across the field while the tier changes (far: small, pale, slow, high; near: bigger, clearer,
@@ -236,7 +209,6 @@ export function playTierMove(scene: Phaser.Scene, t: TierMove) {
   ensureSharedFx(scene);
   ensureWideRing(scene);
   playPieces({ scene, at: centre, pieces: tierWisps(dir, m.outMs), depth: CLOUD_VIEW.depth.veil + 1 });
-  let fit = 1;
   let swapped = false;
   let finished = false;
   const skyMs = (m.outMs + m.inMs) * 2 + 40;
@@ -259,14 +231,13 @@ export function playTierMove(scene: Phaser.Scene, t: TierMove) {
       }
       if (!swapped) {
         swapped = true;
-        fit = t.swap();
+        t.swap();
         t.veil.forEach((img, k) => img.setY(homes[k]!).setAlpha(veil(k)));
       }
       const u = clamp01((ms - m.outMs) / m.inMs);
       if (finished) return;
       t.field.setY(-dir * m.shift * (1 - sineOut(u))).setAlpha(sineOut(u));
       t.veil.forEach((img, k) => img.setY(homes[k]! + dir * m.travel * sineIn(u)).setAlpha(veil(k) * (1 - sineIn(u))).setVisible(u < 1));
-      t.title.setScale(fit * (0.85 + 0.15 * backOut(u)));
       if (u >= 1) {
         finished = true;
         t.done();

@@ -3,7 +3,7 @@
 // through the store and acts through the Cloud's actions; the canvas (CloudScene) only reports clicks to `pick`.
 // Mounted by the app into the shell's overlay; the dialogs are cloudDialogs.ts.
 import { AREA_HUD_ART, DOCK_OPEN_ART } from '../../../core/config/assetIds';
-import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
+import { areaDock, hudLevel, hudNav, hudPill, hudPills, hudSwitcher } from '../../../ui/components/areaHud';
 import { createDockToggle } from '../../../ui/components/dockToggle';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import { cloudDockAlert } from './cloudDockAlert';
@@ -25,9 +25,8 @@ import { cloudTierLevel, nextExpansion } from '../logic/derived';
 import { cloudOf, hasCloud } from '../logic/save/lens';
 import type { CloudPick } from '../scene/CloudScene';
 import { createCloudDialogs } from './cloudDialogs';
-import { onViewedTier, viewedTier } from '../viewedTier';
-import { setDockProbe, type DockBand } from '../dockBand';
-import { actingTier, emptyIn, unfertilizedIn } from './cloudTierVm';
+import { onViewedTier, stepTier, viewedTier } from '../viewedTier';
+import { actingTier, emptyIn, tierPillVm, unfertilizedIn } from './cloudTierVm';
 import { bulkVm, hudVm, paletteVm, type CloudRun } from './cloudVm';
 import { CLOUD_HYBRIDS } from '../logic/config/content';
 
@@ -75,18 +74,7 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
   d.host.append(hud, bottom, side, dialogHost);
   const menu = createSideMenu(side);
   // The dock folds away (ui-update-01): its toggle owns the bottom host; every visit starts closed.
-  // The canvas lifts the tier bar clear of the open dock (dockBand.ts): it needs the slide's position while the dock is open or moving.
-  let sliding = false;
-  const dockToggle = createDockToggle(bottom, { onChange: () => (sliding = true) });
-  const dockBand = (): DockBand | null => {
-    if (!dockToggle.isOpen() && !sliding) return null;
-    const frame = bottom.querySelector<HTMLElement>('.a-docktgl__frame');
-    if (!frame || frame.getClientRects().length === 0) return null;
-    const down = new DOMMatrixReadOnly(getComputedStyle(frame).transform).m42; // how far the slide still has to go (px)
-    const progress = Math.min(1, Math.max(0, 1 - down / (frame.offsetHeight + 16)));
-    if (!dockToggle.isOpen() && progress === 0) sliding = false;
-    return { top: frame.getBoundingClientRect().top - down, progress };
-  };
+  const dockToggle = createDockToggle(bottom);
   const offset = () => d.dayOffsetMs?.() ?? -new Date(d.now()).getTimezoneOffset() * 60_000;
   let active = false;
   let selected = 'flower_cloud_daisy';
@@ -109,10 +97,13 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
 
   function renderHud(w: WorldSave): HTMLElement {
     const v = hudVm(w, d.now());
+    const p = tierPillVm(w, actingTier(w, viewedTier()));
     return el(
       'div',
       { class: 'cloud-ui__inner' },
       hudPills(hudPill(AREA_HUD_ART.coin, v.coins, vi.cloud.coins), hudPill(CLOUD_DOCK_ART.collect, v.water, vi.shop.item_pure_water), hudLevel(v)),
+      // The tier on screen and the way to the next ones; the scene plays the pass through the clouds.
+      hudSwitcher({ cls: 'cloud-ui__tiers', title: p.title, dimmed: p.locked, prev: { label: vi.cloud.tierDown, on: p.down }, next: { label: vi.cloud.tierUp, on: p.up }, onStep: stepTier }),
       hudNav(vi.cloud.title, [
         { icon: AREA_HUD_ART.plaza, label: vi.cloud.plaza, onClick: d.leave },
         { icon: AREA_HUD_ART.menu, label: vi.cloud.menu, onClick: () => d.openPanel('menu') },
@@ -208,7 +199,6 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
   return {
     setActive(next) {
       active = next;
-      setDockProbe(next ? dockBand : null);
       d.host.classList.toggle('is-active', next);
       if (!next) dialogs.close();
       if (!next) menu.close();
@@ -228,7 +218,6 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
       off();
       offKey?.();
       offTier();
-      setDockProbe(null);
       menu.dispose();
       dockToggle.dispose();
       dialogs.close();

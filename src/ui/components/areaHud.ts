@@ -46,6 +46,24 @@ export function hudLevel(v: HudLevelVm): HTMLElement {
 /** The pills at the top left. */
 export const hudPills = (...pills: (HTMLElement | null)[]): HTMLElement => el('div', { class: 'a-hud__pills' }, ...pills);
 
+export interface HudSwitcherVm {
+  /** The Area's own class, for its place. */
+  cls: string;
+  title: string;
+  /** The place on screen is not open yet. */
+  dimmed: boolean;
+  prev: { label: string; on: boolean };
+  next: { label: string; on: boolean };
+  onStep: (dir: -1 | 1) => void;
+}
+
+/** The name of the place on screen at the top centre, with arrows to the one before and after it. */
+export function hudSwitcher(v: HudSwitcherVm): HTMLElement {
+  const arrow = (dir: -1 | 1, a: { label: string; on: boolean }) =>
+    el('button', { class: 'a-hud__switch-arrow', text: dir < 0 ? '‹' : '›', attrs: { type: 'button', 'aria-label': a.label, title: a.label, ...(a.on ? {} : { disabled: '' }) }, on: { click: () => v.onStep(dir) } });
+  return el('div', { class: `a-hud__switch ${v.cls}${v.dimmed ? ' is-locked' : ''}`, attrs: { title: v.title } }, arrow(-1, v.prev), el('span', { class: 'a-hud__switch-title', text: v.title }), arrow(1, v.next));
+}
+
 export interface HudNavButton {
   icon: string;
   label: string;

@@ -79,6 +79,8 @@ export const environmentRowSchema = z.object({
   ...base,
   asset: assetPath,
   tile: z.boolean().optional(),
+  /** The picture of a season (the lobby's island, update 1.1). */
+  seasons: seasonFiles,
 });
 
 export const uiRowSchema = z.object({ ...base, asset: assetPath });

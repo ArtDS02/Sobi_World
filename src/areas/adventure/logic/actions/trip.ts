@@ -8,13 +8,13 @@ import type { WorldSave } from '../../../../core/save/world';
 import type { ActionContext } from '../../../../core/types';
 import { addExp } from '../../../../systems/combat/stats';
 import type { BattleEvent, BattleState } from '../../../../systems/combat/types';
-import type { Vec } from '../../../../systems/character';
-import { canStand } from '../../../../systems/character';
+import { canStand, type Vec } from '../../../../systems/character';
 import { AB, HOUR_MS, LEVEL_RULES, MAPS, ZONES, type AreaMap, type MapGroup } from '../config/content';
 import { pickQuip, titlesOf, type QuipTrigger } from '../bonds';
 import { addCount, pickGroup } from '../encounter';
 import type { AdventureEvent } from '../events';
-import { walkableOf } from '../maps';
+import { portalAwake, portalSteps } from '../keeper';
+import { tileCenter, walkableOf } from '../maps';
 import { RIFT_BOARD_MAX, riftDay } from '../rift';
 import type { AdventureState, BattleReport, Fighter, Run } from '../state';
 import { expShare } from '../fighters';
@@ -262,12 +262,23 @@ export const exitOpen = (w: WorldSave, a: AdventureState, map: AreaMap, exit: Ar
 /** The shortcuts of `dest` that lead back to `from`: walking from `from` into `dest` opens them (decision 043). */
 export const shortcutsBack = (from: AreaMap, dest: AreaMap): string[] => dest.exits.filter((e) => e.lock === 'shortcut' && e.to === from.id).map((e) => e.id);
 
-/** Is the portal of an area lit: the entrance of an open zone, or an area whose guardian / boss has fallen. */
+/** Is the portal of an area lit: the area has one, its boss has fallen, its zone is open. */
 export function portalLit(w: WorldSave, a: AdventureState, mapId: string): boolean {
   const map = MAPS[mapId];
-  const zone = map ? ZONES[map.zoneId] : undefined;
-  if (!map || !zone || !zoneOpen(w, a, zone.id)) return false;
-  return zone.maps[0] === mapId || a.activePortals.includes(mapId);
+  return !!map && zoneOpen(w, a, map.zoneId) && portalAwake(a, map);
+}
+
+/** May a trip begin in this area: the entrance (first area) of an open zone, or a lit portal. */
+export function canStartAt(w: WorldSave, a: AdventureState, mapId: string): boolean {
+  const map = MAPS[mapId];
+  return !!map && ((ZONES[map.zoneId]?.maps[0] === mapId && zoneOpen(w, a, map.zoneId)) || portalLit(w, a, mapId));
+}
+
+/** Where a party coming through the portal steps out: right in front of it, facing away from it; the area's spawn when it has none. */
+export function portalArrival(map: AreaMap, opened: ReadonlySet<string> = new Set()): Vec {
+  const ground = walkableOf(map, opened);
+  const at = (map.portal ? portalSteps(map.portal) : []).map((p) => tileCenter(map, p.x, p.y)).find((p) => canStand(p, ground));
+  return at ?? tileCenter(map, map.spawn.x, map.spawn.y);
 }
 
 export const groupKey = (mapId: string, groupId: string) => `${mapId}/${groupId}`;

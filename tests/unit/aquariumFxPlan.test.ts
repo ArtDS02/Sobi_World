@@ -1,10 +1,9 @@
-// The Aquarium's care / night effects as numbers (aquariumFxPlan.ts, fx-polish U5): a ripple shows several rings at once that
-// thin out outward, a splash throws three droplets that fall back, the water change has two clear bubble sizes, the moon column
-// fades with depth, counts follow the effects level, and the clock runs on the frame delta.
+// The Aquarium's care effects as numbers (aquariumFxPlan.ts, fx-polish U5): a ripple shows several rings at once that
+// thin out outward, a splash throws three droplets that fall back, the water change has two clear bubble sizes, counts follow the effects level, and the clock runs on the frame delta.
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../../src/core/rng';
 import { fxScale } from '../../src/ui/world/fxLevel';
-import { dropPose, FxClock, moonColumn, pourBubbles, ringPose, rippleRings, splashDrops, twinkle } from '../../src/areas/aquarium/scene/aquariumFxPlan';
+import { dropPose, FxClock, pourBubbles, ringPose, rippleRings, splashDrops } from '../../src/areas/aquarium/scene/aquariumFxPlan';
 
 const full = fxScale('full', false);
 const light = fxScale('light', false);
@@ -49,26 +48,6 @@ describe('aquarium splash and bubbles', () => {
     const half = pourBubbles(mulberry32(5), light, 30, 400, 360, 600, 1300).length / b.length;
     expect(half).toBeGreaterThanOrEqual(0.45);
     expect(half).toBeLessThanOrEqual(0.6);
-  });
-});
-
-describe('aquarium night', () => {
-  it('the moon column runs from the far water down under the surface, fading with depth', () => {
-    const col = moonColumn(mulberry32(9), full);
-    expect(col.length).toBe(8);
-    expect(col[0]!.alpha).toBeGreaterThan(col[7]!.alpha);
-    expect(col[7]!.dy).toBeGreaterThan(col[0]!.dy);
-    expect(moonColumn(mulberry32(9), off)).toHaveLength(0);
-  });
-  it('a twinkle lights at most once per period', () => {
-    let rises = 0;
-    let prev = 0;
-    for (let ms = 0; ms < 10_000; ms += 10) {
-      const k = twinkle(ms / 1000, 0.5, 1);
-      if (k > 0.5 && prev <= 0.5) rises += 1;
-      prev = k;
-    }
-    expect(rises).toBeLessThanOrEqual(6); // 10 s at 0.5 Hz, one partial period at the start
   });
 });
 

@@ -40,8 +40,18 @@ export interface HudVm {
   waterText: string;
   /** Fish in the tank over its capacity, and the eggs waiting, as text. */
   fishCount: string;
+  /** The place of this tank level: "Cấp 5" and its name. */
+  placeLevel: string;
+  placeName: string;
   eggs: string | null;
 }
+
+/** "12/20 cá"; a tank holding more than its room (fish kept from before) says how many are over instead of "37/20". */
+const fishCountText = (count: number, capacity: number): string =>
+  count > capacity ? t(vi.aquarium.hud.fishOver, { count, over: count - capacity }) : t(vi.aquarium.hud.fish, { count, capacity });
+
+/** The short count on the round dock button. */
+export const tankCount = (count: number, capacity: number): string => (count > capacity ? t(vi.aquarium.hud.fishShort, { count }) : `${count}/${capacity}`);
 
 export function hudVm(world: WorldSave): HudVm {
   const xp = worldXp(world);
@@ -56,7 +66,9 @@ export function hudVm(world: WorldSave): HudVm {
     xpProgress: percent,
     water,
     waterText: t(vi.aquarium.hud.water, { percent: water }),
-    fishCount: t(vi.aquarium.hud.fish, { count: a.fish.length, capacity: tankCapacity(a.tank.level) }),
+    fishCount: fishCountText(a.fish.length, tankCapacity(a.tank.level)),
+    placeLevel: t(vi.aquarium.level, { level: a.tank.level }),
+    placeName: vi.aquarium.scene.places[Math.min(a.tank.level, vi.aquarium.scene.places.length) - 1] ?? '',
     eggs: a.eggs.length > 0 ? t(vi.aquarium.hud.eggs, { count: a.eggs.length }) : null,
   };
 }

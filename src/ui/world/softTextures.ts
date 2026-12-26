@@ -29,8 +29,11 @@ export function ensureSoftTextures(scene: Phaser.Scene) {
   if (!scene.textures.exists(DOT)) {
     const tex = scene.textures.createCanvas(DOT, 4, 4)!;
     const ctx = tex.getContext();
+    // Round, not a hard square: a full heart, half-clear sides, open corners.
     ctx.fillStyle = '#fff';
-    ctx.fillRect(0, 0, 4, 4);
+    ctx.fillRect(1, 1, 2, 2);
+    ctx.fillStyle = 'rgba(255,255,255,0.4)';
+    for (const [x, y, w, h] of [[1, 0, 2, 1], [1, 3, 2, 1], [0, 1, 1, 2], [3, 1, 1, 2]] as const) ctx.fillRect(x, y, w, h);
     tex.refresh();
   }
 }

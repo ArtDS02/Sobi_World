@@ -6,10 +6,10 @@ import { FISH_LIST } from './config/content';
 /** Fish whose drawing is never bent: their silhouette is stiff (a shell, a crown of stone). */
 export const RIGID_FISH_ART = new Set(FISH_LIST.filter((fish) => fish.rigidArt).map((fish) => fish.art));
 
-/** The scene's own pictures (GĐ14, decision 030): one painted place per tank level, the rod, the name plaque, the sand. */
+/** The scene's own pictures (GĐ14, decision 030): one painted place per tank level, the rod, the sand. */
 export const TANK_ART = {
   places: ['bg_aquarium', 'bg_aquarium_t2', 'bg_aquarium_t3', 'bg_aquarium_t4', 'bg_aquarium_t5'],
-  props: ['bld_fish_dock', 'prop_aqua_plaque', 'prop_fish_egg', 'prop_scale_pile', 'prop_orange_pearls', 'prop_pearl_pile'],
+  props: ['bld_fish_dock', 'prop_fish_egg', 'prop_scale_pile', 'prop_orange_pearls', 'prop_pearl_pile'],
 } as const;
 
 /** The HUD's icons (decision 030): the water pill, the level star, the three buttons at the top right. */

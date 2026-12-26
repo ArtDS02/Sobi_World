@@ -31,6 +31,8 @@ export interface StoreSnapshot {
   clockRewound: boolean;
   /** Area slices recreated at load because they were damaged (A3); empty when the save was intact. */
   repairedAreas: readonly string[];
+  /** Goes up each time a save is opened (launch, import, backup, new game, a file changed from outside): what it holds is not something the player just did. */
+  opened: number;
 }
 
 /** An action bound to its arguments, e.g. `(s, c) => buyPig(s, args, c)`. */

@@ -114,7 +114,9 @@ export class FxPlayer {
     return s;
   }
 
-  private flash(color: number, alpha: number, ms: number) {
+  /** Never more than a glow over the field: a white-out hides the fight and hurts the eyes. */
+  private flash(color: number, strength: number, ms: number) {
+    const alpha = Math.min(strength, 0.22);
     if (this.flashRect.alpha > alpha) return;
     this.flashRect.setFillStyle(color, 1).setAlpha(alpha);
     this.scene.tweens.add({ targets: this.flashRect, alpha: 0, duration: ms, ease: 'Quad.easeOut' });
@@ -277,8 +279,8 @@ export class FxPlayer {
 
   /** Moves every timed effect on by `dt` seconds; `w × h` is the screen (the dim and the flash cover it). */
   update(dt: number, w: number, h: number) {
-    this.dim.setSize(w, h);
-    this.flashRect.setSize(w, h);
+    // Past the edges too: a shaking camera must not show where the sheet ends.
+    for (const sheet of [this.dim, this.flashRect]) sheet.setPosition(-w * 0.1, -h * 0.1).setSize(w * 1.2, h * 1.2);
     this.dim.setAlpha(this.dim.alpha + (this.dimTo * 0.85 - this.dim.alpha) * Math.min(1, dt * 6));
     this.strokes.clear();
     const keep: Timed[] = [];

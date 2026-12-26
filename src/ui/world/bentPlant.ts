@@ -20,6 +20,8 @@ export class BentPlant {
     scene: Phaser.Scene,
     private readonly img: Phaser.GameObjects.Image,
     private readonly rows: number,
+    /** A colour of its own instead of the Image's tint (a copy that only adds light). */
+    private readonly colour: number | null = null,
   ) {
     // A count of points spreads them evenly over the frame (Phaser takes a number though its typings say points).
     this.rope = scene.add.rope(img.x, img.y, img.texture.key, undefined, rows as unknown as Phaser.Types.Math.Vector2Like[], false).setVisible(false);
@@ -38,9 +40,11 @@ export class BentPlant {
       this.key = key;
       rope.setTexture(key);
       rope.setPoints(this.rows as unknown as Phaser.Types.Math.Vector2Like[]);
+      this.tint = -1; // new points come without a colour
     }
-    if (img.tintTopLeft !== this.tint) {
-      this.tint = img.tintTopLeft;
+    const tint = this.colour ?? img.tintTopLeft;
+    if (tint !== this.tint) {
+      this.tint = tint;
       rope.setColors(this.tint);
     }
     rope.setVisible(img.visible).setPosition(img.x, img.y).setScale(img.scaleX, img.scaleY).setDepth(img.depth);

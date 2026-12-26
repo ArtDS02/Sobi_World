@@ -1,7 +1,7 @@
 // The party on the map (spec §3.3): So or Bi in front, walking with the keys against the area's grid (systems/character: feet box,
 // sliding along walls), and the three companions following on the leader's trail, bobbing as they walk. Phaser only.
 import * as Phaser from 'phaser';
-import { stepCharacter, type Vec, type Walkable } from '../../../systems/character';
+import type { Vec, Walkable } from '../../../systems/character';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { artKey } from '../../../ui/world/lateArt';
 import { AB } from '../logic/config/content';
@@ -11,6 +11,7 @@ import {
 } from '../logic/walkMotion';
 import type { Facing, ScenePos } from './sceneState';
 import { offEdge, standingShift, startTrail } from '../logic/partyTrail';
+import { walkStep } from '../logic/walkStep';
 import { PARTY_TILES } from '../logic/foeSizes';
 
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
@@ -49,14 +50,11 @@ export class Walker {
   private readonly samples = new Map<number, Vec>();
   private readonly leader: Phaser.GameObjects.Image;
   private followers: Phaser.GameObjects.Image[] = [];
-  /** How far the party has dissolved into a gate's light (0 = solid, 1 = gone). */
-  private warp = 0;
   /** Whether the sprites are shown (a renderer that draws the party itself hides them). */
   private shown = true;
   /** No head is drawn past this line (a renderer whose camera stops at the map's edge sets it); null: no limit. */
   private top: number | null = null;
   private readonly drawn: Vec[] = [];
-  private paintedWalk: Walkable | null = null;
 
   /** Clip only the drawing to the painted bounds, never the collision feet or the saved trail. */
   private contain(img: Phaser.GameObjects.Image, walk: Walkable) {
@@ -124,7 +122,6 @@ export class Walker {
 
   /** One frame: walk along `dir` (keys) on `walk`, then draw. */
   update(dir: Vec, dtMs: number, walk: Walkable, leaderArt: string, bob: boolean) {
-    this.paintedWalk = this.top === null ? null : walk;
     this.clockMs += dtMs;
     if (this.fresh) {
       this.fresh = false;
@@ -137,7 +134,7 @@ export class Walker {
     const was = this.moving;
     const next =
       share > 0
-        ? stepCharacter({ x: this.pos.x, y: this.pos.y, facing: this.pos.facing, moving: this.moving }, this.vel, dtMs, AB.explore.speed * share, walk)
+        ? walkStep({ x: this.pos.x, y: this.pos.y, facing: this.pos.facing, moving: this.moving }, this.vel, dtMs, AB.explore.speed * share, walk)
         : { ...this.pos, moving: false };
     const covered = Math.hypot(next.x - this.pos.x, next.y - this.pos.y);
     this.moving = next.moving;
@@ -230,19 +227,6 @@ export class Walker {
       left -= d;
     }
     return this.trail.at(-1) ?? this.pos;
-  }
-
-  /** The party dissolving into (or coming out of) a teleport gate's light: thinner, taller, brighter and fading. */
-  setWarp(k: number) {
-    if (k === this.warp && k === 0) return;
-    this.warp = k;
-    for (const img of [this.leader, ...this.followers]) {
-      // Solid again: the leader is whole, the followers' own alpha is set by setFollowers every frame.
-      if (k <= 0) img.clearTint();
-      else img.setScale(img.scaleX * (1 - 0.55 * k), img.scaleY * (1 + 0.5 * k)).setAlpha(1 - k).setTint(0xffffff, 0xffffff, 0xbfefff, 0xbfefff);
-      if (this.paintedWalk && k > 0) this.contain(img, this.paintedWalk);
-    }
-    if (k <= 0) this.leader.setAlpha(1);
   }
 
   /** Shows or hides the sprites (leader, followers, shadows); the walk itself keeps running while they are hidden. */

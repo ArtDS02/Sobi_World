@@ -13,8 +13,8 @@ export interface MapRenderer {
   frame(s: AdventureSceneState, walker: Walker, time: number, delta: number): void;
   /** Shows the hint of a chest at strength `k` (0 = none, 1 = full): the party is near an unopened chest. */
   chestHint(id: string, k: number): void;
-  /** The party dissolving into (or coming out of) a teleport gate's light: 0 = solid, 1 = gone. */
-  warp(k: number): void;
+  /** True when nothing better is still on its way: the drawing on screen is the one to stay (a stand-in while pictures load is not). */
+  settled(): boolean;
   /** Where a point of the area (design px) is drawn, in the scene's own coordinates (for labels and one-shot effects over the map). */
   screenOf(px: { x: number; y: number }): { x: number; y: number };
   /** Where a point of the area (design px) is on the canvas, in canvas px, the camera counted in (for the DOM layer over the map: the bubble, the leader's frame). */

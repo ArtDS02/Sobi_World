@@ -15,34 +15,25 @@ const manifest = JSON.parse(readFileSync('public/assets/manifest/assets.json', '
 };
 
 describe('seasonal FX (MU-2)', () => {
-  it('each season has its effects', () => {
-    expect(ids('spring', 'day')).toEqual(expect.arrayContaining(['spring_petals', 'spring_butterflies']));
-    expect(ids('summer', 'day')).toEqual(expect.arrayContaining(['summer_sunbeams', 'summer_dust']));
-    expect(ids('autumn', 'day')).toEqual(expect.arrayContaining(['autumn_leaves', 'autumn_haze']));
-    expect(ids('winter', 'day')).toEqual(expect.arrayContaining(['winter_snow', 'winter_wind']));
+  it('butterflies fly by day in spring and summer; the rest of the air is the environment kit (ui/world/env)', () => {
+    expect(ids('spring', 'day')).toEqual(['spring_butterflies']);
+    expect(ids('summer', 'day')).toEqual(['summer_butterflies']);
+    for (const s of SEASON_IDS) expect(ids(s, 'night')).toEqual([]);
+    for (const s of ['autumn', 'winter'] as const) expect(ids(s, 'day')).toEqual([]);
   });
 
-  it('summer: sunbeams / dust by day, fireflies only at night', () => {
-    expect(ids('summer', 'day')).not.toContain('summer_fireflies');
-    expect(ids('summer', 'night')).toContain('summer_fireflies');
-    expect(ids('summer', 'night')).not.toContain('summer_sunbeams');
-    expect(ids('summer', 'night')).not.toContain('summer_dust');
-    for (const s of ['spring', 'autumn', 'winter'] as const)
-      for (const p of ['day', 'night'] as const) expect(ids(s, p)).not.toContain('summer_fireflies');
-  });
-
-  it('tuning: global off, per-emitter off, density scales the cap, capped', () => {
-    expect(activeEmitters('winter', 'day', { ...SEASON_FX_TUNING, enabled: false })).toEqual([]);
-    const off = { enabled: true, density: 1, emitters: { winter_snow: { enabled: false, density: 1, spawnRate: 1 } } };
-    expect(activeEmitters('winter', 'day', off).map((a) => a.emitter.id)).not.toContain('winter_snow');
-    const half = { enabled: true, density: 0.5, emitters: {} };
-    const snow = SEASON_FX.winter.find((e) => e.id === 'winter_snow')!;
-    expect(activeEmitters('winter', 'day', half).find((a) => a.emitter.id === 'winter_snow')!.maxActive).toBe(Math.round(snow.maxActive / 2));
-    const max = { enabled: true, density: 2, emitters: { winter_snow: { enabled: true, density: 2, spawnRate: 4 } } };
-    const a = activeEmitters('winter', 'day', max).find((x) => x.emitter.id === 'winter_snow')!;
+  it('tuning: global off, per-emitter off, density scales the cap, capped; the effects level thins them', () => {
+    const one = SEASON_FX.spring[0]!;
+    expect(activeEmitters('spring', 'day', { ...SEASON_FX_TUNING, enabled: false })).toEqual([]);
+    const off = { enabled: true, density: 1, emitters: { spring_butterflies: { enabled: false, density: 1, spawnRate: 1 } } };
+    expect(activeEmitters('spring', 'day', off)).toEqual([]);
+    expect(activeEmitters('spring', 'day', { enabled: true, density: 0.5, emitters: {} })[0]!.maxActive).toBe(Math.round(one.maxActive / 2));
+    const max = { enabled: true, density: 2, emitters: { spring_butterflies: { enabled: true, density: 2, spawnRate: 4 } } };
+    const a = activeEmitters('spring', 'day', max)[0]!;
     expect(a.maxActive).toBeLessThanOrEqual(SEASON_FX_LIMITS.maxActiveCap);
-    expect(a.intervalMs[0]).toBeCloseTo(snow.spawnIntervalMs[0] / 4);
-    expect(activeEmitters('winter', 'day', { enabled: true, density: 0, emitters: {} })).toEqual([]);
+    expect(a.intervalMs[0]).toBeCloseTo(one.spawnIntervalMs[0] / 4);
+    expect(activeEmitters('spring', 'day', undefined, undefined, 0)).toEqual([]);
+    expect(activeEmitters('spring', 'day', undefined, undefined, 0.5)[0]!.maxActive).toBe(Math.round(one.maxActive / 2));
   });
 
   it('every emitter is sparse and bounded and uses a known art strip with enough frames', () => {
@@ -60,24 +51,6 @@ describe('seasonal FX (MU-2)', () => {
         if (e.flap) expect(count % e.flap.size).toBe(0);
         if (e.area === 'anchors') expect(e.anchors?.length).toBeGreaterThan(0);
       }
-  });
-
-  it('spring petals fall from the top-left towards the bottom-right, fading in and out', () => {
-    const e = SEASON_FX.spring.find((x) => x.id === 'spring_petals')!;
-    const rng = seededRng(7);
-    for (let i = 0; i < 50; i++) {
-      const p = spawnParticle(e, 27, view, [], 1000, rng)!;
-      expect(p.vx).toBeGreaterThan(0);
-      expect(p.vy).toBeGreaterThan(0);
-      expect(p.y0).toBeLessThanOrEqual(view.y + view.height * 0.5); // starts above or in the upper half of the view
-      expect(p.x0).toBeGreaterThanOrEqual(view.x - 800);
-      expect(p.frame).toBeLessThan(27);
-      expect(particlePose(e, p, 1000).alpha).toBe(0);
-      const mid = particlePose(e, p, 1000 + p.lifeMs / 2);
-      expect(mid.alpha).toBeGreaterThan(0);
-      expect(mid.alpha).toBeLessThanOrEqual(1);
-      expect(particlePose(e, p, 1000 + p.lifeMs).alive).toBe(false);
-    }
   });
 
   it('anchored emitters gather around their placements, or skip when none is on the farm', () => {

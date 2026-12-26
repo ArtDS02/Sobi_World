@@ -84,9 +84,9 @@ describe('the cues of a step', () => {
     expect(calm.some((c) => c.kind === 'still' && c.role === 'target' && c.unit === foe)).toBe(true);
     const enter = stepPlan(playing(log, true), sides, false);
     expect(enter[0]).toMatchObject({ kind: 'sound', sound: 'adv_battle_start' });
-    // The entrance plays before the step's clock starts, for every fighter.
-    const early = enter.filter((c) => c.kind === 'act' && c.at < 0);
-    expect(new Set(early.map((c) => (c.kind === 'act' ? c.cue.unit : null)))).toEqual(new Set([ally, foe]));
+    // The mist hides the fighters coming in (1.1): they slide in from their own side, with no puff of smoke over them.
+    expect(enter.filter((c) => c.kind === 'act' && c.at < 0)).toEqual([]);
+    for (const side of ['enter_ally', 'enter_enemy'] as const) expect(BATTLE_FX.actions[side]!.some((a) => a.do === 'move' && a.move === 'appear'), side).toBe(true);
   });
 });
 
