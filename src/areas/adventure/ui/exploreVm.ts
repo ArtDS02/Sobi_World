@@ -6,7 +6,7 @@ import { formatInt, t } from '../../../i18n/format';
 import type { Element } from '../../../systems/combat/types';
 import { vi } from '../../../i18n/vi';
 import { groupEnemies, portalLit } from '../logic/actions/trip';
-import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, ZONES, type AreaMap } from '../logic/config/content';
+import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, type AreaMap } from '../logic/config/content';
 import { keeperOf } from '../logic/keeper';
 import { blockedTiles, thingsOf, type Thing } from '../logic/maps';
 import { revealWalk, tileSeen } from '../logic/fog';
@@ -44,7 +44,7 @@ export interface MinimapVm {
 
 export interface ExploreVm {
   mapName: string;
-  zoneName: string;
+  placeName: string;
   explored: string;
   exploredPct: number;
   team: MemberBarVm[];
@@ -116,7 +116,6 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
   const map = MAPS[run.mapId];
   if (!map) return null;
   const a = adventureOf(world);
-  const zone = ZONES[map.zoneId];
   const thing = focus ? thingsOf(map).find((x) => x.id === focus) : undefined;
   let event: ExploreVm['event'] = null;
   if (run.lastEvent?.kind === 'npc') {
@@ -131,7 +130,7 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
   const tip = TIP_OF_MAP[map.id];
   return {
     mapName: map.nameVi,
-    zoneName: zone?.nameVi ?? '',
+    placeName: map.nameVi, // the percentage beside it is this area's, not the region's
     explored: t(vi.adventure.explore.mapTitle, { map: map.nameVi, pct: discovery(a, [map.id]).percent }),
     exploredPct: discovery(a, [map.id]).percent,
     team: run.team.map((m) => ({

@@ -34,7 +34,7 @@ const TONE_RANK = { alert: 0, warn: 1, info: 2 } as const;
 export function groupAwayLines(lines: readonly AwayLine[]): { place: Place; lines: AwayLine[]; tone: AwayLine['tone'] }[] {
   const groups = new Map<Place, AwayLine[]>();
   for (const l of lines) {
-    const place = l.action ? PLACE_OF[l.action.goto.target] : 'farm';
+    const place = l.place ?? (l.action ? PLACE_OF[l.action.goto.target] : 'farm');
     groups.set(place, [...(groups.get(place) ?? []), l]);
   }
   return [...groups]

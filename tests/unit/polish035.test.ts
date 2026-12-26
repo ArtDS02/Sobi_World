@@ -1,4 +1,5 @@
 // Decision 035 polish: sign names fit the sign face; the away summary groups its lines by place.
+import { farm } from './actionKit';
 import { describe, expect, it } from 'vitest';
 import { fitSignPx } from '../../src/ui/world/signText';
 
@@ -38,5 +39,15 @@ describe('the away summary cards (decision 035)', () => {
     expect(g[0]!.lines.map((l) => l.text)).toEqual(['b', 'c']);
     expect(g[1]!.lines.map((l) => l.text)).toEqual(['d', 'a']);
     expect(g[1]!.tone).toBe('warn');
+  });
+
+  it('a line of another Area without a button stays on the card of that Area, not on the farm card (1.1)', async () => {
+    const { groupAwayLines } = await import('../../src/areas/farm/ui/components/awayDialog');
+    const { awayVm } = await import('../../src/areas/farm/ui/awayVm');
+    const vm = awayVm([{ type: 'ORDER_NEW', orderId: 'o' }], farm([]), 2, 1, [
+      { key: 'summary.garden.ripe', params: { count: 3 } },
+      { key: 'summary.aquarium.sick', params: { count: 2 } },
+    ]);
+    expect(groupAwayLines(vm.lines).map((g) => [g.place, g.lines.length])).toEqual([['farm', 1], ['garden', 1], ['aquarium', 1]]);
   });
 });

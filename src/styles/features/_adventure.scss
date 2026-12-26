@@ -1245,8 +1245,8 @@ $adv-pink: #ef5a78;
   place-items: center;
   pointer-events: none;
 
-  // A quick win has no battle behind: the map is dimmed instead.
-  &:not(.has-replay) { background: rgba(30, 20, 10, 0.35); }
+  // A quick win has no battle behind: the picture is dimmed instead, to the window's edges (the host stops short of them).
+  &:not(.has-replay) { background: rgba(30, 20, 10, 0.35); box-shadow: 0 0 0 100vmax rgba(30, 20, 10, 0.35); }
 }
 
 .adventure-board {
@@ -1522,6 +1522,8 @@ $adv-pink: #ef5a78;
   // The map is the picture: the layer fills the frame and each piece sits in its own corner.
   .adventure-ui__main { inset: 0; padding: 0; }
   .adventure-ui__fx { position: absolute; inset: 0; z-index: 1; display: block; pointer-events: none; }
+  // The large map (M) lies over the scene: the prompt that hangs over a thing would be printed on it (the strip below still says it).
+  &:has(.adventure-explore__map) .adventure-ui__bubble { visibility: hidden; }
   .adventure-explore__map {
     top: 202px;
     right: 12px;

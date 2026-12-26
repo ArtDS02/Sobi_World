@@ -136,7 +136,7 @@ export const partB = {
       missed: "The fish got away! Try again.",
       caught: "You caught {name}!",
       caughtNew: "You caught {name} — a new species!",
-      quality: { perfect: "Perfect!", good: "Pretty good", ok: "Not bad" },
+      quality: { perfect: "Perfect!", good: "Pretty good!", ok: "Not bad!" },
       sizeCm: "{cm} cm long",
       record: "New best for this species! +{coins} Sobi Coin",
       events: {

@@ -13,7 +13,7 @@ import { ACTION_ART } from './vmKit';
 import type { Element } from '../../../systems/combat/types';
 
 export interface WhereView {
-  zoneName: string;
+  placeName: string;
   exploredPct: number;
   /** "Zone · found 12%" (the progress bar's label). */
   explored: string;
@@ -103,7 +103,7 @@ export function whereCluster(v: WhereView, a: WhereActions): HTMLElement {
     el(
       'div',
       { class: 'adventure-explore__info' },
-      el('b', { class: 'adventure-explore__name', text: v.zoneName, attrs: { title: v.explored } }),
+      el('b', { class: 'adventure-explore__name', text: v.placeName, attrs: { title: v.explored } }),
       el('span', { class: 'adventure-explore__pct', text: t(H.pct, { pct: v.exploredPct }), attrs: { role: 'progressbar', 'aria-valuenow': String(v.exploredPct), 'aria-label': v.explored } }),
       ...v.blessings.map((b) => el('span', { class: 'adventure-explore__bless', attrs: { title: b.text, 'aria-label': b.text } }, elementIcon(b.element))),
     ),

@@ -14,7 +14,7 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  background: color-mix(in srgb, $c-primary 35%, transparent);
+  background: color-mix(in srgb, $c-success 65%, transparent); // the words call it the green zone
 }
 
 .c-rhythm__marker {

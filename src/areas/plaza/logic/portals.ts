@@ -86,7 +86,7 @@ export function plazaDoors(
     .sort((a, b) => rank(a.areaId) - rank(b.areaId))
     .map((v) => {
       const prompt = portalPrompt(v);
-      const why = v.status === 'open' ? '' : [prompt.title, ...prompt.lines.slice(1)].join(' ');
+      const why = v.status === 'open' ? '' : [prompt.title, prompt.lines.slice(1).join(' · ')].filter(Boolean).join(': ');
       return { areaId: v.areaId, key: areaKey(v.areaId), icon: areaIconId(v.areaId), name: v.name, status: v.status, why };
     });
 }

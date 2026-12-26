@@ -69,7 +69,11 @@ function treeNode(n: NodeVm, c: SheetCtx): HTMLElement {
     el(
       'div',
       { class: 'adventure-tree__buttons' },
-      n.step ? actionButton(n.step, () => c.dispatch((w, x) => stepNode(w, { key, nodeId: n.id, roster }, x))) : el('small', { text: S().maxed }),
+      n.step ? actionButton(n.step, () => {
+            // The card stays on the skill just opened (to upgrade or carry it), never slides to the next one that can open.
+            c.show('tree', n.id);
+            c.dispatch((w, x) => stepNode(w, { key, nodeId: n.id, roster }, x));
+          }) : el('small', { text: S().maxed }),
       n.carry
         ? actionButton(n.carry, () => {
             const carried = c.v.nodes.filter((x) => x.carried).map((x) => NODES[x.id]!.skill);
