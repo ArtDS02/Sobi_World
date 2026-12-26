@@ -69,7 +69,7 @@ function placements() {
     l.unique.forEach((id, slot) => line.set(id, { lineage: l.id, slot, own: false }));
     line.set(l.ultimate, { lineage: l.id, slot: null, own: false });
   }
-  for (const sp of Object.values(LINEAGE_SPECIES)) {
+  for (const sp of [...Object.values(LINEAGE_SPECIES), ...Object.values(LINEAGE_FISH)]) {
     sp.unique?.forEach((id, slot) => id && !line.has(id) && line.set(id, { lineage: sp.lineage, slot, own: true }));
     if (sp.ultimate && !line.has(sp.ultimate)) line.set(sp.ultimate, { lineage: sp.lineage, slot: null, own: true });
   }
@@ -82,6 +82,8 @@ function placements() {
 
 type SpeciesRow = { lineage: LineageId; unique?: readonly (string | null)[]; ultimate?: string };
 const LINEAGE_SPECIES = ADVENTURE_CONTENT.lineages.species as unknown as Record<string, SpeciesRow>;
+
+const LINEAGE_FISH = ADVENTURE_CONTENT.lineages.fish as unknown as Record<string, SpeciesRow>;
 
 const B = () => vi.adventure.skillBook;
 

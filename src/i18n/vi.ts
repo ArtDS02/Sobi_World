@@ -1569,6 +1569,7 @@ export const vi = {
       cooldown: "Hồi {turns} lượt nữa",
       pickTarget: "Chọn mục tiêu",
       aimHint: "{skill}: bấm vào dấu ⊗ để ra chiêu",
+      noneDown: "Chưa có đồng đội nào gục.",
       aimAll: "Cả đội",
       cancel: "Huỷ",
       tabs: {

@@ -149,10 +149,23 @@ export const elemental: Record<number, Score> = {
   // Luống Gai Ngầm
   9: (s) => {
     const { plus, a, g, p, u, v, k, d } = s;
-    for (const z of [-0.115, 0.115]) d.trace((t) => move(path(floor(a), g, t), 0, 0, z + 0.044 * sin(t * 40)), 0.035, 0x654930, k, 0, 0.27 * p + 0.73 * u);
-    const q = path(floor(a), g, u);
-    d.rock(q, 0.22, 0xab774a, u * 6, 0.52, k);
-    d.vine((t) => path(floor(a), g, t, 0.1), u, k);
+    // The bed opens from the caster's feet: turned soil runs ahead, a row of thorns breaks out behind it and leans to the prey.
+    const way = (t: number) => move(path(floor(a), g, t), 0, 0, 0.07 * sin(t * 9));
+    const front = 0.2 * p + 0.8 * u;
+    each(13, (i) => {
+      const t = (i + 1) / 13,
+        up = ease((front - t) * 7 + 0.4) * k,
+        q = move(way(t), 0, 0, 0.09 * (i % 2 ? 1 : -1));
+      if (front < t - 0.05) return;
+      d.rock(move(q, 0, -0.01), 0.1, 0x8a5c39, i * 1.3, 0.5, k);
+      d.vine((x) => move(q, s.dir * 0.2 * x * x, (0.24 + 0.24 * h(i, 3) + 0.2 * t) * up * x), up, k, 0.075);
+      d.scatter(q, sat((front - t) * 3), 0x9b6b42, F.shard, 0.16, 0.2, 4);
+    });
+    each(7, (i, x) => {
+      const up = ease((s.time + 40) / 130 - i * 0.05) * k,
+        q = orbit(g, 0.34, x, true);
+      d.vine((t) => move(path(q, move(g, 0, 0.78), t * 0.86), 0.09 * cos(x) * arc(t), 0.1 * t), up, k, 0.085);
+    });
     s.hit(g);
     if (plus) s.bloom(move(g, 0.23, 0.12), 0.15 * ease(v * 4), plum, 4);
   },

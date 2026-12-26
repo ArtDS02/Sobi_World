@@ -62,7 +62,7 @@ export const monsters: Record<number, Score> = {
     const start = move(floor(a), dir * 0.368);
     const way = (t: number) => path(start, g, t, 0.031, 0.19);
     const q = way(u);
-    d.parts.ribbon(way, 0, p, 0.114, 0x805436, k);
+    d.parts.ribbon(way, 0, p, 0.06, 0xb08a5c, 0.7 * k);
     d.rock(move(q, 0, 0.052), 0.323, c, 0.091 * sin(u * 8), 0.33 * p, k * (1 - ease(time / 181)));
     each(23, (i) => {
       const t = (h(i, 4) + s.ms * 0.003) % 1;
@@ -178,7 +178,7 @@ export const monsters: Record<number, Score> = {
     const { c, g, dir, p, u, k, spin, d } = s;
     const q = move(g, dir * 0.52),
       head = move(q, 0, 1.06 * u);
-    d.ring(q, 0.29 * p, gold, k, true, 1, 0, 0.081);
+    d.ring(q, 0.29 * p, gold, k, true, 1, 0, 0.05);
     d.bolt(q, head, 0.042, k);
     each(2, (i) => d.ring(move(head, 0, -0.26 * i), 0.116, c, u * k, false, 0.85, spin + i));
   },
@@ -187,7 +187,7 @@ export const monsters: Record<number, Score> = {
     const { c, g, p, u, k, spin, d } = s;
     each(3, (i, x) => {
       const q = orbit(g, 0.51 * p, x, true);
-      d.stroke(g, q, 0.076, ink, k);
+      d.stroke(g, q, 0.03, 0x5a4030, k);
       d.rock(orbit(g, 0.29, x + 0.95, true), 0.21, c, x, u * (i + 1) * 0.19, k);
     });
     each(2, (i) => d.rock(orbit(g, 0.26, u * 4 + i * PI, true), 0.087, 0x8e6848, spin, 1, k));

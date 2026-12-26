@@ -231,7 +231,7 @@ export class Materials {
       pos = this.world(at),
       foot = pos.clone().setY(0.025);
     const n = Math.max(16, Math.round(62 * this.env.quality)),
-      power = scale * Math.min(1.2, this.size * 0.44);
+      power = scale * Math.min(1.85, this.size * 0.62);
     if (element === 'LIGHTNING') {
       const rig = this.take('arc' + seed, (root) => {
         const rig = stormRig(root, 1, this.env.quality);
@@ -246,7 +246,7 @@ export class Materials {
     const { paint, light } = this.take('burst' + element, (root) => ({ paint: quads(root, n, false), light: quads(root, n, true) }));
     switch (element) {
       case 'METAL':
-        clang(light, 0, n, paint, 0, n, seed, t, pos, Math.min(0.72, power * 0.67));
+        clang(light, 0, n, paint, 0, n, seed, t, pos, Math.min(1.05, power * 0.67));
         break;
       case 'FIRE':
         fireBurst(light, 0, n, seed, t, pos, power * 0.78);
@@ -272,7 +272,7 @@ export class Materials {
       case 'LIGHT':
       case 'SELF':
       case 'SUPPORT':
-        dazzle(light, 0, n, seed, t, pos, power * 0.73);
+        dazzle(light, 0, n, seed, t, pos, power * 0.52);
         break;
       case 'WATER':
         this.sheet(at.clone().setY(0.02), 0.59 * power, unit(age / 210), 0.65 * unit(1.4 - t * 1.7));

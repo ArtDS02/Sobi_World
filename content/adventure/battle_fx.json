@@ -5743,6 +5743,2672 @@
         { "do": "shake", "at": 760, "who": "field", "dur": 200, "amount": 4 },
         { "do": "shake", "at": 900, "who": "field", "dur": 200, "amount": 2 }
       ]
+    },
+    "skill_dm_shadow_double": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_001", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1720, "color": "#0c1030", "alpha": 0.08, "fade": 688 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_dm_night_feast": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1790 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_002", "at": 0, "dur": 1790, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1790, "color": "#0c1030", "alpha": 0.12, "fade": 716 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_ld_triple_seal": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 910, "end": 1760 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_003", "at": 0, "dur": 1760, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1760, "color": "#0c1030", "alpha": 0.12, "fade": 704 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 640, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 910, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 910, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 910, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_ld_stored_charge": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 950, "end": 1800 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_004", "at": 0, "dur": 1800, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 950, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1800, "color": "#0c1030", "alpha": 0.08, "fade": 720 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 650, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 950, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 950, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_hg_fire_carpet": {
+      "circle": true,
+      "timing": { "release": 680, "impact": 1170, "end": 2280 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_005", "at": 0, "dur": 2280, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 680, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1170, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 680, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 680, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 800, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1610, "color": "#ff7a2a", "alpha": 0.13, "fade": 160 },
+        { "do": "pose", "at": 680, "who": "actor", "dur": 930, "pose": "attack" },
+        { "do": "move", "at": 680, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1170, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1260, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1260, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1260, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1170, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 90 },
+        { "do": "move", "at": 1170, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 90 }
+      ]
+    },
+    "skill_tg_overdrive": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 910, "end": 1760 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_006", "at": 0, "dur": 1760, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1110, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 640, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 910, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_tg_spiked_mail": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_007", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_mm_photosynthesis": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1070, "end": 2160 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_008", "at": 0, "dur": 2160, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1070, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1510, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 940, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1070, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1070, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_mm_thorn_bed": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 1010, "end": 1930 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_009", "at": 0, "dur": 1930, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1010, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1210, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 680, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1010, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1010, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1010, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1010, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_hg_sleeping_ember": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 1020, "end": 1870 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_010", "at": 0, "dur": 1870, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1020, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1220, "color": "#ff7a2a", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 690, "pose": "cast" },
+        { "do": "move", "at": 530, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1020, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1020, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_tg_twin_guard": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_011", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_nh_treasure_hook": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 920, "end": 1900 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_012", "at": 0, "dur": 1900, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 920, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1120, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 650, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 920, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 920, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 920, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 920, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_hg_silk_dance": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 2140 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_013", "at": 0, "dur": 2140, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_fire_hit" },
+        { "do": "sound", "who": "target", "at": 1080, "sound": "adv_fire_hit" },
+        { "do": "sound", "who": "target", "at": 1290, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1490, "color": "#ff7a2a", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 1020, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 },
+        { "do": "shake", "at": 1080, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 1080, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 },
+        { "do": "shake", "at": 1290, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1290, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1290, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1290, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_mm_spike_ball": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_014", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_nh_wave_wall": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 880, "end": 1730 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_015", "at": 0, "dur": 1730, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1080, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 610, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 880, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 880, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_qs_reef_ring": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 1040, "end": 1970 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_016", "at": 0, "dur": 1970, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1040, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1240, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 710, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1040, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1040, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1040, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1040, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_hg_tiny_furnace": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 920, "end": 1770 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_017", "at": 0, "dur": 1770, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 920, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1120, "color": "#ff7a2a", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 520, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 920, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 920, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_nh_double_wave": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 880, "end": 1950 },
+      "stagger": 220,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_018", "at": 0, "dur": 1950, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_water_hit" },
+        { "do": "sound", "who": "target", "at": 1100, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1300, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 820, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 },
+        { "do": "shake", "at": 1100, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1100, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1100, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1100, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_mm_thorn_picker": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 1030, "end": 1940 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_019", "at": 0, "dur": 1940, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1030, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1230, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 680, "pose": "cast" },
+        { "do": "move", "at": 550, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1030, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1030, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_qs_stepped_dome": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1050, "end": 2140 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_020", "at": 0, "dur": 2140, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1050, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1490, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 920, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1050, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1050, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_ld_pass_spark": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1730 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_021", "at": 0, "dur": 1730, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1730, "color": "#0c1030", "alpha": 0.08, "fade": 692 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_tg_anchor_lock": {
+      "circle": true,
+      "timing": { "release": 580, "impact": 1020, "end": 2020 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_022", "at": 0, "dur": 2020, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 580, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 1020, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 580, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 580, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 700, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1220, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 580, "who": "actor", "dur": 640, "pose": "attack" },
+        { "do": "move", "at": 580, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1020, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1020, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1020, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1020, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_dm_ink_print": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 980, "end": 1990 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_023", "at": 0, "dur": 1990, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 980, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1990, "color": "#0c1030", "alpha": 0.12, "fade": 796 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 660, "pose": "attack" },
+        { "do": "move", "at": 520, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 980, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 980, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 980, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 980, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_qt_dawn_bell": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 970, "end": 1890 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_024", "at": 0, "dur": 1890, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1170, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 640, "pose": "cast" },
+        { "do": "move", "at": 530, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 970, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 970, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_cl_rage_pedestal": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 900, "end": 1750 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_025", "at": 0, "dur": 1750, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 900, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_bow", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1100, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 900, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 900, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_cl_riposte_vow": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_026", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_cl_break_ranks": {
+      "circle": true,
+      "timing": { "release": 580, "impact": 1060, "end": 2150 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_027", "at": 0, "dur": 2150, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 580, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 1060, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 580, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 580, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 700, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1500, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 580, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 580, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1060, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1160, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1160, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1160, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1060, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1060, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_cl_rendezvous": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_028", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_cl_change_step": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1750 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_029", "at": 0, "dur": 1750, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_cl_slip_through": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_030", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_cl_timed_seed": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 970, "end": 1820 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_031", "at": 0, "dur": 1820, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1170, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 620, "pose": "attack" },
+        { "do": "move", "at": 550, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 970, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 970, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 970, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 970, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_cl_colour_mirror": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 940, "end": 1790 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_032", "at": 0, "dur": 1790, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 940, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1140, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 640, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 940, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 940, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_cl_unpick": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 880, "end": 1780 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_033", "at": 0, "dur": 1780, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_pow" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1080, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 880, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 880, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_cl_call_back": {
+      "circle": true,
+      "timing": { "release": 680, "impact": 1380, "end": 2630 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_034", "at": 0, "dur": 2630, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 680, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 1380, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 680, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 680, "move": "cast_bow", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 800, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1580, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 680, "who": "actor", "dur": 900, "pose": "cast" },
+        { "do": "move", "at": 680, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1380, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1380, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_cl_share_meal": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1060, "end": 2150 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_035", "at": 0, "dur": 2150, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 1060, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_bow", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1500, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 930, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1060, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1060, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_cl_night_lamp": {
+      "circle": true,
+      "timing": { "release": 580, "impact": 1090, "end": 2180 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_036", "at": 0, "dur": 2180, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 580, "sound": "adv_cast" },
+        { "do": "sound", "who": "target", "at": 1090, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 580, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 580, "move": "cast_bow", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 700, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1530, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 580, "who": "actor", "dur": 950, "pose": "cast" },
+        { "do": "move", "at": 580, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1090, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1090, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_ult_dawn_island": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 850, "impact": 1750, "end": 3500 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_037", "at": 0, "dur": 3500, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 850, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1750, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 850, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 850, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 970, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2260, "color": "$color", "alpha": 0.14, "fade": 160 },
+        { "do": "pose", "at": 850, "who": "actor", "dur": 1410, "pose": "cast" },
+        { "do": "move", "at": 850, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "shake", "at": 1750, "who": "field", "dur": 300, "amount": 6 },
+        { "do": "stop", "at": 1860, "who": "field", "dur": 120, "tier": "ultimate" },
+        { "do": "flash", "at": 1860, "who": "field", "dur": 120, "color": "$color", "alpha": 0.15 },
+        { "do": "punch", "at": 1860, "who": "target", "dur": 260, "zoom": 1.06 },
+        { "do": "move", "at": 1750, "dur": 360, "move": "hop", "who": "targets", "y": 16, "stagger": 110 }
+      ]
+    },
+    "skill_ult_offbeat_stars": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 890, "impact": 1720, "end": 3500 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_038", "at": 0, "dur": 3500, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 890, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 1720, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 890, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 890, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 1010, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3500,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1400
+        },
+        { "do": "pose", "at": 890, "who": "actor", "dur": 1340, "pose": "attack" },
+        { "do": "move", "at": 890, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1720, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1720, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1820, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1820, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1820, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1720,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 100
+        },
+        { "do": "move", "at": 1720, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 100 },
+        { "do": "pose", "at": 1720, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 100 }
+      ]
+    },
+    "skill_ult_rain_rainbow": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1680, "end": 3500 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_039", "at": 0, "dur": 3500, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1680, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2190, "color": "$color", "alpha": 0.14, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1360, "pose": "cast" },
+        { "do": "move", "at": 830, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "shake", "at": 1680, "who": "field", "dur": 300, "amount": 6 },
+        { "do": "stop", "at": 1790, "who": "field", "dur": 120, "tier": "ultimate" },
+        { "do": "flash", "at": 1790, "who": "field", "dur": 120, "color": "$color", "alpha": 0.15 },
+        { "do": "punch", "at": 1790, "who": "target", "dur": 260, "zoom": 1.06 },
+        { "do": "move", "at": 1680, "dur": 360, "move": "hop", "who": "targets", "y": 16, "stagger": 110 }
+      ]
+    },
+    "skill_ult_night_ink": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 850, "impact": 1660, "end": 3500 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_040", "at": 0, "dur": 3500, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 850, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 1660, "sound": "adv_dark_hit" },
+        { "do": "sound", "who": "target", "at": 1870, "sound": "adv_dark_hit" },
+        { "do": "sound", "who": "target", "at": 2080, "sound": "adv_dark_hit" },
+        { "do": "sound", "who": "target", "at": 2290, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 850, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 850, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 970, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3500,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1400
+        },
+        { "do": "pose", "at": 850, "who": "actor", "dur": 1710, "pose": "attack" },
+        { "do": "move", "at": 850, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1660, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1660, "who": "field", "dur": 300, "amount": 7 },
+        {
+          "do": "move",
+          "at": 1660,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 1660, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 1660, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 },
+        { "do": "shake", "at": 1870, "who": "field", "dur": 300, "amount": 8 },
+        {
+          "do": "move",
+          "at": 1870,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 1870, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 1870, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 },
+        { "do": "shake", "at": 2080, "who": "field", "dur": 300, "amount": 8 },
+        {
+          "do": "move",
+          "at": 2080,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 2080, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 2080, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 },
+        { "do": "shake", "at": 2290, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 2290, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 2290, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 2290, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 2290,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 2290, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 2290, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 }
+      ]
+    },
+    "skill_ult_silk_bloom": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 860, "impact": 1740, "end": 3500 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_041", "at": 0, "dur": 3500, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 860, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1740, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 860, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 860, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 980, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2250, "color": "#ff7a2a", "alpha": 0.15, "fade": 160 },
+        { "do": "pose", "at": 860, "who": "actor", "dur": 1390, "pose": "attack" },
+        { "do": "move", "at": 860, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1740, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1740, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1840, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1840, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1840, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1740,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 100
+        },
+        { "do": "move", "at": 1740, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 100 },
+        { "do": "pose", "at": 1740, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 100 }
+      ]
+    },
+    "skill_ult_tide_circus": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1740, "end": 3500 },
+      "stagger": 108,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_042", "at": 0, "dur": 3500, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1740, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2250, "color": "$color", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1420, "pose": "attack" },
+        { "do": "move", "at": 830, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3260, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1740, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1740, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1848, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1848, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1848, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1740,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 108
+        },
+        { "do": "move", "at": 1740, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 108 },
+        { "do": "pose", "at": 1740, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 108 }
+      ]
+    },
+    "skill_ult_ocean_storm": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 900, "impact": 1810, "end": 3470 },
+      "stagger": 120,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_043", "at": 0, "dur": 3470, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 900, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1810, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 900, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 900, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 1020, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3470,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1388
+        },
+        { "do": "pose", "at": 900, "who": "actor", "dur": 1420, "pose": "attack" },
+        { "do": "move", "at": 900, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3230, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "bars" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1810, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1810, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1930, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1930, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1930, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1810,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 120
+        },
+        { "do": "move", "at": 1810, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 120 },
+        { "do": "pose", "at": 1810, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 120 }
+      ]
+    },
+    "skill_ult_burning_garden": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1640, "end": 3290 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_044", "at": 0, "dur": 3290, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1640, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2150, "color": "#ff7a2a", "alpha": 0.15, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1320, "pose": "attack" },
+        { "do": "move", "at": 830, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3050, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "bars" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1640, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1640, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1740, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1740, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1740, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1640,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 100
+        },
+        { "do": "move", "at": 1640, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 100 },
+        { "do": "pose", "at": 1640, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 100 }
+      ]
+    },
+    "skill_ult_bronze_citadel": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1640, "end": 3150 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_045", "at": 0, "dur": 3150, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1640, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2150, "color": "$color", "alpha": 0.14, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1320, "pose": "cast" },
+        { "do": "move", "at": 830, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 2910, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "shake", "at": 1640, "who": "field", "dur": 300, "amount": 6 },
+        { "do": "stop", "at": 1750, "who": "field", "dur": 120, "tier": "ultimate" },
+        { "do": "flash", "at": 1750, "who": "field", "dur": 120, "color": "$color", "alpha": 0.15 },
+        { "do": "punch", "at": 1750, "who": "target", "dur": 260, "zoom": 1.06 },
+        { "do": "move", "at": 1640, "dur": 360, "move": "hop", "who": "targets", "y": 16, "stagger": 110 }
+      ]
+    },
+    "skill_ult_sun_moon": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 840, "impact": 1650, "end": 3360 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_046", "at": 0, "dur": 3360, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 840, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1650, "sound": "adv_light_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 840, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 840, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 960, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3360,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1344
+        },
+        { "do": "pose", "at": 840, "who": "actor", "dur": 1320, "pose": "attack" },
+        { "do": "move", "at": 840, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3120, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "bars" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1650, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1650, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1750, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1750, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1750, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1650,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 100
+        },
+        { "do": "move", "at": 1650, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 100 },
+        { "do": "pose", "at": 1650, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 100 }
+      ]
+    },
+    "skill_ult_life_spring": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1640, "end": 3290 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_047", "at": 0, "dur": 3290, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1640, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2150, "color": "$color", "alpha": 0.14, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1320, "pose": "cast" },
+        { "do": "move", "at": 830, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3050, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "shake", "at": 1640, "who": "field", "dur": 300, "amount": 6 },
+        { "do": "stop", "at": 1750, "who": "field", "dur": 120, "tier": "ultimate" },
+        { "do": "flash", "at": 1750, "who": "field", "dur": 120, "color": "$color", "alpha": 0.15 },
+        { "do": "punch", "at": 1750, "who": "target", "dur": 260, "zoom": 1.06 },
+        { "do": "move", "at": 1640, "dur": 360, "move": "hop", "who": "targets", "y": 16, "stagger": 110 }
+      ]
+    },
+    "skill_ult_thunder_rain": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1640, "end": 3330 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_048", "at": 0, "dur": 3330, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1640, "sound": "adv_fire_hit" },
+        { "do": "sound", "who": "target", "at": 1850, "sound": "adv_fire_hit" },
+        { "do": "sound", "who": "target", "at": 2060, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3330,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1332
+        },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1500, "pose": "attack" },
+        { "do": "move", "at": 830, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3090, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "bars" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1640, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1640, "who": "field", "dur": 300, "amount": 7 },
+        {
+          "do": "move",
+          "at": 1640,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 1640, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 1640, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 },
+        { "do": "shake", "at": 1850, "who": "field", "dur": 300, "amount": 8 },
+        {
+          "do": "move",
+          "at": 1850,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 1850, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 1850, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 },
+        { "do": "shake", "at": 2060, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 2060, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 2060, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 2060, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 2060,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 0
+        },
+        { "do": "move", "at": 2060, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 0 },
+        { "do": "pose", "at": 2060, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 0 }
+      ]
+    },
+    "skill_ult_guardian_tree": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1640, "end": 3260 },
+      "stagger": 91,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_049", "at": 0, "dur": 3260, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1640, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2150, "color": "$color", "alpha": 0.14, "fade": 160 },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1320, "pose": "cast" },
+        { "do": "move", "at": 830, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3020, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "rise" },
+        { "do": "shake", "at": 1640, "who": "field", "dur": 300, "amount": 6 },
+        { "do": "stop", "at": 1731, "who": "field", "dur": 120, "tier": "ultimate" },
+        { "do": "flash", "at": 1731, "who": "field", "dur": 120, "color": "$color", "alpha": 0.15 },
+        { "do": "punch", "at": 1731, "who": "target", "dur": 260, "zoom": 1.06 },
+        { "do": "move", "at": 1640, "dur": 360, "move": "hop", "who": "targets", "y": 16, "stagger": 91 }
+      ]
+    },
+    "skill_ult_waking_galaxy": {
+      "circle": true,
+      "circleMs": 620,
+      "timing": { "release": 830, "impact": 1650, "end": 3400 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_050", "at": 0, "dur": 3400, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 830, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1650, "sound": "adv_light_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 830, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 830, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 950, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3400,
+          "color": "#0c1030",
+          "alpha": 0.45,
+          "fade": 1360
+        },
+        { "do": "pose", "at": 830, "who": "actor", "dur": 1330, "pose": "attack" },
+        { "do": "move", "at": 830, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "letterbox", "at": 0, "who": "field", "dur": 240, "on": true },
+        { "do": "letterbox", "at": 3160, "who": "field", "dur": 240, "on": false },
+        { "do": "cutin", "at": 0, "who": "actor", "dur": 400, "color": "$color", "style": "bars" },
+        { "do": "vignette", "at": 0, "who": "field", "dur": 1650, "color": "#0a0612", "alpha": 0.4 },
+        { "do": "shake", "at": 1650, "who": "field", "dur": 300, "amount": 10 },
+        { "do": "stop", "at": 1750, "who": "field", "dur": 220, "tier": "ultimate" },
+        { "do": "flash", "at": 1750, "who": "field", "dur": 70, "color": "#fff6c8", "alpha": 0.25 },
+        { "do": "punch", "at": 1750, "who": "target", "dur": 260, "zoom": 1.08 },
+        {
+          "do": "move",
+          "at": 1650,
+          "dur": 480,
+          "move": "lift",
+          "who": "targets",
+          "y": 56,
+          "deg": 30,
+          "stagger": 100
+        },
+        { "do": "move", "at": 1650, "dur": 680, "move": "knock", "who": "targets", "x": 62, "stagger": 100 },
+        { "do": "pose", "at": 1650, "who": "targets", "dur": 420, "pose": "hurt", "stagger": 100 }
+      ]
+    },
+    "skill_e_echo_wave": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1930 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_051", "at": 0, "dur": 1930, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_water_hit" },
+        { "do": "sound", "who": "target", "at": 1080, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1280, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 810, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 },
+        { "do": "shake", "at": 1080, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1080, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1080, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1080, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_ash_path": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_052", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "#ff7a2a", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_split_chestnut": {
+      "timing": { "release": 500, "impact": 910, "end": 1900 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_053", "at": 0, "dur": 1900, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1110, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 610, "pose": "attack" },
+        { "do": "move", "at": 500, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 910, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 910, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 910, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_slack_thunder": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_054", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1720, "color": "#0c1030", "alpha": 0.12, "fade": 688 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_paving_stone": {
+      "timing": { "release": 500, "impact": 940, "end": 1920 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_055", "at": 0, "dur": 1920, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 940, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1140, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 640, "pose": "attack" },
+        { "do": "move", "at": 500, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 940, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 940, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 940, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 940, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_offbeat_clamp": {
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_056", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_gap_lamp": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 880, "end": 1890 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_057", "at": 0, "dur": 1890, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_light_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1080, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 880, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 880, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_ink_smother": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 930, "end": 1780 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_058", "at": 0, "dur": 1780, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 930, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1780, "color": "#0c1030", "alpha": 0.12, "fade": 712 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 930, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 930, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 930, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 930, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_small_void": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 930, "end": 1780 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_059", "at": 0, "dur": 1780, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 930, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1780, "color": "#0c1030", "alpha": 0.12, "fade": 712 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 930, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 930, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 930, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 930, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_rain_bubble": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 970, "end": 1820 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_060", "at": 0, "dur": 1820, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1170, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 640, "pose": "cast" },
+        { "do": "move", "at": 530, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 970, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 970, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_twin_wick": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 970, "end": 1820 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_061", "at": 0, "dur": 1820, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1170, "color": "#ff7a2a", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 650, "pose": "attack" },
+        { "do": "move", "at": 520, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 970, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 970, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 970, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 970, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_sweet_roots": {
+      "circle": true,
+      "timing": { "release": 600, "impact": 1060, "end": 1910 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_062", "at": 0, "dur": 1910, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 600, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1060, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 600, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 720, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1260, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 600, "who": "actor", "dur": 660, "pose": "cast" },
+        { "do": "move", "at": 600, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1060, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1060, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_lightning_rod": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 910, "end": 1760 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_063", "at": 0, "dur": 1760, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1760, "color": "#0c1030", "alpha": 0.08, "fade": 704 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 610, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 910, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_e_thin_strata": {
+      "timing": { "release": 580, "impact": 990, "end": 1840 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_064", "at": 0, "dur": 1840, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 580, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 990, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 580, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 580, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 700, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1190, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 580, "who": "actor", "dur": 610, "pose": "attack" },
+        { "do": "move", "at": 580, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 990, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 990, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 990, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 990, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_hollow_bell": {
+      "timing": { "release": 520, "impact": 920, "end": 1850 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_065", "at": 0, "dur": 1850, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 920, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1120, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 520, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 920, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 920, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 920, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 920, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_dawn_glass": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_066", "at": 0, "dur": 1720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 470, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 870, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_fading_lamp": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 990, "end": 1840 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_067", "at": 0, "dur": 1840, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 990, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1840, "color": "#0c1030", "alpha": 0.12, "fade": 736 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 640, "pose": "attack" },
+        { "do": "move", "at": 550, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 990, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 990, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 990, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 990, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_broken_ring": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 940, "end": 1790 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_068", "at": 0, "dur": 1790, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 940, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1790, "color": "#0c1030", "alpha": 0.12, "fade": 716 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 610, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 940, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 940, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 940, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 940, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_three_gates": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1260, "end": 2820 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_069", "at": 0, "dur": 2820, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1260, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1700, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1130, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1260, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1360, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1360, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1360, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1260, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1260, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_star_kiln": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1340, "end": 3020 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_070", "at": 0, "dur": 3020, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1340, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1780, "color": "#ff7a2a", "alpha": 0.13, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1210, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1340, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1440, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1440, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1440, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1340, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1340, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_bell_garden": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1110, "end": 2510 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_071", "at": 0, "dur": 2510, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1110, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1550, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 980, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1110, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1110, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_lightning_scales": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 970, "end": 2490 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_072", "at": 0, "dur": 2490, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_thunder_hit" },
+        { "do": "sound", "who": "target", "at": 1180, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2490, "color": "#0c1030", "alpha": 0.12, "fade": 970 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 910, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 970, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 970, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 },
+        { "do": "shake", "at": 1180, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1180, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1180, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1180, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_skewed_eclipse": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1440, "end": 3110 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_073", "at": 0, "dur": 3110, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 1440, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 3110, "color": "#0c1030", "alpha": 0.2, "fade": 1244 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1310, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1440, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1540, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1540, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1540, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1440, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1440, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_paired_rift": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 1180, "end": 2780 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_074", "at": 0, "dur": 2780, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 1180, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 2780,
+          "color": "#0c1030",
+          "alpha": 0.12,
+          "fade": 1112
+        },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 910, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1180, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1180, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1180, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1180, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_rising_well": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1050, "end": 2140 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_075", "at": 0, "dur": 2140, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1050, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1490, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1050, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1140, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1140, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1140, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1050, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 90 },
+        { "do": "move", "at": 1050, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 90 }
+      ]
+    },
+    "skill_e_salt_crack": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_076", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_puddle_face": {
+      "circle": true,
+      "timing": { "release": 630, "impact": 1070, "end": 1990 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_077", "at": 0, "dur": 1990, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 630, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1070, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 630, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 630, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 750, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1270, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 630, "who": "actor", "dur": 640, "pose": "attack" },
+        { "do": "move", "at": 630, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1070, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1070, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1070, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1070, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_buried_sound": {
+      "circle": true,
+      "timing": { "release": 630, "impact": 1110, "end": 2200 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_078", "at": 0, "dur": 2200, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 630, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1110, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 630, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 630, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 750, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1550, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 630, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 630, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1110, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1200, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1200, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1200, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1110, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 90 },
+        { "do": "move", "at": 1110, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 90 }
+      ]
+    },
+    "skill_e_hungry_coal": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 880, "end": 1760 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_079", "at": 0, "dur": 1760, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1080, "color": "#ff7a2a", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 880, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 880, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_ash_choke": {
+      "circle": true,
+      "timing": { "release": 580, "impact": 1060, "end": 2150 },
+      "stagger": 103,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_080", "at": 0, "dur": 2150, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 580, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1060, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 580, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 580, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 700, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1500, "color": "#ff7a2a", "alpha": 0.13, "fade": 160 },
+        { "do": "pose", "at": 580, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 580, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1060, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1163, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1163, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1163, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1060, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 103 },
+        { "do": "move", "at": 1060, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 103 }
+      ]
+    },
+    "skill_e_fire_debt": {
+      "timing": { "release": 520, "impact": 920, "end": 1770 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_081", "at": 0, "dur": 1770, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 920, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1120, "color": "#ff7a2a", "alpha": 0.1, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 520, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 920, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 920, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 920, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 920, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_dying_lantern": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 910, "end": 1790 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_082", "at": 0, "dur": 1790, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1110, "color": "#ff7a2a", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 610, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 910, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_e_buried_bloom": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_083", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_shield_thorns": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 900, "end": 1750 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_084", "at": 0, "dur": 1750, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 900, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1100, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 620, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 900, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 900, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 900, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 900, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_faded_mushrooms": {
+      "circle": true,
+      "timing": { "release": 620, "impact": 1080, "end": 2040 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_085", "at": 0, "dur": 2040, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 620, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1080, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 620, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 620, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 740, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1280, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 620, "who": "actor", "dur": 660, "pose": "attack" },
+        { "do": "move", "at": 620, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1080, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1080, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1080, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1080, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_hollow_cocoon": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1120, "end": 2080 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_086", "at": 0, "dur": 2080, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1120, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1320, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 750, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1120, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1120, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_silent_thunder": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 950, "end": 2010 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_087", "at": 0, "dur": 2010, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 1160, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2010, "color": "#0c1030", "alpha": 0.12, "fade": 804 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 810, "pose": "attack" },
+        { "do": "move", "at": 550, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1160, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1160, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1160, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1160, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_storm_needle": {
+      "timing": { "release": 480, "impact": 900, "end": 1750 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_088", "at": 0, "dur": 1750, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 900, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1750, "color": "#0c1030", "alpha": 0.12, "fade": 700 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 620, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 900, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 900, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 900, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 900, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_leaking_net": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 930, "end": 1780 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_089", "at": 0, "dur": 1780, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 930, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1780, "color": "#0c1030", "alpha": 0.12, "fade": 712 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 660, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 930, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 930, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 930, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 930, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_stolen_thunder": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 950, "end": 1850 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_090", "at": 0, "dur": 1850, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 950, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1850, "color": "#0c1030", "alpha": 0.12, "fade": 740 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 650, "pose": "attack" },
+        { "do": "move", "at": 500, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 950, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 950, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 950, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 950, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_bottomless_sink": {
+      "timing": { "release": 530, "impact": 990, "end": 1890 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_091", "at": 0, "dur": 1890, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 990, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1190, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 660, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 990, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 990, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 990, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 990, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_fossil_dust": {
+      "timing": { "release": 570, "impact": 1050, "end": 2140 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_092", "at": 0, "dur": 2140, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1050, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1490, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1050, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1150, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1150, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1150, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1050, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1050, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_stone_tomb": {
+      "circle": true,
+      "timing": { "release": 600, "impact": 1060, "end": 1910 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_093", "at": 0, "dur": 1910, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 600, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1060, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 600, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 720, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1260, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 600, "who": "actor", "dur": 660, "pose": "cast" },
+        { "do": "move", "at": 600, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1060, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1060, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_e_retreating_steps": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1050, "end": 2140 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_094", "at": 0, "dur": 2140, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1050, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1490, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 920, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1050, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1050, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_rust_nail": {
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_095", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_broken_saw": {
+      "timing": { "release": 520, "impact": 920, "end": 1980 },
+      "stagger": 210,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_096", "at": 0, "dur": 1980, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 920, "sound": "adv_metal_hit" },
+        { "do": "sound", "who": "target", "at": 1130, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1330, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 810, "pose": "attack" },
+        { "do": "move", "at": 520, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 920, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 920, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 },
+        { "do": "shake", "at": 1130, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1130, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1130, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1130, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_rust_mail": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 1020, "end": 1870 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_097", "at": 0, "dur": 1870, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 1020, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1220, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 700, "pose": "cast" },
+        { "do": "move", "at": 520, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1020, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1020, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 0 }
+      ]
+    },
+    "skill_e_oath_chain": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 1040, "end": 1970 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_098", "at": 0, "dur": 1970, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 1040, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1240, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 690, "pose": "cast" },
+        { "do": "move", "at": 550, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1040, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1040, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_hollow_sunbeam": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_099", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_light_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1070, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_late_dawn": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1030, "end": 1880 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_100", "at": 0, "dur": 1880, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1030, "sound": "adv_light_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1230, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 660, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1030, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1030, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1030, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1030, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_chipped_halo": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 900, "end": 1750 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_101", "at": 0, "dur": 1750, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 900, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1100, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 500, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 900, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 900, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_shadowless_hall": {
+      "circle": true,
+      "timing": { "release": 630, "impact": 1140, "end": 2230 },
+      "stagger": 111,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_102", "at": 0, "dur": 2230, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 630, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1140, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 630, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 630, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 750, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1580, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 630, "who": "actor", "dur": 950, "pose": "cast" },
+        { "do": "move", "at": 630, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1140, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1140, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 111 }
+      ]
+    },
+    "skill_e_late_shadow": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 870, "end": 1720 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_103", "at": 0, "dur": 1720, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 870, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1720, "color": "#0c1030", "alpha": 0.12, "fade": 688 },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 870, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 870, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 870, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 870, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_borrowed_dream": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 980, "end": 1850 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_104", "at": 0, "dur": 1850, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 980, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1850, "color": "#0c1030", "alpha": 0.12, "fade": 740 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 650, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 980, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 980, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 980, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 980, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_lamp_eating_night": {
+      "circle": true,
+      "timing": { "release": 630, "impact": 1110, "end": 2200 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_105", "at": 0, "dur": 2200, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 630, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 1110, "sound": "adv_dark_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 630, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 630, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 750, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2200, "color": "#0c1030", "alpha": 0.2, "fade": 880 },
+        { "do": "pose", "at": 630, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 630, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1110, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1210, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1210, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1210, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1110, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1110, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_ownerless_veil": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 960, "end": 1810 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_106", "at": 0, "dur": 1810, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_dark_cast" },
+        { "do": "sound", "who": "target", "at": 960, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1810, "color": "#0c1030", "alpha": 0.08, "fade": 724 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 640, "pose": "cast" },
+        { "do": "move", "at": 520, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 960, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 960, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_space_knot": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 950, "end": 2000 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_107", "at": 0, "dur": 2000, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 950, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2000, "color": "#0c1030", "alpha": 0.12, "fade": 800 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 620, "pose": "attack" },
+        { "do": "move", "at": 530, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 950, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 950, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 950, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 950, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_forgotten_echo": {
+      "circle": true,
+      "timing": { "release": 480, "impact": 880, "end": 1730 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_108", "at": 0, "dur": 1730, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 480, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 880, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 480, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 480, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 600, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1730, "color": "#0c1030", "alpha": 0.12, "fade": 692 },
+        { "do": "pose", "at": 480, "who": "actor", "dur": 600, "pose": "attack" },
+        { "do": "move", "at": 480, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 880, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 880, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 880, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 880, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_empty_beat": {
+      "circle": true,
+      "timing": { "release": 530, "impact": 930, "end": 1780 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_109", "at": 0, "dur": 1780, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 530, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 930, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 530, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 530, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 650, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1780, "color": "#0c1030", "alpha": 0.08, "fade": 712 },
+        { "do": "pose", "at": 530, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 530, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 930, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 930, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_bottomless_jar": {
+      "circle": true,
+      "timing": { "release": 500, "impact": 910, "end": 1760 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_110", "at": 0, "dur": 1760, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 500, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 910, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 500, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 500, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 620, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1760, "color": "#0c1030", "alpha": 0.12, "fade": 704 },
+        { "do": "pose", "at": 500, "who": "actor", "dur": 610, "pose": "attack" },
+        { "do": "move", "at": 500, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 910, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 910, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 910, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 910, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_salt_reef": {
+      "circle": true,
+      "timing": { "release": 630, "impact": 1110, "end": 2050 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_111", "at": 0, "dur": 2050, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 630, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1110, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 630, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 630, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 750, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1310, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 630, "who": "actor", "dur": 680, "pose": "attack" },
+        { "do": "move", "at": 630, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1110, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1110, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1110, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1110, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_iron_rain": {
+      "timing": { "release": 600, "impact": 1080, "end": 2170 },
+      "stagger": 98,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_112", "at": 0, "dur": 2170, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 600, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 1080, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 600, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 600, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 720, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1520, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 600, "who": "actor", "dur": 920, "pose": "attack" },
+        { "do": "move", "at": 600, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1080, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1178, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1178, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1178, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1080, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 98 },
+        { "do": "move", "at": 1080, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 98 }
+      ]
+    },
+    "skill_e_fog_lightning": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 970, "end": 2040 },
+      "stagger": 220,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_113", "at": 0, "dur": 2040, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_thunder_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_thunder_hit" },
+        { "do": "sound", "who": "target", "at": 1190, "sound": "adv_thunder_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_charge", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2040, "color": "#0c1030", "alpha": 0.12, "fade": 816 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 820, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 970, "who": "field", "dur": 260, "amount": 3 },
+        { "do": "move", "at": 970, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 },
+        { "do": "shake", "at": 1190, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1190, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1190, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1190, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 90 }
+      ]
+    },
+    "skill_e_gem_mud": {
+      "timing": { "release": 550, "impact": 1000, "end": 1940 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_114", "at": 0, "dur": 1940, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_earth_cast" },
+        { "do": "sound", "who": "target", "at": 1000, "sound": "adv_earth_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_stomp", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1200, "color": "$color", "alpha": 0.06, "fade": 160 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 650, "pose": "attack" },
+        { "do": "move", "at": 550, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1000, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1000, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1000, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1000, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_void_vine": {
+      "circle": true,
+      "timing": { "release": 550, "impact": 970, "end": 1890 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_115", "at": 0, "dur": 1890, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 550, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 970, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 550, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 550, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 670, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1890, "color": "#0c1030", "alpha": 0.12, "fade": 756 },
+        { "do": "pose", "at": 550, "who": "actor", "dur": 620, "pose": "attack" },
+        { "do": "move", "at": 550, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 970, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 970, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 970, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 970, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
+    },
+    "skill_e_moon_mirror": {
+      "circle": true,
+      "timing": { "release": 520, "impact": 980, "end": 1830 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_116", "at": 0, "dur": 1830, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 520, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 980, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 520, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 520, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 640, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1830, "color": "#0c1030", "alpha": 0.08, "fade": 732 },
+        { "do": "pose", "at": 520, "who": "actor", "dur": 660, "pose": "cast" },
+        { "do": "move", "at": 520, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 980, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 980, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_hanging_sea": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1380, "end": 3020 },
+      "stagger": 104,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_117", "at": 0, "dur": 3020, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_water_cast" },
+        { "do": "sound", "who": "target", "at": 1380, "sound": "adv_water_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1820, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1250, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1380, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1484, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1484, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1484, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1380, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 104 },
+        { "do": "move", "at": 1380, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 104 }
+      ]
+    },
+    "skill_e_cold_fire": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1470, "end": 3180 },
+      "stagger": 100,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_118", "at": 0, "dur": 3180, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_fire_cast" },
+        { "do": "sound", "who": "target", "at": 1470, "sound": "adv_fire_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_roar", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 3180, "color": "#0c1030", "alpha": 0.2, "fade": 1272 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1340, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1470, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1570, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1570, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1570, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1470, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 100 },
+        { "do": "move", "at": 1470, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 100 }
+      ]
+    },
+    "skill_e_upturned_roots": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1400, "end": 2880 },
+      "stagger": 105,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_119", "at": 0, "dur": 2880, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_nature_cast" },
+        { "do": "sound", "who": "target", "at": 1400, "sound": "adv_nature_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_sprout", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 1840, "color": "$color", "alpha": 0.08, "fade": 160 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1270, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "recoil", "who": "actor" },
+        { "do": "shake", "at": 1400, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1505, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1505, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1505, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1400, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 105 },
+        { "do": "move", "at": 1400, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 105 }
+      ]
+    },
+    "skill_e_cracked_bell": {
+      "timing": { "release": 570, "impact": 1320, "end": 2940 },
+      "stagger": 90,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_120", "at": 0, "dur": 2940, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_metal_cast" },
+        { "do": "sound", "who": "target", "at": 1320, "sound": "adv_metal_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_coil", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        { "do": "tint", "at": 0, "who": "field", "dur": 2940, "color": "#0c1030", "alpha": 0.2, "fade": 1176 },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1190, "pose": "attack" },
+        { "do": "move", "at": 570, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1320, "who": "field", "dur": 280, "amount": 6 },
+        { "do": "stop", "at": 1410, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1410, "who": "field", "dur": 70, "color": "$color", "alpha": 0.2 },
+        { "do": "punch", "at": 1410, "who": "target", "dur": 220, "zoom": 1.04 },
+        { "do": "move", "at": 1320, "dur": 320, "move": "lift", "who": "targets", "y": 24, "stagger": 90 },
+        { "do": "move", "at": 1320, "dur": 600, "move": "knock", "who": "targets", "x": 38, "stagger": 90 }
+      ]
+    },
+    "skill_e_shadow_chapel": {
+      "circle": true,
+      "timing": { "release": 570, "impact": 1230, "end": 2720 },
+      "stagger": 110,
+      "script": [
+        { "do": "vfx3d", "fx": "v6_121", "at": 0, "dur": 2720, "who": "allyside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 570, "sound": "adv_light_cast" },
+        { "do": "sound", "who": "target", "at": 1230, "sound": "adv_buff" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 570, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 570, "move": "cast_raise", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 690, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 2720,
+          "color": "#0c1030",
+          "alpha": 0.08,
+          "fade": 1088
+        },
+        { "do": "pose", "at": 570, "who": "actor", "dur": 1100, "pose": "cast" },
+        { "do": "move", "at": 570, "dur": 500, "move": "float", "who": "actor" },
+        { "do": "flash", "at": 1230, "who": "field", "dur": 120, "color": "$color", "alpha": 0.1 },
+        { "do": "move", "at": 1230, "dur": 300, "move": "hop", "who": "targets", "y": 12, "stagger": 110 }
+      ]
+    },
+    "skill_e_sky_rift": {
+      "circle": true,
+      "timing": { "release": 470, "impact": 1310, "end": 3070 },
+      "script": [
+        { "do": "vfx3d", "fx": "v6_122", "at": 0, "dur": 3070, "who": "foeside", "color": "$color" },
+        { "do": "sound", "who": "actor", "at": 470, "sound": "adv_void_cast" },
+        { "do": "sound", "who": "target", "at": 1310, "sound": "adv_void_hit" },
+        { "do": "pose", "at": 0, "who": "actor", "dur": 470, "pose": "cast" },
+        { "do": "move", "at": 0, "dur": 470, "move": "cast_hover", "who": "actor" },
+        { "do": "glow", "at": 0, "who": "actor", "dur": 590, "color": "$color", "bright": 1.2 },
+        {
+          "do": "tint",
+          "at": 0,
+          "who": "field",
+          "dur": 3070,
+          "color": "#0c1030",
+          "alpha": 0.12,
+          "fade": 1228
+        },
+        { "do": "pose", "at": 470, "who": "actor", "dur": 1040, "pose": "attack" },
+        { "do": "move", "at": 470, "dur": 300, "move": "lunge", "who": "actor" },
+        { "do": "shake", "at": 1310, "who": "field", "dur": 260, "amount": 4 },
+        { "do": "stop", "at": 1310, "who": "field", "dur": 80, "tier": "medium" },
+        { "do": "flash", "at": 1310, "who": "field", "dur": 60, "color": "#fff6c8", "alpha": 0.2 },
+        { "do": "move", "at": 1310, "dur": 600, "move": "knock", "who": "targets", "x": 26, "stagger": 0 }
+      ]
     }
   },
   "actions": {

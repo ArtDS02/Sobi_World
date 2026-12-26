@@ -32900,6 +32900,256 @@
       "asset": "ui/ui_icon_react_wildfire.png"
     },
     {
+      "id": "ui_skill_dm_shadow_double",
+      "status": "production",
+      "asset": "ui/ui_skill_dm_shadow_double.png"
+    },
+    {
+      "id": "ui_skill_dm_night_feast",
+      "status": "production",
+      "asset": "ui/ui_skill_dm_night_feast.png"
+    },
+    {
+      "id": "ui_skill_ld_triple_seal",
+      "status": "production",
+      "asset": "ui/ui_skill_ld_triple_seal.png"
+    },
+    {
+      "id": "ui_skill_ld_stored_charge",
+      "status": "production",
+      "asset": "ui/ui_skill_ld_stored_charge.png"
+    },
+    {
+      "id": "ui_skill_hg_fire_carpet",
+      "status": "production",
+      "asset": "ui/ui_skill_hg_fire_carpet.png"
+    },
+    {
+      "id": "ui_skill_tg_overdrive",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_overdrive.png"
+    },
+    {
+      "id": "ui_skill_tg_spiked_mail",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_spiked_mail.png"
+    },
+    {
+      "id": "ui_skill_mm_photosynthesis",
+      "status": "production",
+      "asset": "ui/ui_skill_mm_photosynthesis.png"
+    },
+    {
+      "id": "ui_skill_mm_thorn_bed",
+      "status": "production",
+      "asset": "ui/ui_skill_mm_thorn_bed.png"
+    },
+    {
+      "id": "ui_skill_hg_sleeping_ember",
+      "status": "production",
+      "asset": "ui/ui_skill_hg_sleeping_ember.png"
+    },
+    {
+      "id": "ui_skill_tg_twin_guard",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_twin_guard.png"
+    },
+    {
+      "id": "ui_skill_nh_treasure_hook",
+      "status": "production",
+      "asset": "ui/ui_skill_nh_treasure_hook.png"
+    },
+    {
+      "id": "ui_skill_hg_silk_dance",
+      "status": "production",
+      "asset": "ui/ui_skill_hg_silk_dance.png"
+    },
+    {
+      "id": "ui_skill_mm_spike_ball",
+      "status": "production",
+      "asset": "ui/ui_skill_mm_spike_ball.png"
+    },
+    {
+      "id": "ui_skill_nh_wave_wall",
+      "status": "production",
+      "asset": "ui/ui_skill_nh_wave_wall.png"
+    },
+    {
+      "id": "ui_skill_qs_reef_ring",
+      "status": "production",
+      "asset": "ui/ui_skill_qs_reef_ring.png"
+    },
+    {
+      "id": "ui_skill_hg_tiny_furnace",
+      "status": "production",
+      "asset": "ui/ui_skill_hg_tiny_furnace.png"
+    },
+    {
+      "id": "ui_skill_nh_double_wave",
+      "status": "production",
+      "asset": "ui/ui_skill_nh_double_wave.png"
+    },
+    {
+      "id": "ui_skill_mm_thorn_picker",
+      "status": "production",
+      "asset": "ui/ui_skill_mm_thorn_picker.png"
+    },
+    {
+      "id": "ui_skill_qs_stepped_dome",
+      "status": "production",
+      "asset": "ui/ui_skill_qs_stepped_dome.png"
+    },
+    {
+      "id": "ui_skill_ld_pass_spark",
+      "status": "production",
+      "asset": "ui/ui_skill_ld_pass_spark.png"
+    },
+    {
+      "id": "ui_skill_tg_anchor_lock",
+      "status": "production",
+      "asset": "ui/ui_skill_tg_anchor_lock.png"
+    },
+    {
+      "id": "ui_skill_dm_ink_print",
+      "status": "production",
+      "asset": "ui/ui_skill_dm_ink_print.png"
+    },
+    {
+      "id": "ui_skill_qt_dawn_bell",
+      "status": "production",
+      "asset": "ui/ui_skill_qt_dawn_bell.png"
+    },
+    {
+      "id": "ui_skill_cl_rage_pedestal",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_rage_pedestal.png"
+    },
+    {
+      "id": "ui_skill_cl_riposte_vow",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_riposte_vow.png"
+    },
+    {
+      "id": "ui_skill_cl_break_ranks",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_break_ranks.png"
+    },
+    {
+      "id": "ui_skill_cl_rendezvous",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_rendezvous.png"
+    },
+    {
+      "id": "ui_skill_cl_change_step",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_change_step.png"
+    },
+    {
+      "id": "ui_skill_cl_slip_through",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_slip_through.png"
+    },
+    {
+      "id": "ui_skill_cl_timed_seed",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_timed_seed.png"
+    },
+    {
+      "id": "ui_skill_cl_colour_mirror",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_colour_mirror.png"
+    },
+    {
+      "id": "ui_skill_cl_unpick",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_unpick.png"
+    },
+    {
+      "id": "ui_skill_cl_call_back",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_call_back.png"
+    },
+    {
+      "id": "ui_skill_cl_share_meal",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_share_meal.png"
+    },
+    {
+      "id": "ui_skill_cl_night_lamp",
+      "status": "production",
+      "asset": "ui/ui_skill_cl_night_lamp.png"
+    },
+    {
+      "id": "ui_skill_ult_dawn_island",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_dawn_island.png"
+    },
+    {
+      "id": "ui_skill_ult_offbeat_stars",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_offbeat_stars.png"
+    },
+    {
+      "id": "ui_skill_ult_rain_rainbow",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_rain_rainbow.png"
+    },
+    {
+      "id": "ui_skill_ult_night_ink",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_night_ink.png"
+    },
+    {
+      "id": "ui_skill_ult_silk_bloom",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_silk_bloom.png"
+    },
+    {
+      "id": "ui_skill_ult_tide_circus",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_tide_circus.png"
+    },
+    {
+      "id": "ui_skill_ult_ocean_storm",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_ocean_storm.png"
+    },
+    {
+      "id": "ui_skill_ult_burning_garden",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_burning_garden.png"
+    },
+    {
+      "id": "ui_skill_ult_bronze_citadel",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_bronze_citadel.png"
+    },
+    {
+      "id": "ui_skill_ult_sun_moon",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_sun_moon.png"
+    },
+    {
+      "id": "ui_skill_ult_life_spring",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_life_spring.png"
+    },
+    {
+      "id": "ui_skill_ult_thunder_rain",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_thunder_rain.png"
+    },
+    {
+      "id": "ui_skill_ult_guardian_tree",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_guardian_tree.png"
+    },
+    {
+      "id": "ui_skill_ult_waking_galaxy",
+      "status": "production",
+      "asset": "ui/ui_skill_ult_waking_galaxy.png"
+    },
+    {
       "id": "ui_skill_cl_aim",
       "status": "production",
       "asset": "ui/ui_skill_cl_aim.png"

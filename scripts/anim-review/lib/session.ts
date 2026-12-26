@@ -80,6 +80,7 @@ export async function openLab(browser: Browser, base: string, runId: string, que
   const context = await browser.newContext({ viewport: { width: 1600, height: 900 }, serviceWorkers: 'block', deviceScaleFactor: 1, reducedMotion: 'no-preference' });
   await context.clock.install({ time: 0 });
   await context.addInitScript(SEED_SCRIPT);
+  context.setDefaultNavigationTimeout(90_000); // A busy machine takes its time over the first load.
   const page = await context.newPage();
   const errors: string[] = [];
   const missing: string[] = [];

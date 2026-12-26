@@ -133,17 +133,17 @@ export const heroes: Record<number, Score> = {
   // Gọi Bạn Trở Về
   34: (s) => {
     const { d, a, b, g, p, u, v, k, time, spin } = s;
-    const rose = 0xff9cbc;
+    const rose = 0xff7faa;
     d.dot(move(g, 0.14 * sin(p * PI * 2), 0.94 * (1 - p)), 0.245, rose, 1 - u, F.petal, spin);
     each(24, (i, x) => {
       const fraction = i / 24,
         light = sat((u - fraction) * 18);
       const bend = path(floor(a), g, fraction, 0.137 + 0.047 * sin(9 * fraction + spin));
       const q = path(bend, orbit(g, 0.45, x + spin * 0.17, true), ease((u - 0.56) * 2.3), 0.06);
-      d.dot(q, 0.185, i % 3 ? rose : pearl, light * k, F.petal, x + spin * 0.17, 1.66);
+      d.dot(q, 0.23, i % 3 ? rose : pearl, light * k, F.petal, x + spin * 0.17, 1.66);
       d.gleam(q, 0.094, gold, light * k * 0.39);
     });
-    d.parts.blessing(g, 0.43, ease((time + 134) / 134), k * 0.88, mint);
+    d.parts.blessing(g, 0.55, ease((time + 134) / 134), k, mint);
     each(13, (i, x) => {
       const life = sat((time - h(i, 4) * 198) / 715);
       const q = orbit(g, 0.39 + 0.1 * sin(x + spin), x + life * 1.6, true);

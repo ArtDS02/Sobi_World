@@ -53,19 +53,32 @@ const cast: Record<number, Score> = {
   ...voidAndHybrids,
   ...eclipse,
 };
+/** Motifs that already fill their side of the field keep their size; the smallest ones are drawn larger; the rest grow by a quarter. */
+const FULL = new Set([5, 15, 16, 20, 21, 22, 32, 36, 66, 101, 109, 27, 65, 69, 70, 73, 75, 79, 82, 88, 97, 102, 107, 113, 117, 118, 119, 120, 121, 122, 124, 125, 133]);
+/** Scores that leave the strike itself to the director: they get the shared one, a little smaller. */
+const QUIET = new Set([31, 61, 64, 67, 68, 84, 89, 110]);
+/** Blessings whose drawing stays beside the friend: a short ward shows who received it. */
+const GUARDED = new Set([66, 101, 109]);
+const SMALL = new Set([28, 31, 53, 55, 56, 59, 61, 63, 72, 84, 85, 89, 99, 110, 115, 127, 129]);
+const growOf = (n: number) => (FULL.has(n) || (n >= 37 && n <= 50) ? 1 : SMALL.has(n) ? 1.5 : 1.25);
+
 export const v6Effects = {} as Record<V6Id, Vfx3dFactory>;
 for (const [key, track] of V6_TRACKS) {
   v6Effects[key] = (env) => {
     const score = (track.mode === 'proc' ? trigger : cast)[track.n]!;
     const drawing = { ...track, ...track.pose };
-    const brush = new Paint(env, drawing);
+    const grow = growOf(track.n);
+    const brush = new Paint({ ...env, tall: env.tall * grow }, drawing, grow);
     return {
       update(age) {
         const t = (age * track.end) / (env.durationMs || track.end);
         const entry = ease(t / (track.release * 0.61));
         const exit = ease((track.end - t) / ((track.end - track.settle) * 0.68));
         brush.start(poseTime(track, t), entry * exit);
-        score(new Cue(brush, drawing));
+        const cue = new Cue(brush, drawing);
+        score(cue);
+        if (track.mode === 'cast' && QUIET.has(track.n)) cue.hit(cue.b, cue.time, 0.8);
+        if (track.mode === 'cast' && GUARDED.has(track.n)) cue.shield(cue.b, cue.time + 90, cue.c, 0.5);
         brush.finish();
       },
       dispose() {

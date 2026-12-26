@@ -40,17 +40,14 @@ export const corruptStorm: Record<number, Score> = {
   // Lưới Điện Rò
   89: (s) => {
     const { d, b, dir, p, u, k, v, spin } = s;
-    const q = move(b, -dir * 0.619, 0.187);
+    // Thrown open beside the caster, the net flies and closes over the prey.
+    const q = path(move(b, -dir * 1.5, 0.34), b, 0.35 * p + 0.65 * u, 0.12);
     const point = (i: number, j: number) => move(q, 0.186 * i, 0.19 * j + 0.022 * sin(spin + i * 1.6 + j));
     each(4, (i) => {
       const z = i - 1.5;
-      for (const side of [-1, 1]) {
-        const a = point(z, side * 1.52),
-          c = point(z, side * (0.14 + 0.19 * h(i, 4)));
-        d.bolt(a, c, 0.013, 0.69 * k, p);
-        d.bolt(point(1.49 * side, z), point(0.34 * side, z), 0.012, 0.67 * k, p);
-        d.dot(a, 0.062, gold, p * k, F.shard, spin);
-      }
+      d.bolt(point(z, -1.52), point(z, 1.52), 0.016, 0.75 * k, p);
+      d.bolt(point(-1.52, z), point(1.52, z), 0.016, 0.75 * k, p);
+      for (const side of [-1, 1]) d.dot(point(z, side * 1.52), 0.075, gold, p * k, F.shard, spin);
     });
     const drop = move(q, -dir * 0.476, -0.023);
     d.dot(drop, 0.244, blue, k * p, F.drop);

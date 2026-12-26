@@ -105,9 +105,9 @@ function burst(tier: Tier, hits: number[], gap: number, count: number): ActInput
       if (fin) out.push({ do: 'stop', at: fin0, ...field, dur: 80, tier: 'medium' }, { do: 'flash', at: fin0, ...field, dur: 70, color: '$color', alpha: 0.2 }, { do: 'punch', at: fin0, who: 'target', dur: 220, zoom: 1.04 });
       out.push(move(at, 320, 'lift', 'targets', { y: 24, ...t }), move(at, 600, 'knock', 'targets', { x: 38, ...t }));
     } else if (tier === 'T4s') {
-      // A support ultimate: the ground rumbles, a warm glow, a short light stop; the team hops, nobody is thrown.
-      out.push({ do: 'shake', at, ...field, dur: 300, amount: fin ? 5 : 4 });
-      if (fin) out.push({ do: 'stop', at: fin0, ...field, dur: 50, tier: 'light' }, { do: 'flash', at: fin0, ...field, dur: 120, color: '$color', alpha: 0.15 }, { do: 'punch', at: fin0, who: 'target', dur: 260, zoom: 1.06 });
+      // A support ultimate: the ground rumbles, a warm glow, a soft stop; the team hops, nobody is thrown.
+      out.push({ do: 'shake', at, ...field, dur: 300, amount: fin ? 6 : 4 });
+      if (fin) out.push({ do: 'stop', at: fin0, ...field, dur: 120, tier: 'ultimate' }, { do: 'flash', at: fin0, ...field, dur: 120, color: '$color', alpha: 0.15 }, { do: 'punch', at: fin0, who: 'target', dur: 260, zoom: 1.06 });
       out.push(move(at, 360, 'hop', 'targets', { y: 16, ...t }));
     } else if (tier === 'T4') {
       out.push({ do: 'shake', at, ...field, dur: 300, amount: fin ? 10 : i === 0 ? 7 : 8 });

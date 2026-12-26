@@ -468,6 +468,7 @@ export const partC = {
       cooldown: "Ready in {turns} turns",
       pickTarget: "Choose a target",
       aimHint: "{skill}: click a ⊗ marker to cast",
+      noneDown: "No friend has fallen.",
       aimAll: "Whole side",
       start: "Battle!",
       cancel: "Cancel",

@@ -64,8 +64,9 @@ describe('V6 staging layer', () => {
         expect(of(script, 'pose').filter((p) => p.pose === 'hurt'), fx).toHaveLength(0);
         expect(of(script, 'vignette').filter((v) => v.color === 0x0a0612), fx).toHaveLength(0);
         for (const f of flashes) expect(f.alpha, fx).toBeLessThanOrEqual(0.15);
-        for (const x of shakes) expect(x.amount, fx).toBeLessThanOrEqual(5);
-        expect(stops.every((x) => x.tier === 'light'), fx).toBe(true);
+        for (const x of shakes) expect(x.amount, fx).toBeLessThanOrEqual(6);
+        // Every Ultimate of the game ends on the biggest stop, a support one too (ANIM-110, buffLanguage.test.ts).
+        expect(stops.every((x) => x.tier === 'ultimate' && x.dur <= 120), fx).toBe(true);
       }
       if (tier === 'tell') {
         expect(stops, fx).toHaveLength(0);

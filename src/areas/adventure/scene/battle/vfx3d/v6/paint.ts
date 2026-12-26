@@ -49,6 +49,8 @@ export class Paint {
   constructor(
     readonly env: Vfx3dEnv,
     readonly track: V6Track,
+    /** How much larger than the unit the motif is drawn; the env handed in is already scaled. */
+    readonly grow = 1,
   ) {
     this.parts = new Materials(this.root, env, track);
     // Draw the cast tint behind the paint in both the live stage and the standalone viewer.
@@ -78,13 +80,13 @@ export class Paint {
     const storm = card.element === 'LIGHTNING' || card.secondary === 'LIGHTNING';
     const night = card.element === 'DARK' || card.element === 'VOID' || card.secondary === 'VOID';
     const tint = storm
-      ? 0.61
+      ? 0.42
       : night
-        ? 0.43
+        ? 0.31
         : n >= 37 && n <= 50
-          ? 0.33
+          ? 0.3
           : n >= 75 && n <= 122
-            ? 0.24
+            ? 0.16
             : card.element === 'FIRE' || card.element === 'LIGHT'
               ? 0.17
               : 0;

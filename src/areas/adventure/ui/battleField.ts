@@ -9,7 +9,7 @@ import type { FloaterVm } from './battleFloaters';
 import { type BattleActionVm, type BattleVm, type UnitVm, effectOn } from './battleVm';
 import { OrderTracker, slotMotions } from './turnBarMotion';
 import { type ViewCtx, bar, corruptionPips, elementIcon, iconOf, statusChip } from './viewKit';
-import { ACTION_ART } from './vmKit';
+import { ACTION_ART, raises } from './vmKit';
 import { act } from './battleCommand';
 import { ESCORT_SPOTS } from './battlePhase';
 import { frameAir } from './battleFrames';
@@ -54,7 +54,7 @@ function allySpot(allies: readonly UnitVm[], index: number): Spot {
 
 /** The units a marker can be put on for an action aimed at one unit (or at the actor itself). */
 function aimable(u: UnitVm, action: BattleActionVm, actor: string | null): boolean {
-  if (u.down) return false;
+  if (u.down !== raises(action.id)) return false;
   if (action.aim === 'enemy') return u.side === 'enemy';
   if (action.aim === 'ally') return u.side === 'ally';
   if (action.aim === 'self') return u.id === actor;

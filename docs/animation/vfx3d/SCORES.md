@@ -319,3 +319,132 @@ Kinh nghiệm kiểm hình R2
 - Mặt phẳng của cột sáng và tia sáng có thể hiện thành mảng trắng chữ nhật khi khử răng cưa lấy mẫu ngoài mép UV. Giới hạn đầu vào của phép lũy thừa phân số trước khi cộng sáng.
 - Giữ khung trúng cuối khi lịch có bốn nhịp. Ưu tiên bỏ khung dư âm trung gian.
 - So ảnh cùng mốc và xem vùng trúng ở tỉ lệ gốc trước khi chấm. Bảng thu nhỏ chỉ giúp phát hiện chiêu mất hình hoặc che sai ô.
+
+## V6 vào game (quyết định 111, 2026-12-26)
+
+Agent tự chấm trên bảng ảnh 6 khung mỗi chiêu sau lần chỉnh cuối; chưa có reviewer độc lập, chưa có điểm của chủ dự án. Các khóa R4 giữ điểm đã chấm ở trên. Dưới 7 là chiêu còn nên vẽ lại.
+
+| Skill | Khóa | Điểm | Còn yếu |
+|---|---|---|---|
+| `skill_dm_shadow_double` Phân Thân Bóng Đêm | `v6_001` | 7 | — |
+| `skill_dm_night_feast` Dạ Yến | `v6_002` | 7 | — |
+| `skill_ld_triple_seal` Ấn Tam Lôi | `v6_003` | 7,5 | — |
+| `skill_ld_stored_charge` Tích Điện | `v6_004` | 7 | — |
+| `skill_hg_fire_carpet` Thảm Lửa Cuộn | `v6_005` | 9 | — |
+| `skill_tg_overdrive` Quá Tải | `v6_006` | 6,5 | — |
+| `skill_tg_spiked_mail` Giáp Gai | `v6_007` | 7,5 | — |
+| `skill_mm_photosynthesis` Quang Hợp | `v6_008` | 6,5 | — |
+| `skill_mm_thorn_bed` Luống Gai Ngầm | `v6_009` | 7,5 | — |
+| `skill_hg_sleeping_ember` Hạt Lửa Ngủ | `v6_010` | 7 | — |
+| `skill_tg_twin_guard` Ấn Chắn Đôi | `v6_011` | 6,5 | — |
+| `skill_nh_treasure_hook` Vớt Kho Báu | `v6_012` | 7,5 | — |
+| `skill_hg_silk_dance` Vũ Điệu Lụa Lửa | `v6_013` | 7,5 | — |
+| `skill_mm_spike_ball` Cầu Gai Độc | `v6_014` | 7,5 | — |
+| `skill_nh_wave_wall` Vách Sóng | `v6_015` | 7,5 | — |
+| `skill_qs_reef_ring` Vành Rạn Giữ Chân | `v6_016` | 7,5 | — |
+| `skill_hg_tiny_furnace` Miệng Lò Tí Hon | `v6_017` | 7 | — |
+| `skill_nh_double_wave` Vỗ Sóng Đôi | `v6_018` | 7,5 | — |
+| `skill_mm_thorn_picker` Nhặt Gai Độc | `v6_019` | 6,5 | — |
+| `skill_qs_stepped_dome` Vòm Đá Xếp Bậc | `v6_020` | 6,5 | vòm đất đục, dễ che bạn |
+| `skill_ld_pass_spark` Chuyền Chớp | `v6_021` | 6,5 | tia chớp chuyền ở trên đầu, mảnh |
+| `skill_tg_anchor_lock` Khóa Neo | `v6_022` | 7,5 | — |
+| `skill_dm_ink_print` Bản In Mực | `v6_023` | 7,5 | — |
+| `skill_qt_dawn_bell` Chuông Báo Bình Minh | `v6_024` | 7,5 | — |
+| `skill_cl_rage_pedestal` Đế Khiên Tích Nộ | `v6_025` | 7 | — |
+| `skill_cl_riposte_vow` Thế Thủ Phản Công | `v6_026` | 6,5 | vành khuyên và lưỡi liềm trơn |
+| `skill_cl_break_ranks` Phá Vòng Vây | `v6_027` | 7 | — |
+| `skill_cl_rendezvous` Điểm Hẹn | `v6_028` | 6,5 | — |
+| `skill_cl_change_step` Đổi Đà | `v6_029` | 7 | — |
+| `skill_cl_slip_through` Lách Qua Kẽ Hở | `v6_030` | 7 | — |
+| `skill_cl_timed_seed` Hạt Phép Hẹn Giờ | `v6_031` | 6,5 | — |
+| `skill_cl_colour_mirror` Gương Đổi Sắc | `v6_032` | 6,5 | gương nhỏ |
+| `skill_cl_unpick` Rút Chỉ Phép | `v6_033` | 6,5 | — |
+| `skill_cl_call_back` Gọi Bạn Trở Về | `v6_034` | 7 | — |
+| `skill_cl_share_meal` Chia Bữa | `v6_035` | 7 | — |
+| `skill_cl_night_lamp` Đèn Trông Đêm | `v6_036` | 6,5 | đèn nhỏ, mờ |
+| `skill_ult_dawn_island` Đảo Đón Bình Minh | `v6_037` | 8 | — |
+| `skill_ult_offbeat_stars` Chòm Sao Lạc Nhịp | `v6_038` | 7,5 | — |
+| `skill_ult_rain_rainbow` Cầu Vồng Qua Mưa | `v6_039` | 7,2 | — |
+| `skill_ult_night_ink` Ấn Mực Đêm | `v6_040` | 7,5 | — |
+| `skill_ult_silk_bloom` Lụa Lửa Khai Hoa | `v6_041` | 7,5 | — |
+| `skill_ult_tide_circus` Rạp Xiếc Thủy Triều | `v6_042` | 7,7 | — |
+| `skill_ult_ocean_storm` Bão Điện Đại Dương | `v6_043` | 8 | — |
+| `skill_ult_burning_garden` Rừng Hoa Rực Cháy | `v6_044` | 7,5 | — |
+| `skill_ult_bronze_citadel` Thành Đồng Bất Diệt | `v6_045` | 7 | — |
+| `skill_ult_sun_moon` Nhật Nguyệt Giao Hòa | `v6_046` | 7 | — |
+| `skill_ult_life_spring` Suối Nguồn Sự Sống | `v6_047` | 7,8 | — |
+| `skill_ult_thunder_rain` Thiên Lôi Hỏa Vũ | `v6_048` | 7,6 | — |
+| `skill_ult_guardian_tree` Đại Thụ Hộ Mệnh | `v6_049` | 7 | — |
+| `skill_ult_waking_galaxy` Ngân Hà Thức Giấc | `v6_050` | 6,5 | sao tám cánh phẳng, yếu nhất trong nhóm Tuyệt kỹ |
+| `skill_e_echo_wave` Sóng Hồi Âm | `v6_051` | 7,5 | — |
+| `skill_e_ash_path` Tàn Tro Mở Lối | `v6_052` | 7 | — |
+| `skill_e_split_chestnut` Hạt Dẻ Chia Đôi | `v6_053` | 7 | — |
+| `skill_e_slack_thunder` Dây Sấm Chùng | `v6_054` | 7,5 | — |
+| `skill_e_paving_stone` Đá Lót Đường | `v6_055` | 6,5 | — |
+| `skill_e_offbeat_clamp` Kẹp Đồng Lệch Nhịp | `v6_056` | 7 | — |
+| `skill_e_gap_lamp` Đèn Soi Khe Hở | `v6_057` | 7 | — |
+| `skill_e_ink_smother` Mực Che Tàn Lửa | `v6_058` | 7 | — |
+| `skill_e_small_void` Khoảng Trống Nhỏ | `v6_059` | 6,5 | mảnh tối phẳng |
+| `skill_e_rain_bubble` Bong Bóng Giữ Mưa | `v6_060` | 7,5 | — |
+| `skill_e_twin_wick` Bấc Lửa Hai Đầu | `v6_061` | 7 | — |
+| `skill_e_sweet_roots` Rễ Chia Ngọt | `v6_062` | 6,5 | — |
+| `skill_e_lightning_rod` Cột Thu Lôi | `v6_063` | 6,5 | chỉ một tia dựng |
+| `skill_e_thin_strata` Địa Tầng Mỏng | `v6_064` | 6,5 | đá phẳng màu đất |
+| `skill_e_hollow_bell` Chuông Đồng Rỗng | `v6_065` | 7,5 | — |
+| `skill_e_dawn_glass` Kính Hứng Ban Mai | `v6_066` | 6,5 | — |
+| `skill_e_fading_lamp` Đèn Mực Tắt Dần | `v6_067` | 7 | — |
+| `skill_e_broken_ring` Vòng Khuyết Năng Lượng | `v6_068` | 6,5 | — |
+| `skill_e_three_gates` Đập Nước Ba Cửa | `v6_069` | 7,5 | — |
+| `skill_e_star_kiln` Lò Sao Rạn Vỏ | `v6_070` | 7,5 | — |
+| `skill_e_bell_garden` Vườn Chuông Trái Mùa | `v6_071` | 6,5 | — |
+| `skill_e_lightning_scales` Bàn Cân Sét | `v6_072` | 6,5 | cân ở sát mép trên |
+| `skill_e_skewed_eclipse` Nhật Thực Lệch Pha | `v6_073` | 7,5 | — |
+| `skill_e_paired_rift` Khe Nứt Ghép Đôi | `v6_074` | 7 | — |
+| `skill_e_rising_well` Mưa Ngược Đáy Giếng | `v6_075` | 7,5 | — |
+| `skill_e_salt_crack` Muối Trong Vết Nứt | `v6_076` | 7,5 | — |
+| `skill_e_puddle_face` Vũng Nước Mượn Mặt | `v6_077` | 7 | — |
+| `skill_e_buried_sound` Triều Chôn Tiếng | `v6_078` | 7,5 | — |
+| `skill_e_hungry_coal` Than Đói | `v6_079` | 7,5 | — |
+| `skill_e_ash_choke` Tro Bít Lò | `v6_080` | 7 | — |
+| `skill_e_fire_debt` Nợ Lửa | `v6_081` | 7,5 | — |
+| `skill_e_dying_lantern` Lồng Đèn Tàn Bấc | `v6_082` | 7,5 | — |
+| `skill_e_buried_bloom` Hoa Nở Dưới Đất | `v6_083` | 6,5 | — |
+| `skill_e_shield_thorns` Gai Mọc Trong Khiên | `v6_084` | 6,5 | — |
+| `skill_e_faded_mushrooms` Rừng Nấm Tắt Màu | `v6_085` | 6,5 | — |
+| `skill_e_hollow_cocoon` Kén Rỗng | `v6_086` | 6,5 | — |
+| `skill_e_silent_thunder` Sấm Mất Tiếng | `v6_087` | 7,5 | — |
+| `skill_e_storm_needle` Kim Chỉ Bão | `v6_088` | 7,5 | — |
+| `skill_e_leaking_net` Lưới Điện Rò | `v6_089` | 7,5 | — |
+| `skill_e_stolen_thunder` Đánh Cắp Tiếng Sấm | `v6_090` | 7,5 | — |
+| `skill_e_bottomless_sink` Hố Sụt Không Đáy | `v6_091` | 7 | — |
+| `skill_e_fossil_dust` Bụi Hóa Thạch | `v6_092` | 7,5 | — |
+| `skill_e_stone_tomb` Nấm Mồ Của Đá | `v6_093` | 6,5 | — |
+| `skill_e_retreating_steps` Bậc Đá Lùi | `v6_094` | 6,5 | bậc đá phẳng |
+| `skill_e_rust_nail` Đinh Rỉ Nở Hoa | `v6_095` | 6,5 | đinh nhỏ |
+| `skill_e_broken_saw` Lưỡi Cưa Mất Răng | `v6_096` | 7 | — |
+| `skill_e_rust_mail` Giáp Khâu Chỉ Gỉ | `v6_097` | 7,5 | — |
+| `skill_e_oath_chain` Xích Giữ Lời Thề | `v6_098` | 6,5 | — |
+| `skill_e_hollow_sunbeam` Tia Nắng Rỗng Lõi | `v6_099` | 7,5 | — |
+| `skill_e_late_dawn` Bình Minh Sai Hẹn | `v6_100` | 7,5 | — |
+| `skill_e_chipped_halo` Hào Quang Sứt Mép | `v6_101` | 6,5 | — |
+| `skill_e_shadowless_hall` Thánh Đường Không Bóng | `v6_102` | 7 | — |
+| `skill_e_late_shadow` Bóng Đổ Muộn | `v6_103` | 7 | — |
+| `skill_e_borrowed_dream` Mộng Đen Mượn Chỗ | `v6_104` | 7 | — |
+| `skill_e_lamp_eating_night` Màn Đêm Ăn Đèn | `v6_105` | 7 | — |
+| `skill_e_ownerless_veil` Tấm Màn Không Chủ | `v6_106` | 7 | — |
+| `skill_e_space_knot` Nút Thắt Không Gian | `v6_107` | 7,5 | — |
+| `skill_e_forgotten_echo` Tiếng Vọng Bỏ Quên | `v6_108` | 7 | — |
+| `skill_e_empty_beat` Chỗ Trống Giữa Hai Nhịp | `v6_109` | 6,5 | vòng tối đơn |
+| `skill_e_bottomless_jar` Đáy Bình Không Đầy | `v6_110` | 6,5 | — |
+| `skill_e_salt_reef` Rạn Muối Trổ Gai | `v6_111` | 6,5 | — |
+| `skill_e_iron_rain` Mưa Sắt Hóa Than | `v6_112` | 7,5 | — |
+| `skill_e_fog_lightning` Đèn Sét Trong Sương | `v6_113` | 7,5 | — |
+| `skill_e_gem_mud` Bùn Nuốt Ánh Ngọc | `v6_114` | 7 | — |
+| `skill_e_void_vine` Dây Leo Cắm Vào Hư Vô | `v6_115` | 6,5 | — |
+| `skill_e_moon_mirror` Gương Sắt Mặt Trăng | `v6_116` | 7 | — |
+| `skill_e_hanging_sea` Biển Treo Ngược | `v6_117` | 7,5 | — |
+| `skill_e_cold_fire` Đêm Cháy Lạnh | `v6_118` | 7,5 | — |
+| `skill_e_upturned_roots` Rừng Rễ Ngược | `v6_119` | 7,5 | — |
+| `skill_e_cracked_bell` Đại Hồng Chung Rạn Vỡ | `v6_120` | 8 | — |
+| `skill_e_shadow_chapel` Nhà Nguyện Của Bóng Rỗng | `v6_121` | 6,5 | — |
+| `skill_e_sky_rift` Khe Trời Nuốt Tên | `v6_122` | 7 | — |

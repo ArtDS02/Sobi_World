@@ -22,8 +22,8 @@ const { browser } = await openBrowser(!process.argv.includes('--software'));
 try {
   const context = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
   const page = await context.newPage();
-  await page.goto(`${srv.base}/admin.html?run=fps${mode ? `&vfx3d=${mode}` : ''}#/battle-lab`, { waitUntil: 'load' });
-  await page.waitForFunction('window.__animLab && window.__animLab.ready()', undefined, { timeout: 30_000 });
+  await page.goto(`${srv.base}/admin.html?run=fps${mode ? `&vfx3d=${mode}` : ''}#/battle-lab`, { waitUntil: 'commit', timeout: 90_000 });
+  await page.waitForFunction('window.__animLab && window.__animLab.ready()', undefined, { timeout: 120_000 });
   await page.addStyleTag({ content: '[data-stage]{position:fixed!important;left:0!important;top:0!important;width:1600px!important;height:900px!important;max-width:none!important;max-height:none!important;z-index:99999!important;aspect-ratio:auto!important}' });
   const gpu = await evalIn<string>(page, `(() => { const g = document.createElement('canvas').getContext('webgl'); const e = g && g.getExtension('WEBGL_debug_renderer_info'); return g && e ? String(g.getParameter(e.UNMASKED_RENDERER_WEBGL)) : 'unknown'; })()`);
   console.log(`GPU: ${gpu}${mode ? `  mode: ${mode}` : ''}`);
@@ -34,7 +34,7 @@ try {
     const enemy = track ? (track.n >= 51 && track.n <= 122) || !!track.card.original?.startsWith('skill_e_') : sk!.type === 'enemy';
     const config = { skill: track ? '' : id, v6: track ? id : '', allies: 3, foes: enemy ? 2 : 3, crit: false, ko: false, fast: false, reduce: false, reaction: '', phase: false, win: false, corruption: 0, fromEnemy: enemy, ...(enemy ? { attacker: 'enemy_forest_wolf', target: 'pig_knight' } : { attacker: 'pig_knight', target: 'enemy_forest_wolf' }) };
     await evalIn(page, `window.__animLab.configure(${JSON.stringify(config)})`);
-    await page.waitForFunction('window.__animLab.ready()', undefined, { timeout: 30_000 });
+    await page.waitForFunction('window.__animLab.ready()', undefined, { timeout: 120_000 });
     const runs: { fps: number; worst: number }[] = [];
     for (let r = 0; r < 4; r++) {
       await evalIn(page, 'window.__animLab.play(false)');

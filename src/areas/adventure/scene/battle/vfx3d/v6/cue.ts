@@ -69,7 +69,7 @@ export class Cue {
     this.tell = track.mode === 'tell';
     this.c = card.element === 'SELF' ? (env.color ?? palette.SELF) : palette[card.element];
     this.accent = card.secondary ? palette[card.secondary] : this.dark ? 0x64365f : pearl;
-    const chest = (p: P) => move(p.clone().divideScalar(env.tall), 0, 0.46);
+    const chest = (p: P) => move(p.clone().divideScalar(env.tall), 0, 0.46 / d.grow);
     this.a = chest(env.from);
     this.party = env.friends.map(chest);
     this.mate = this.party.find((p) => p.distanceTo(this.a) > 0.05) ?? this.a;
@@ -133,6 +133,7 @@ export class Cue {
     const elem = track.card.secondary && c === this.accent ? track.card.secondary : track.card.element;
     const seed = Math.round((at.x + 11) * 73 + at.z * 19 + this.ms - age);
     d.parts.impact(at, age, scale, elem, seed);
+    this.shock(floor(at), age, scale, c);
     if (elem === 'WATER') {
       const t = age / 530;
       d.wave(floor(at), (0.11 + 0.34 * ease(t * 1.6)) * scale, 0.43 * scale * arc(t), 0.75 * (1 - ease(t)));
@@ -140,6 +141,22 @@ export class Cue {
     }
     if (elem === 'DARK') d.parts.shadow(at, scale * (0.36 + 0.59 * ease(age / 120)), 0.68, 0.81 * (1 - ease(age / 250)));
     if (elem === 'FIRE' || elem === 'WATER' || elem === 'SELF') d.gleam(at, 0.64 * scale, c, 1 - ease(age / 134));
+  }
+
+  /** The ground answers a hit: one ring runs out from the feet while a softer one follows it. */
+  shock(foot: P, age: number, scale: number, c: number) {
+    const t = age / 420;
+    if (t >= 1.35) return;
+    const reach = 0.95 * scale;
+    const { d } = this;
+    d.dot(foot, 2.3 * reach * ease(0.25 + 0.75 * t), c, 0.95 * (1 - ease(t)), F.ring, 0, 0.46, true);
+    d.dot(foot, 1.7 * reach * ease(0.8 * t), pearl, 0.6 * (1 - ease(t - 0.2)), F.ring, 0, 0.46, true);
+    d.dot(foot, 2 * reach, c, 0.34 * (1 - ease(t * 1.2)), F.soft, 0, 0.46, true);
+    each(Math.ceil(14 * d.env.quality), (i, x) => {
+      const r = reach * (0.35 + 0.6 * ease(t)) * (0.8 + 0.4 * h(i, 6));
+      const q = orbit(foot, r, x + h(i, 1), true);
+      d.dot(move(q, 0, 0.42 * arc(t) * h(i, 8)), 0.12 * (1 - 0.5 * sat(t)), i % 3 ? c : pearl, 1 - ease(t), F.soft, 0, 1, true);
+    });
   }
 
   bloom(at: P, r: number, c = this.c, petals = 7, a = 1) {

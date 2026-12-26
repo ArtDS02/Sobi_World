@@ -33,7 +33,6 @@ type Row = { id: string; asset?: string; frames?: { width: number; height: numbe
 const lab = {
   skill: '' as string,
   v6: '',
-  sample: null as number | null,
   /** Filter of the skill dropdown by skill type ('' = every type). */
   skillType: '' as string,
   /** Filter of the skill dropdown by element ('' = every element, 'NONE' = skills without one). */
@@ -83,7 +82,6 @@ const lab = {
 // the step's timing so the capture can name its beats. Read-only with respect to the content: it never saves.
 const hook = {
   /** The stage is up: content loaded, the battle scene running and its pictures in. */
-  sample: (ms: number) => seek(ms),
   ready: () => !!lab.raw && !!lab.game && lab.game.scene.isActive('adventure-battle') && lab.game.textures.exists('bg'),
   configure: (o: Partial<Pick<typeof lab, 'skill' | 'v6' | 'attacker' | 'target' | 'fromEnemy' | 'crit' | 'ko' | 'fast' | 'reduce' | 'allies' | 'foes' | 'corruption' | 'reaction' | 'phase' | 'win' | 'status' | 'statusTo'>>) => {
     Object.assign(lab, o);
@@ -178,7 +176,7 @@ function stageState(): BattleStageState | null {
     ...ALLIES.slice(0, lab.allies).map((id, i) => unit(id, 'ally', allyArt, spots[i]![0], spots[i]![1])),
     ...FOES.slice(0, lab.foes).map((id, i) => unit(id, 'enemy', foeArt, 1 - spots[i]![0], spots[i]![1])),
   ];
-  return { active: true, units, step: lab.step, reduce: lab.reduce, ...(lab.sample === null ? {} : { sampleMs: lab.sample }) };
+  return { active: true, units, step: lab.step, reduce: lab.reduce };
 }
 
 class Backdrop extends Phaser.Scene {
@@ -256,13 +254,8 @@ function seek(ms: number): void {
   const g = lab.game as unknown as { isPaused: boolean; step(time: number, delta: number): void };
   g.isPaused = false;
   try {
-    if (lab.v6) {
-      lab.sample = t;
-      lab.step = { ...lab.step, key: 'lab:sample:' + ++lab.counter };
-    }
     g.step(now, FRAME_MS);
   } finally {
-    lab.sample = null;
     g.isPaused = true;
   }
 }

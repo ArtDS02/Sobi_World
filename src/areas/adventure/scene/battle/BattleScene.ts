@@ -34,8 +34,6 @@ const rigPictures = (art: string): string[] => {
 
 /** What the battle's UI tells the stage every frame. */
 export interface BattleStageState {
-  /** The Admin lab asks for the drawing of one exact moment of the step (ms); the game never sets it. */
-  sampleMs?: number;
   /** A battle (or the replay of its last blow) is on screen. */
   active: boolean;
   /** The fighters, their feet in page px (client coordinates). */
@@ -180,7 +178,7 @@ export class BattleScene extends Phaser.Scene {
       this.cues = stepPlan(p, sides, s.reduce).map((c) => ({ ...c, done: false }));
       // A step already under way when it first shows (a reload) skips what is long past.
       const into = now - p.at;
-      for (const c of this.cues) if (s.sampleMs === undefined && c.at < into - 250) c.done = true;
+      for (const c of this.cues) if (c.at < into - 250) c.done = true;
       // The pictures its scripts name are asked for now, so they are there when their act plays.
       for (const c of this.cues) if (c.kind === 'act') for (const id of actImages(c.cue.act)) this.want(id);
       this.holdUntil = 0;
@@ -190,7 +188,7 @@ export class BattleScene extends Phaser.Scene {
     const scale = s.reduce ? 1 : this.fx.screen.timeScale(now);
     this.lost += Math.min(50, now - (this.stageLast || now)) * (1 - scale);
     this.stageLast = now;
-    const t = s.sampleMs ?? now - this.lost - (p.at - this.lostAtStep);
+    const t = now - this.lost - (p.at - this.lostAtStep);
     // Hit stop: the bodies keep the pose they had, the effects and particles wait.
     const holding = !s.reduce && now < this.holdUntil;
     this.tweens.timeScale = holding ? 0 : scale;
