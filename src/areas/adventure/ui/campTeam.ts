@@ -110,6 +110,8 @@ function rations(camp: CampVm, ctx: ViewCtx): HTMLElement {
   );
 }
 
+const sideButton = (mark: string, does: string, team: string, click: () => void) => el('button', { class: 'adv-camp__formation-save', text: mark, attrs: { type: 'button', title: does, 'aria-label': `${does} (${team})` }, on: { click } });
+
 function savedTeams(camp: CampVm, ctx: ViewCtx): HTMLElement {
   const { state } = ctx;
   return el(
@@ -129,9 +131,12 @@ function savedTeams(camp: CampVm, ctx: ViewCtx): HTMLElement {
             el('small', { text: f.label }),
             f.usable ? el('span', { class: 'adv-camp__formation-faces' }, ...f.arts.map((a) => art(a, 'adv-camp__mini'))) : el('span', { text: C().formationFree }),
           ),
+          // With a team chosen the place saves it; with none, a saved team can be thrown away (it then stands empty).
           state.selected.length > 0
-            ? el('button', { class: 'adv-camp__formation-save', text: '+', attrs: { type: 'button', title: C().formationSave, 'aria-label': `${C().formationSave} (${f.label})` }, on: { click: () => live(ctx).dispatch((ww, c) => saveFormation(ww, { index: f.index, keys: [...state.selected] }, c)) } })
-            : null,
+            ? sideButton('+', C().formationSave, f.label, () => live(ctx).dispatch((ww, c) => saveFormation(ww, { index: f.index, keys: [...state.selected] }, c)))
+            : f.keys.length > 0
+              ? sideButton('✕', C().formationClear, f.label, () => live(ctx).dispatch((ww, c) => saveFormation(ww, { index: f.index, keys: [] }, c)))
+              : null,
         ),
       ),
     ),

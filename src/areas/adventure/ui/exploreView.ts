@@ -57,7 +57,7 @@ export function drawExplore(host: HTMLElement, ctx: ViewCtx, review: ReviewMinim
   const hintKey = review ? JSON.stringify([v.prompt, shown.keys, ctx.interactKey()]) : '';
   // In review mode a hint changes independently of the portraits and compass.
   // Keep the shell's hint slot empty in patch's stored markup.
-  if (review && !review.changed(host, [hud, v.team, v.zoneName, v.explored, v.exploredPct, v.blessings, lore, v.tip,
+  if (review && !review.changed(host, [hud, v.team, v.placeName, v.explored, v.exploredPct, v.blessings, lore, v.tip,
     shown.dodged, ctx.state.showMap, ctx.state.quick, ctx.state.hudMenu, ctx.controlKey('inventory'), ctx.controlKey('menu')])) {
     review.hint(host, hintKey, hint);
     return;
@@ -71,7 +71,7 @@ export function drawExplore(host: HTMLElement, ctx: ViewCtx, review: ReviewMinim
     // Top right: the compass (explore-hud-minimal B2): the area and its share, the small map, three round buttons.
     whereCluster(
       {
-        zoneName: v.zoneName,
+        placeName: v.placeName,
         exploredPct: v.exploredPct,
         explored: v.explored,
         blessings: v.blessings,
@@ -163,7 +163,7 @@ export function renderDone(ctx: ViewCtx): HTMLElement {
     { class: `adventure-ui__done is-${r.result}` },
     el('h3', { text: r.title }),
     el('p', { text: r.body }),
-    el('ul', {}, ...r.lines.map((l) => el('li', { text: l }))),
+    r.lines.length > 0 ? el('ul', {}, ...r.lines.map((l) => el('li', { text: l }))) : null,
     advice.length > 0 ? el('div', { class: 'adventure-ui__advice' }, el('b', { text: vi.adventure.engage.advice.title }), el('ul', {}, ...advice.map((l) => el('li', { text: l })))) : null,
     r.loot.length > 0
       ? el(
@@ -173,7 +173,7 @@ export function renderDone(ctx: ViewCtx): HTMLElement {
           el('ul', {}, ...r.loot.map((l) => el('li', {}, art(l.art, 'adventure-ui__loot-icon', l.name), el('span', { text: `${l.name} x${l.count}` })))),
         )
       : null,
-    actionButton({ label: vi.adventure.claim, reason: null }, () =>
+    actionButton({ label: r.close, reason: null }, () =>
       Object.keys(adventureOf(ctx.world).pending).length > 0 ? ctx.dispatchThen((w, c) => collectLoot(w, c), (w, c) => closeRun(w, c)) : ctx.dispatch((w, c) => closeRun(w, c)),
     ),
   );

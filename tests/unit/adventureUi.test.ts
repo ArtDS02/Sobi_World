@@ -246,6 +246,11 @@ describe('view-models', () => {
     expect(vm.lines.join('|')).toContain('điểm kỹ năng');
     expect(vm.lines.join('|')).toContain('kiệt sức');
     expect(vm.loot).toEqual([expect.objectContaining({ itemId: 'item_forest_herb', count: 3 })]);
+    expect(vm.close).toBe('Nhận thưởng');
+    // A trip that brought nothing back: no lines of zeros, no reward to take.
+    const empty = resultVm({ ...r, result: 'retreat', expGained: 0, spGained: 0, coins: 0, gems: 0, levelUps: [], loot: {} }, new Map())!;
+    expect(empty.lines).toEqual([]);
+    expect(empty.close).toBe('Về Trại');
   });
 });
 

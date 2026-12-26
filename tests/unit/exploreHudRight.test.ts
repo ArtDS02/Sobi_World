@@ -8,7 +8,7 @@ import { FakeEl, installFakeDocument } from './exploreHudDom';
 
 beforeAll(installFakeDocument);
 const node = (e: HTMLElement) => e as unknown as FakeEl;
-const view = (over: Partial<WhereView> = {}): WhereView => ({ zoneName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', menuKey: (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null), ...over });
+const view = (over: Partial<WhereView> = {}): WhereView => ({ placeName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', menuKey: (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null), ...over });
 const actions = (): WhereActions => ({ openMap: vi.fn(), toggleQuick: vi.fn(), backToCamp: vi.fn(), toggleMenu: vi.fn(), pick: vi.fn() });
 
 describe('the quick-win switch', () => {

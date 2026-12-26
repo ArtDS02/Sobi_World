@@ -64,6 +64,14 @@ export function createGuideLayer(d: GuideDeps) {
     if (open && e.target instanceof Node && !bellHost.contains(e.target)) toggle(false);
   };
   document.addEventListener('pointerdown', outside, true);
+  // Esc closes it too, and does nothing else then (it is also the key of the settings).
+  const onEsc = (e: KeyboardEvent) => {
+    if (!open || e.key !== 'Escape') return;
+    e.stopImmediatePropagation();
+    toggle(false);
+    bellHost.querySelector<HTMLElement>('.notices__bell')?.focus({ preventScroll: true });
+  };
+  document.addEventListener('keydown', onEsc, true);
 
   function noticeRow(n: NoticeVm): HTMLElement {
     return el(
@@ -125,7 +133,7 @@ export function createGuideLayer(d: GuideDeps) {
     patch(npcHost, npc ? npcButton(npc, shape, news, () => openNpc(npc.area)) : null);
   }
 
-  return { host, sync, dispose: () => document.removeEventListener('pointerdown', outside, true) };
+  return { host, sync, dispose: () => (document.removeEventListener('pointerdown', outside, true), document.removeEventListener('keydown', onEsc, true)) };
 }
 
 type Npc = NonNullable<ReturnType<typeof npcOf>>;

@@ -44,6 +44,7 @@ describe('inspectSave', () => {
     const lines = saveCheckText(inspectSave(fresh(), SAVE_CODEC));
     expect(lines.length).toBeGreaterThanOrEqual(3);
     expect(lines.join('\n')).toContain(String(WORLD_SAVE_VERSION));
+    expect(lines.join('\n')).not.toContain('sobi_'); // the places by their names, not their ids
   });
 });
 

@@ -108,7 +108,7 @@ export function adventurePresentation(e: EventBase, origin: 'action' | 'tick' | 
     case 'ADVENTURE_LEVEL':
       return { sound: 'level_up', toast: t(T.levelUpWorld, { level: e.level }) };
     case 'ADVENTURE_SHOP_BOUGHT':
-      return { sound: 'coin_collect', toast: t(W.bought, { count: e.count, item: itemName(e.itemId), coins: formatInt(e.coins) }) };
+      return { sound: 'coin_collect', toast: t(W.bought, { count: formatInt(e.count), item: itemName(e.itemId), coins: formatInt(e.coins) }) };
     case 'ADVENTURE_FORGED':
       return { sound: 'level_up', toast: t(W.forged, { items: itemsText(e.items) }) };
     case 'ADVENTURE_TOME_USED':

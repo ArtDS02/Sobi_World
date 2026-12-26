@@ -2092,7 +2092,7 @@
         "",
         ""
       ],
-      "seams": { "g_n5_boss": [[246, 43]], "gate_n5_metal": [[225, 55]], "g_n5_e": [[230, 104]] }
+      "seams": { "gate_n5_metal": [[225, 55]], "g_n5_e": [[230, 104]] }
     },
     "map_ruins_crypt": {
       "rows": [

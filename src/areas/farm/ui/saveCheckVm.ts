@@ -4,6 +4,9 @@ import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
 
+/** The player's name of a place (an id nobody named yet stays as it is). */
+const placeName = (id: string): string => (vi.inventory.areas as Record<string, string>)[id] ?? id;
+
 /** Plain data first (testable), DOM second. */
 export function saveCheckText(found: SaveInspection): string[] {
   const S = vi.settings;
@@ -17,7 +20,7 @@ export function saveCheckText(found: SaveInspection): string[] {
   return [
     verdict,
     ...(found.version === null ? [] : [t(S.checkVersion, { version: found.version })]),
-    ...found.areas.map((a) => t(a.ok ? S.checkAreaOk : S.checkAreaBad, { name: a.id })),
+    ...found.areas.map((a) => t(a.ok ? S.checkAreaOk : S.checkAreaBad, { name: placeName(a.id) })),
   ];
 }
 

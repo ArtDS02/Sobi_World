@@ -45,7 +45,7 @@ export function treeGraph(v: SheetVm, picked: string | null, onPick: (nodeId: st
       const from = at.get(r.node);
       if (!from) continue;
       const met = (v.nodes.find((x) => x.id === r.node)?.level ?? 0) >= r.level;
-      const y1 = from.row * ROW + ROW / 2 + 30;
+      const y1 = from.row * ROW + ROW / 2 + 54; // under the node's name
       const y2 = to.row * ROW + ROW / 2 - 30;
       const mid = (y1 + y2) / 2;
       lines.append(

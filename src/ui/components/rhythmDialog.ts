@@ -5,7 +5,7 @@ import { vi } from '../../i18n/vi';
 import { t } from '../../i18n/format';
 import { hitScore, markerAt, roundsScore, type RhythmRules } from '../../systems/minigame/rhythm';
 import { el } from '../dom';
-import { openDialog } from './dialog';
+import { openDialog, useCozyFrame } from './dialog';
 
 export interface RhythmOptions {
   rules: RhythmRules;
@@ -50,7 +50,9 @@ export function openRhythmDialog(host: HTMLElement, title: string, o: RhythmOpti
   const marker = el('span', { class: 'c-rhythm__marker' });
   const status = el('p', { class: 'c-rhythm__status', attrs: { 'aria-live': 'polite' }, text: t(vi.rhythm.round, { n: 1, of: o.rules.rounds }) });
   const press = el('button', { class: 'c-button c-rhythm__press', text: vi.rhythm.press, attrs: { type: 'button' } });
+  useCozyFrame(handle.body, { closeOnly: true, picture: 'ui_icon_water' });
   handle.body.append(el('p', { text: vi.rhythm.hint }), el('div', { class: 'c-rhythm__bar' }, zone, marker), status, press);
+  press.focus({ preventScroll: true });
   let raf = 0;
   const frame = () => {
     marker.style.left = `${game.marker() * 100}%`;
@@ -72,7 +74,7 @@ export function openRhythmDialog(host: HTMLElement, title: string, o: RhythmOpti
     if (!handle.body.isConnected) return void document.removeEventListener('keydown', onKey);
     if (e.code === 'Space' || e.code === 'Enter') {
       e.preventDefault();
-      onPress();
+      if (!e.repeat) onPress(); // a key held down is one press, not all the rounds
     }
   };
   press.addEventListener('click', onPress);

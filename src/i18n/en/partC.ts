@@ -216,6 +216,7 @@ export const partC = {
       formationN: "Team {n}",
       formationEmpty: "Empty",
       formationSave: "Save the chosen team",
+      formationClear: "Delete this saved team",
       formationUse: "Use this team",
       pickTeam: "Choose at least one companion",
       warnNoHeal: "Nobody in the team heals: a long trip wears them out.",
