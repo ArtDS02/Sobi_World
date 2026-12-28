@@ -63,6 +63,7 @@ const MIME: Record<string, string> = {
   '.ogg': 'audio/ogg',
   '.wav': 'audio/wav',
   '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
 };
 
 // Saves live in %APPDATA%\SobiWorld\ whatever the product name is (§9.1, ARCHITECTURE §9); Sobi Farm's

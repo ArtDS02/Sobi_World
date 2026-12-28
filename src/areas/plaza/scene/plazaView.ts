@@ -1,5 +1,6 @@
 // Look of the plaza scene (design px, depths, tints). The layout (positions, sizes) is content; these
 // are drawing choices of the scene.
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 export const PLAZA_VIEW = {
   /** Sky and grass rectangles extend this many frame widths so a wide window never shows the edge. */
   bleed: 3,
@@ -49,7 +50,7 @@ export const PLAZA_VIEW = {
   /** Door name under its art (same plate as the farm's object labels). */
   label: {
     fontPx: 24,
-    fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
+    fontFamily: GAME_FONT_FAMILY,
     color: '#7a4f2a',
     background: '#fff6e6',
     padX: 10,

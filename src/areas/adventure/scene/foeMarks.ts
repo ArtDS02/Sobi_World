@@ -1,5 +1,6 @@
 // The marks drawn over a group on the map (decision 045): the Zzz of a sleeping one and the corruption of a strong one, art from batch
 // adventure-15-coast-foes laid over the group's own picture; and its name seen up close.
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import * as Phaser from 'phaser';
 import { textureKey } from '../../../ui/world/keys';
 
@@ -7,12 +8,12 @@ import { textureKey } from '../../../ui/world/keys';
 export function sleepMark(scene: Phaser.Scene, t: number): Phaser.GameObjects.Image | Phaser.GameObjects.Text {
   const k = textureKey('fx_sleep_zzz');
   if (scene.textures.exists(k)) return scene.add.image(0, 0, k).setOrigin(0.5, 1).setDisplaySize(t * 0.9, t * 0.8);
-  return scene.add.text(0, 0, 'z Z', { fontSize: '18px', fontStyle: 'bold', color: '#e8f0ff', stroke: '#3a4a7a', strokeThickness: 4 }).setOrigin(0.5, 1);
+  return scene.add.text(0, 0, 'z Z', { fontFamily: GAME_FONT_FAMILY, fontSize: '18px', fontStyle: 'bold', color: '#e8f0ff', stroke: '#3a4a7a', strokeThickness: 4 }).setOrigin(0.5, 1);
 }
 
 /** The glint over an unopened chest, shown at 0 alpha until the party is near (the map renderer sets its alpha). */
 export const chestSparkle = (scene: Phaser.Scene, x: number, y: number): Phaser.GameObjects.Text =>
-  scene.add.text(x, y, '✦', { fontSize: '22px', color: '#fff6a0' }).setOrigin(0.5).setDepth(99999).setAlpha(0);
+  scene.add.text(x, y, '✦', { fontFamily: GAME_FONT_FAMILY, fontSize: '22px', color: '#fff6a0' }).setOrigin(0.5).setDepth(99999).setAlpha(0);
 
 export interface CorruptionMarks {
   veins: Phaser.GameObjects.Image | null;
@@ -50,9 +51,6 @@ export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number },
   if (spikes[1] && spikes[1].depth !== at.y + 0.5) spikes[1].setDepth(at.y + 0.5);
 }
 
-/** The game's own face for words drawn on the map (Phaser's default is a typewriter's). */
-export const MAP_FONT = '"Baloo 2", system-ui, "Segoe UI", sans-serif';
-
 /** The exploration HUD's dark glass (token A of explore-hud-minimal, `--xhud-glass-strong` / `--xhud-rim` / `--xhud-ink`). */
 const GLASS = { fill: 0x1c1624, alpha: 0.78, rim: 0xffecc8, rimAlpha: 0.22, ink: '#fff3dc' } as const;
 
@@ -72,7 +70,7 @@ function glass(scene: Phaser.Scene, x: number, y: number, w: number, h: number, 
 
 /** The name of a group seen up close, on the HUD's dark glass (origin at the bottom centre). Clear until the party comes near: `fadeLabel`. */
 export function foeLabel(scene: Phaser.Scene, name: string, keyOf?: (name: string) => string): Phaser.GameObjects.Container {
-  const text = scene.add.text(0, -15, name, { fontFamily: MAP_FONT, fontSize: '17px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0.5, 0.5);
+  const text = scene.add.text(0, -15, name, { fontFamily: GAME_FONT_FAMILY, fontSize: '17px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0.5, 0.5);
   const w = Math.ceil(text.width) + 22;
   return scene.add.container(0, 0, [glass(scene, -w / 2, -28, w, 26, 12, keyOf), text]).setDepth(99998).setAlpha(0).setVisible(false);
 }

@@ -1,5 +1,13 @@
 @use 'tokens' as *;
 
+@font-face {
+  font-family: 'Sobi World Display';
+  src: url('../fonts/SobiWorldDisplay.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -28,9 +36,17 @@ ul {
   list-style: none;
 }
 
-button {
+button,
+input,
+select,
+textarea {
   font: inherit;
   color: inherit;
+}
+
+kbd,
+pre {
+  font-family: inherit;
 }
 
 html,

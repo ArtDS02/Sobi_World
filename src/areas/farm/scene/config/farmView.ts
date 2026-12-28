@@ -1,5 +1,6 @@
 // Farm canvas presentation numbers (spec §11, §11.1, §11.4; art standard §2.4, §5).
 // Positions in the manifest layout are normalised; everything here is in design pixels.
+import { GAME_FONT_FAMILY } from '../../../../ui/gameFont';
 export const FARM_VIEW = {
   /**
    * The 1600×900 frame is always shown whole (camera fit); extra screen space shows more painted
@@ -34,7 +35,7 @@ export const FARM_VIEW = {
    */
   LABEL: {
     fontPx: 22,
-    fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
+    fontFamily: GAME_FONT_FAMILY,
     offsetY: 4,
     color: '#7a4f2a',
     /** Text only, a cream outline round it: a plate would be the one flat box in the yard. */

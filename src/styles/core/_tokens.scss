@@ -41,9 +41,9 @@ $c-rarity: (
   legendary: #e08a1e,
 );
 
-// Type
+// Type. Keep the family name in sync with ui/gameFont.ts.
 $ff-base:
-  'Baloo 2',
+  'Sobi World Display',
   system-ui,
   -apple-system,
   'Segoe UI',

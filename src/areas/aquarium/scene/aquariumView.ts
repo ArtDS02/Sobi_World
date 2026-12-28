@@ -1,3 +1,4 @@
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import { AQUARIUM_LAYOUT, at, boxed, need, scaled, spotsOf } from '../../../core/config/areaLayout';
 import type { FishView } from '../logic/derived';
 
@@ -145,7 +146,7 @@ export const AQUARIUM_VIEW = {
   sea: 0x60aad6,
   sky: 0xbae2f6,
   depth: { sky: -1001, ground: -1000, decor: 5, sign: 8, egg: 15, pellet: 19, fish: 20, murk: 25, pour: 26, ripple: 27, dock: 30, drone: 36, bubble: 40, sparkle: 41, badge: 5000 },
-  text: { fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif' },
+  text: { fontFamily: GAME_FONT_FAMILY },
   badge: { fontPx: 21, color: '#ffffff', fill: 0x5b57b8, rim: 0xe4defc },
   /** A fish on the line (cast ready), every `everyMs`: the float (cut out of the 200 × 300 rod picture: right of
    *  `floatLeft`, below `floatTop`) dips `dipPx` twice and the rod tugs `tugRad` on its handle. */

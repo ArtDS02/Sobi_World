@@ -48,7 +48,7 @@ Số trong ngoặc là độ tương phản với nền ghi cạnh nó. Ngưỡn
 
 ## 3. Chữ
 
-Font `Baloo 2` (đang dùng).
+Font `Sobi World Display` (đóng gói cùng game).
 
 | Vai trò | Cỡ | Đậm |
 |---|---|---|
