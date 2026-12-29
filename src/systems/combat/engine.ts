@@ -72,7 +72,7 @@ function startTurn(actor: Combatant, ctx: CombatContext, events: BattleEvent[]):
     const fire = def.sourceElement && st.id === 'burn' ? elementMultiplier(ctx, def.sourceElement, actor) : 1;
     const amount = Math.max(1, Math.round(actor.stats.hp * def.tickPct * st.stacks * fire));
     const { toHp } = hurt(actor, amount);
-    events.push({ type: 'tick', target: actor.id, status: st.id, amount });
+    events.push({ type: 'tick', target: actor.id, status: st.id, amount, hpLost: toHp });
     gainRage(actor, toHp, ctx, events);
     settleKo(actor, ctx, events);
   }
@@ -88,7 +88,7 @@ function startTurn(actor: Combatant, ctx: CombatContext, events: BattleEvent[]):
   const doom = actor.statuses.find((st) => st.id === 'doom');
   if (doom) {
     doom.turns -= 1;
-    events.push({ type: 'tick', target: actor.id, status: 'doom', amount: doom.turns });
+    events.push({ type: 'tick', target: actor.id, status: 'doom', amount: doom.turns, hpLost: doom.turns <= 0 ? actor.hp : 0 });
     if (doom.turns <= 0) {
       actor.statuses = actor.statuses.filter((st) => st.id !== 'doom');
       actor.hp = 0;

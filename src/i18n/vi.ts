@@ -1636,6 +1636,7 @@ export const vi = {
       speed: "Tốc độ x2",
       speedOn: "Tốc độ x2: bật",
       waitingFoes: "Kẻ địch đang hành động...",
+      dock: { attack: "Đánh", main: "Kỹ năng", sub: "Nghề", guard: "Thủ", flee: "Rút", rage: "Nộ", resolving: "Đang thi triển…" },
       rage: "Nộ {percent}%",
       intent: {
         attack: "Định đánh {target}",

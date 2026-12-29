@@ -7,12 +7,14 @@ import type { PoseArt } from '../../../../../content/schemas/adventure/battleFx'
 import type { BodyPose } from '../../ui/battlePose';
 import type { Want } from '../../../../systems/animation';
 import { drawing } from '../../ui/battleFrames';
+import { footprintOf } from '../../ui/battleFootprint';
 import { READY_LOOPS, poseArts, readyFrameAt } from '../../ui/motionProfiles';
 import { hash } from '../../ui/poseKit';
 import { VEINS_TINT } from '../foeMarks';
 import { BattlePuppets } from './battlePuppets';
 import type { Ghost } from './fxGhosts';
-import { SHADOW_KEY } from './fxTextures';
+import { CONTACT_SHADOW_KEY } from './fxTextures';
+import { GROUND_DEPTH } from './fxBursts';
 
 /** One fighter as the DOM laid it out (game px). */
 export interface StageUnit {
@@ -27,6 +29,8 @@ export interface StageUnit {
   aimable: boolean;
   /** It is this unit's turn to act (the DOM's `is-active`). */
   active?: boolean;
+  /** Top of the visible nameplate in page px, when it shares the arrow's space. */
+  turnCeiling?: number | undefined;
   /** The statuses it carries now (decision 044 status_overlay). */
   statuses: readonly string[];
   /** An enemy's corruption 1–5 (decision 045), 0 when none. */
@@ -49,14 +53,15 @@ interface Body {
   /** Corruption marks (decision 045): violet veins on the ground from 3, a crystal cluster behind it from 4. */
   veins: Phaser.GameObjects.Image;
   spikes: Phaser.GameObjects.Image;
-  /** The dark spot on the ground under the feet: it stays on the ground while the body jumps (shrinking and fading with the height). */
+  /** A broad penumbra and a dark contact shadow, both below every fighter. */
   shadow: Phaser.GameObjects.Image;
+  contact: Phaser.GameObjects.Image;
 }
 
 const VEINS = 'fx_corrupt_veins';
 const SPIKES = 'fx_corrupt_spikes';
 
-const everyImage = (b: Body) => [b.main, b.light, b.glow, b.veins, b.spikes, b.shadow];
+const everyImage = (b: Body) => [b.main, b.light, b.glow, b.veins, b.spikes, b.shadow, b.contact];
 
 const grey = (k: number) => {
   const c = Math.round(255 - k * 120);
@@ -132,7 +137,8 @@ export class BattleUnits {
         glow: make().setBlendMode(Phaser.BlendModes.ADD),
         veins: make().setOrigin(0.5),
         spikes: make(),
-        shadow: make().setOrigin(0.5),
+        shadow: make().setTexture(CONTACT_SHADOW_KEY).setOrigin(0.5).setDepth(GROUND_DEPTH - 2),
+        contact: make().setTexture(CONTACT_SHADOW_KEY).setOrigin(0.5).setDepth(GROUND_DEPTH - 1),
       };
       this.bodies.set(u.id, b);
     }
@@ -215,7 +221,7 @@ export class BattleUnits {
     if (!ready && this.puppets.draw(u, pose, want, { bright: p.bright, gray, tint, glow: glowAim, glowAlpha: glowAimAlpha, opacity }, depth)) {
       for (const img of [b.main, b.light, b.glow]) img.setVisible(false);
       this.marks(u, b, u.width * 0.9, u.height * 0.8, p.dx, opacity, depth);
-      this.shadow(u, b, p, opacity, depth);
+      this.shadow(u, b, p, opacity, false);
       return;
     }
     this.puppets.hide(u.id);
@@ -231,26 +237,28 @@ export class BattleUnits {
       .setTintFill(glow ?? 0xffffff)
       .setAlpha(glowAlpha * opacity);
     this.marks(u, b, b.main.width * fit, b.main.height * fit, p.dx, opacity, depth);
-    this.shadow(u, b, p, opacity, depth);
+    this.shadow(u, b, p, opacity, !drawn && !ready && footY === 1);
   }
 
-  /** The shadow stays where the feet would land; the higher the body, the smaller and fainter it is. */
-  private shadow(u: StageUnit, b: Body, p: BodyPose, opacity: number, depth: number) {
-    if (!this.scene.textures.exists(SHADOW_KEY)) {
-      b.shadow.setVisible(false);
-      return;
-    }
-    const lift = Math.min(1, p.air / 140);
-    // The body's squash widens it a little: a squashed body sits wider on the ground.
-    const w = u.width * 0.78 * (1 - 0.35 * lift) * Math.min(1.25, Math.max(0.85, p.sx));
-    if (b.shadow.texture.key !== SHADOW_KEY) b.shadow.setTexture(SHADOW_KEY);
+  /** Paint shadows under the projected feet. The contact fades first as the body lifts. */
+  private shadow(u: StageUnit, b: Body, p: BodyPose, opacity: number, sample: boolean) {
+    const image = b.main.frame.source.image;
+    const f = sample && image instanceof HTMLImageElement ? footprintOf(image) : null;
+    const x = u.feet.x + p.dx + (f ? (f.center - 0.5) * b.main.displayWidth * (b.main.flipX ? -1 : 1) : 0);
+    const y = u.feet.y + p.dy + p.air - (f?.inset ?? 0) * b.main.displayHeight;
+    const w = f ? b.main.displayWidth * Math.max(0.22, f.width) : u.width * 0.58 * p.sx;
+    const lift = Math.min(1, p.air / Math.max(28, u.height * 0.42));
+    const contactOpacity = opacity * 0.52 * Math.max(0, 1 - lift * 3);
     b.shadow
-      .setVisible(true)
-      .setPosition(u.feet.x + p.dx, u.feet.y + p.dy + p.air - 2)
-      .setDisplaySize(w, w * 0.2)
-      .setTintFill(0x000000)
-      .setDepth(depth - 0.5)
-      .setAlpha(0.55 * (1 - 0.6 * lift) * opacity);
+      .setVisible(opacity > 0)
+      .setPosition(x + w * 0.11, y + w * 0.035)
+      .setDisplaySize(w * (1.55 + lift * 0.38), w * (0.34 + lift * 0.16))
+      .setAlpha(opacity * (0.39 - lift * 0.24));
+    b.contact
+      .setVisible(contactOpacity > 0)
+      .setPosition(x, y)
+      .setDisplaySize(w * 1.06, w * 0.19)
+      .setAlpha(contactOpacity);
   }
 
   /** The veins under a corrupted enemy's feet and the spikes at its back (it looks at the other side); they stay when it moves. */

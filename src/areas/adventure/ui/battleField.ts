@@ -18,6 +18,7 @@ import { act } from './battleCommand';
 import { frameAir } from './battleFrames';
 import { battleLook, towers } from '../logic/foeSizes';
 import { mirrored } from './motionProfiles';
+import { fitFallbackShadow } from './battleFootprint';
 
 export const portrait = (u: { art: string; name: string }, cls: string) =>
   art(u.art, cls, u.name) ?? el('span', { class: cls });
@@ -76,7 +77,7 @@ export function unitOnField(
   const look = u.rank ? battleLook(u.art, u.rank) : null;
   // A unit knocked out in this step stands until its blow lands, then falls (the stage plays the fall).
   const down = u.down && !falling;
-  return el(
+  const fieldUnit = el(
     'div',
     {
       class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${down ? ' is-down' : ''}${can ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}${u.elite ? ' is-elite' : ''}${giant ? ' is-giant' : ''}${u.corrupted ? ' is-corrupted' : ''}${mirrored(u.art, u.side) ? ' is-mirrored' : ''}`,
@@ -124,6 +125,10 @@ export function unitOnField(
         : null,
     ),
   );
+  const body = fieldUnit.querySelector<HTMLElement>('[data-body]');
+  const image = body?.querySelector('img.adventure-ui__unit-art');
+  if (body && image instanceof HTMLImageElement) fitFallbackShadow(body, image, mirrored(u.art, u.side));
+  return fieldUnit;
 }
 
 /** One big marker over a whole side (a skill that hits every enemy, or every ally). */

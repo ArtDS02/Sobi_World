@@ -35,6 +35,7 @@ export function measureStage(root: HTMLElement, cache: StageCache, drawn: number
       down: unit.classList.contains('is-down'),
       aimable: unit.classList.contains('is-aimable'),
       active: unit.classList.contains('is-active'),
+      turnCeiling: unit.dataset.side === 'enemy' ? unit.querySelector('.adventure-ui__plate')?.getBoundingClientRect().top : undefined,
       statuses: unit.dataset.statuses ? unit.dataset.statuses.split(',') : [],
       corruption: Number(unit.dataset.corruption ?? 0) || 0,
       low: unit.dataset.low === '1',

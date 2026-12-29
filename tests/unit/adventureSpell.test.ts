@@ -37,8 +37,12 @@ it('keeps scripted actions opt-in and physical attacks clear', () => {
   }
 });
 
-it('loops idle and stun, and releases the last stunned frame at recovery', () => {
-  expect([0, 400, 800, 1200, 1600].map((t) => frameIndex('idle', t))).toEqual([0, 1, 2, 3, 0]);
+it('holds the first idle drawing and releases the last stunned frame at recovery', () => {
+  for (const t of [0, 400, 800, 1200, 1600]) {
+    const idle = drawing('enemy_mossling', { action: 'idle' }, t);
+    expect(idle?.cell[0]).toBe('adv_enemy_mossling_idle_1');
+    expect(idle?.clip).toEqual([idle?.cell]);
+  }
   expect([0, 240, 480, 720, 960, 1200].map((t) =>
     frameIndex('stun', t, { t, marks: { end: 1380 } }))).toEqual([0, 1, 2, 1, 2, 3]);
   expect(drawing('enemy_mossling', { action: 'attack' }, 330)?.cell[0]).toMatch(/_3$/);

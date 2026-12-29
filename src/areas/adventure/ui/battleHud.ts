@@ -1,12 +1,8 @@
-// The state of the battle HUD (ANIM-010): which phase the fight is in decides how much of the command dock, the turn bar and the name
-// plates shows. While a skill plays the dock slides away and the plates shrink to their health, so the animation has the whole field;
-// when it is over they come back. Pure: battleView.ts puts the result on the screen as classes (transform / opacity only in CSS).
+// The battle phase drives the turn bar and nameplates. The dock stays in place while a skill plays.
 
 export type HudPhase = 'idle' | 'turnStart' | 'choosing' | 'aiming' | 'resolving' | 'result';
-export type DockMode = 'open' | 'compact' | 'hidden';
 
 export interface HudLayout {
-  dock: DockMode;
   turnbar: 'full' | 'mini';
   plates: 'full' | 'hp-only' | 'hidden';
 }
@@ -35,12 +31,12 @@ export function hudPhase(i: HudInput): HudPhase {
 
 /** How the HUD looks in each phase (tune here; the CSS reads these names). */
 export const HUD_LAYOUT: Readonly<Record<HudPhase, HudLayout>> = {
-  idle: { dock: 'open', turnbar: 'full', plates: 'full' },
-  turnStart: { dock: 'compact', turnbar: 'full', plates: 'full' },
-  choosing: { dock: 'open', turnbar: 'full', plates: 'full' },
-  aiming: { dock: 'compact', turnbar: 'full', plates: 'full' },
-  resolving: { dock: 'hidden', turnbar: 'mini', plates: 'hp-only' },
-  result: { dock: 'hidden', turnbar: 'mini', plates: 'full' },
+  idle: { turnbar: 'full', plates: 'full' },
+  turnStart: { turnbar: 'full', plates: 'full' },
+  choosing: { turnbar: 'full', plates: 'full' },
+  aiming: { turnbar: 'full', plates: 'full' },
+  resolving: { turnbar: 'mini', plates: 'hp-only' },
+  result: { turnbar: 'mini', plates: 'full' },
 };
 
 /** How long the HUD takes to move between two layouts (ms). */

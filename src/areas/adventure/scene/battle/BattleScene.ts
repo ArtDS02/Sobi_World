@@ -1,11 +1,11 @@
 // The battle stage (decision 042): a Phaser scene drawn over the Adventure's scene (which paints the zone behind) and under the DOM of
 // the battle (nameplates, turn bar, dock, target markers, numbers). It draws the fighters where the DOM laid them out, moves them by
-// their poses and plays the effects of the step on screen, all on the GPU; nothing of it lives in the DOM, so a redraw of the DOM never
-// restarts anything. It reads a plain state from the Adventure's UI every frame (ui/adventureUi.ts `battleStage`) and never reaches
+// their poses and plays the effects of the step on screen. It reads a plain state from the Adventure's UI every frame and never reaches
 // the store. Its clock is the page clock (performance.now). A hit stop (decision 044) holds bodies and effects still; sounds go on.
 import * as Phaser from 'phaser';
 import type { AssetRegistry } from '../../../../core/assets/registry';
 import { ENTER_MS, type PlayingStep } from '../../ui/battleFxView';
+import { visuallyLow } from '../../ui/battleHp';
 import type { StageNeeds } from '../../ui/battleStageVm';
 import { actImages } from '../../../../../content/schemas/adventure/battleScript';
 import { BATTLE_FX } from '../../logic/config/content';
@@ -46,6 +46,7 @@ export interface BattleStageState {
   sound?: ((key: CueSound) => void) | undefined;
   needs?: StageNeeds | null | undefined; // what this fight will draw, fetched early
   whole?: (() => void) | undefined; // told every frame once all of it stands
+  onClock?: ((elapsed: number) => void) | undefined;
 }
 
 /** A manifest image: its url and, for a strip, its frames. */
@@ -158,7 +159,7 @@ export class BattleScene extends Phaser.Scene {
       return;
     }
     const base = this.game.canvas.getBoundingClientRect();
-    const units = s.units.map((u) => ({ ...u, feet: { x: u.feet.x - base.left, y: u.feet.y - base.top } }));
+    const units = s.units.map((u) => ({ ...u, feet: { x: u.feet.x - base.left, y: u.feet.y - base.top }, turnCeiling: u.turnCeiling === undefined ? undefined : u.turnCeiling - base.top }));
     this.units.sync(units);
     if (this.pictures.fetch(s.needs)) this.fx.stage3d?.warm();
     const p = s.step;
@@ -173,7 +174,7 @@ export class BattleScene extends Phaser.Scene {
         const acts = new Set(['idle']);
         if (!s.reduce) {
           if (p.enter) acts.add('intro');
-          for (const b of p.motion.beats) if (b.actor === u.id && b.pose) acts.add(b.pose);
+          for (const b of p.motion.beats) if (b.actor === u.id && b.pose) acts.add(b.pose === 'attack' && b.skillId === null ? 'basic_attack' : b.pose);
           for (const r of p.motion.reactions) if (r.unit === u.id) acts.add(r.kind === 'miss' ? 'dodge' : r.kind === 'ko' ? 'ko' : 'hurt');
           for (const m of p.motion.marks) if (m.unit === u.id) acts.add(m.kind === 'phase' ? 'transform' : m.kind);
         }
@@ -194,13 +195,12 @@ export class BattleScene extends Phaser.Scene {
     this.lost += Math.min(50, now - (this.stageLast || now)) * (1 - scale);
     this.stageLast = now;
     const t = now - this.lost - (p.at - this.lostAtStep);
-    // Hit stop: the bodies keep the pose they had, the effects and particles wait.
     const holding = !s.reduce && now < this.holdUntil;
+    s.onClock?.(t);
     this.tweens.timeScale = holding ? 0 : scale;
     this.time.timeScale = holding ? 0 : scale;
     this.fx.bursts.pause(holding);
     this.units.puppets.tick(dt * 1000, holding ? 0 : scale);
-    // Maps reused between frames (ANIM-107): cleared and refilled instead of allocated per frame.
     const poseAnchors = this.poseAnchors;
     const poseSides = this.poseSides;
     poseAnchors.clear();
@@ -215,7 +215,7 @@ export class BattleScene extends Phaser.Scene {
       if (look.transforming && !s.reduce) turning.add(u.id);
     }
     for (const u of units) {
-      poseAnchors.set(u.id, { side: u.side, art: u.art, feet: u.feet, width: u.width, frozen: !u.down && this.badges.frozenBody(u.statuses), swaying: !u.down && this.badges.swaying(u.statuses), low: u.low === true && !u.down, boss: u.boss === true, rigged: rigOf(u.art) !== null });
+      poseAnchors.set(u.id, { side: u.side, art: u.art, feet: u.feet, width: u.width, frozen: !u.down && this.badges.frozenBody(u.statuses), swaying: !u.down && this.badges.swaying(u.statuses), low: !u.down && visuallyLow(p.health, u.id, t, u.low === true), boss: u.boss === true, rigged: rigOf(u.art) !== null });
       poseSides.set(u.id, u.side);
     }
     for (const u of units) {
@@ -294,6 +294,6 @@ export class BattleScene extends Phaser.Scene {
     this.fx.screen.update(now);
     if (s.whole && units.length > 0 && this.pictures.stand()) s.whole();
     // Whose turn it is, until a step starts playing (ANIM-011).
-    this.turn.update(t >= 0 && t <= p.motion.total + 200 ? null : (units.find((u) => u.active) ?? null), fxAnchors, now, s.reduce);
+    this.turn.update(t < p.motion.total ? null : (units.find((u) => u.active) ?? null), fxAnchors, now, s.reduce);
   }
 }

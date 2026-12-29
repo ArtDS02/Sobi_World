@@ -19,10 +19,10 @@ $adv-elements: (
   void: #2f6c66,
 );
 // The bottom margin of a scaled unit's name plate, for a unit box of `$box`. The first value puts the plate on top of the
-// drawing (--unit-air); the second is the lowest margin that still leaves a plate --plate-h tall under the field's top edge
+// drawing (--unit-air), with room for its idle sway; the second keeps a plate --plate-h tall under the field's top edge
 // (--spot-y = the feet, % of the field). The smaller (more negative) one wins.
 @function plate-drop($box) {
-  @return unquote('min(calc(var(--unit-air, 0) * -1 * #{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - var(--plate-h, 3.4rem)))');
+  @return unquote('min(calc((0.2 - var(--unit-air, 0)) * #{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - var(--plate-h, 3.4rem)))');
 }
 
 $adv-cream: #fdf4de;
@@ -290,7 +290,7 @@ $adv-pink: #ef5a78;
   &__battle {
     // One party member's box, and the height kept for the team and the commands at the bottom: the field ends above them.
     --unit: clamp(6.4rem, 17vh, 10.5rem);
-    --dock-h: 11.9rem;
+    --dock-h: 8.65rem;
     position: absolute;
     inset: 0;
     color: $adv-ink;
@@ -327,10 +327,10 @@ $adv-pink: #ef5a78;
     min-width: 0;
     padding: 5px 12px 5px 6px;
     overflow: hidden;
-    background: linear-gradient(rgba(255, 250, 238, 0.94), rgba(247, 232, 198, 0.94));
-    border: 3px solid $adv-wood;
+    background: #2c1e25;
+    border: 2px solid #b48b64;
     border-radius: 999px;
-    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+    box-shadow: 0 4px 12px #170e155c;
   }
 
   // The lit slot under the head of the line (the one acting stands in it).
@@ -416,20 +416,6 @@ $adv-pink: #ef5a78;
     pointer-events: auto;
     transform: translate(-50%, -100%);
 
-    &::after {
-      position: absolute;
-      bottom: -0.55rem;
-      left: 50%;
-      z-index: -1;
-      width: 70%;
-      height: 1.3rem;
-      content: '';
-      background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.3), transparent 70%);
-      transform: translateX(-50%);
-    }
-
-    &.is-active::after { width: 88%; height: 1.9rem; background: radial-gradient(ellipse at center, rgba(255, 245, 190, 0.85) 25%, rgba(255, 200, 70, 0.85) 46%, transparent 68%); }
-    &--enemy.is-active::after { background: radial-gradient(ellipse at center, rgba(240, 220, 255, 0.85) 25%, rgba(176, 106, 224, 0.85) 46%, transparent 68%); }
     &.is-down { filter: grayscale(1); opacity: 0.4; }
     &.is-down .adventure-ui__plate { opacity: 0.6; }
     &.is-corrupted .adventure-ui__unit-art { filter: drop-shadow(0 0 7px rgba(150, 40, 140, 0.7)); }
@@ -437,6 +423,37 @@ $adv-pink: #ef5a78;
   }
 
   &__body { position: relative; display: block; transform-origin: 50% 100%; will-change: transform, filter; }
+  &__body::before {
+    position: absolute;
+    bottom: var(--ground-inset, 3%);
+    left: var(--ground-x, 50%);
+    z-index: -1;
+    width: var(--ground-width, 48%);
+    height: 19%;
+    pointer-events: none;
+    content: '';
+    background:
+      radial-gradient(ellipse 50% 26% at 46% 50%, #21181ea6, transparent 95%),
+      radial-gradient(ellipse 54% 52% at 57% 57%, #291d2566, transparent 96%);
+    transform: translate(-50%, 50%);
+  }
+  &__unit.is-active:not(.is-down) &__body::after {
+    position: absolute;
+    bottom: calc(84% + 6px);
+    left: 53%;
+    width: 56px;
+    height: 60px;
+    pointer-events: none;
+    content: '';
+    background: linear-gradient(#ffe2aa34, #ffe2a37d 48%, #ffd18ea8);
+    clip-path: path('M24 2 H32 Q38 2 38 8 V26 H50 Q57 26 52 32 L32 55 Q28 60 24 55 L4 32 Q-1 26 6 26 H18 V8 Q18 2 24 2 Z');
+    transform: translateX(-50%);
+    animation: adventure-turn-caret 1.8s ease-in-out infinite;
+  }
+  &__unit--enemy.is-active:not(.is-down) &__body::after {
+    bottom: calc(100% + 3.5rem);
+    left: 46%;
+  }
   &__idle { display: block; transform-origin: 50% 100%; }
   &__face { position: relative; display: block; }
   // The crying face of a hit, when the creature has one (`<art>_hurt`): it takes the picture's place while the blow lands.
@@ -451,6 +468,9 @@ $adv-pink: #ef5a78;
   &__unit.is-mirrored &__face { transform: scaleX(-1); }
   // The Phaser battle stage draws the fighters (decision 042): the DOM keeps their boxes (the layout, the markers) but not their pictures.
   .adventure-host.has-stage &__face { visibility: hidden; }
+  .adventure-host.has-stage &__body::before,
+  .adventure-host.has-stage &__unit.is-active &__body::after,
+  &__battle:is(.is-hud-resolving, .is-replay) &__unit.is-active &__body::after { display: none; }
 
   &__unit-art { display: block; width: calc(var(--unit) * var(--unit-scale, 1)); height: calc(var(--unit) * var(--unit-scale, 1)); object-fit: contain; object-position: bottom; }
 
@@ -464,17 +484,19 @@ $adv-pink: #ef5a78;
     width: 10rem;
     padding: 3px 7px 5px;
     margin-bottom: 4px;
-    background: rgba(255, 251, 240, 0.92);
-    border: 2px solid rgba(138, 90, 43, 0.55);
+    color: #fff1d8;
+    background: #302128;
+    border: 1px solid #b48b64;
     border-radius: 0.7rem;
     box-shadow: 0 2px 6px rgba(40, 24, 8, 0.22);
 
     // An enemy about to act shows what it will do in a cell of its own, left of the name.
     &.has-intent { grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; > *:not(.adventure-ui__intent, .adventure-ui__think) { grid-column: 2; } }
   }
-  &__unit--enemy &__plate { width: 13.5rem; border-color: rgba(154, 106, 214, 0.6); }
-  &__unit.is-boss &__plate { width: 17rem; }
-  &__unit.is-active &__plate { border-color: #f5a623; box-shadow: 0 0 0 2px rgba(255, 210, 90, 0.6), 0 2px 6px rgba(40, 24, 8, 0.22); }
+  &__unit--enemy &__plate { width: clamp(8.6rem, 13vw, 12rem); }
+  &__unit.is-boss &__plate { width: clamp(10rem, 15vw, 14rem); }
+  &__unit.is-active &__plate { border-color: #ffce76; }
+  &__unit--enemy.is-active &__plate { border-color: #e7b4fa; }
 
   &__plate-name {
     display: flex;
@@ -501,11 +523,11 @@ $adv-pink: #ef5a78;
     place-items: center;
     align-self: center;
     padding: 2px;
-    background: #fff;
-    border: 2px solid #9a6ad6;
+    background: #4c3743;
+    border: 1px solid #c596ba;
     border-radius: 0.6rem;
     animation: adventure-intent 1s ease-in-out infinite alternate;
-    .adv-icon { width: 1.7rem; height: 1.7rem; }
+    .adv-icon { width: 1.38rem; height: 1.38rem; }
   }
   &__unit.is-active &__intent { animation: adventure-intent-act 0.5s ease-in-out infinite alternate; }
 
@@ -551,7 +573,7 @@ $adv-pink: #ef5a78;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
   }
 
-  // ---- the command dock
+  // A single strip reserves the same height while choosing, aiming and resolving.
   &__dock {
     position: absolute;
     right: 0;
@@ -559,127 +581,151 @@ $adv-pink: #ef5a78;
     left: 0;
     z-index: 20;
     display: grid;
-    grid-template-columns: 23rem minmax(0, 1fr) 7.4rem;
-    gap: $sp-3;
-    align-items: end;
-    pointer-events: none;
-
-    > * { pointer-events: auto; }
+    grid-template-columns: minmax(0, 1fr) clamp(18rem, 33vw, 37rem);
+    gap: clamp(0.45rem, 0.9vw, 0.9rem);
+    height: calc(var(--dock-h) - 0.75rem);
+    padding: 0.45rem;
+    color: #fff1d8;
+    background: #271b21;
+    border: 2px solid #b48b64;
+    border-radius: 1.05rem;
+    box-shadow: 0 5px 18px #170e1580, inset 0 1px #f1d1a329;
   }
 
   &__party {
     display: grid;
-    gap: 3px;
-    padding: 7px;
-    background: linear-gradient($adv-cream, #fbefd2);
-    border: 3px solid $adv-wood;
-    border-radius: 1rem;
-    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.28rem, 0.65vw, 0.65rem);
+    min-width: 0;
   }
 
   &__teamrow {
     display: grid;
-    grid-template-columns: 3rem minmax(0, 1fr) 3.3rem;
-    gap: $sp-2;
+    grid-template-columns: clamp(2.2rem, 4vw, 4.5rem) minmax(0, 1fr);
+    gap: clamp(0.28rem, 0.7vw, 0.72rem);
     align-items: center;
-    height: 3.35rem;
-    padding: 0 6px;
-    border-radius: 0.8rem;
+    min-width: 0;
+    padding: 0.35rem clamp(0.32rem, 0.7vw, 0.7rem);
+    background: #3a282c;
+    border: 1px solid #9d765b;
+    border-radius: 0.7rem;
 
-    &.is-active { background: #fff1c4; box-shadow: 0 0 0 2px $c-honey; }
-    &.is-down { filter: grayscale(1); opacity: 0.55; }
+    &.is-active { background: #49322b; border-color: #ffce76; box-shadow: inset 0 0 0 1px #ffce76; }
+    &.is-down { .adventure-ui__teamrow-face { filter: grayscale(1); opacity: 0.6; } }
   }
 
+  &__teamrow-side { display: grid; gap: 0.25rem; justify-items: center; min-width: 0; }
   &__teamrow-face {
     position: relative;
-    width: 3rem;
-    height: 3rem;
-    small { position: absolute; right: -4px; bottom: -2px; min-width: 1.35rem; padding: 0 4px; font-size: 0.7rem; font-weight: $fw-bold; line-height: 1.2rem; color: #fff; text-align: center; background: #d48a1a; border: 2px solid #fff6e0; border-radius: 999px; }
+    width: 100%;
+    max-width: 4.4rem;
+    aspect-ratio: 1;
+    small { position: absolute; right: -2px; bottom: -1px; min-width: 1.15rem; padding: 0 3px; font-size: 0.65rem; font-weight: $fw-bold; line-height: 1rem; color: #2c1b15; text-align: center; background: #ffd48c; border-radius: 999px; }
   }
-  &__teamrow-art { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; border: 2px solid #e5cf9f; border-radius: 50%; }
+  &__teamrow-art { display: block; width: 100%; height: 100%; object-fit: contain; background: #211820; border: 1px solid #926b53; border-radius: 0.55rem; }
   &__teamrow-text {
-    position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 2px;
+    gap: 0.19rem;
     min-width: 0;
-    b { display: flex; gap: 3px; align-items: center; min-width: 0; font-size: 0.92rem; line-height: 1.15; span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
-    .adv-icon--elem { flex: none; width: 1.1rem; height: 1.1rem; }
+
+    > b { display: flex; gap: 0.15rem; align-items: center; min-width: 0; font-size: 0.87rem; line-height: 1.1; }
+    > b > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .adv-icon--elem { flex: none; width: 0.9rem; height: 0.9rem; }
   }
-  &__teamrow-hp { position: relative; .adventure-ui__meter { height: 1rem; background: rgba(62, 38, 34, 0.55); } small { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.76rem; font-weight: $fw-bold; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); } }
-  &__teamrow-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; .adventure-ui__meter { height: 0.45rem; min-width: 0; } }
-  // The way to the next level: a hair of gold under the bars.
-  &__teamrow-exp { height: 2px; background: #f2b33d; border-radius: 2px; }
-  // Four cells: up to four statuses, or three and how many more there are.
-  &__teamrow-statuses { display: grid; grid-template-columns: repeat(2, 1.4rem); gap: 3px 7px; align-content: center; .adv-status { width: 1.4rem; height: 1.4rem; } .adv-icon { width: 1.4rem; height: 1.4rem; } }
+
+  &__team-meter {
+    --meter-color: #a8e479;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1px 0.25rem;
+    align-items: baseline;
+    font-size: 0.78rem;
+    font-weight: $fw-bold;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+
+    &.is-mp { --meter-color: #8ed5ff; }
+    &.is-rage { --meter-color: #ffd17a; }
+    small { justify-self: end; font-size: inherit; white-space: nowrap; }
+    .adventure-ui__meter { grid-column: 1 / -1; height: 0.29rem; background: #1d141c; border-radius: 999px; }
+    .c-bar__fill { background: var(--meter-color); border-radius: inherit; }
+  }
+  &__stat-label { color: var(--meter-color); }
+  &__teamrow-exp { height: 2px; background: #b48b64; border-radius: 2px; }
+  &__teamrow-statuses {
+    display: grid;
+    grid-template-columns: repeat(2, 1.04rem);
+    gap: 2px;
+    &:empty { display: none; }
+    .adv-status, .adv-icon { width: 1.04rem; height: 1.04rem; }
+  }
 
   &__cmd {
     position: relative;
     display: grid;
-    gap: 6px;
-    align-self: end;
-    min-height: 5.2rem;
-    padding: $sp-2 $sp-3;
-    background: linear-gradient($adv-cream, #fbefd2);
-    border: 3px solid $adv-wood;
-    border-radius: 1.1rem;
-    box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3);
+    grid-template-rows: 1.35rem minmax(0, 1fr);
+    gap: 0.25rem;
+    min-width: 0;
+    padding-left: clamp(0.4rem, 0.85vw, 0.8rem);
+    border-left: 1px solid #a881654d;
+  }
+  &__cmd-head {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 0;
+    color: #e5ceb6;
+    font-size: 0.78rem;
+    line-height: 1;
 
-    &.is-waiting, &.is-aiming { display: flex; gap: $sp-3; align-items: center; justify-content: center; }
-    &.is-aiming { background: linear-gradient(#fff4d2, #ffe2a0); border-color: #d48a1a; animation: adventure-aimbar 0.9s ease-in-out infinite alternate; }
+    b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  }
+  &__cmd.is-aiming &__cmd-head { color: #ffda94; }
+  &__aim-cancel {
+    flex: none;
+    padding: 0.18rem 0.5rem;
+    color: #fff1d8;
+    font: inherit;
+    font-weight: $fw-bold;
+    cursor: pointer;
+    background: #52352f;
+    border: 1px solid #d4a06a;
+    border-radius: 0.42rem;
   }
 
-  &__cmd-head { display: flex; gap: $sp-2; align-items: baseline; b { font-size: $fs-sm; } }
-  &__cmd-mp { font-size: 0.7rem; font-weight: $fw-bold; color: #3f7fd0; }
-  &__cmd-hint { font-size: $fs-sm; }
-  &__waiting { font-size: $fs-sm; color: $c-text-muted; }
-
-  &__tabs { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; }
-  &__tabs-gap { flex: 1; }
-
-  &__tab {
+  &__commands {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 0.3rem;
+  }
+  &__command {
     position: relative;
-    display: inline-flex;
-    gap: 6px;
+    display: flex;
+    gap: clamp(0.2rem, 0.55vw, 0.55rem);
     align-items: center;
-    padding: 4px $sp-4 4px 6px;
+    justify-content: center;
+    min-width: 0;
+    padding: 0 0.2rem;
+    color: #fff2db;
     font: inherit;
-    font-size: $fs-sm;
+    font-size: clamp(0.78rem, 1.08vw, 1rem);
     font-weight: $fw-bold;
-    color: $adv-ink;
+    white-space: nowrap;
     cursor: pointer;
-    background: linear-gradient(#fffdf6, #f6e6c4);
-    border: 2px solid #d9b77a;
-    border-radius: 0.9rem;
-    box-shadow: 0 3px 0 #c59a58;
-    transition: transform 0.12s ease, box-shadow 0.12s ease;
+    background: #473031;
+    border: 1px solid #b48b64;
+    border-radius: 0.53rem;
 
-    .adv-icon { width: 1.6rem; height: 1.6rem; }
-    &:hover { transform: translateY(-1px); }
-    &.is-on { color: #fff; background: linear-gradient(#ffb44a, #e5801c); border-color: #b85e08; box-shadow: 0 1px 0 #9a4c05, inset 0 2px 4px rgba(0, 0, 0, 0.18); transform: none; }
-    &.is-ult::after { position: absolute; top: -5px; right: -5px; width: 0.8rem; height: 0.8rem; content: ''; background: #ff5a3c; border: 2px solid #fff; border-radius: 50%; animation: adventure-rage 0.6s ease-in-out infinite alternate; }
+    .adv-icon { width: clamp(1rem, 1.65vw, 1.6rem); height: clamp(1rem, 1.65vw, 1.6rem); }
+    &.is-attack { color: #2c170d; background: #ffc96e; border-color: #fff0be; }
+    &:hover:not(:disabled), &.is-on { border-color: #ffe5af; box-shadow: inset 0 0 0 1px #ffce76; }
+    &:focus-visible { outline: 2px solid #fff0be; outline-offset: 1px; }
+    &:disabled { opacity: 0.66; cursor: default; }
+    &.is-ult::after { position: absolute; top: 3px; right: 3px; width: 0.42rem; height: 0.42rem; content: ''; background: #ffcb70; border-radius: 50%; }
   }
 
-  &__tab-count { min-width: 1.2rem; padding: 0 4px; font-size: 0.62rem; text-align: center; color: #fff; background: rgba(74, 46, 23, 0.55); border-radius: 999px; }
-  &__tab.is-on &__tab-count { background: rgba(255, 255, 255, 0.3); }
-
-  &__small {
-    display: inline-flex;
-    gap: 4px;
-    align-items: center;
-    padding: 3px $sp-3 3px 5px;
-    font: inherit;
-    font-size: $fs-xs;
-    font-weight: $fw-bold;
-    color: $adv-ink;
-    cursor: pointer;
-    background: #fff;
-    border: 2px solid #e5cf9f;
-    border-radius: 999px;
-    .adv-icon { width: 1.35rem; height: 1.35rem; }
-    &:disabled { cursor: not-allowed; opacity: 0.55; }
-    &.is-on { background: #ffe39a; border-color: $c-honey; }
-  }
 
   // The open tab's list, floating above the dock.
   &__panel {
@@ -690,6 +736,7 @@ $adv-pink: #ef5a78;
     display: grid;
     gap: $sp-2;
     padding: $sp-2 $sp-3 $sp-3;
+    color: $adv-ink;
     background: linear-gradient(rgba(253, 244, 222, 0.98), rgba(251, 239, 210, 0.98));
     border: 3px solid $adv-wood;
     border-radius: 1.1rem;
@@ -744,35 +791,21 @@ $adv-pink: #ef5a78;
   &__card-mp { font-size: 0.68rem; font-weight: $fw-bold; color: #3f7fd0; &.is-rage { color: #d0501c; } }
   &__card-desc { display: -webkit-box; overflow: hidden; font-size: 0.68rem; line-height: 1.25; color: $c-text-muted; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 
-  // The round Attack button.
-  &__attack {
-    display: grid;
-    place-content: center;
-    justify-items: center;
-    justify-self: end;
-    width: 7.2rem;
-    height: 7.2rem;
-    margin-bottom: 6px;
-    font: inherit;
-    font-size: 0.95rem;
-    font-weight: $fw-bold;
-    line-height: 1.1;
-    color: #fff;
-    cursor: pointer;
-    background: radial-gradient(circle at 35% 30%, #ffc76a, #f58a1f 60%, #e26a0e);
-    border: 5px solid #fff2d8;
-    border-radius: 50%;
-    box-shadow: 0 6px 0 #b85408, 0 10px 24px rgba(184, 84, 8, 0.45);
-    text-shadow: 0 2px 0 #b85408;
 
-    .adv-icon { width: 3rem; height: 3rem; filter: drop-shadow(0 2px 0 #b85408); }
-    &:hover { transform: translateY(-2px); }
-    &:active { transform: translateY(2px); box-shadow: 0 3px 0 #b85408; }
-    &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 3px; }
-  }
-  &__attack-gap { width: 7.2rem; }
 }
 
+@keyframes adventure-turn-caret {
+  0%, 100% { translate: 0 2.5px; }
+  50% { translate: 0 -2.5px; }
+}
+
+.adventure-host.is-reduce .adventure-ui__body::after { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .adventure-ui__body::after { animation: none !important; }
+}
+
+// Party HP is already visible in the dock. Keep its field markers free until targeting or replay.
+.adventure-ui__battle:not(.is-aiming, .is-replay) .adventure-ui__unit--ally .adventure-ui__plate { display: none; }
 // While aiming, name plates never take a click meant for a marker (ANIM-002).
 .adventure-ui__battle.is-aiming .adventure-ui__plate { pointer-events: none; }
 
@@ -877,28 +910,16 @@ $adv-pink: #ef5a78;
   to { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes adventure-aimbar {
-  from { box-shadow: inset 0 0 0 2px #f3dcae, 0 4px 12px rgba(40, 24, 8, 0.3); }
-  to { box-shadow: inset 0 0 0 2px #fff, 0 0 16px 3px rgba(255, 170, 60, 0.65); }
-}
-
-// ---- the HUD phases (ANIM-010, ui/battleHud.ts): while a skill plays the dock slides away, the name plates keep only their health and the
-// turn bar shrinks; only transform / opacity move, so the layout never jumps and the dock still takes clicks while it slides.
+// During a skill, the field plates leave only their health visible.
 .adventure-ui__battle {
-  // The team stays (its health falls while the enemies answer); only the commands leave.
-  &.is-dock-hidden { .adventure-ui__cmd, .adventure-ui__attack { opacity: 0; transform: translateY(150%); pointer-events: none; } }
   .adventure-ui__plate { transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease; }
   &.is-coming .adventure-ui__plate { animation: adventure-plate-in 0.36s ease-out var(--come, 0ms) both; }
   // Only the health is left of a plate: no card behind it.
   &.is-plates-hp-only .adventure-ui__plate { background: transparent; border-color: transparent; box-shadow: none; }
   &.is-plates-hp-only .adventure-ui__plate-hp .adventure-ui__meter { background: rgba(38, 24, 40, 0.72); box-shadow: 0 0 0 2px rgba(255, 246, 226, 0.85), 0 2px 5px 1px rgba(20, 10, 30, 0.45); }
   &.is-plates-hp-only { .adventure-ui__plate-name, .adventure-ui__plate-foot, .adventure-ui__intent { opacity: 0; } }
-  &.is-hud-moving.is-dock-hidden { .adventure-ui__cmd, .adventure-ui__attack { animation: adventure-dock-out 0.22s ease-in both; } }
-  &.is-hud-moving:not(.is-dock-hidden) { .adventure-ui__cmd:not(.is-aiming), .adventure-ui__attack { animation: adventure-dock-in 0.22s ease-out both; } }
   &.is-hud-moving.is-plates-hp-only { .adventure-ui__plate-name, .adventure-ui__plate-foot { animation: adventure-plate-out 0.18s ease-in both; } }
 }
-@keyframes adventure-dock-out { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(150%); } }
-@keyframes adventure-dock-in { from { opacity: 0; transform: translateY(150%); } to { opacity: 1; transform: translateY(0); } }
 @keyframes adventure-plate-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes adventure-plate-out { from { opacity: 1; } to { opacity: 0; } }
 

@@ -1,19 +1,18 @@
 // The battle screen (spec §15.4–15.5, §17; adventure-big-update-1): the zone's painting behind, our team on the left facing right and the
 // enemies on the right facing left, each with a small nameplate. The top row holds the turn bar in the middle (the one acting slides into
 // the lit slot at its head) and the tools (Auto, x2, log) on the right. The field ends where the bottom row begins, so nobody ever stands
-// behind a panel: the team on the left (always on: health, MP, Rage, statuses), the commands beside it, with three tabs (main skills, class skills, items) whose list opens only when a tab is clicked, Defend / Flee, and
-// the round Attack button. Choosing an action puts a target marker (a ring with an X) on everything it can reach — one big marker over
+// behind a panel: the team and its meters are on the left of the dock and the six commands hold their slots on the right.
+// Choosing an action puts a target marker (a ring with an X) on everything it can reach — one big marker over
 // a whole side for a skill that hits a side — and the action runs only when a marker is clicked. The last step plays over the field
-// (battleStage.ts draws the magic circles, effects and reactions on a canvas; the numbers and the banner are DOM, battleFxView.ts).
+// (the Phaser stage draws effects and reactions while the DOM displays numbers and meters).
 import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
 import { adventureOf } from '../logic/save/lens';
 import type { Run } from '../logic/state';
 import { FX_MS, bannerEl, stepEffects } from './battleFxView';
 import { type UnitVm, battleVm } from './battleVm';
-import { type ViewCtx, iconOf, roundButton } from './viewKit';
+import { type ViewCtx, roundButton } from './viewKit';
 import { ACTION_ART } from './vmKit';
-import { choose } from './battleCommand';
 import { commands, party } from './battleDock';
 import { sideMarker, turnBar, unitOnField } from './battleField';
 import { sideSpots } from './battleSpots';
@@ -37,7 +36,6 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
   const fxBanner = live ? step.fx.banner : null;
   const actor = vm.units.find((u) => u.id === vm.actor);
   const mine = actor?.side === 'ally';
-  const attack = vm.actions.find((a) => a.kind === 'attack');
   const enemies = vm.units.filter((u) => u.side === 'enemy');
   const allies = vm.units.filter((u) => u.side === 'ally');
   const [allySpots, enemySpots] = [sideSpots('ally', allies), sideSpots('enemy', enemies)];
@@ -47,13 +45,13 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
     live && u.down && step.motion.reactions.some((r) => r.unit === u.id && r.kind === 'ko');
   const aim = state.aim?.action ?? null;
   const sideAim = aim && (aim.aim === 'enemies' || aim.aim === 'allies' || aim.aim === 'all');
-  // The HUD phase (ANIM-010): classes only, so the CSS moves the dock and the plates with transform / opacity.
+  const resolving = step.elapsed < step.motion.total;
   const reduce = !!ctx.world.settings.reduceMotion;
   const now = performance.now();
-  const phase = hudPhase({ resolving: live, ended: !!replay, aiming: !!aim, turn: actor ? (mine ? 'ally' : 'enemy') : null });
+  const phase = hudPhase({ resolving, ended: !!replay, aiming: !!aim, turn: actor ? (mine ? 'ally' : 'enemy') : null });
   const hud = trackHud(phase, now);
   const layout = HUD_LAYOUT[hud.phase];
-  const hudClass = replay ? '' : ` is-hud-${hud.phase} is-dock-${layout.dock} is-plates-${layout.plates}${hudMoving(hud.changedAt, now, reduce) ? ' is-hud-moving' : ''}`;
+  const hudClass = replay ? '' : ` is-hud-${hud.phase} is-plates-${layout.plates}${hudMoving(hud.changedAt, now, reduce) ? ' is-hud-moving' : ''}`;
   // Fighters still on their way in: their health bars come up as they arrive (a fixed delay, so the markup holds still).
   const coming: Record<string, string> = live && step.shown < 0 ? { style: `--come:${Math.round(-step.shown - 420)}ms` } : {};
   return el(
@@ -119,19 +117,7 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
           'div',
           { class: 'adventure-ui__dock' },
           party(vm),
-          commands(vm, ctx, actor),
-          attack && mine && !state.aim
-            ? el(
-                'button',
-                {
-                  class: `adventure-ui__attack${attack.reason ? ' is-off' : ''}`,
-                  attrs: { type: 'button', title: attack.detail },
-                  on: { click: () => choose(attack, vm, ctx) },
-                },
-                iconOf(attack.art, attack.label),
-                el('span', { text: attack.label }),
-              )
-            : el('span', { class: 'adventure-ui__attack-gap' }),
+          commands(vm, ctx, actor, resolving),
         ),
   );
 }

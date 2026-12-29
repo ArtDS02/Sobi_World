@@ -143,7 +143,7 @@ export function strike(rng: Rng, s: BattleState, actor: Combatant, target: Comba
   const raw = ((off * power * rules.defenseK) / (rules.defenseK + def)) * mult * resist * guard * reactionMult * (crit ? rules.critMultiplier : 1) * spread * amp;
   const amount = mult * resist > 0 ? Math.max(1, Math.round(raw)) : 0;
   const { absorbed, toHp } = hurt(target, amount);
-  events.push({ type: 'damage', actor: actor.id, target: target.id, amount, crit, mult, skillId: skill?.id ?? null, absorbed, element });
+  events.push({ type: 'damage', actor: actor.id, target: target.id, amount, crit, mult, skillId: skill?.id ?? null, absorbed, element, hpLost: toHp });
   if (reaction) applyReaction(rng, s, actor, target, reaction, ctx, events);
   gainRage(target, toHp, ctx, events);
   checkPhase(target, ctx, events);

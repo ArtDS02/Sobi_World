@@ -102,7 +102,7 @@ export function perfOf(id: string, p: Readonly<PlayingStep>, t: number, posture:
     const key = `${p.key}:b${b.start}`;
     const into = t - b.cast;
     if (b.pose === 'attack' || b.delivery === 'melee' || b.delivery === 'slam') {
-      return { action: 'attack', alt: altOf(b), key, timing: { t: into, marks: { release: b.release - b.cast, contact: b.impact - b.cast, end: b.end - b.cast } } };
+      return { action: 'attack', alt: b.skillId === null ? ['basic_attack'] : altOf(b), key, timing: { t: into, marks: { release: b.release - b.cast, contact: b.impact - b.cast, end: b.end - b.cast } } };
     }
     if (b.pose === 'cast' || b.pose === 'support' || b.pose === 'ultimate') {
       const end = b.release + Math.min(CAST_SETTLE_MS, Math.max(1, b.end - b.release));

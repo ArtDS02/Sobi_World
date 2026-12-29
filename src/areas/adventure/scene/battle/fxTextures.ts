@@ -11,6 +11,7 @@ export const PILLAR_KEY = 'advfx_pillar';
 /** Marks on the ground (decision 044 ground_decal), seen from the side (flattened when drawn), and the dark spot a falling thing casts. */
 export const decalKey = (kind: 'puddle' | 'scorch' | 'crack' | 'rune' | 'ring') => `advfx_decal_${kind}`;
 export const SHADOW_KEY = 'advfx_shadow';
+export const CONTACT_SHADOW_KEY = 'advfx_contact_shadow';
 /** Clear in the middle, coloured towards the edges: the backdrop's vignette around one unit (bg_tint focus). */
 export const VIGNETTE_KEY = 'advfx_vignette';
 
@@ -190,6 +191,15 @@ export function ensureFxTextures(scene: Phaser.Scene) {
   canvasTexture(scene, SHADOW_KEY, 128, 128, (c) => {
     c.translate(64, 64);
     soft(c, 62, 0.6);
+  });
+  canvasTexture(scene, CONTACT_SHADOW_KEY, 128, 128, (c) => {
+    const grad = c.createRadialGradient(64, 64, 0, 64, 64, 63);
+    grad.addColorStop(0, '#291d25');
+    grad.addColorStop(0.28, '#291d25b0');
+    grad.addColorStop(0.64, '#291d2544');
+    grad.addColorStop(1, '#291d2500');
+    c.fillStyle = grad;
+    c.fillRect(0, 0, 128, 128);
   });
   canvasTexture(scene, decalKey('ring'), 128, 128, (c) => {
     c.translate(64, 64);

@@ -1,5 +1,4 @@
-// The battle's command dock (adventure-big-update-1 §2): the team bottom left, then for the one acting three tabs — the main skills
-// (its line's own and the Ultimate), the class skills, the items — whose list opens only when a tab is clicked, Defend and Flee.
+// The party on the left and the commands on the right share one strip under the field.
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
@@ -11,7 +10,16 @@ import { choose } from './battleCommand';
 import { portrait } from './battleField';
 
 
-/** The team, bottom left: portrait with the level, name and elements, health, MP and Rage, the way to the next level, statuses. */
+function meter(label: string, percent: number, kind: string, value: string, attrs: Record<string, string> = {}, shown = value): HTMLElement {
+  return el(
+    'span',
+    { class: `adventure-ui__team-meter is-${kind.split(' ')[0]}`, attrs },
+    el('b', { class: 'adventure-ui__stat-label', text: label }),
+    el('small', { text: shown }),
+    bar(percent, kind, `${label} ${value}`),
+  );
+}
+
 export function party(vm: BattleVm): HTMLElement {
   return el(
     'div',
@@ -23,30 +31,25 @@ export function party(vm: BattleVm): HTMLElement {
           'div',
           { class: `adventure-ui__teamrow${u.active ? ' is-active' : ''}${u.down ? ' is-down' : ''}` },
           el(
-            'span',
-            { class: 'adventure-ui__teamrow-face' },
-            portrait(u, 'adventure-ui__teamrow-art'),
-            u.level !== null ? el('small', { text: String(u.level), attrs: { title: t(vi.adventure.battle.level, { level: u.level }) } }) : null,
+            'div',
+            { class: 'adventure-ui__teamrow-side' },
+            el(
+              'span',
+              { class: 'adventure-ui__teamrow-face' },
+              portrait(u, 'adventure-ui__teamrow-art'),
+              u.level !== null ? el('small', { text: String(u.level), attrs: { title: t(vi.adventure.battle.level, { level: u.level }) } }) : null,
+            ),
+            statusRow(u.statuses, 4, 'adventure-ui__teamrow-statuses'),
           ),
           el(
             'div',
             { class: 'adventure-ui__teamrow-text' },
             el('b', {}, el('span', { text: u.name, attrs: { title: u.name } }), ...u.elements.map((e) => elementIcon(e))),
-            el(
-              'span',
-              { class: 'adventure-ui__teamrow-hp' },
-              bar(u.hpPercent, 'hp', u.hpText),
-              el('small', { text: u.down ? vi.adventure.explore.down : u.hpText }),
-            ),
-            el(
-              'span',
-              { class: 'adventure-ui__teamrow-sub' },
-              el('i', { attrs: { title: `${u.mpText} MP` } }, bar(u.mpPercent, 'mp', u.mpText)),
-              el('i', { attrs: { title: t(vi.adventure.battle.rage, { percent: u.ragePercent }) } }, bar(u.ragePercent, `rage${u.rageFull ? ' is-full' : ''}`)),
-            ),
+            meter('HP', u.hpPercent, 'hp', u.hpText, { 'data-battle-hp': u.id }, u.down ? vi.adventure.explore.down : u.hpText),
+            meter('MP', u.mpPercent, 'mp', u.mpText),
+            meter(vi.adventure.battle.dock.rage, u.ragePercent, `rage${u.rageFull ? ' is-full' : ''}`, `${u.ragePercent}%`),
             u.expPercent !== null ? el('i', { class: 'adventure-ui__teamrow-exp', attrs: { style: `width:${u.expPercent}%` } }) : null,
           ),
-          statusRow(u.statuses, 4, 'adventure-ui__teamrow-statuses'),
         ),
       ),
   );
@@ -82,95 +85,76 @@ function actionCard(a: BattleActionVm, vm: BattleVm, ctx: ViewCtx): HTMLElement 
   );
 }
 
-const TABS: readonly Exclude<ActionTab, 'basic'>[] = ['main', 'sub', 'item'];
 const TAB_ART: Readonly<Record<Exclude<ActionTab, 'basic'>, string>> = {
   main: ACTION_ART.ultimate,
   sub: ACTION_ART.skill,
   item: 'ui_item_potion_healing',
 };
 
-/** The command dock of the one acting: who it is, the three tabs, Defend and Flee; the open tab's list floats above it. */
-export function commands(vm: BattleVm, ctx: ViewCtx, actor: UnitVm | undefined): HTMLElement {
+/** All six controls keep their slots through targeting and the opponents' turns. */
+export function commands(vm: BattleVm, ctx: ViewCtx, actor: UnitVm | undefined, resolving: boolean): HTMLElement {
   const { state } = ctx;
-  if (state.aim) {
+  const battle = vi.adventure.battle;
+  const aim = resolving ? null : state.aim;
+  const ready = actor?.side === 'ally' && !resolving && !aim;
+  const hint = aim ? t(battle.aimHint, { skill: aim.action.label })
+    : resolving ? battle.dock.resolving
+    : actor?.side === 'ally' ? t(battle.yourTurn, { name: actor.name })
+    : battle.waitingFoes;
+  const basic = (kind: 'attack' | 'guard' | 'flee') => {
+    const action = vm.actions.find((a) => a.kind === kind);
     return el(
-      'div',
-      { class: 'adventure-ui__cmd is-aiming' },
-      el('b', {
-        class: 'adventure-ui__cmd-hint',
-        text: t(vi.adventure.battle.aimHint, { skill: state.aim.action.label }),
-      }),
-      el('button', {
-        class: 'adventure-ui__small',
-        text: vi.adventure.battle.cancel,
-        attrs: { type: 'button' },
-        on: { click: () => ((state.aim = null), ctx.rerender()) },
-      }),
+      'button',
+      {
+        class: `adventure-ui__command is-${kind}`,
+        attrs: { type: 'button', title: action?.reason ?? action?.detail ?? battle[kind], 'aria-label': battle[kind], ...(!ready || !action || action.reason ? { disabled: '' } : {}) },
+        on: { click: () => { if (ready && action) choose(action, vm, ctx); } },
+      },
+      iconOf(ACTION_ART[kind], ''),
+      el('span', { text: battle.dock[kind] }),
     );
-  }
-  if (!actor || actor.side !== 'ally')
-    return el(
-      'div',
-      { class: 'adventure-ui__cmd is-waiting' },
-      el('b', { class: 'adventure-ui__waiting', text: vi.adventure.battle.waitingFoes }),
-    );
-  const one = (kind: BattleActionVm['kind']) => vm.actions.find((a) => a.kind === kind);
-  const small = (a: BattleActionVm | undefined) =>
-    a
-      ? el(
-          'button',
-          {
-            class: 'adventure-ui__small',
-            attrs: {
-              type: 'button',
-              ...(a.reason ? { disabled: '', title: a.reason } : { title: a.detail || a.label }),
-            },
-            on: { click: () => choose(a, vm, ctx) },
-          },
-          iconOf(a.art, a.label),
-          el('span', { text: a.label }),
-        )
-      : null;
+  };
   const listOf = (tab: ActionTab) => vm.actions.filter((a) => a.tab === tab);
-  const open = state.menu && state.menu !== 'basic' ? state.menu : null;
+  const open = ready && state.menu && state.menu !== 'basic' ? state.menu : null;
   const tabButton = (tab: Exclude<ActionTab, 'basic'>) => {
     const list = listOf(tab);
-    const ready = list.filter((a) => a.reason === null).length;
     const on = open === tab;
     return el(
       'button',
       {
-        class: `adventure-ui__tab is-${tab}${on ? ' is-on' : ''}${list.some((a) => a.kind === 'ultimate' && a.reason === null) ? ' is-ult' : ''}`,
-        attrs: { type: 'button', 'aria-pressed': String(on), 'aria-expanded': String(on) },
+        class: `adventure-ui__command is-${tab}${on ? ' is-on' : ''}${ready && list.some((a) => a.kind === 'ultimate' && a.reason === null) ? ' is-ult' : ''}`,
+        attrs: { type: 'button', title: battle.tabs[tab], 'aria-label': battle.tabs[tab], 'aria-expanded': String(on), ...(!ready ? { disabled: '' } : {}) },
         on: { click: () => ((state.menu = on ? null : tab), ctx.rerender()) },
       },
-      iconOf(TAB_ART[tab], vi.adventure.battle.tabs[tab]),
-      el('span', { text: vi.adventure.battle.tabs[tab] }),
-      el('small', { class: 'adventure-ui__tab-count', text: String(ready) }),
+      iconOf(TAB_ART[tab], ''),
+      el('span', { text: tab === 'item' ? battle.items : battle.dock[tab] }),
     );
   };
   const panelList = open ? listOf(open) : [];
   return el(
     'div',
-    { class: 'adventure-ui__cmd' },
+    { class: `adventure-ui__cmd${aim ? ' is-aiming' : ''}` },
     el(
       'div',
       { class: 'adventure-ui__cmd-head' },
-      el('b', { text: t(vi.adventure.battle.yourTurn, { name: actor.name }) }),
-      el('small', { class: 'adventure-ui__cmd-mp', text: `${actor.mpText} MP` }),
+      el('b', { text: hint, attrs: { title: hint } }),
+      aim ? el('button', {
+        class: 'adventure-ui__aim-cancel',
+        text: battle.cancel,
+        attrs: { type: 'button' },
+        on: { click: () => ((state.aim = null), ctx.rerender()) },
+      }) : null,
     ),
     el(
       'div',
-      { class: 'adventure-ui__tabs', attrs: { role: 'tablist' } },
-      ...TABS.map(tabButton),
-      el('span', { class: 'adventure-ui__tabs-gap' }),
-      small(one('guard')),
-      small(one('flee')),
+      { class: 'adventure-ui__commands' },
+      basic('attack'), tabButton('main'), tabButton('sub'),
+      tabButton('item'), basic('guard'), basic('flee'),
     ),
     open
       ? el(
           'div',
-          { class: `adventure-ui__panel is-${open}`, attrs: { role: 'tabpanel' } },
+          { class: `adventure-ui__panel is-${open}`, attrs: { 'aria-label': battle.tabs[open] } },
           el(
             'div',
             { class: 'adventure-ui__panel-head' },

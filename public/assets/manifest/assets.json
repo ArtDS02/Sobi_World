@@ -10968,6 +10968,26 @@
       "asset": "props/combat/adventure/mossling/adv_enemy_mossling_attack_4.webp"
     },
     {
+      "id": "adv_enemy_mossling_attack_inbetween_1",
+      "status": "production",
+      "asset": "props/combat/adventure/mossling/adv_enemy_mossling_attack_inbetween_1.webp"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_inbetween_2",
+      "status": "production",
+      "asset": "props/combat/adventure/mossling/adv_enemy_mossling_attack_inbetween_2.webp"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_inbetween_3",
+      "status": "production",
+      "asset": "props/combat/adventure/mossling/adv_enemy_mossling_attack_inbetween_3.webp"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_inbetween_4",
+      "status": "production",
+      "asset": "props/combat/adventure/mossling/adv_enemy_mossling_attack_inbetween_4.webp"
+    },
+    {
       "id": "adv_enemy_mossling_idle_1",
       "status": "production",
       "asset": "props/combat/adventure/mossling/adv_enemy_mossling_idle_1.webp"
