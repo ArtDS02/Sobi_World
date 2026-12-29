@@ -12,6 +12,7 @@ import { el } from '../../../ui/dom';
 import type { ClassId } from '../logic/config/content';
 import type { ActionTab, BattleActionVm, StatusVm } from './battleVm';
 import type { HudMenu } from './exploreHudMenu';
+import type { BubbleText } from './exploreBubble';
 import { ACTION_ART, classArt, className, elementArt, elementName, skillArt, type AdventureRun, type ButtonVm } from './vmKit';
 
 /** What the screens remember between two renders. */
@@ -73,7 +74,7 @@ export interface ViewCtx {
   /** The key label of a control the Menu names (the player's own binding; null: none). */
   controlKey(control: 'inventory' | 'menu'): string | null;
   /** What the interact key would do now (null: nothing in reach): the bubble over the thing says it. */
-  hudPrompt(p: { key: string; label: string; reason: string | null } | null): void;
+  hudPrompt(p: BubbleText | null): void;
   /** The key bound to "interact" (for the hint). */
   interactKey(): string;
   /** Local time minus UTC (ms): the game day the Rift's rule follows. */

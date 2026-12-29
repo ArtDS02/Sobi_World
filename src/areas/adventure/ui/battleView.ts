@@ -7,6 +7,7 @@
 // (battleStage.ts draws the magic circles, effects and reactions on a canvas; the numbers and the banner are DOM, battleFxView.ts).
 import { vi } from '../../../i18n/vi';
 import { el } from '../../../ui/dom';
+import { foeTextNodes } from '../../../ui/foeText';
 import { adventureOf } from '../logic/save/lens';
 import type { Run } from '../logic/state';
 import { FX_MS, bannerEl, stepEffects } from './battleFxView';
@@ -35,6 +36,7 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
     return b ? { delay: Math.round(b.thinkAt - step.shown), ms: b.thinkMs } : null;
   };
   const fxBanner = live ? step.fx.banner : null;
+  const bannerUnit = fxBanner ? vm.units.find((u) => u.id === fxBanner.unit) : undefined;
   const actor = vm.units.find((u) => u.id === vm.actor);
   const mine = actor?.side === 'ally';
   const attack = vm.actions.find((a) => a.kind === 'attack');
@@ -104,13 +106,13 @@ export function renderBattle(ctx: ViewCtx, replay?: Run): HTMLElement {
         : null,
     ),
     fxBanner
-      ? bannerEl(fxBanner, vm.units.find((u) => u.id === fxBanner.unit)?.art ?? null, step.shown)
+      ? bannerEl(fxBanner, bannerUnit, step.shown)
       : null,
     state.log && !replay
       ? el(
           'ol',
           { class: 'adventure-ui__log', attrs: { 'aria-live': 'polite' } },
-          ...vm.log.slice(-40).reverse().map((line) => el('li', { text: line })),
+          ...vm.log.slice(-40).reverse().map((line) => el('li', {}, ...foeTextNodes(line))),
         )
       : null,
     replay

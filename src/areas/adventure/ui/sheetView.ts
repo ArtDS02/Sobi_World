@@ -12,6 +12,7 @@ import type { StatKey } from '../../../systems/combat/types';
 import { EQUIPMENT_SLOTS, type EquipmentSlot } from '../../../systems/equipment';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
+import { foeTextNodes } from '../../../ui/foeText';
 import { equipItem, unequipSlotOf } from '../logic/actions/camp';
 import { changeClass, resetTree, setLoadout, stepNode, useScroll } from '../logic/actions/growth';
 import { EQUIPMENT_DEFS, NODES } from '../logic/config/content';
@@ -99,7 +100,7 @@ function statsPage({ v, w, roster, now, dispatch }: SheetCtx): HTMLElement {
       v.honors.some((h) => h.earned) ? null : el('p', { class: 'adventure-ui__note', text: E.honorNone }),
       el('ul', { class: 'adventure-sheet__honors' }, ...v.honors.map((h) => el('li', { class: `${h.earned ? 'is-earned' : 'is-locked'}${h.shown ? ' is-shown' : ''}`, attrs: { title: h.desc } }, el('b', { text: h.name }), el('small', { text: h.desc })))),
     ),
-    group(E.feats, '', el('ul', { class: 'adventure-sheet__feats' }, ...v.feats.map((line) => el('li', { text: line })))),
+    group(E.feats, '', el('ul', { class: 'adventure-sheet__feats' }, ...v.feats.map((line) => el('li', {}, ...foeTextNodes(line))))),
   );
 }
 

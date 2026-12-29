@@ -3,12 +3,13 @@
 // `patch`); the scene says where the thing is (`SceneReport.marks`, shares of the canvas) and the UI says what it is (the prompt).
 import type { MarkRect, SceneMarks } from '../scene/sceneMarks';
 import { el } from '../../../ui/dom';
+import { setFoeText, type FoeText } from '../../../ui/foeText';
 
 /** What the bubble says: the key cap, the label and, when the key would do nothing, why. */
 export interface BubbleText {
   key: string;
-  label: string;
-  reason: string | null;
+  label: FoeText;
+  reason: FoeText | null;
 }
 
 export interface Frame {
@@ -59,13 +60,14 @@ export function createExploreBubble(layer: HTMLElement, frame: () => Frame): Exp
   const why = el('small');
   const node = el('div', { class: 'adventure-ui__bubble', attrs: { 'aria-hidden': 'true' } }, kbd, label, why);
   layer.append(node);
-  let text: BubbleText | null = null;
+  let textKey = '';
+  let hasPrompt = false;
   let at: SceneMarks['focus'] = null;
   let leader: MarkRect | null = null;
   let count = 0;
 
   const place = () => {
-    const on = !!text && !!at;
+    const on = hasPrompt && !!at;
     node.classList.toggle('is-on', on);
     if (!on || !at) return;
     const f = frame();
@@ -77,14 +79,15 @@ export function createExploreBubble(layer: HTMLElement, frame: () => Frame): Exp
 
   return {
     prompt(p) {
-      const same = !!p && !!text && p.key === text.key && p.label === text.label && p.reason === text.reason;
-      text = p;
-      if (p && !same) {
+      const key = p ? JSON.stringify([p.key, p.label, p.reason]) : '';
+      hasPrompt = p !== null;
+      if (p && key !== textKey) {
         kbd.textContent = p.key;
-        label.textContent = p.label;
-        why.textContent = p.reason ?? '';
+        setFoeText(label, p.label);
+        setFoeText(why, p.reason ?? '');
         node.classList.toggle('is-off', !!p.reason);
       }
+      textKey = key;
       place();
     },
     mark(m) {

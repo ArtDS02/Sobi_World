@@ -1,6 +1,6 @@
 // The marks drawn over a group on the map (decision 045): the Zzz of a sleeping one and the corruption of a strong one, art from batch
 // adventure-15-coast-foes laid over the group's own picture; and its name seen up close.
-import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
+import { FOE_FONT_FAMILY, GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import * as Phaser from 'phaser';
 import { textureKey } from '../../../ui/world/keys';
 
@@ -70,9 +70,11 @@ function glass(scene: Phaser.Scene, x: number, y: number, w: number, h: number, 
 
 /** The name of a group seen up close, on the HUD's dark glass (origin at the bottom centre). Clear until the party comes near: `fadeLabel`. */
 export function foeLabel(scene: Phaser.Scene, name: string, keyOf?: (name: string) => string): Phaser.GameObjects.Container {
-  const text = scene.add.text(0, -15, name, { fontFamily: GAME_FONT_FAMILY, fontSize: '17px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0.5, 0.5);
+  // Measure a tall Vietnamese accent and a long descender so the canvas keeps room for both.
+  const text = scene.add.text(0, -15, name, { fontFamily: FOE_FONT_FAMILY, fontSize: '17px', testString: '\u1eaeg', padding: { x: 3, y: 1 }, color: GLASS.ink }).setOrigin(0.5, 0.5);
   const w = Math.ceil(text.width) + 22;
-  return scene.add.container(0, 0, [glass(scene, -w / 2, -28, w, 26, 12, keyOf), text]).setDepth(99998).setAlpha(0).setVisible(false);
+  const h = Math.max(26, Math.ceil(text.height) + 4);
+  return scene.add.container(0, 0, [glass(scene, -w / 2, -15 - h / 2, w, h, 12, keyOf), text]).setDepth(99998).setAlpha(0).setVisible(false);
 }
 
 /** Time constant (ms) of a name fading in and out. */

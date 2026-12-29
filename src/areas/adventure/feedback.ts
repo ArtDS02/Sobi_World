@@ -5,6 +5,7 @@ import type { ItemId } from '../../core/config/ids';
 import type { AreaVfx, EventBase } from '../../core/events';
 import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
+import { foeTextValue, withFoeNames, type FoeText } from '../../ui/foeText';
 import { quipLine, type QuipTrigger } from './logic/bonds';
 import { AB, AFFIXES, ELEMENT_NAMES, ENEMIES, MAPS, NODES, RIFT, RIFT_RULES, SKILLS, TITLES, ZONES, type LineageId } from './logic/config/content';
 import { isAdventureEvent } from './logic/events';
@@ -12,6 +13,7 @@ import { isAdventureEvent } from './logic/events';
 export interface Presentation {
   sound: AudioKey | null;
   toast: string | null;
+  toastParts?: FoeText;
   /** A one-shot picture played by the Area's scene: the fx art id and the thing it plays on (null: on the party). */
   vfx?: AreaVfx;
 }
@@ -54,7 +56,11 @@ export function adventurePresentation(e: EventBase, origin: 'action' | 'tick' | 
     case 'ADVENTURE_RIFT_STARTED':
       return { sound: 'notify', toast: t(E.riftStarted, { rule: RIFT_RULES[e.ruleId]?.nameVi ?? '' }) };
     case 'ADVENTURE_RIFT_FLOOR':
-      if (e.nightmare && e.first) return { sound: 'birth_fanfare', toast: t(E.nightmare, { name: RIFT.nightmares.find((n) => n.enemy === e.nightmare)?.nameVi ?? ENEMIES[e.nightmare]?.nameVi ?? '', gems: e.gems }) };
+      if (e.nightmare && e.first) {
+        const name = RIFT.nightmares.find((n) => n.enemy === e.nightmare)?.nameVi ?? ENEMIES[e.nightmare]?.nameVi ?? '';
+        const toastParts = withFoeNames((tag) => t(E.nightmare, { name: tag(name), gems: e.gems }));
+        return { sound: 'birth_fanfare', toast: foeTextValue(toastParts), toastParts };
+      }
       return { sound: e.best ? 'birth_fanfare' : 'coin_collect', toast: e.best ? t(E.riftBest, { floor: e.floor }) : t(E.riftFloor, { floor: e.floor, coins: formatInt(e.coins) }) };
     case 'ADVENTURE_FLED':
       return { sound: 'ui_click', toast: T.fled };

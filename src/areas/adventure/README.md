@@ -2,6 +2,8 @@
 
 Area thứ năm. V2 (decision 037, spec `docs/update_spec_sobi_adventure_gameplay_v1.md`): đội tối đa 3 heo / cá (đã lớn, mục đích Phiêu lưu) do **So / Bi dẫn đường** đi bộ bằng phím qua **bản đồ khám phá** (mỗi vùng 3 khu, lưới ô 40 px), chạm nhóm quái thì vào **trận theo lượt Combat V2** (9 nguyên tố Ngũ hành, class + cây kỹ năng, Nộ / Tuyệt kỹ, trạng thái, phản ứng). Rương báu mở 1 lần mỗi save, cổng nguyên tố, cổng dịch chuyển (thắp khi hạ trùm khu), suối, lữ khách, bia lore, đền Guardian. Thua không ai chết: kiệt sức 1 giờ thật (decision 039).
 
+Tên quái và trùm dùng Sobi World Claw trên bản đồ, trong trận, ở sổ kỹ năng và Vết Nứt. Trong câu có tên quái, `ui/foeText.ts` của game chỉ đánh dấu phần tên. Chữ đi kèm dùng Sobi World Display.
+
 Decision 039 (`content/adventure/engagement.json`): **biến thể** của nhóm quái thường theo seed chuyến (Hăng Máu, Bọc Giáp, Nhanh Nhẹn, Ướt Sũng, Nhiễm Umbraflux, Vàng Óng bỏ chạy sau 3 vòng); **thắng nhanh** khi đội đã vượt cấp vùng và mạnh hơn hẳn nhóm (AI hai phe đánh hết trận, nhận 80% thưởng, tắt được trên HUD); **Vết Nứt Umbraflux** (mở sau trùm Tàn Tích: tầng nối tầng, luật đổi theo ngày, trùm Ác Mộng ở tầng 10 / 20 / 30); **cộng hưởng** hai dòng Guardian trong đội; **thành tích + danh hiệu** của từng chiến binh; **câu nói** theo dòng; **mẹo** lần đầu vào mỗi khu; **gợi ý** sau khi thua; số bay / băng phản ứng / cut-in Tuyệt kỹ trong trận.
 
 - `index.ts` — module Area (manifest `content/adventure/area.json`; mở khi Sobi World cấp 8 và Phát triển thế giới ≥ 16). Save slice v5 (`logic/state.ts`; migration v1 → … → v5 ở `logic/migrations.ts`).

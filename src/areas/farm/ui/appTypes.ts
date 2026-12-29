@@ -3,6 +3,7 @@ import type { AssetRegistry } from '../../../core/assets/registry';
 import type { SummaryLine } from '../../../core/area-registry/registry';
 import type { GameEvent } from '../logic/events';
 import type { PanelId } from '../../../ui/components/popup';
+import type { FoeText } from '../../../ui/foeText';
 import type { FileDialogs } from '../../../core/save/port';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import type { DisplayChoice } from '../../../ui/components/displaySettings';
@@ -119,7 +120,7 @@ export interface MountedApp {
   /** A panel or dialog covers the world (the character stands still then). */
   isModalOpen: () => boolean;
   /** The DOM toast host; only the FeedbackDirector calls it (§11.3). */
-  toast: (message: string) => void;
+  toast: (message: string, parts?: FoeText) => void;
   /** §9.5 away summary; only the FeedbackDirector calls it, for a long catch-up. */
   showAway: (events: GameEvent[], awayMs: number) => void;
   dispose: () => void;
