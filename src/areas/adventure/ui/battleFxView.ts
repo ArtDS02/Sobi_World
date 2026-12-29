@@ -5,6 +5,7 @@ import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
 import type { BattleEvent } from '../../../systems/combat/types';
 import { healthTimeline, type HealthTimeline } from './battleHp';
+import type { UnitVm } from './battleVm';
 import { stepFx, type BannerVm, type FloaterVm, type StepFx } from './battleFloaters';
 import { stepMotion, type StepMotion } from './battleMotion';
 import { iconOf } from './viewKit';
@@ -81,11 +82,15 @@ export function stepRemaining(): number {
 export const floaterEl = (f: FloaterVm, elapsed: number) =>
   el('span', { class: `adventure-ui__float is-${f.tone}`, text: f.text, attrs: { style: `--fx-delay:${Math.round(f.at + f.index * 140 - elapsed)}ms;--fx-drift:${f.tone === 'heal' ? 0 : (f.index % 2 === 0 ? 1 : -1) * (10 + f.index * 6)}px`, 'aria-hidden': 'true' } });
 
-export function bannerEl(b: BannerVm, portraitArt: string | null, elapsed: number): HTMLElement {
+export function bannerEl(b: BannerVm, unit: Pick<UnitVm, 'art' | 'name' | 'side'> | undefined, elapsed: number): HTMLElement {
+  const name = unit?.side === 'enemy' ? unit.name : '';
+  const sub = name && b.sub?.startsWith(name)
+    ? el('small', {}, el('span', { class: 'foe-name', text: name }), b.sub.slice(name.length))
+    : b.sub ? el('small', { text: b.sub }) : null;
   return el(
     'div',
     { class: `adventure-ui__fxbanner is-${b.kind}`, attrs: { style: `--fx-delay:${Math.round(b.at - elapsed)}ms`, role: 'status' } },
-    b.kind === 'ultimate' && portraitArt ? art(portraitArt, 'adventure-ui__fxbanner-portrait', b.sub ?? '') : iconOf(b.art, b.title, 'adventure-ui__fxbanner-icon'),
-    el('span', { class: 'adventure-ui__fxbanner-text' }, el('b', { text: b.title }), b.sub ? el('small', { text: b.sub }) : null),
+    b.kind === 'ultimate' && unit?.art ? art(unit.art, 'adventure-ui__fxbanner-portrait', b.sub ?? '') : iconOf(b.art, b.title, 'adventure-ui__fxbanner-icon'),
+    el('span', { class: 'adventure-ui__fxbanner-text' }, el('b', { text: b.title }), sub),
   );
 }

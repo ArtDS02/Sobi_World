@@ -4,6 +4,7 @@ import type { RosterEntry } from '../../../core/area-registry/registry';
 import type { WorldSave } from '../../../core/save/world';
 import { formatDateTime, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
+import { withFoeNames, type FoeText } from '../../../ui/foeText';
 import { AB, ENEMIES, ENEMY_LIST, ENEMY_ZONE, RIFT, RIFT_RULES, SKILLS, ZONES } from '../logic/config/content';
 import { startRift } from '../logic/actions/rift';
 import { nightmareAt, riftDay, riftOpen, ruleOfDay } from '../logic/rift';
@@ -62,7 +63,7 @@ export interface RiftVm {
   title: string;
   cleared: string;
   rule: { name: string; desc: string };
-  next: { label: string; nightmare: string | null; reason: string | null };
+  next: { label: string; nightmare: FoeText | null; reason: string | null };
   hint: string;
   record: string;
   /** D4: the local scoreboard of finished trips, best floor first (newest first among equals). */
@@ -83,7 +84,7 @@ export function riftVm(world: WorldSave, run: Run): RiftVm | null {
     rule: { name: rule?.nameVi ?? '', desc: rule?.descVi ?? '' },
     next: {
       label: t(vi.adventure.engage.rift.next, { floor }),
-      nightmare: nightmare ? t(vi.adventure.engage.rift.nightmare, { floor, name: nightmare.nameVi || (ENEMIES[nightmare.enemy]?.nameVi ?? '') }) : null,
+      nightmare: nightmare ? withFoeNames((tag) => t(vi.adventure.engage.rift.nightmare, { floor, name: tag(nightmare.nameVi || (ENEMIES[nightmare.enemy]?.nameVi ?? '')) })) : null,
       reason: standing ? null : vi.adventure.engage.rift.teamDown,
     },
     hint: t(vi.adventure.engage.rift.hint, { pct: pct(RIFT.restPct), every: RIFT.chestEvery }),

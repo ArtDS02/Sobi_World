@@ -7,6 +7,7 @@ import { techBonus } from '../../../core/config/tech';
 import type { WorldSave } from '../../../core/save/world';
 import { formatDuration, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
+import { withFoeNames, type FoeText } from '../../../ui/foeText';
 import type { Element, SkillSlot, StatKey, Stats } from '../../../systems/combat/types';
 import { EQUIPMENT_SLOTS, type EquipmentSlot } from '../../../systems/equipment';
 import { fighterOf } from '../logic/actions/camp';
@@ -178,7 +179,7 @@ export interface SheetVm {
   temple: { blocked: string | null; classes: (ButtonVm & { classId: ClassId })[]; reset: ButtonVm };
   /** Its titles (earned ones first, the shown one marked) and its memories (decision 039 §4). */
   honors: { id: string; name: string; desc: string; earned: boolean; shown: boolean }[];
-  feats: string[];
+  feats: FoeText[];
 }
 
 /** Every title with whether the fighter holds it; the earned ones first (highest rank first), then the rest by rank. */
@@ -191,11 +192,12 @@ export function honorsOf(f: Pick<Fighter, 'feats' | 'bossClears'>): SheetVm['hon
 }
 
 /** Its memories in words: battles won, strongest hit, Ultimates, deepest Rift floor, Nightmares purified. */
-export function featLines(f: Pick<Fighter, 'feats'>): string[] {
+export function featLines(f: Pick<Fighter, 'feats'>): FoeText[] {
   const S = vi.adventure.engage.sheet;
-  const lines = [t(S.battles, { n: formatInt(f.feats.battles) }), t(S.bestHit, { n: formatInt(f.feats.bestHit) }), t(S.ultimates, { n: formatInt(f.feats.ultimates) })];
+  const lines: FoeText[] = [t(S.battles, { n: formatInt(f.feats.battles) }), t(S.bestHit, { n: formatInt(f.feats.bestHit) }), t(S.ultimates, { n: formatInt(f.feats.ultimates) })];
   if (f.feats.rift > 0) lines.push(t(S.rift, { n: f.feats.rift }));
-  if (f.feats.nightmares.length > 0) lines.push(t(S.nightmares, { names: f.feats.nightmares.map((id) => RIFT.nightmares.find((n) => n.enemy === id)?.nameVi ?? id).join(', ') }));
+  if (f.feats.nightmares.length > 0) lines.push(withFoeNames((tag) =>
+    t(S.nightmares, { names: f.feats.nightmares.map((id) => tag(RIFT.nightmares.find((n) => n.enemy === id)?.nameVi ?? id)).join(', ') })));
   return lines;
 }
 

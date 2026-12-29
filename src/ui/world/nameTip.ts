@@ -1,9 +1,10 @@
 // The name bubble over a hovered building (shared by the Garden and the Cloud scenes, ui-update-01 U3): a cream pill with a wooden
 // rim, centred over the top of the thing. It appears and goes at once, so it has no motion to reduce.
+import { GAME_FONT_FAMILY } from '../gameFont';
 import type * as Phaser from 'phaser';
 import type { Plate } from './env/envKit';
 
-export const NAME_TIP = { fontPx: 22, padX: 12, padY: 5, gap: 10, background: 0xfff6e6, border: 0x8a5a2b, color: '#6b4423', fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif' } as const;
+export const NAME_TIP = { fontPx: 22, padX: 12, padY: 5, gap: 10, background: 0xfff6e6, border: 0x8a5a2b, color: '#6b4423', fontFamily: GAME_FONT_FAMILY } as const;
 
 export class NameTip {
   private readonly box: Phaser.GameObjects.Graphics;

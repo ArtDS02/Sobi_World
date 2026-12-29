@@ -2,6 +2,7 @@
 // written in the band, the rest darkened. Each style moves differently so the twelve Ultimates do not open the same way: `slash` a slanted
 // band across, `bars` two bands from opposite sides, `rise` a column climbing from the ground, `ring` a ring opening out of the user
 // (an edge and a faint fill, so the stage stays visible through it).
+import { GAME_FONT_FAMILY } from '../../../../ui/gameFont';
 import * as Phaser from 'phaser';
 import type { CUTIN_STYLES } from '../../../../../content/schemas/adventure/battleScript';
 import { AIR_DEPTH } from './fxBursts';
@@ -32,9 +33,9 @@ export function playCutin(scene: Phaser.Scene, add: AddTimed, a: FxAnchor, color
     const h = H * 0.42;
     face.setDisplaySize(h * (face.width / Math.max(1, face.height)), h).setFlipX(a.side === 'enemy');
   }
-  // The skill's name in the Baloo face of the DOM (it is already loaded), white with a dark edge so it reads on any band colour.
+  // The skill's name in the same font as the HUD, white with a dark edge so it reads on any band colour.
   const name = title
-    ? scene.add.text(W / 2, H * 0.72, title, { fontFamily: "'Baloo 2', sans-serif", fontSize: `${Math.round(H * 0.085)}px`, fontStyle: 'bold', color: '#ffffff', stroke: '#1a1030', strokeThickness: Math.max(4, Math.round(H * 0.012)), align: 'center', wordWrap: { width: W * 0.8 } }).setOrigin(0.5).setDepth(CUTIN_DEPTH + 3).setAlpha(0)
+    ? scene.add.text(W / 2, H * 0.72, title, { fontFamily: GAME_FONT_FAMILY, fontSize: `${Math.round(H * 0.085)}px`, fontStyle: 'bold', color: '#ffffff', stroke: '#1a1030', strokeThickness: Math.max(4, Math.round(H * 0.012)), align: 'center', wordWrap: { width: W * 0.8 } }).setOrigin(0.5).setDepth(CUTIN_DEPTH + 3).setAlpha(0)
     : null;
   if (name) made.push(name);
   const dir = a.side === 'ally' ? 1 : -1;

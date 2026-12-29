@@ -1,6 +1,5 @@
 import { trialMap } from '../areas/adventure/logic/config/reviewScope';
-import '@fontsource/baloo-2/500.css';
-import '@fontsource/baloo-2/700.css';
+import { FOE_FONT_FAMILY, GAME_FONT_FAMILY } from '../ui/gameFont';
 import type { Clock } from '../core/clock';
 import type { DayPhase } from '../core/config/dayNight';
 import type { SeasonId } from '../core/config/seasons';
@@ -53,8 +52,11 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   const assets = await loadAssetRegistry();
   if (!assets.ok) return loading.showError(renderManifestError(assets.message));
   loading.art(assets.registry.url('bg_loading_world'));
-  // The farm canvas draws text with Baloo 2: have it (bundled, never fetched online) before Phaser.
-  await document.fonts.load('700 20px "Baloo 2"', 'Ủn Ỉn Cấp vàng').catch(() => []);
+  // Phaser measures text as soon as it is created, so wait for the bundled face first.
+  await Promise.all([
+    document.fonts.load(`700 20px ${GAME_FONT_FAMILY}`, 'Ủn Ỉn Cấp vàng').catch(() => []),
+    document.fonts.load(`20px ${FOE_FONT_FAMILY}`).catch(() => []),
+  ]);
   let clock: Clock = realClock;
   const opts: AppOptions = {};
   let skip: ((ms: number) => void) | null = null;

@@ -106,7 +106,7 @@ function details(e: SkillBookEntry | null, p: SkillProgress): HTMLElement {
   if (!e) return el('aside', { class: 'skill-book__detail is-empty' }, el('p', { text: B().pickHint }));
   const pickEl = elementPickOf(e.element);
   const hidden = isHidden(e, p);
-  const fact = (label: string, value: string) => el('div', { class: 'skill-book__fact' }, el('span', { text: label }), el('b', { text: value }));
+  const fact = (label: string, ...value: (string | HTMLElement)[]) => el('div', { class: 'skill-book__fact' }, el('span', { text: label }), el('b', {}, ...value));
   const homes = hidden ? skillHomes(e.id) : [];
   return el(
     'aside',
@@ -135,7 +135,10 @@ function details(e: SkillBookEntry | null, p: SkillProgress): HTMLElement {
           fact(B().factTarget, e.target),
           fact(B().factCost, e.cost),
           e.group !== 'enemy' && e.origin ? fact(B().factFrom, e.origin) : null,
-          e.users.length > 0 ? fact(B().factUsers, e.users.join(', ')) : null,
+          e.users.length > 0 ? fact(B().factUsers, ...e.users.flatMap((name, index) => [
+            ...(index ? [', '] : []),
+            el('span', { class: 'foe-name', text: name }),
+          ])) : null,
         ),
   );
 }

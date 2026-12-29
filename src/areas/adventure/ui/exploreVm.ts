@@ -5,6 +5,7 @@ import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import type { Element } from '../../../systems/combat/types';
 import { vi } from '../../../i18n/vi';
+import { withFoeNames, type FoeText } from '../../../ui/foeText';
 import { groupEnemies, portalLit } from '../logic/actions/trip';
 import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, type AreaMap } from '../logic/config/content';
 import { keeperOf } from '../logic/keeper';
@@ -29,9 +30,9 @@ export interface MemberBarVm {
 export interface PromptVm {
   thingId: string;
   kind: Thing['kind'] | 'foe';
-  label: string;
+  label: FoeText;
   /** Why Space does nothing here (greyed), or null. */
-  reason: string | null;
+  reason: FoeText | null;
 }
 
 export interface MinimapVm {
@@ -65,7 +66,7 @@ function foePrompt(run: Run, map: AreaMap, groupId: string): PromptVm | null {
   if (!g) return null;
   const E = vi.adventure.explore;
   const name = ENEMIES[groupEnemies(run.seed, map.id, g)[0] ?? '']?.nameVi ?? '';
-  return { thingId: g.id, kind: 'foe', label: g.disguise === 'chest' ? E.chest : t(E.fight, { name }), reason: null };
+  return { thingId: g.id, kind: 'foe', label: g.disguise === 'chest' ? E.chest : withFoeNames((tag) => t(E.fight, { name: tag(name) })), reason: null };
 }
 
 /** What Space on `thing` would do now, or why not. */
@@ -104,8 +105,8 @@ export function promptFor(world: WorldSave, run: Run, map: AreaMap, thing: Thing
       return { ...base, label: t(E.shrine, { element: elementLabel(map.shrine!.element) }), reason: run.harvested.includes(key) ? E.shrineDone : null };
     case 'portal': {
       const keeper = keeperOf(map);
-      const name = (keeper && ENEMIES[groupEnemies(run.seed, map.id, keeper)[0] ?? '']?.nameVi) ?? E.foeBoss;
-      return { ...base, label: E.portal, reason: portalLit(world, a, map.id) ? null : t(E.portalOff, { foe: name }) };
+      const name = keeper && ENEMIES[groupEnemies(run.seed, map.id, keeper)[0] ?? '']?.nameVi;
+      return { ...base, label: E.portal, reason: portalLit(world, a, map.id) ? null : withFoeNames((tag) => t(E.portalOff, { foe: name ? tag(name) : E.foeBoss })) };
     }
     case 'exit':
       return { ...base, label: MAPS[map.exits.find((e) => e.id === thing.id)?.to ?? '']?.nameVi ?? '', reason: null };

@@ -4,7 +4,6 @@ Mọi font, âm thanh, thư viện, ảnh không do dự án tự tạo phải c
 
 | Thành phần | Dùng ở | License | Ghi chú |
 |---|---|---|---|
-| `@fontsource/baloo-2` (Baloo 2) | UI | OFL-1.1 | Dùng thương mại được; không bán riêng font; giữ file license khi đóng gói |
 | `phaser` | game | MIT | |
 | `three` (+ `@types/three`, dev) | lớp hiệu ứng 3D của trận (thử nghiệm, decision 059) | MIT | Đóng gói cùng game, không tải CDN |
 | `idb` | lưu trữ | ISC | |
@@ -14,6 +13,6 @@ Mọi font, âm thanh, thư viện, ảnh không do dự án tự tạo phải c
 | SFX `scripts/art/sfx.ts` | âm thanh | Tự tạo | Tổng hợp bằng code |
 | Art trong `public/assets` | game | Tự tạo/AI do chủ dự án | Phải tuân §9: không IP bên thứ ba |
 
-Bản cài kèm `THIRD_PARTY_LICENSES.txt` (tạo bằng `scripts/build/licences.ts`, tự dừng khi có license lạ, tính cả thư viện gián tiếp): Baloo 2 (OFL), eventemitter3, idb, phaser, three, zod.
+Bản cài kèm `THIRD_PARTY_LICENSES.txt` (tạo bằng `scripts/build/licences.ts`, tự dừng khi có license lạ, tính cả thư viện gián tiếp): eventemitter3, idb, phaser, three, zod.
 
 TODO chủ dự án: tra cứu nhãn hiệu "Sobi World".

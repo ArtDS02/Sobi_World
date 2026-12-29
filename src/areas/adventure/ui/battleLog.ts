@@ -2,8 +2,17 @@
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import type { BattleEvent } from '../../../systems/combat/types';
+import { withFoeNames } from '../../../ui/foeText';
 import { COMBAT_CONTEXT, REACTIONS, SKILLS } from '../logic/config/content';
 import { statusName } from './vmKit';
+
+export function foeLogLines(events: readonly { type: string }[], units: readonly { id: string; side: string; name: string }[]) {
+  const byId = new Map(units.map((unit) => [unit.id, unit]));
+  return events.map((event) => withFoeNames((tag) => logLine(event as BattleEvent, (id) => {
+    const unit = byId.get(id);
+    return unit?.side === 'enemy' ? tag(unit.name) : unit?.name ?? id;
+  }))).filter((line) => line !== null);
+}
 
 /** A line of the battle log in words. */
 export function logLine(e: BattleEvent, nameOf: (id: string) => string): string | null {

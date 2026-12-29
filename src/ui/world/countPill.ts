@@ -1,12 +1,12 @@
 // The round counter over a building of a scene (potions ready, water waiting): a white-rimmed pill and its text. Shared by the Cloud
 // and the Garden.
+import { GAME_FONT_FAMILY } from '../gameFont';
 import type * as Phaser from 'phaser';
 import type { Plate } from './env/envKit';
 
 const RIM = 3;
 const HEIGHT = 40;
 const MIN_WIDTH = 44;
-const FONT = '"Baloo 2", system-ui, "Segoe UI", sans-serif';
 
 export class CountPill {
   private readonly box: Phaser.GameObjects.Graphics;
@@ -14,7 +14,7 @@ export class CountPill {
 
   constructor(scene: Phaser.Scene, depth: number, look: { fontPx: number; color: string }) {
     this.box = scene.add.graphics().setDepth(depth).setVisible(false);
-    this.text = scene.add.text(0, 0, '', { fontFamily: FONT, fontSize: `${look.fontPx}px`, fontStyle: 'bold', color: look.color }).setOrigin(0.5).setDepth(depth + 1).setVisible(false);
+    this.text = scene.add.text(0, 0, '', { fontFamily: GAME_FONT_FAMILY, fontSize: `${look.fontPx}px`, fontStyle: 'bold', color: look.color }).setOrigin(0.5).setDepth(depth + 1).setVisible(false);
   }
 
   /** Shows `text` on `fill` (hidden when empty). */

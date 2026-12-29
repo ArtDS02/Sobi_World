@@ -1,3 +1,4 @@
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import type { CropStage } from '../logic/art';
 import { PLOTS_PER_ZONE, ZONE_COUNT, type BuildingId } from '../logic/config/content';
 import type { PlotView } from '../logic/derived';
@@ -158,7 +159,7 @@ export const GARDEN_VIEW = {
   unbuiltTint: 0x8c8c8c,
   label: {
     fontPx: 24,
-    fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
+    fontFamily: GAME_FONT_FAMILY,
     color: '#7a4f2a',
   },
   badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x4aa86b },

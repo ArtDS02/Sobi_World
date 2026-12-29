@@ -14,12 +14,13 @@ import { tapSound } from '../audio/tapSound';
 import { feedbackPlan } from './feedbackPlan';
 import { FEEDBACK_TABLE, REJECT_ROW } from './feedbackTable';
 import { toastText } from './toastText';
+import type { FoeText } from '../../../../ui/foeText';
 
 export interface FeedbackDeps {
   store: Pick<FarmStore, 'getSnapshot' | 'subscribe' | 'onEvents' | 'onReject'>;
   effects: () => FarmEffects;
   audio: AudioPort;
-  toast: (message: string) => void;
+  toast: (message: string, parts?: FoeText) => void;
   /** Settings → screen shake; absent = on. */
   shake?: () => boolean;
   /** A catch-up of SAVE.AWAY_SUMMARY_MIN_MS or more: one summary instead of toasts (§9.5). */
@@ -28,7 +29,7 @@ export interface FeedbackDeps {
    * Feedback of events that are not the farm's (an Area's own events, the world's): the Area gives their sound and
    * toast text; null = nothing to show. Still the one place that turns events into presentation.
    */
-  other?: (event: EventBase, origin: 'action' | 'tick' | 'catchup') => { sound: AudioKey | null; toast: string | null; vfx?: AreaVfx } | null;
+  other?: (event: EventBase, origin: 'action' | 'tick' | 'catchup') => { sound: AudioKey | null; toast: string | null; toastParts?: FoeText; vfx?: AreaVfx } | null;
   /** Plays an Area's one-shot picture on its scene (a still fade when motion is reduced). */
   areaVfx?: (vfx: AreaVfx, reduceMotion: boolean) => void;
 }
@@ -67,7 +68,7 @@ export function createFeedbackDirector(deps: FeedbackDeps): FeedbackDirector {
         const extra = deps.other?.(event, origin);
         if (extra?.vfx) deps.areaVfx?.(extra.vfx, reduceMotion);
         if (extra?.sound) deps.audio.play(extra.sound);
-        if (extra?.toast) deps.toast(extra.toast);
+        if (extra?.toast) deps.toast(extra.toast, extra.toastParts);
         continue;
       }
       const plan = feedbackPlan(event, origin, reduceMotion, deps.shake?.() ?? true);

@@ -1,3 +1,4 @@
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import { CLOUD_PLOT_ART, type FlowerStage } from '../logic/art';
 import type { PlotView } from '../logic/derived';
 import { PLOTS_PER_TIER } from '../logic/config/content';
@@ -102,7 +103,7 @@ export const CLOUD_VIEW = {
   harvestFly: { to: { x: 1450, y: 36 }, icon: 64, textPx: 30, color: '#ffffff', stroke: '#4a4a8a' },
   label: {
     fontPx: 30,
-    fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
+    fontFamily: GAME_FONT_FAMILY,
     color: '#fff8e6',
     stroke: '#7a4a24',
     strokePx: 6,

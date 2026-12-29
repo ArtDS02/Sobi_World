@@ -8,7 +8,7 @@ import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { canAct, current, elementMultiplier, find, hasStatus, hitCategory, skillElement, skillMpCost, stat, ultimateReady } from '../../../systems/combat';
-import type { BattleAction, BattleEvent, BattleState, Category, Combatant, Element, StatusId } from '../../../systems/combat/types';
+import type { BattleAction, BattleState, Category, Combatant, Element, StatusId } from '../../../systems/combat/types';
 import { battleAffix } from '../logic/actions/battle';
 import { titleOf } from '../logic/bonds';
 import { BATTLE_ITEMS, COMBAT_CONTEXT, ENEMIES, MAPS, REACTIONS, SKILLS } from '../logic/config/content';
@@ -17,7 +17,8 @@ import { expShare } from '../logic/fighters';
 import { corruptionOfTags, foeClass, type FoeClass } from '../logic/foes';
 import { unitRank } from '../logic/foeSizes';
 import { escapeIn } from './battleFloaters';
-import { logLine } from './battleLog';
+import { foeLogLines, logLine } from './battleLog';
+import type { FoeText } from '../../../ui/foeText';
 import type { Run } from '../logic/state';
 import type { ClassId } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
@@ -108,7 +109,7 @@ export interface BattleVm {
   order: { id: string; name: string; art: string; side: 'ally' | 'enemy'; next: boolean }[];
   actor: string | null;
   actions: BattleActionVm[];
-  log: string[];
+  log: FoeText[];
   /** The Rift floor being fought, or null on a zone trip. */
   riftFloor: number | null;
   /** The variant the enemies wear, and the rounds left before a golden group runs away. */
@@ -276,7 +277,6 @@ export function battleVm(world: WorldSave, run: Run): BattleVm | null {
   const groupKind = run.rift ? 'normal' : foughtKind(run);
   const units = battle.combatants.map((c) => unitVm(battle, c, cur?.id ?? null, allies.get(c.id), groupKind, c === battle.combatants.find((x) => x.side === 'enemy'), !run.rift && !!run.fighting));
   const artOf = new Map(units.map((u) => [u.id, u.art]));
-  const nameOf = (id: string) => battle.combatants.find((c) => c.id === id)?.name ?? id;
   const alive = battle.combatants.filter((c) => c.hp > 0);
   const nextRound = [...alive].sort((a, b) => stat(b, 'spd', COMBAT_CONTEXT) - stat(a, 'spd', COMBAT_CONTEXT));
   const order = [
@@ -289,7 +289,7 @@ export function battleVm(world: WorldSave, run: Run): BattleVm | null {
     order,
     actor: cur?.id ?? null,
     actions: cur && cur.side === 'ally' ? actionsOf(world, battle, cur) : [],
-    log: run.log.map((e) => logLine(e as BattleEvent, nameOf)).filter((l): l is string => l !== null),
+    log: foeLogLines(run.log, battle.combatants),
     riftFloor: run.rift ? run.rift.floor + 1 : null,
     affix: affix ? { name: affix.nameVi, art: affix.art } : null,
     escapeIn: escapeIn(battle, affix?.escapeAfterRounds ?? null),

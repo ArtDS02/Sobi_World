@@ -39,7 +39,7 @@ export function plate(u: UnitVm, think: { delay: number; ms: number } | null = n
       { class: 'adventure-ui__plate-name' },
       u.badge ? iconOf(u.badge.art, u.badge.name, 'adv-icon--foe') : null,
       ...(foe ? u.elements.map((e) => elementIcon(e)) : []),
-      el('b', { text: u.name, attrs: { title: u.name } }),
+      el('b', { class: foe ? 'foe-name' : undefined, text: u.name, attrs: { title: u.name } }),
       u.guarding ? iconOf(ACTION_ART.guard, vi.adventure.battle.guard, 'is-guard') : null,
     ),
     el('span', { class: 'adventure-ui__plate-hp', attrs: { 'data-battle-hp': u.id, 'data-unit-name': u.name } }, bar(u.hpPercent, 'hp', u.hpText), el('small', { text: u.hpText })),

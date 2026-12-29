@@ -433,7 +433,7 @@ $sb-ranks: (
     padding-top: $sp-2;
     border-top: 1.5px dashed $pu-line;
 
-    span { font-size: 0.8rem; font-weight: 700; color: $pu-ink-soft; }
+    > span { font-size: 0.8rem; font-weight: 700; color: $pu-ink-soft; }
     b { font-size: 0.875rem; font-weight: 700; line-height: 1.35; color: $pu-ink; }
   }
 }

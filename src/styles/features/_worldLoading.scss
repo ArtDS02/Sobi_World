@@ -1,3 +1,5 @@
+@use '../core/tokens' as *;
+
 #app[inert]:not(.is-under-film) { visibility: hidden; } // under a film the game stays in sight while the mist closes over it
 
 .world-loading {
@@ -12,7 +14,6 @@
   padding: 32px 0 0 clamp(24px, 6.5vw, 145px);
   background: #263c50;
   color: #fff4df;
-  font-family: 'Segoe UI', sans-serif;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -45,7 +46,7 @@
   &__content { width: min(440px, 34vw); }
   &__title {
     margin: 0;
-    font: 700 clamp(40px, 6.5vw, 118px) / .87 Georgia, serif;
+    font: 700 clamp(40px, 6.5vw, 118px) / .95 $ff-base;
     letter-spacing: -.065em;
     text-shadow: 0 3px 18px #1c2a45af;
     span { display: block; }

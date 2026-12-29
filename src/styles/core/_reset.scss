@@ -1,5 +1,27 @@
 @use 'tokens' as *;
 
+@font-face {
+  font-family: 'Sobi World Display';
+  src: url('../fonts/SobiWorldDisplay.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sobi World Claw';
+  src: url('../fonts/SobiWorldClaw.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.foe-name {
+  font-family: 'Sobi World Claw', $ff-base;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
 *,
 *::before,
 *::after {
@@ -28,9 +50,17 @@ ul {
   list-style: none;
 }
 
-button {
+button,
+input,
+select,
+textarea {
   font: inherit;
   color: inherit;
+}
+
+kbd,
+pre {
+  font-family: inherit;
 }
 
 html,

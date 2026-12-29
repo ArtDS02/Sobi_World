@@ -7,7 +7,7 @@ import { vi } from '../../../i18n/vi';
 import { exitSide } from '../logic/keeper';
 import { distanceToThing } from '../logic/maps';
 import { BELL, keepWords, type Area, type Spot } from '../logic/map2d/words';
-import { MAP_FONT } from './foeMarks';
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 import type { AdventureSceneState } from './sceneState';
 
 /** The party comes this close (px) to a way out and its sign shows. */
@@ -51,7 +51,7 @@ export class ExitSigns {
   constructor(private readonly scene: Phaser.Scene, private readonly map: AreaMap, private readonly barred: (exitId: string) => boolean = () => false) {
     this.signs = map.exits.map((exit) => ({
       exit,
-      words: scene.add.text(0, 0, '', { fontFamily: MAP_FONT, fontSize: '15px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#3f2a18c8', padding: { x: 9, y: 4 } }).setOrigin(0.5, 1).setAlpha(0).setVisible(false),
+      words: scene.add.text(0, 0, '', { fontFamily: GAME_FONT_FAMILY, fontSize: '15px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#3f2a18c8', padding: { x: 9, y: 4 } }).setOrigin(0.5, 1).setAlpha(0).setVisible(false),
       mist: [],
       mistK: 0,
     }));

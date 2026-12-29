@@ -6,6 +6,7 @@ import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
 import { el, patch } from '../../../ui/dom';
+import { foeTextNodes } from '../../../ui/foeText';
 import { closeRun, collectLoot } from '../logic/actions/camp';
 import { returnToCamp, seeTip } from '../logic/actions/explore';
 import { riftNext } from '../logic/actions/rift';
@@ -50,7 +51,7 @@ export function drawExplore(host: HTMLElement, ctx: ViewCtx, review: ReviewMinim
   const reuse = !!review;
   const hud = hudVm(ctx.world);
   const hint = () => v.prompt
-        ? el('span', { class: `adventure-explore__prompt${v.prompt.reason ? ' is-off' : ''}` }, iconOf(ACTION_ART.interact, ''), el('kbd', { text: ctx.interactKey() }), el('b', { text: v.prompt.label }), v.prompt.reason ? el('small', { text: v.prompt.reason }) : null)
+        ? el('span', { class: `adventure-explore__prompt${v.prompt.reason ? ' is-off' : ''}` }, iconOf(ACTION_ART.interact, ''), el('kbd', { text: ctx.interactKey() }), el('b', {}, ...foeTextNodes(v.prompt.label)), v.prompt.reason ? el('small', {}, ...foeTextNodes(v.prompt.reason)) : null)
         : shown.keys
           ? el('small', { class: 'adventure-explore__keys', text: t(vi.adventure.explore.keys, { interact: ctx.interactKey() }) })
           : null;
@@ -142,7 +143,7 @@ export function renderRift(ctx: ViewCtx): HTMLElement | null {
     el('p', { class: 'adventure-rift__floor', text: v.cleared }),
     el('p', { class: 'adventure-rift__rule' }, el('b', { text: `${vi.adventure.engage.rift.rule}: ${v.rule.name}` }), el('small', { text: v.rule.desc })),
     el('div', { class: 'adventure-rift__team' }, ...v.team.map(memberBar)),
-    v.next.nightmare ? el('p', { class: 'adventure-rift__nightmare', text: v.next.nightmare }) : null,
+    v.next.nightmare ? el('p', { class: 'adventure-rift__nightmare' }, ...foeTextNodes(v.next.nightmare)) : null,
     el(
       'div',
       { class: 'adventure-rift__go' },

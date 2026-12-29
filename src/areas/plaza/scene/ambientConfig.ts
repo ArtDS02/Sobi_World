@@ -1,5 +1,6 @@
 // The numbers of the plaza's living details (design px, ms, 0..1): clouds, water, the fountain, the portal,
 // butterflies, signs and sparkles. Looks only; where things stand is the layout.
+import { GAME_FONT_FAMILY } from '../../../ui/gameFont';
 export const PLAZA_AMBIENT = {
   clouds: {
     /** Cloud art ids (manifest rows), drifting right and wrapping round. */
@@ -111,7 +112,7 @@ export const PLAZA_AMBIENT = {
     swayDeg: 1.2,
     swayMs: 2200,
     nearBounceDeg: 5,
-    fontFamily: '"Baloo 2", system-ui, "Segoe UI", sans-serif',
+    fontFamily: GAME_FONT_FAMILY,
     color: '#5a3a1c',
     /**
      * Where the writing goes on each sign art: the board's centre (share of the art's height from its top) and width, the
