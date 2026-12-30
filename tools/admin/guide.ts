@@ -46,6 +46,13 @@ const BASE_SECTIONS: GuideSection[] = [
     notes: ['Id đã phát hành không xoá được (save người chơi còn giữ): đặt enabled/active = false nếu file có trường đó.', 'Đổi số không đổi save đang có: giá trị mới áp từ lần game tính tiếp.', 'Chữ tiếng Anh của file content nằm ở content/i18n/en.json (npm run content:i18n liệt kê chữ còn thiếu).'],
   },
   {
+    id: 'tuning', icon: '⇅', title: 'Cân bằng & tiến trình',
+    purpose: 'Chỉnh các con số hay đổi theo mục đích: điều kiện mở khóa và KN từng cấp, giá, phần thưởng, tỉ lệ rơi, công thức. Cột không có ô nhập là số tính ra (lời mỗi giờ, tỉ lệ thật, đáng giá), đổi ngay theo bản nháp.',
+    steps: ['Chọn tab, chọn bảng bên trái, gõ số mới. Khung bên phải liệt kê mọi số đã đổi; ↺ đưa một số về như trong game.', 'Đổi cả bảng: chọn cột, nhập phần trăm. Bảng Cấp Sobi World chọn được khoảng cấp.', 'Mô phỏng 30 ngày: bot chơi với số hiện tại và số nháp, so ngày mở từng khu, cấp và xu.', 'Xem trong game: chọn nơi mở, cấp bắt đầu và số xu của save tạm.', 'Lưu nháp giữ số trong trình duyệt. Áp dụng vào game kiểm tra rồi ghi mọi file cùng lúc. Lịch sử mở lại bản trước thành nháp.'],
+    example: ['Mở Garden sớm hơn: Tiến trình → Mở khu → Garden cấp 2 → Mô phỏng 30 ngày → Xem trong game với cấp bắt đầu 2 → Áp dụng.'],
+    notes: ['Giá bán cao hơn giá mua bị chặn vì người chơi kiếm xu vô hạn.', 'Tăng KN làm save đang chơi tụt cấp hiển thị.', 'Gói nhiều món của Farm chỉnh ở trang Cửa hàng Farm; chữ, hình và dòng mới chỉnh ở Nội dung & cân bằng.', 'docs/GAME_BALANCE.md là bản ghi chuẩn: đổi số xong thì cập nhật file đó.'],
+  },
+  {
     id: 'language', icon: '🌐', title: 'Ngôn ngữ (Việt / Anh)',
     purpose: 'Game có hai ngôn ngữ chọn trong Cài đặt (GĐ13). Chữ giao diện nằm ở src/i18n/vi.ts và src/i18n/en/; chữ trong file content (tên giống heo, NPC, kỹ năng, cá, hoa…) vẫn viết tiếng Việt trong content/*.json và bản tiếng Anh nằm ở content/i18n/en.json, khoá theo đường dẫn của chữ.',
     steps: ['Thêm một mục mới có chữ (giống heo, cá, kỹ năng…) ở Nội dung game hoặc trang riêng như thường.', 'Chạy npm run content:i18n: liệt kê mọi chữ trong content/ chưa có bản tiếng Anh (kèm khoá và chữ Việt).', 'Thêm bản dịch vào content/i18n/en.json theo đúng khoá đó, giữ nguyên các {tham_số}.', 'npm run check phải xanh: bài test “i18n” báo thiếu, thừa hoặc sai tham số.'],
@@ -74,11 +81,11 @@ const BASE_SECTIONS: GuideSection[] = [
     notes: ['Cảnh báo ⚠ 512×512 nghĩa là ảnh lệch chuẩn art — vẫn chạy nhưng nên vẽ lại.'],
   },
   {
-    id: 'layout', icon: '🗺️', title: 'Bố cục nông trại (Layout Editor)',
-    purpose: 'Sắp xếp vật thể trên nông trại 1600×900 bằng kéo thả; lưu vào manifest layout.placements, game vẽ theo data này.',
-    steps: ['Kéo asset từ thư viện bên trái vào khung (hoặc bấm để thêm giữa khung).', 'Kéo vật để di chuyển, kéo chấm góc phải-dưới để đổi cỡ (Shift giữ tỷ lệ khi đã có chiều cao).', 'Bảng thuộc tính bên phải: X/Y, Rộng/Cao, Lớp, Xoay, Lật, Hiện/Khoá, thay asset, hành động khi bấm.', 'Xem trước để ẩn khung chọn; 💾 Lưu layout; tải lại game để thấy.'],
-    example: ['Thêm prop_bush lớp 4 ở góc phải, nhân bản (Ctrl+D) 2 lần, xoay nhẹ, lưu → F5 game.'],
-    notes: ['Chỉ 1 máng ăn và 1 bảng đơn. Lớp 4 được game xếp theo Y cùng heo — nên “Lên/Xuống” chỉ quyết định khi cùng Y.', 'Phím: mũi tên dịch 1px (Shift 10px), Delete xoá, Ctrl+Z/Ctrl+Y hoàn tác/làm lại, Esc bỏ chọn.', '“Về layout mặc định” chỉ thay bản nháp; chưa ghi tới khi Lưu.'],
+    id: 'layout', icon: '🗺️', title: 'Chỉnh bản đồ',
+    purpose: 'Di chuyển đối tượng trong cảnh Sảnh, Farm, Garden, Aquarium, Cloud và từng map Adventure.',
+    steps: ['Chọn đối tượng trên cảnh hoặc trong danh sách. Kéo để di chuyển, hoặc nhập X/Y ở bảng Thuộc tính.', 'Sảnh và Farm có thư viện kéo thả để thêm đạo cụ. Trong Garden và Cloud, kéo một ô để dời cả cụm ô trồng. Aquarium có bố cục riêng cho từng cấp bể.', 'Adventure: chọn map, kéo rương, suối, bia, người lữ hành, điểm tài nguyên hoặc quái theo ô. Mục Kiểm tra bên phải báo ngay chỗ không đặt được; còn lỗi thì chưa áp dụng được.', 'Lưu nháp giữ bản sửa trên trình duyệt. Xem trong game mở một hồ sơ thử tạm thời.', 'Chọn Áp dụng vào game để ghi bố cục. Mở Lịch sử để lấy phiên bản trước thành nháp.'],
+    example: ['Kéo cổng Sảnh, máng ăn Farm hoặc suối mây Cloud, hoàn tác rồi làm lại, sau đó chọn Xem trong game để kiểm tra.'],
+    notes: ['Phím mũi tên dịch 1 px, giữ Shift để dịch 10 px. Ctrl+Z/Ctrl+Y hoàn tác/làm lại. Esc hủy lượt kéo đang thực hiện.', 'Ở Sảnh, vùng bấm đi theo hình của cổng và biển tên; hai vật này kéo riêng.', 'Farm chỉ có một máng ăn và một bảng đơn. Lớp 4 được game xếp theo Y cùng heo.', 'Ở Adventure, phím mũi tên dịch 1 ô, giữ Shift dịch 5 ô. Cổng, lối ra, quái canh lối và trùm giữ chỗ, đổi bằng Map Editor.', 'Bóng dưới chân rương, suối vẽ theo màu nền cũ. Dời sang nền khác màu thì xem lại bằng Xem trong game.'],
   },
   {
     id: 'shop', icon: '🛒', title: 'Cửa hàng / Sản phẩm',

@@ -3,6 +3,8 @@
 // moment so a redraw in the middle resumes them where they were. Also the DOM of the numbers and the banner.
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
+import type { BattleEvent } from '../../../systems/combat/types';
+import { healthTimeline, type HealthTimeline } from './battleHp';
 import type { UnitVm } from './battleVm';
 import { stepFx, type BannerVm, type FloaterVm, type StepFx } from './battleFloaters';
 import { stepMotion, type StepMotion } from './battleMotion';
@@ -20,6 +22,7 @@ export interface PlayingStep {
   at: number;
   fx: StepFx;
   motion: StepMotion;
+  health?: HealthTimeline;
   /** The step opens a battle (its fighters come in first). */
   enter: boolean;
   /** How far into the step it was when it first showed (ms): the numbers and the banner are timed from it, so their markup stays the
@@ -64,6 +67,7 @@ export function stepEffects(
     playing.enter = !!run.battle && first?.type === 'round' && first.round === 1;
     playing.at = now + (playing.enter ? ENTER_MS + (held ? FAR_MS : 0) : 0);
     playing.motion = stepMotion(battle, run.log, fast);
+    playing.health = healthTimeline(battle, run.log as readonly BattleEvent[], playing.motion);
     playing.fx = stepFx(battle, run.log, playing.motion.eventAt);
     playing.shown = Math.round(now - playing.at);
   }

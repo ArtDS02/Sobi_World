@@ -1,54 +1,37 @@
-/* Ủn Ỉn admin dashboard — cute, clean game-admin look. Dev tool: plain CSS, not the game's SCSS. */
+/* Shared Admin palette, based on the map workshop. Game previews render their own colors. */
 :root {
-  /* Sobi World: the lilac of the game's HUD on a warm cream page. The pink names are kept for older pages. */
-  --bg: #f6f3fb;
-  --surface: #ffffff;
-  --surface-2: #f1ecfa;
-  --ink: #2f2940;
-  --muted: #7b738f;
-  --line: #e4ddf1;
-  --brand: #8b6fe0;
-  --brand-strong: #6c4fd1;
-  --brand-soft: #ece5ff;
+  --bg: #121b23;
+  --rail: #141f29;
+  --surface: #1b2732;
+  --surface-2: #22313d;
+  --ink: #eef5fa;
+  --muted: #abbcca;
+  --line: #354857;
+  --brand: #a7e2cf;
+  --brand-strong: #a7e2cf;
+  --brand-soft: #29483f;
+  --on-brand: #102c25;
   --pink: var(--brand);
   --pink-strong: var(--brand-strong);
   --pink-soft: var(--brand-soft);
   --accent: #f29bb8;
-  --ok: #2f9461;
-  --ok-soft: #dff4e8;
-  --warn: #b97710;
-  --warn-soft: #fff0d3;
-  --error: #cf4347;
-  --error-soft: #ffe1df;
-  --new: #5b63d6;
-  --new-soft: #e6e8ff;
+  --ok: #8ed6ab;
+  --ok-soft: #203e32;
+  --warn: #f2cb86;
+  --warn-soft: #4b3b23;
+  --error: #ffadad;
+  --error-soft: #492e36;
+  --on-error: #412027;
+  --new: #b2cdf4;
+  --new-soft: #263e55;
   --r-common: #8f9a96;
   --r-uncommon: #4fa96c;
   --r-rare: #4686db;
   --r-epic: #9b5cdb;
   --r-legendary: #df9b16;
-  --shadow: 0 1px 2px rgba(60, 40, 110, 0.06), 0 6px 18px rgba(80, 55, 150, 0.08);
+  --shadow: none;
   --radius: 16px;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1c1926;
-    --surface: #262233;
-    --surface-2: #302a40;
-    --ink: #efeaf9;
-    --muted: #a99fc0;
-    --line: #3d3551;
-    --brand: #a58cf0;
-    --brand-strong: #8d70ea;
-    --brand-soft: #3a3060;
-    --ok-soft: #1f3d2d;
-    --warn-soft: #463513;
-    --error-soft: #4d2427;
-    --new-soft: #2c2f5e;
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.25);
-    color-scheme: dark;
-  }
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body {
@@ -58,6 +41,7 @@ body {
   font: 14.5px/1.45 'Nunito', 'Segoe UI', system-ui, sans-serif;
 }
 button, input, select, textarea { font: inherit; color: inherit; }
+input:is([type='checkbox'], [type='radio'], [type='range']) { accent-color: var(--brand); }
 a { color: var(--brand-strong); }
 textarea { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 8px 12px; resize: vertical; width: 100%; }
 textarea:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
@@ -70,7 +54,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
 .sidebar {
   position: sticky; top: 0; height: 100vh; padding: 18px 12px; overflow-y: auto;
-  background: var(--surface); border-right: 1px solid var(--line);
+  background: var(--rail); border-right: 1px solid var(--line);
   display: flex; flex-direction: column; gap: 18px;
 }
 .brand { display: flex; align-items: center; gap: 10px; padding: 0 8px; color: inherit; text-decoration: none; }
@@ -84,10 +68,10 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
   color: inherit; text-decoration: none; font-weight: 600;
 }
 .nav__item:hover { background: var(--surface-2); }
-.nav__item.is-active { background: var(--brand-soft); color: var(--brand-strong); }
+.nav__item.is-active { background: var(--brand-soft); color: var(--brand-strong); box-shadow: inset 3px 0 var(--brand); }
 .nav__item .dot-warn { margin-left: auto; }
 .nav__icon { font-size: 18px; }
-.nav__count { margin-left: auto; background: var(--error); color: #fff; border-radius: 9999px; padding: 0 8px; font-size: 12px; }
+.nav__count { margin-left: auto; background: var(--error); color: var(--on-error); border-radius: 9999px; padding: 0 8px; font-size: 12px; }
 .sidebar__foot { margin-top: auto; color: var(--muted); font-size: 12px; padding: 0 8px; }
 .main { min-width: 0; padding: 20px 28px 64px; max-width: 1600px; }
 .header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
@@ -101,7 +85,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 }
 .btn:hover:not(:disabled) { border-color: var(--pink); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-.btn-primary { background: var(--pink-strong); border-color: var(--pink-strong); color: #fff; }
+.btn-primary { background: var(--pink-strong); border-color: var(--pink-strong); color: var(--on-brand); }
 .btn-primary:hover:not(:disabled) { background: var(--pink); }
 .btn-small { min-height: 32px; padding: 4px 12px; font-size: 13px; }
 .icon-btn { border: 0; background: transparent; cursor: pointer; font-size: 18px; padding: 6px; border-radius: 9999px; }
@@ -181,7 +165,7 @@ a.stat:hover { transform: translateY(-2px); border-color: var(--pink-soft); }
 }
 .pig-card__thumb img { width: 100%; height: 100%; object-fit: contain; }
 img.is-missing { visibility: hidden; }
-.ribbon { position: absolute; top: 8px; left: 8px; background: var(--new); color: #fff; font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 9999px; }
+.ribbon { position: absolute; top: 8px; left: 8px; background: var(--new-soft); color: var(--new); font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 9999px; }
 .pig-card__name { font-weight: 800; }
 .pig-card__id { font-size: 11px; color: var(--muted); font-family: ui-monospace, monospace; }
 .pig-card__meta, .pig-card__foot { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
@@ -207,7 +191,7 @@ img.is-missing { visibility: hidden; }
 .preview__stage img { width: 320px; margin-bottom: -50px; transform-origin: 50% 82%; transition: transform 0.2s; }
 .seg { display: inline-flex; margin-top: 10px; background: var(--surface); border-radius: 9999px; padding: 4px; box-shadow: var(--shadow); }
 .seg button { border: 0; background: transparent; border-radius: 9999px; padding: 6px 14px; cursor: pointer; font-weight: 700; }
-.seg .is-on { background: var(--pink-strong); color: #fff; }
+.seg .is-on { background: var(--pink-strong); color: var(--on-brand); }
 .dirs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 14px; }
 .dir { margin: 0; text-align: center; font-size: 12px; font-weight: 700; }
 .dir__img { aspect-ratio: 1; background: var(--surface); border-radius: 12px; display: grid; place-items: center; overflow: hidden; }
@@ -289,9 +273,9 @@ img.is-missing { visibility: hidden; }
 .mapm__acts { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; }
 .mapm__acts .rsel { width: auto; min-width: 104px; }
 .mapm__filter { min-width: 190px; }
-.mapm__status--ok { background: #dff3df; color: #256b2a; }
-.mapm__status--new { background: #e8e1fb; color: #4b2fa0; }
-.mapm__status--warn { background: #fbefd6; color: #8a5a00; }
+.mapm__status--ok { background: var(--ok-soft); color: var(--ok); }
+.mapm__status--new { background: var(--new-soft); color: var(--new); }
+.mapm__status--warn { background: var(--warn-soft); color: var(--warn); }
 .mspawn { display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); gap: 14px; align-items: start; }
 .mspawn__grid canvas { max-width: 100%; cursor: crosshair; image-rendering: pixelated; border-radius: 6px; }
 .mspawn__side { display: grid; gap: 8px; max-height: 70vh; overflow-y: auto; }
@@ -299,7 +283,7 @@ img.is-missing { visibility: hidden; }
 .mspawn__row.is-selected { border-color: #ff2fd0; box-shadow: 0 0 0 1px #ff2fd0; }
 .mexit__grids canvas { max-width: 100%; cursor: crosshair; image-rendering: pixelated; border-radius: 6px; display: block; }
 .mexit__grids canvas[hidden] { display: none; }
-.mexit__hint { position: sticky; top: 0; z-index: 1; margin: 0; padding: 6px 8px; border-radius: 6px; background: #3b2a6b; color: #fff; }
+.mexit__hint { position: sticky; top: 0; z-index: 1; margin: 0; padding: 6px 8px; border-radius: 6px; background: var(--brand-soft); color: var(--ink); }
 .mexit__fields { display: grid; gap: 6px; padding: 8px; border: 1px dashed #ff2fd0; border-radius: 8px; }
 .mexit__fields .toolbar input[type='number'] { width: 64px; }
 /* Mạng map (decision 047). */

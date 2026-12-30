@@ -1,5 +1,3 @@
-// Adventure overlay (§17). The controller reads the store and dispatches actions.
-// The scene handles walking. The app supplies the roster and creature transfers.
 import type { CreatureGift, GiftResult, RosterEntry } from '../../../core/area-registry/registry';
 import { AUDIO_KEYS } from '../../../core/config/assetIds';
 import type { WorldSave } from '../../../core/save/world';
@@ -18,6 +16,7 @@ import { renderHud } from './adventureHud';
 import { createAdventureDialogs } from './adventureDialogs';
 import type { BattleStageState } from '../scene/battle/BattleScene';
 import { playingStep, stepRemaining } from './battleFxView';
+import { battleHealthDisplay } from './battleHp';
 import type { BattleSound, CueSound } from './battlePlan';
 import { measureStage, stageNeeds } from './battleStageVm';
 import { choose } from './battleCommand';
@@ -99,9 +98,9 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   let active = false, busy = false;
   const reduceNow = () => !!world()?.settings.reduceMotion;
   d.host.classList.toggle('has-stage', !!d.stage);
-  let drawn = 0, battleOn = false, hudHidden = false; // hudHidden: the player hid the exploration HUD with the control `dock` (session only, never saved)
+  let drawn = 0, battleOn = false, hudHidden = false, waitingForCommands = false;
   const stageCache = { drawn: -1, size: '', at: 0, units: [] as BattleStageState['units'] };
-  // A script may name any `adv_…` sound (decision 044); only the game's audio keys are played.
+  const paintHealth = battleHealthDisplay(main);
   const audioKeys = new Set<string>(AUDIO_KEYS);
   const stageSound = d.sound ? (key: CueSound) => audioKeys.has(key) && d.sound!(key as AdventureSound) : undefined;
   let lastPos: { x: number; y: number; facing: 'up' | 'down' | 'left' | 'right' } | null = null;
@@ -140,6 +139,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   function render() {
     const w = world();
     if (!w) {
+      waitingForCommands = false;
       patch(hud, null);
       patch(main, null);
       return;
@@ -169,6 +169,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       if (exploring) drawExplore(main, ctx, mini);
       else patch(main, run === null ? renderCamp(ctx) : report ? renderReport(ctx) : rift ? renderRift(ctx) : run.phase === 'battle' ? renderBattle(ctx) : renderDone(ctx));
     }), reduceNow());
+    if (battleOn) paintHealth(playingStep(), drawn);
+    waitingForCommands = battleOn && !report && stepRemaining() > 0;
     if (exploring && run) mini?.sync(main, w, run);
     if (report) playBoard(main, d.sound, reduceNow());
     main.scrollTop = top;
@@ -177,8 +179,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   }
   const off = d.world.subscribe(render); const offDrag = typeof window !== 'undefined' ? dragScroll(d.host) : () => {};
   render();
-
-  /** Auto: when it is an ally's turn the AI chooses for it; the enemies already answered inside the action. */
   function autoStep() {
     if (!state.auto || !active || busy || dialogs.isOpen()) return;
     const w = world();
@@ -187,10 +187,12 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     void dispatch((ww, c) => battleAct(ww, { action: 'auto' }, c));
   }
   let tick = 0;
-  // Auto waits for the step on screen to finish moving (bounded by STEP_MAX_MS), so every action can be read.
   const stop = d.frame?.(() => {
+    if (battleOn && !d.stage) paintHealth(playingStep(), drawn, performance.now() - playingStep().at);
+    const ready = stepRemaining() <= 0;
+    if (waitingForCommands && ready) render();
     tick += 100;
-    if (tick >= (state.fast ? AUTO_MS / 2 : AUTO_MS) && stepRemaining() <= 0) {
+    if (tick >= (state.fast ? AUTO_MS / 2 : AUTO_MS) && ready) {
       tick = 0;
       autoStep();
     }
@@ -224,7 +226,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       const w = exploring();
       if (!w || busy || ways.busy()) return;
       const map = adventureOf(w).run!.mapId;
-      // A portal still asleep does nothing: the prompt already says which boss keeps it.
       if (thingId === map) return void (portalLit(w, adventureOf(w), map) && dialogs.openPortal());
       if (adventureOf(w).loreFound.includes(thingId)) return hudFx.again(); // a stone already read is read again, not refused
       void dispatch((ww, c) => interact(ww, { ...pos, id: thingId }, c));
@@ -237,7 +238,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     },
   };
 
-  /** M toggles the small map; digits pick an action in a battle. */
   const onKey = (ev: Event) => {
     const e = ev as KeyboardEvent;
     if (active) hudFx.poke();
@@ -284,7 +284,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     battleStage: () => {
       if (!active) return null;
       const units = battleOn ? measureStage(main, stageCache, drawn, d.host) : [];
-      return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound, needs: battleOn ? stageNeeds(world(), d.now()) : null, whole: () => mist.whole(true) };
+      return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound, needs: battleOn ? stageNeeds(world(), d.now()) : null, whole: () => mist.whole(true), onClock: (elapsed) => paintHealth(playingStep(), drawn, elapsed) };
     },
     dispose: () => {
       off(); offDrag(); stop?.();

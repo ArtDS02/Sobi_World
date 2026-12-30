@@ -55,6 +55,7 @@ export interface RunResult {
   stats: AdventureStats;
   /** Coins in (+) and out (-) by activity; what no action booked (level rewards, offline) is "other". */
   ledger: Record<string, number>;
+  worldLevel: number;
   coins: number;
   maxCoins: number;
   gems: number;
@@ -187,6 +188,7 @@ export function playFull(kind: StyleId, seed: number, hoursPerDay: number, dayLi
     stalls,
     stats: b.adv,
     ledger: { ...b.ledger, other: b.coins() - startCoins - booked },
+    worldLevel: worldLevelOf(b),
     coins: b.coins(),
     maxCoins,
     gems: b.world.wallet.gems,

@@ -1,6 +1,6 @@
 // Sobi World admin dashboard entry (admin.html, `npm run admin`; decisions A7-1, AD-1, 036). Hash routes:
-// #/ overview · #/users[/<id>] · #/content[/<file>] · #/pigs[?filters] · #/pigs/<ID> | #/pigs/new[?art=pig_x] · #/validation
-// #/breeding · #/products · #/layout · #/seasons · #/daynight · #/adventure · #/adventure-world · #/adventure-network · #/adventure-editor/<mapId> · #/adventure-assets · #/adventure-maps[/<mapId>] · #/diorama-lab · #/combat-db[/<tab>] · #/battle-lab · #/rig-lab · #/plant-lab · #/plot-lab · #/area-layout · #/assets · #/library · #/desktop · #/guide[/<section>]
+// #/ overview · #/users[/<id>] · #/content[/<file>] · #/tuning/<tab>[/<table>] · #/pigs[?filters] · #/pigs/<ID> | #/pigs/new[?art=pig_x] · #/validation
+// #/breeding · #/products · #/maps/<area>[/<tank level> | /<mapId>] (#/layout and #/area-layout lead there) · #/seasons · #/daynight · #/adventure · #/adventure-world · #/adventure-network · #/adventure-editor/<mapId> · #/adventure-assets · #/adventure-maps[/<mapId>] · #/diorama-lab · #/combat-db[/<tab>] · #/battle-lab · #/rig-lab · #/plant-lab · #/plot-lab · #/assets · #/library · #/desktop · #/guide[/<section>]
 import { renderAssets } from './assets';
 import { renderBalance } from './balance';
 import { preloadChecks, problemCount, renderChecks } from './checks';
@@ -17,17 +17,20 @@ import { renderCombatDb } from './combatDb';
 import { renderPlantLab } from './plantLab';
 import { renderFishSwimLab } from './fishSwimLab';
 import { renderPlotLab } from './plotLab';
-import { areaLayoutDirty, renderAreaLayout } from './areaLayout';
+import { adventureDirtyPage, adventureLayoutDirty, renderAdventureLayout } from './adventureLayout';
+import { renderSpotLayout, spotLayoutDirty } from './areaLayout';
 import { renderRigLab } from './rigLab';
 import { breedingDirty, renderBreeding } from './breeding';
 import { contentDirty, renderContent } from './contentPage';
+import { renderTuning, tuningDirty } from './tuning';
 import { renderDayNight } from './dayNight';
 import { renderSeasons } from './seasons';
 import { renderEditor } from './editor';
 import { renderDesktop } from './desktop';
 import { openGuide, renderGuide } from './guide';
 import { esc } from './labels';
-import { layoutDirty, renderLayout } from './layout';
+import { placementLayoutDirty, renderLayout } from './layout';
+import { LAYOUT_AREAS } from './layoutWorkshop';
 import { renderLibrary } from './library';
 import { renderOverview } from './overview';
 import { installRedrawGuard } from './redraw';
@@ -45,16 +48,16 @@ import { renderValidation } from './validation';
 
 type NavItem = readonly [page: string, icon: string, label: string, help: string];
 const NAV: readonly (readonly [group: string | null, items: readonly NavItem[]])[] = [
-  [null, [['', '🏠', 'Tổng quan', 'overview'], ['users', '👤', 'Người chơi', 'users'], ['content', '📚', 'Nội dung game', 'content'], ['balance', '⚖️', 'So sánh cân bằng', 'content']]],
-  ['Sobi Farm', [
+  [null, [['', '⌂', 'Tổng quan', 'overview'], ['maps', '◇', 'Bản đồ', 'layout'], ['content', '▤', 'Nội dung & cân bằng', 'content'], ['tuning', '⇅', 'Cân bằng & tiến trình', 'tuning'],
+    ['daynight', '☼', 'Thế giới', 'daynight'], ['users', '♙', 'Người chơi', 'users'], ['checks', '✓', 'Kiểm tra', 'checks']]],
+  ['Dữ liệu Farm', [
+    ['balance', '⚖️', 'So sánh cân bằng', 'content'],
     ['pigs', '🐷', 'Giống heo', 'pigs'],
     ['validation', '🩺', 'Kiểm tra dữ liệu heo', 'pigs'],
     ['breeding', '🧬', 'Phối giống heo', 'breeding'],
     ['products', '🛒', 'Cửa hàng Farm', 'shop'],
-    ['layout', '🗺️', 'Bố cục cảnh', 'layout'],
-    ['seasons', '🍂', 'Mùa & hiệu ứng', 'seasons'],
   ]],
-  ['Thế giới (dùng chung)', [['daynight', '🌗', 'Ngày / Đêm', 'daynight'], ['area-layout', '📐', 'Bố cục khu', 'layout']]],
+  ['Hiệu ứng thế giới', [['seasons', '🍂', 'Mùa & hiệu ứng', 'seasons']]],
   ['Phiêu lưu', [
     ['combat-db', '📖', 'Dữ liệu chiến đấu', 'combat-db'],
     ['adventure', '⚔️', 'Mô phỏng trận', 'battle-sim'],
@@ -72,9 +75,11 @@ const NAV: readonly (readonly [group: string | null, items: readonly NavItem[]])
   ['Sobi Cloud', [['content/cloud%2Fflowers.json', '🌸', 'Loài hoa', 'content'], ['content/cloud%2Fhybrids.json', '🧪', 'Công thức lai hoa', 'content'], ['content/cloud%2Fbalance.json', '⚙️', 'Cân bằng Cloud', 'content'], ['content/cloud%2Farea.json', '🚪', 'Mở khu Cloud', 'content']]],
   ['Xưởng hoạt họa', [['battle-lab', '✨', 'Animation trận', 'battle-lab'], ['rig-lab', '🦴', 'Rig sinh vật', 'battle-lab'], ['fish-swim-lab', '🐟', 'Cá bơi', 'fish-swim-lab'], ['plant-lab', '🌿', 'Cây đung đưa', 'plant-lab'], ['plot-lab', '🧱', 'Khuông & cảnh bậc', 'plant-lab']]],
   ['Asset', [['assets', '📥', 'Asset nguồn', 'asset-source'], ['library', '🖼️', 'Thư viện asset', 'asset-library']]],
-  ['Hệ thống', [['checks', '🔎', 'Kiểm tra dữ liệu', 'checks'], ['desktop', '🎮', 'Bản desktop', 'desktop'], ['guide', '📘', 'Hướng dẫn', 'overview']]],
+  ['Hệ thống', [['desktop', '🎮', 'Bản desktop', 'desktop'], ['guide', '📘', 'Hướng dẫn', 'overview']]],
 ];
 const ALL = NAV.flatMap(([, items]) => items);
+const NAV_GROUPS = NAV.flatMap(([group]) => group ? [group] : []);
+const navPrefs = () => readPrefs(undefined, NAV_GROUPS);
 /** The world / adventure / animation pages share one design (worldUi.css, `.wpage`). The Map Editor is a full-screen tool with its own dark theme. */
 const WORLD_PAGES = new Set(['daynight', 'combat-db', 'adventure', 'adventure-world', 'adventure-network', 'adventure-assets', 'adventure-maps', 'diorama-lab', 'battle-lab', 'rig-lab', 'fish-swim-lab', 'plant-lab', 'plot-lab']);
 /** Pages that edit the species draft: the header save belongs to them. */
@@ -90,23 +95,31 @@ let lastHash = location.hash;
 
 function route() {
   const [path = '', query = ''] = location.hash.replace(/^#\/?/, '').split('?');
-  const [page = '', id = null] = path.split('/');
-  return { page, id: id ? decodeURIComponent(id) : null, query };
+  const [page = '', id = null, sub = ''] = path.split('/');
+  return { page, id: id ? decodeURIComponent(id) : null, sub, query };
 }
 
 const go = (hash: string) => {
   location.hash = hash;
 };
 
+const MAP_DIRTY: DirtySource[] = [
+  { page: 'maps/plaza', label: 'Bố cục Sảnh', dirty: () => placementLayoutDirty('plaza') },
+  { page: 'maps/farm', label: 'Bố cục Farm', dirty: () => placementLayoutDirty('farm') },
+  { page: 'maps/garden', label: 'Bố cục Garden', dirty: () => spotLayoutDirty('garden') },
+  { page: 'maps/aquarium', label: 'Bố cục Aquarium', dirty: () => spotLayoutDirty('aquarium') },
+  { page: 'maps/cloud', label: 'Bố cục Cloud', dirty: () => spotLayoutDirty('cloud') },
+  { get page() { return adventureDirtyPage(); }, label: 'Bố cục Adventure', dirty: adventureLayoutDirty },
+];
 /** Every page that can hold unsaved work (plan step 7.1): one list for the header chip, "Lưu tất cả" and the leave warning. */
 const DIRTY: DirtySource[] = [
   { page: 'pigs', label: 'Giống heo', dirty: () => state.dirty },
   { page: 'products', label: 'Cửa hàng', dirty: productsDirty },
   { page: 'breeding', label: 'Phối giống', dirty: breedingDirty },
-  { page: 'layout', label: 'Bố cục', dirty: layoutDirty },
-  { page: 'area-layout', label: 'Bố cục khu', dirty: areaLayoutDirty },
+  ...MAP_DIRTY,
   { page: 'users', label: 'Người chơi', dirty: userDirty },
   { page: 'content', label: 'Nội dung', dirty: contentDirty },
+  { page: 'tuning', label: 'Cân bằng & tiến trình', dirty: tuningDirty },
   { page: 'adventure-editor', label: 'Map Editor', dirty: editorDirty },
 ];
 const anyDirty = () => DIRTY.some((d) => d.dirty());
@@ -127,13 +140,14 @@ function shell() {
   const { page } = route();
   const errors = state.issues.filter((i) => i.level === 'error').length;
   const dirtyOf: Record<string, () => boolean> = {
-    pigs: () => state.dirty, products: productsDirty, breeding: breedingDirty, layout: layoutDirty, 'area-layout': areaLayoutDirty, users: userDirty, content: contentDirty,
+    pigs: () => state.dirty, products: productsDirty, breeding: breedingDirty, maps: () => MAP_DIRTY.some((d) => d.dirty()), users: userDirty, content: contentDirty, tuning: tuningDirty,
   };
-  const prefs = readPrefs();
+  const prefs = navPrefs();
   const hash = location.hash.slice(2).split('?')[0];
   const onShortcut = ALL.some((n) => n[0].includes('/') && n[0] === hash);
-  const active = (p: string) => (p.includes('/') ? hash === p : page === p && !(p === 'content' && onShortcut));
-  const item = ([p, icon, label]: NavItem) => `<a href="#/${p}" class="nav__item${active(p) ? ' is-active' : ''}" title="${esc(label)}">
+  const mapPages = ['maps', 'adventure-world', 'adventure-editor'];
+  const active = (p: string) => p === 'maps' ? mapPages.includes(page) : (p.includes('/') ? hash === p : page === p && !(p === 'content' && onShortcut));
+  const item = ([p, icon, label]: NavItem) => `<a href="#/${p}" class="nav__item${active(p) ? ' is-active' : ''}" ${active(p) ? 'aria-current="page"' : ''} title="${esc(label)}">
       <span class="nav__icon">${icon}</span><span class="nav__label">${label}</span>
       ${p === 'validation' && errors ? `<span class="nav__count">${errors}</span>` : ''}${p === 'checks' && problemCount() ? `<span class="nav__count">${problemCount()}</span>` : ''}${dirtyOf[p]?.() ? '<span class="dot-warn" title="Có thay đổi chưa lưu"></span>' : ''}</a>`;
   const nav = NAV.map(([group, items]) => {
@@ -143,21 +157,21 @@ function shell() {
     return `<div class="nav__sec${folded ? ' is-folded' : ''}" data-group="${esc(group)}"><button type="button" class="nav__group" data-nav-group aria-expanded="${!folded}"><span class="nav__chev">▾</span><span class="nav__gtext">${esc(group)}</span></button><div class="nav__items">${rows}</div></div>`;
   }).join('');
   const tools = `<div class="nav__tools"><button type="button" class="nav__tool" data-quick-search title="Tìm nhanh (Ctrl+K)">🔍<span class="nav__label"> Tìm nhanh</span></button><button type="button" class="nav__tool" data-nav-all="fold" title="Thu tất cả nhóm">⮝</button><button type="button" class="nav__tool" data-nav-all="open" title="Mở tất cả nhóm">⮟</button><button type="button" class="nav__tool" data-nav-icons title="Thanh bên chỉ có biểu tượng">▤</button></div>`;
-  const current = ALL.find((n) => n[0] === page) ?? ALL[0]!;
+  const current = ALL.find((n) => n[0] === page) ?? (mapPages.includes(page) ? ALL[1]! : ALL[0]!);
   const species = SPECIES_PAGES.has(page);
   const msg = state.message
     ? `<div class="toast ${state.message.kind}"><pre>${esc(state.message.text)}</pre><button class="icon-btn" data-dismiss aria-label="Đóng">✕</button></div>`
     : '';
   app.innerHTML = `
-    <div class="layout${prefs.icons ? ' nav-icons' : ''}">
+    <div class="layout${prefs.icons ? ' nav-icons' : ''}" data-admin-view="${page === 'maps' ? 'maps' : page === '' ? 'overview' : 'standard'}">
       <aside class="sidebar">
-        <a class="brand" href="#/"><span class="brand__logo">🌍</span><span><b>Sobi World</b><small>Admin</small></span></a>
+        <a class="brand" href="#/"><span class="brand__logo" aria-hidden="true">✿</span><span><b>Sobi World</b><small>Quản trị game</small></span></a>
         ${tools}<nav class="nav">${nav}</nav>
         <p class="sidebar__foot"><span class="api-dot ${state.apiOnline ? 'is-on' : ''}"></span>${state.apiOnline ? 'Đang nối dữ liệu game' : 'Chỉ đọc — chạy npm run admin'}</p>
       </aside>
       <main class="main">
         <header class="header">
-          <h1>${current[1]} ${esc(current[2])}</h1>
+          <h1>${page === 'maps' ? 'Chỉnh bản đồ' : esc(current[2])}</h1>
           <div class="header__actions">
             <span data-dirty-slot>${dirtySlot()}</span>
             ${page !== 'guide' ? `<button type="button" class="help-link" data-guide="${current[3]}">❔ Hướng dẫn</button>` : ''}
@@ -184,7 +198,9 @@ function shell() {
 
 /** "Lưu tất cả": the species draft saves in place; any other page is opened (or its save button pressed) one at a time. */
 function saveAll() {
-  const step = nextSaveStep(DIRTY, route().page, state.dirty);
+  const { page, id } = route();
+  const activePage = page === 'maps' && id ? `${page}/${id}` : page;
+  const step = nextSaveStep(DIRTY, activePage, state.dirty);
   if (!step) return;
   if (step.kind === 'species') void save();
   else if (step.kind === 'click') saveButton(app)?.click();
@@ -198,24 +214,30 @@ function wireNav() {
   installShortcuts({ openSearch, root: app });
   app.addEventListener('click', (e) => {
     const t = e.target instanceof Element ? e.target : null;
-    const groups = NAV.flatMap(([g]) => (g ? [g] : []));
-    const fold = (g: string, on: boolean) => app.querySelectorAll<HTMLElement>('.nav__sec[data-group]').forEach((el) => el.dataset.group === g && el.classList.toggle('is-folded', on));
+    const fold = (g: string, on: boolean) => app.querySelectorAll<HTMLElement>('.nav__sec[data-group]').forEach((el) => {
+      if (el.dataset.group !== g) return;
+      el.classList.toggle('is-folded', on);
+      el.querySelector('[data-nav-group]')?.setAttribute('aria-expanded', String(!on));
+    });
     if (t?.closest('[data-save-all]')) return saveAll();
     if (t?.closest('[data-quick-search]')) return openSearch();
     const one = t?.closest<HTMLElement>('[data-nav-group]')?.parentElement?.dataset.group;
     if (one) {
-      const next = toggleGroup(readPrefs(), one);
+      const prefs = navPrefs();
+      const collapsed = t!.closest('.nav__sec')!.classList.contains('is-folded');
+      const next = toggleGroup({ ...prefs, collapsed: [...prefs.collapsed.filter((g) => g !== one), ...(collapsed ? [one] : [])] }, one);
       writePrefs(next);
       return fold(one, next.collapsed.includes(one));
     }
     const all = t?.closest<HTMLElement>('[data-nav-all]')?.dataset.navAll;
     if (all) {
-      writePrefs(setAll(readPrefs(), groups, all === 'fold'));
-      for (const g of groups) fold(g, all === 'fold');
+      writePrefs(setAll(navPrefs(), NAV_GROUPS, all === 'fold'));
+      for (const g of NAV_GROUPS) fold(g, all === 'fold');
       return;
     }
     if (t?.closest('[data-nav-icons]')) {
-      const next = { ...readPrefs(), icons: !readPrefs().icons };
+      const prefs = navPrefs();
+      const next = { ...prefs, icons: !prefs.icons };
       writePrefs(next);
       app.querySelector('.layout')?.classList.toggle('nav-icons', next.icons);
     }
@@ -223,8 +245,11 @@ function wireNav() {
 }
 
 function render() {
-  const { page, id, query } = route();
+  const { page, id, sub, query } = route();
   if (MOVED[page]) return void location.replace(MOVED[page]);
+  if (page === 'layout') return void location.replace(`#/maps/${id === 'plaza' ? 'plaza' : 'farm'}`);
+  if (page === 'area-layout') return void location.replace(`#/maps/${id === 'aquarium' || id === 'garden' ? id : 'cloud'}`);
+  if (page === 'maps' && !LAYOUT_AREAS.some(([key]) => key === id)) return void location.replace('#/maps/farm');
   const scroll = document.scrollingElement?.scrollTop ?? 0;
   // The page is rebuilt: hold its height meanwhile so the browser does not clamp the scroll to the top.
   // The same page redrawn only grows its box (a shorter table must not pull the scroll up); another page starts fresh.
@@ -233,6 +258,18 @@ function render() {
   shell();
   const content = app.querySelector<HTMLElement>('.content')!;
   const open = (pigId: string | null) => go(`#/pigs/${pigId ? encodeURIComponent(pigId) : 'new'}`);
+  const showMaps = () => {
+    const tabs = LAYOUT_AREAS.map(([key, label]) =>
+      `<a class="workshop-tab" href="#/maps/${key}" ${key === id ? 'aria-current="page"' : ''}>${label}</a>`).join('');
+    content.innerHTML = `<nav class="workshop-tabs" aria-label="Khu bản đồ">${tabs}</nav><div data-map-workspace></div>`;
+    const workspace = content.querySelector<HTMLElement>('[data-map-workspace]')!;
+    if (id === 'farm' || id === 'plaza') {
+      const redraw = () => { if (workspace.isConnected) renderLayout(workspace, redraw, id); };
+      return redraw();
+    }
+    if (id === 'garden' || id === 'aquarium' || id === 'cloud') return renderSpotLayout(workspace, id, /^[1-9]$/.test(sub) ? Number(sub) - 1 : undefined);
+    renderAdventureLayout(workspace, sub);
+  };
   const pages: Record<string, () => void> = {
     pigs: () => renderPigList(content, open),
     validation: () => renderValidation(content, (pigId) => open(pigId)),
@@ -258,10 +295,10 @@ function render() {
     'fish-swim-lab': () => void renderFishSwimLab(content, id),
     'plant-lab': () => renderPlantLab(content),
     'plot-lab': () => renderPlotLab(content),
-    'area-layout': () => renderAreaLayout(content),
+    maps: showMaps,
     balance: () => renderBalance(content, render),
+    tuning: () => void renderTuning(content, id, sub),
     checks: () => renderChecks(content, render),
-    layout: () => renderLayout(content, render),
     desktop: () => renderDesktop(content),
     guide: () => renderGuide(content, id),
   };
@@ -287,6 +324,8 @@ wireNav();
 app.addEventListener('input', refreshChip);
 app.addEventListener('change', refreshChip);
 app.addEventListener('click', refreshChip);
+app.addEventListener('pointerup', refreshChip);
+app.addEventListener('keyup', refreshChip);
 window.addEventListener('hashchange', render);
 window.addEventListener('beforeunload', (e) => {
   if (anyDirty()) e.preventDefault();

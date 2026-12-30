@@ -1,10 +1,9 @@
-// Game layout editor page (DECISIONS AD-1): asset library → drag onto the farm frame → edit
-// properties → save into content/farm/layout.json, the layout the game draws (no code change needed).
+// Free-placement editor of the farm and the plaza (DECISIONS AD-1): asset library → drag onto the scene → edit properties. The value
+// is a draft of content/<farm|plaza>/layout.json, kept, tried and applied by layoutWorkshop.ts.
 // Keyboard: arrows nudge (Shift ×10), Delete, Ctrl+D duplicate, Ctrl+Z / Ctrl+Y, Esc.
+import plazaFile from '../../content/plaza/layout.json';
 import { FARM_LAYOUT } from '../../src/areas/farm/scene/config/layout';
-import { FARM_CONTENT } from '../../src/areas/farm/logic/config/content';
 import { PLAZA_LAYOUT } from '../../src/areas/plaza/logic/config/content';
-import { PLANNED_AREAS } from '../../src/core/config/plannedAreas';
 import { TROUGH_PROP_ID } from '../../src/core/config/assetIds';
 import { SEASON_IDS, SEASON_LOOKS, type SeasonId } from '../../src/core/config/seasons';
 import { parseSeason } from '../../src/core/engine/season';
@@ -12,44 +11,50 @@ import { layoutIssues } from '../../scripts/admin/rules';
 import { esc } from './labels';
 import { mountList } from './listKit';
 import { byNumber, byText } from './listQuery';
-import { History, add, duplicate, moveTo, patch, remove, reorder, type Design, type Placement } from './layoutModel';
-import { mountStage, preloadSizes, sizeOf } from './layoutStage';
+import { add, duplicate, moveTo, patch, remove, reorder, type Design, type Placement } from './layoutModel';
+import { hasSize, mountStage, preloadSizes, sizeOf } from './layoutStage';
+import { bindWorkshopViewport, gridControl, layoutDraft, zoomControl, type LayoutOf } from './layoutWorkshop';
+import { EditHistory } from './mapEditModel';
 import { confirmDanger } from './modal';
 import { openPicker } from './picker';
-import { LAYER_LABEL, properties as propsForm, readProps as readPropsForm, type PortalChoices } from './layoutProps';
-import { artUrl, json, post, rememberMessage, state } from './store';
+import { LAYER_LABEL, placementLabel, properties as propsForm, PLAZA_PORTALS as PORTALS, readProps as readPropsForm } from './layoutProps';
+import { artUrl, json, state } from './store';
 
 type SeasonFiles = Partial<Record<SeasonId, string>>;
-interface Manifest {
-  props: { id: string; seasons?: SeasonFiles }[];
-  buildings: { id: string; seasons?: SeasonFiles }[];
-  layout: { designSize: Design; walkArea: { x: number; y: number; width: number; height: number }; placements: Placement[] };
-}
+type Manifest = Record<'props' | 'buildings' | 'environment', { id: string; seasons?: SeasonFiles }[]>;
 
 /** Which layout the editor edits: the farm's, or the plaza's (GĐ3: its objects, its doors, where the character walks and appears). */
 type Target = 'farm' | 'plaza';
-const TARGET_LABEL: Record<Target, string> = { farm: '🐷 Nông trại', plaza: '🏛️ Sảnh Sobi' };
-const AREAS_WITH_DOORS = [FARM_CONTENT.area, ...PLANNED_AREAS];
-/** Every door of the plaza: portal id → the name of the Area it leads to. */
-const PORTALS: PortalChoices = AREAS_WITH_DOORS.map((m) => [m.portalInPlaza, `${m.name.vi} (${m.portalInPlaza})`] as const);
-interface PlazaMeta { walkArea: { x: number; y: number; width: number; height: number }; spawn: { x: number; y: number }; portalReach: number }
-const plazaMetaOf = (): PlazaMeta => ({ walkArea: { ...PLAZA_LAYOUT.walkArea }, spawn: { ...PLAZA_LAYOUT.spawn }, portalReach: PLAZA_LAYOUT.portalReach });
+const TITLE: Record<Target, string> = { farm: 'Farm · Bố cục trang trại', plaza: 'Sảnh · Cổng và cảnh quan' };
+type PlazaMeta = Pick<LayoutOf<'plaza'>, 'walkArea' | 'spawn' | 'portalReach'>;
+/** What one undo step holds: the placements, and the plaza's own numbers. */
+interface Snapshot { list: Placement[]; meta: PlazaMeta | null }
 
 let refocus = false;
+let loading: Promise<void> | null = null;
+const open = {
+  farm: () => layoutDraft('farm', FARM_LAYOUT),
+  plaza: () => layoutDraft('plaza', plazaFile as unknown as LayoutOf<'plaza'>),
+};
+const drafts: { farm: ReturnType<typeof open.farm> | null; plaza: ReturnType<typeof open.plaza> | null } = { farm: null, plaza: null };
+const histories = { farm: new EditHistory<Snapshot>(), plaza: new EditHistory<Snapshot>() };
 const ed = {
-  target: 'farm' as Target,
-  meta: plazaMetaOf(),
-  savedMeta: plazaMetaOf(),
+  target: null as Target | null,
+  /** The plaza's walk area, spawn and door reach; null for the farm. */
+  meta: null as PlazaMeta | null,
   loaded: false,
   design: { width: 1600, height: 900 } as Design,
   walk: { x: 0, y: 0, width: 1, height: 1 },
   list: [] as Placement[],
-  saved: [] as Placement[],
   sel: null as number | null,
-  history: new History(),
+  history: histories.farm,
   preview: false,
   showWalk: true,
   snap: 10,
+  zoom: 100,
+  showGrid: false,
+  hiddenLayer: -1,
+  lockedLayer: -1,
   /** Season preview (SE-1): the game draws the same layout with each season's art; null = default art. */
   season: null as SeasonId | null,
   seasons: new Map<string, SeasonFiles>(),
@@ -61,91 +66,153 @@ const urlOf = (id: string) => {
   const path = ed.season ? ed.seasons.get(id)?.[ed.season] : undefined;
   return path ? `/assets/${path}` : artUrl(id);
 };
-const dirty = () => JSON.stringify(ed.list) !== JSON.stringify(ed.saved) || (ed.target === 'plaza' && JSON.stringify(ed.meta) !== JSON.stringify(ed.savedMeta));
 const issues = () =>
   layoutIssues(ed.list, { assetIds: new Set(state.art.map((a) => a.id)), troughId: TROUGH_PROP_ID, ...(ed.target === 'plaza' ? { plaza: { portals: PORTALS.map(([id]) => id) } } : {}) });
 
+/** The art the editor measures now: what the layout places. (Loading the whole library here cost 6,700 pictures.) */
+const placedArt = () => ed.list.flatMap((p) => [urlOf(p.id), artUrl(p.id)]);
+
 async function load() {
+  if (ed.loaded) return preloadSizes(placedArt());
   const m = await json<Manifest>(`/assets/manifest/assets.json?t=${Date.now()}`);
-  // content/farm/layout.json: a save rewrites it and the dashboard reloads with the new module.
-  const source = ed.target === 'plaza' ? PLAZA_LAYOUT : FARM_LAYOUT;
-  ed.design = source.designSize;
-  ed.meta = plazaMetaOf();
-  ed.savedMeta = plazaMetaOf();
-  ed.walk = ed.target === 'plaza' ? ed.meta.walkArea : FARM_LAYOUT.walkArea;
-  ed.list = [...source.placements];
-  ed.saved = [...source.placements];
-  ed.seasons = new Map([...m.props, ...m.buildings].filter((r) => r.seasons).map((r) => [r.id, r.seasons!]));
-  ed.history.clear();
-  ed.sel = null;
-  await preloadSizes([
-    ...state.art.map((a) => a.url),
-    ...[...ed.seasons.values()].flatMap((s) => Object.values(s).map((p) => `/assets/${p}`)),
-  ]);
+  ed.seasons = new Map([...m.props, ...m.buildings, ...m.environment].filter((r) => r.seasons).map((r) => [r.id, r.seasons!]));
+  await preloadSizes(placedArt());
   ed.loaded = true;
 }
 
-function change(next: Placement[], sel = ed.sel) {
-  ed.history.push(ed.list);
-  ed.list = next;
-  ed.sel = sel !== null && sel < next.length ? sel : null;
+/** Shows a draft value in the editor. */
+function show(target: Target, value: LayoutOf<'farm'> | LayoutOf<'plaza'>) {
+  ed.target = target;
+  ed.design = value.designSize;
+  ed.walk = value.walkArea;
+  ed.list = [...value.placements];
+  ed.meta = 'spawn' in value ? { walkArea: value.walkArea, spawn: value.spawn, portalReach: value.portalReach } : null;
+  ed.history = histories[target];
+  ed.sel = null;
 }
 
-export function renderLayout(root: HTMLElement, rerender: () => void) {
-  if (!ed.loaded) {
+const snapshot = (): Snapshot => ({ list: ed.list, meta: ed.meta });
+function change(next: Placement[], sel = ed.sel, meta = ed.meta) {
+  ed.history.record(snapshot());
+  ed.list = next;
+  ed.meta = meta;
+  ed.sel = sel !== null && sel < next.length ? sel : null;
+}
+function step(redo = false) {
+  const at = redo ? ed.history.redo(snapshot()) : ed.history.undo(snapshot());
+  if (at) Object.assign(ed, at);
+}
+
+/** The draft of `target` holding what the editor shows. */
+function syncDraft(target: Target) {
+  const value = { placements: ed.list, ...ed.meta };
+  if (target === 'farm') {
+    const draft = drafts.farm!;
+    draft.value = { ...draft.value, ...value } as LayoutOf<'farm'>;
+    return draft;
+  }
+  const draft = drafts.plaza!;
+  draft.value = { ...draft.value, ...value } as LayoutOf<'plaza'>;
+  return draft;
+}
+
+export function renderLayout(root: HTMLElement, rerender: () => void, target: Target = 'farm') {
+  if (target === 'farm') drafts.farm ??= open.farm();
+  else drafts.plaza ??= open.plaza();
+  if (ed.target !== target) show(target, drafts[target]!.value);
+  const portals = target === 'plaza' ? PORTALS : undefined;
+  if (!ed.loaded || !placedArt().every(hasSize)) {
     root.innerHTML = '<p class="loading">Đang tải layout… 🐷</p>';
-    load().then(rerender, (e: unknown) => (root.innerHTML = `<p class="empty">${esc((e as Error).message)}</p>`));
+    loading ??= load().finally(() => { loading = null; });
+    void loading.then(() => { if (root.isConnected) rerender(); }, (e: unknown) => {
+      if (root.isConnected) root.innerHTML = `<p class="empty">${esc((e as Error).message)}</p>`;
+    });
     return;
   }
+  const draft = syncDraft(target);
+  if (ed.meta) ed.walk = ed.meta.walkArea;
+  if (ed.sel !== null && !ed.list[ed.sel]) ed.sel = null;
   const all = issues();
   const errors = all.filter((x) => x.level === 'error');
   root.innerHTML = `
-    <div class="savebar">
-      <label class="field inline"><span>Layout</span><select data-target>${(Object.keys(TARGET_LABEL) as Target[]).map((t) => `<option value="${t}"${t === ed.target ? ' selected' : ''}>${TARGET_LABEL[t]}</option>`).join('')}</select></label>
+    ${draft.controls()}${draft.notice()}
+    <div class="savebar"${draft.busy ? ' inert' : ''}>
+      <button class="btn btn-small" data-workshop-panel="left" aria-expanded="true">Đối tượng</button><button class="btn btn-small" data-workshop-panel="right" aria-expanded="true">Thuộc tính</button>
       <button class="btn btn-small" data-undo ${ed.history.canUndo ? '' : 'disabled'}>↶ Hoàn tác</button>
       <button class="btn btn-small" data-redo ${ed.history.canRedo ? '' : 'disabled'}>↷ Làm lại</button>
-      <label class="check"><input type="checkbox" data-opt="preview" ${ed.preview ? 'checked' : ''} /> Xem trước</label>
-      <label class="check"><input type="checkbox" data-opt="walk" ${ed.showWalk ? 'checked' : ''} /> ${ed.target === 'plaza' ? 'Vùng nhân vật đi' : 'Vùng heo đi'}</label>
-      <label class="field inline"><span>Lưới</span><select data-snap>${[1, 5, 10, 20].map((g) => `<option value="${g}"${g === ed.snap ? ' selected' : ''}>${g === 1 ? 'tắt' : `${g}px`}</option>`).join('')}</select></label>
+      <label class="check"><input type="checkbox" data-opt="preview" ${ed.preview ? 'checked' : ''} /> Xem cảnh tĩnh</label>
+      <label class="check"><input type="checkbox" data-opt="walk" ${ed.showWalk ? 'checked' : ''} /> ${portals ? 'Vùng đi và điểm xuất hiện' : 'Vùng heo đi'}</label>
+      <label class="field inline"><span>Bắt lưới</span><select data-snap>${[1, 5, 10, 20].map((g) => `<option value="${g}"${g === ed.snap ? ' selected' : ''}>${g === 1 ? 'Tắt' : `${g} px`}</option>`).join('')}</select></label>
       <label class="field inline"><span>Mùa</span><select data-season><option value="">Mặc định</option>${SEASON_IDS.map((s) => `<option value="${s}"${s === ed.season ? ' selected' : ''}>${SEASON_LABEL[s]}</option>`).join('')}</select></label>
+      ${zoomControl(ed.zoom)}${gridControl(ed.showGrid)}
       <span class="spacer"></span>
-      ${ed.target === 'farm' ? '<button class="btn btn-small" data-reset>↺ Về layout mặc định</button>' : ''}
-      ${dirty() ? '<span class="badge status-warn">Chưa lưu</span><button class="btn btn-small" data-discard>Huỷ thay đổi</button>' : ''}
-      <button class="btn btn-primary" data-save ${!dirty() || errors.length || !state.apiOnline ? 'disabled' : ''}>💾 Lưu layout vào game</button>
+      ${target === 'farm' ? '<button class="btn btn-small" data-reset>Về bố cục mặc định</button>' : ''}
+      ${draft.changed || draft.unsaved ? '<button class="btn btn-small" data-workshop-discard>Bỏ nháp</button>' : ''}
+      ${draft.conflict ? '<button class="btn btn-small" data-workshop-rebase>Dùng bản nháp</button>' : ''}
     </div>
     ${all.filter((x) => x.level !== 'info').length ? `<ul class="issues">${all.filter((x) => x.level !== 'info').map((x) => `<li class="issue ${x.level}">${esc(x.speciesId ?? 'Layout')} — ${esc(x.text)}</li>`).join('')}</ul>` : ''}
-    ${ed.target === 'plaza' ? plazaMetaForm() : ''}
-    <div class="layout-editor">
-      <aside class="panel lib" data-lib></aside>
-      <section class="layout-editor__center"><div data-stage></div><h3>Vật trong layout</h3><div data-placements></div></section>
-      <aside class="panel" data-props-host>${propsForm(ed.list, ed.sel, ed.design, ed.target === 'plaza' ? PORTALS : undefined)}</aside>
+    <div class="layout-editor workshop-grid"${draft.busy ? ' inert' : ''}>
+      <aside class="panel lib" data-workshop-pane="left"><h3>Đối tượng</h3><div data-placements></div>
+        ${portals ? '' : `<div class="workshop-layers">
+          <label class="field"><span>Ẩn lớp trên canvas</span><select data-viewport-layer="hiddenLayer"><option value="-1">Hiện mọi lớp</option>${layerOptions(ed.hiddenLayer)}</select></label>
+          <label class="field"><span>Khóa lớp trên canvas</span><select data-viewport-layer="lockedLayer"><option value="-1">Mở mọi lớp</option>${layerOptions(ed.lockedLayer)}</select></label>
+        </div>`}<h3>Thư viện asset</h3><div data-lib></div></aside>
+      <section class="layout-editor__center"><h3 class="workshop-canvas-title">${TITLE[target]}</h3><div class="workshop-viewport"><div class="workshop-frame${ed.showGrid && !ed.preview ? ' show-workshop-grid' : ''}" data-stage></div></div><p class="workshop-caption">Kéo đối tượng hoặc nhập X/Y. Dùng phím mũi tên để dịch từng px.</p></section>
+      <aside class="panel" data-workshop-pane="right"><h3>Thuộc tính</h3><div data-props-host>${propsForm(ed.list, ed.sel, ed.design, portals)}</div>${ed.meta ? plazaMetaForm(ed.meta) : ''}</aside>
     </div>`;
 
+  const replace = (value: LayoutOf<'farm'> | LayoutOf<'plaza'>) => {
+    if (!root.isConnected || ed.target !== target) return;
+    const before = JSON.stringify([ed.design, target === 'farm' ? ed.walk : null]);
+    const past = snapshot();
+    show(target, value);
+    // Undo only steps over placements and the plaza's numbers: another frame starts a new history.
+    if (before === JSON.stringify([ed.design, target === 'farm' ? ed.walk : null])) ed.history.record(past);
+    else ed.history = histories[target] = new EditHistory<Snapshot>();
+  };
+  if (target === 'farm') drafts.farm!.bind(root, rerender, (value) => { drafts.farm!.value = value; replace(value); });
+  else drafts.plaza!.bind(root, rerender, (value) => { drafts.plaza!.value = value; replace(value); });
+  if (errors.length) root.querySelector<HTMLButtonElement>('[data-workshop-apply]')!.disabled = true;
+  bindWorkshopViewport(root, ed.zoom, (zoom) => { ed.zoom = zoom; rerender(); });
+  root.querySelector<HTMLInputElement>('[data-workshop-grid]')!.onchange = (e) => { ed.showGrid = (e.currentTarget as HTMLInputElement).checked; rerender(); };
+  root.querySelectorAll<HTMLSelectElement>('[data-viewport-layer]').forEach((input) => input.onchange = () => {
+    const key = input.dataset.viewportLayer === 'hiddenLayer' ? 'hiddenLayer' : 'lockedLayer';
+    ed[key] = Number(input.value);
+    rerender();
+  });
+
+  const scenery = target === 'plaza' ? PLAZA_LAYOUT.backdrop : undefined;
+  const sceneryUrl = scenery && urlOf(scenery.art);
+  /** Adds library art at a design px point (`centred`: the point is its middle, not its foot). */
+  const place = async (id: string, x: number, y: number, centred = false) => {
+    await preloadSizes([urlOf(id)]);
+    if (!root.isConnected || ed.target !== target) return;
+    const nat = sizeOf(urlOf(id));
+    change(add(ed.list, id, x, y + (centred ? nat.h / 2 : 0), ed.design, 4, Math.min(nat.w, 300)), ed.list.length);
+    rerender();
+  };
   const stage = mountStage(root.querySelector<HTMLElement>('[data-stage]')!, ed.design, {
     list: () => ed.list,
     selected: () => ed.sel,
     select: (i) => {
       ed.sel = i;
       stage.draw();
-      root.querySelector<HTMLElement>('[data-props-host]')!.innerHTML = propsForm(ed.list, ed.sel, ed.design, ed.target === 'plaza' ? PORTALS : undefined);
+      root.querySelectorAll<HTMLElement>('[data-pick]').forEach((row) => {
+        row.setAttribute('aria-pressed', String(Number(row.dataset.pick) === i));
+      });
+      root.querySelector<HTMLElement>('[data-props-host]')!.innerHTML = propsForm(ed.list, ed.sel, ed.design, portals);
       bindProps();
     },
-    live: (i, next) => {
-      ed.list = ed.list.map((p, k) => (k === i ? next : p));
-    },
-    commit: (before) => {
-      ed.history.push(before);
+    commit: (i, next) => {
+      if (next && JSON.stringify(next) !== JSON.stringify(ed.list[i])) change(ed.list.map((p, k) => k === i ? next : p));
       refocus = true;
       rerender();
     },
-    drop: (id, x, y) => {
-      const nat = sizeOf(urlOf(id));
-      change(add(ed.list, id, x, y + nat.h / 2, ed.design, 4, Math.min(nat.w, 300)), ed.list.length);
-      rerender();
-    },
+    drop: (id, x, y) => void place(id, x, y, true),
     urlOf,
-    options: () => ({ preview: ed.preview, walk: ed.showWalk, snap: ed.snap }),
+    options: () => ({ preview: ed.preview, walk: ed.showWalk, snap: ed.snap, ...(portals ? {} : { hidden: ed.hiddenLayer, locked: ed.lockedLayer }) }),
     walkArea: ed.walk,
+    ...(ed.meta ? { plaza: { spawn: ed.meta.spawn, backdrop: sceneryUrl ? { url: sceneryUrl, ...(scenery.at ?? { x: 0, y: 0, ...ed.design }) } : null } } : {}),
     ...(ed.season ? { palette: SEASON_LOOKS[ed.season].backdrop } : {}),
   });
 
@@ -156,7 +223,9 @@ export function renderLayout(root: HTMLElement, rerender: () => void) {
   function bindProps() {
     const f = root.querySelector<HTMLFormElement>('[data-props]');
     if (!f || ed.sel === null) return;
+    f.addEventListener('submit', (e) => e.preventDefault());
     const i = ed.sel;
+    f.querySelector<HTMLElement>('[data-goto]')?.addEventListener('click', (e) => stage.select(Number((e.currentTarget as HTMLElement).dataset.goto)));
     f.addEventListener('change', act(() => {
       const next = readPropsForm(f, ed.design, ed.target === 'plaza');
       const p = ed.list[i]!;
@@ -206,7 +275,7 @@ export function renderLayout(root: HTMLElement, rerender: () => void) {
     );
     f.querySelector('[data-dup]')?.addEventListener('click', act(() => change(duplicate(ed.list, i), i + 1)));
     f.querySelector('[data-del]')?.addEventListener('click', () =>
-      confirmDanger('Xoá khỏi layout', `Xoá ${ed.list[i]!.label ?? ed.list[i]!.id} khỏi nông trại? (Ảnh vẫn còn trong thư viện.)`, 'Xoá', act(() => change(remove(ed.list, i), null))),
+      confirmDanger('Xoá khỏi layout', `Xoá ${ed.list[i]!.label ?? ed.list[i]!.id} khỏi bố cục? (Ảnh vẫn còn trong thư viện.)`, 'Xoá', act(() => change(remove(ed.list, i), null))),
     );
   }
   bindProps();
@@ -229,22 +298,18 @@ export function renderLayout(root: HTMLElement, rerender: () => void) {
     bind: (el) =>
       el.querySelectorAll<HTMLElement>('[data-asset]').forEach((b) => {
         b.addEventListener('dragstart', (e) => e.dataTransfer?.setData('text/x-unin-asset', b.dataset.asset!));
-        b.addEventListener('click', () => {
-          const nat = sizeOf(urlOf(b.dataset.asset!));
-          change(add(ed.list, b.dataset.asset!, ed.design.width / 2, ed.design.height * 0.75, ed.design, 4, Math.min(nat.w, 300)), ed.list.length);
-          rerender();
-        });
+        b.addEventListener('click', () => void place(b.dataset.asset!, ed.design.width / 2, ed.design.height * 0.75));
       }),
   });
 
   mountList(root.querySelector<HTMLElement>('[data-placements]')!, {
     id: 'layout-placements',
     items: () => ed.list.map((p, i) => ({ p, i })),
-    text: ({ p }) => [p.id, p.label, p.action, p.role],
+    text: ({ p }) => [p.id, placementLabel(p, portals), p.action, p.role, p.portal, p.sign, p.station],
     filters: [
-      { key: 'layer', label: 'Mọi lớp', options: LAYER_LABEL.map((l, k) => [String(k), l] as const), test: ({ p }, v) => p.layer === Number(v) },
+      ...(portals ? [] : [{ key: 'layer', label: 'Mọi lớp', options: LAYER_LABEL.map((l, k) => [String(k), l] as const), test: ({ p }: { p: Placement }, v: string) => p.layer === Number(v) }]),
       { key: 'vis', label: 'Hiện / ẩn', options: [['on', 'Đang hiện'], ['off', 'Đang ẩn'], ['locked', 'Đang khoá']], test: ({ p }, v) => (v === 'locked' ? !!p.locked : (v === 'on') === (p.visible !== false)) },
-      { key: 'action', label: 'Mọi tương tác', options: [['yes', 'Bấm được'], ['no', 'Trang trí']], test: ({ p }, v) => (v === 'yes') === !!p.action },
+      { key: 'action', label: 'Mọi tương tác', options: [['yes', 'Bấm được'], ['no', 'Trang trí']], test: ({ p }, v) => (v === 'yes') === !!(p.action ?? p.portal ?? p.sign ?? p.station) },
     ],
     sorts: [
       { key: 'list', label: 'Thứ tự trong data', compare: byNumber(({ i }) => i) },
@@ -255,20 +320,18 @@ export function renderLayout(root: HTMLElement, rerender: () => void) {
     placeholder: 'Tìm vật trong layout…',
     noun: 'vật',
     resultsClass: 'table-wrap',
-    render: (rows) => `<table class="table"><tbody>${rows.map(({ p, i }) => `<tr class="${i === ed.sel ? 'is-selected' : ''}${p.visible === false ? ' is-off' : ''}" data-pick="${i}">
-      <td>${urlOf(p.id) ? `<img class="thumb" src="${esc(urlOf(p.id)!)}" alt="" />` : ''}</td><td><b>${esc(p.label ?? p.id)}</b><br /><small class="mono">#${i + 1} ${esc(p.id)}</small></td>
-      <td>Lớp ${p.layer}</td><td>${Math.round(p.x * ed.design.width)}, ${Math.round(p.y * ed.design.height)}</td><td>${p.width ?? '—'}${p.height ? `×${p.height}` : ''}</td>
-      <td>${p.action ? `<span class="chip">${esc(p.action)}</span>` : ''}${p.visible === false ? ' 🙈' : ''}${p.locked ? ' 🔒' : ''}</td></tr>`).join('')}</tbody></table>`,
+    render: (rows) => rows.map(({ p, i }) => `<button type="button" class="workshop-object" data-pick="${i}" aria-pressed="${i === ed.sel}">
+      ${urlOf(p.id) ? `<img src="${esc(urlOf(p.id)!)}" alt="" loading="lazy">` : ''}<span>${esc(placementLabel(p, portals))}<small>${portals ? `#${i + 1}` : `Lớp ${p.layer}`}${p.locked ? ' · Khóa' : ''}${p.visible === false ? ' · Ẩn' : ''}${portals && p.paintedGround ? ' · Tranh nền đã vẽ sẵn' : ''}</small></span></button>`).join(''),
     bind: (el) => el.querySelectorAll<HTMLElement>('[data-pick]').forEach((r) => r.addEventListener('click', act(() => (ed.sel = Number(r.dataset.pick))))),
   });
 
   const bar = (sel: string, fn: () => void) => root.querySelector(sel)?.addEventListener('click', act(fn));
-  bar('[data-undo]', () => (ed.list = ed.history.undo(ed.list) ?? ed.list));
-  bar('[data-redo]', () => (ed.list = ed.history.redo(ed.list) ?? ed.list));
-  bar('[data-discard]', () => change([...ed.saved], null));
+  bar('[data-undo]', () => step());
+  bar('[data-redo]', () => step(true));
   root.querySelector('[data-reset]')?.addEventListener('click', () =>
     confirmDanger('Về layout mặc định', 'Thay toàn bộ layout bằng bản mặc định (vẫn hoàn tác được, chưa ghi tới khi bấm Lưu).', 'Dùng layout mặc định', async () => {
       const r = await json<{ placements: Placement[] }>('/__admin/layout-default');
+      if (!root.isConnected || ed.target !== target) return;
       change(r.placements, null);
       rerender();
     }),
@@ -276,33 +339,12 @@ export function renderLayout(root: HTMLElement, rerender: () => void) {
   root.querySelectorAll<HTMLInputElement>('[data-opt]').forEach((c) =>
     c.addEventListener('change', act(() => (c.dataset.opt === 'preview' ? (ed.preview = c.checked) : (ed.showWalk = c.checked)))),
   );
-  root.querySelector<HTMLSelectElement>('[data-target]')?.addEventListener('change', (e) => {
-    const next = (e.target as HTMLSelectElement).value as Target;
-    if (dirty()) {
-      state.message = { kind: 'error', text: 'Lưu hoặc huỷ thay đổi của layout hiện tại trước khi chuyển sang layout khác.' };
-    } else {
-      ed.target = next;
-      ed.loaded = false;
-    }
-    rerender();
-  });
   root.querySelectorAll<HTMLInputElement>('[data-meta]').forEach((input) =>
-    input.addEventListener('change', act(() => setMeta(input.dataset.meta!, Number(input.value)))),
+    input.addEventListener('change', act(() => setMeta(input.dataset.meta!, input.valueAsNumber))),
   );
   root.querySelector<HTMLSelectElement>('[data-snap]')?.addEventListener('change', (e) => (ed.snap = Number((e.target as HTMLSelectElement).value)));
   root.querySelector<HTMLSelectElement>('[data-season]')?.addEventListener('change', (e) => {
     ed.season = parseSeason((e.target as HTMLSelectElement).value);
-    rerender();
-  });
-  root.querySelector('[data-save]')?.addEventListener('click', async () => {
-    try {
-      await post('/__admin/layout', { placements: ed.list, target: ed.target, ...(ed.target === 'plaza' ? { plaza: ed.meta } : {}) });
-      ed.saved = [...ed.list];
-      ed.savedMeta = JSON.parse(JSON.stringify(ed.meta)) as PlazaMeta;
-      rememberMessage(`Đã lưu layout ${TARGET_LABEL[ed.target]} (${ed.list.length} vật). Game đọc layout mới khi tải lại (F5 / mở lại).`);
-    } catch (e) {
-      state.message = { kind: 'error', text: (e as Error).message };
-    }
     rerender();
   });
   stage.stage.addEventListener('keydown', (e) => onKey(e, rerender));
@@ -318,42 +360,47 @@ function onKey(e: KeyboardEvent, rerender: () => void) {
     refocus = true;
     rerender();
   };
-  if (ctrl && e.key.toLowerCase() === 'z') return void ((ed.list = ed.history.undo(ed.list) ?? ed.list), done());
-  if (ctrl && e.key.toLowerCase() === 'y') return void ((ed.list = ed.history.redo(ed.list) ?? ed.list), done());
+  if (ed.preview) return;
+  if (ctrl && e.key.toLowerCase() === 'z') return void (step(e.shiftKey), done());
+  if (ctrl && e.key.toLowerCase() === 'y') return void (step(true), done());
   if (i === null) return;
   const p = ed.list[i]!;
   if (e.key === 'Escape') return void ((ed.sel = null), done());
   if (ctrl && e.key.toLowerCase() === 'd') return void (change(duplicate(ed.list, i), i + 1), done());
   if (e.key === 'Delete') return void (change(remove(ed.list, i), null), done());
-  const step = e.shiftKey ? 10 : 1;
-  const dir: Record<string, [number, number]> = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+  const px = e.shiftKey ? 10 : 1;
+  const dir: Record<string, [number, number]> = { ArrowLeft: [-px, 0], ArrowRight: [px, 0], ArrowUp: [0, -px], ArrowDown: [0, px] };
   const v = dir[e.key];
-  if (v && !p.locked) {
+  if (v && !p.locked && !(ed.target === 'farm' && p.layer === ed.lockedLayer)) {
     change(moveTo(ed.list, i, p.x * ed.design.width + v[0], p.y * ed.design.height + v[1], ed.design));
     done();
   }
 }
 
+const layerOptions = (current: number) => LAYER_LABEL.map((label, i) =>
+  `<option value="${i}"${i === current ? ' selected' : ''}>${esc(label)}</option>`).join('');
+
 /** Walk area, spawn and door reach of the plaza as pixels in the form; stored as fractions of the frame. */
-function plazaMetaForm(): string {
+function plazaMetaForm(meta: PlazaMeta): string {
   const { width: W, height: H } = ed.design;
   const f = (label: string, key: string, value: number) =>
-    `<label class="field"><span>${label}</span><input type="number" data-meta="${key}" value="${Math.round(value)}" /></label>`;
-  const w = ed.meta.walkArea;
-  return `<div class="panel form-grid" data-plaza-meta><h4>Sảnh: chỗ nhân vật đi và xuất hiện (px)</h4>
-    ${f('Vùng đi: X', 'walk.x', w.x * W)}${f('Y', 'walk.y', w.y * H)}${f('Rộng', 'walk.width', w.width * W)}${f('Cao', 'walk.height', w.height * H)}
-    ${f('Xuất hiện: X', 'spawn.x', ed.meta.spawn.x * W)}${f('Y', 'spawn.y', ed.meta.spawn.y * H)}${f('Tầm với cổng', 'reach', ed.meta.portalReach)}</div>`;
+    `<label class="field"><span>${label}</span><input type="number" data-meta="${key}" value="${Math.round(value)}" required /></label>`;
+  const w = meta.walkArea;
+  return `<div class="workshop-layers" data-plaza-meta><h3>Vùng đi của Sảnh (px)</h3><div class="form-grid">
+    ${f('X', 'walk.x', w.x * W)}${f('Y', 'walk.y', w.y * H)}${f('Rộng', 'walk.width', w.width * W)}${f('Cao', 'walk.height', w.height * H)}
+    ${f('Xuất hiện X', 'spawn.x', meta.spawn.x * W)}${f('Xuất hiện Y', 'spawn.y', meta.spawn.y * H)}${f('Tầm với cổng', 'reach', meta.portalReach)}</div>
+    <p class="muted">Sảnh hiện chưa có nhân vật đi lại, người chơi bấm thẳng vào cổng. Các số này được lưu trong bố cục nhưng chưa đổi gì trong game.</p></div>`;
 }
 
 function setMeta(key: string, value: number) {
   const { width: W, height: H } = ed.design;
-  if (!Number.isFinite(value)) return;
-  const unit = (v: number, size: number) => Math.min(1, Math.max(0, Math.round((v / size) * 10000) / 10000));
+  if (!ed.meta || !Number.isFinite(value)) return;
   const [group, field] = key.split('.') as [string, 'x' | 'y' | 'width' | 'height'];
-  if (key === 'reach') ed.meta.portalReach = Math.max(1, Math.round(value));
-  else if (group === 'walk') ed.meta.walkArea[field] = unit(value, field === 'x' || field === 'width' ? W : H);
-  else if (group === 'spawn') ed.meta.spawn[field as 'x' | 'y'] = unit(value, field === 'x' ? W : H);
-  ed.walk = ed.meta.walkArea;
+  const part = Math.min(1, Math.max(0, Math.round((value / (field === 'x' || field === 'width' ? W : H)) * 10000) / 10000));
+  const meta = key === 'reach' ? { ...ed.meta, portalReach: Math.max(1, Math.round(value)) }
+    : group === 'walk' ? { ...ed.meta, walkArea: { ...ed.meta.walkArea, [field]: part } }
+      : { ...ed.meta, spawn: { ...ed.meta.spawn, [field]: part } };
+  change(ed.list, ed.sel, meta);
 }
 
-export const layoutDirty = () => ed.loaded && dirty();
+export const placementLayoutDirty = (target: Target) => drafts[target]?.unsaved ?? false;

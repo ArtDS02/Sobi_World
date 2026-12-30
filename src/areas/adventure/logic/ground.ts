@@ -23,26 +23,29 @@ export function gridRows(words: readonly string[]): string[] {
 /** The area's own grid, or null when it has none or is a draft of another shape. */
 const gridOf = (map: AreaMap) => (MAPS[map.id] === map ? (GRIDS[map.id] ?? null) : null);
 
-const fixed = new WeakMap<AreaMap, readonly Rect[]>();
-function fixedOf(map: AreaMap, words: readonly string[]): readonly Rect[] {
-  let rects = fixed.get(map);
-  if (!rects) fixed.set(map, (rects = obstaclesOf(gridRows(words), CELL)));
+const fixed = new WeakMap<AreaGrid, readonly Rect[]>();
+function fixedOf(grid: AreaGrid): readonly Rect[] {
+  let rects = fixed.get(grid);
+  if (!rects) fixed.set(grid, (rects = obstaclesOf(gridRows(grid.rows), CELL)));
   return rects;
 }
 
+/** The grid of an area as walk.json holds it. */
+export type AreaGrid = (typeof GRIDS)[string];
+
 /** The cells `id` (a gate, a creature on guard) shuts besides its tiles. */
-export const seamOf = (map: AreaMap, id: string): Rect[] => (gridOf(map)?.seams[id] ?? []).map(([x, y]) => ({ x: x * CELL, y: y * CELL, width: CELL, height: CELL }));
+export const seamOf = (map: AreaMap, id: string, grid: AreaGrid | null = gridOf(map)): Rect[] => (grid?.seams[id] ?? []).map(([x, y]) => ({ x: x * CELL, y: y * CELL, width: CELL, height: CELL }));
 
 const boxRect = (t: number, b: Box): Rect => ({ x: b.x * t, y: b.y * t, width: b.w * t, height: b.h * t });
 
 /** The foot of the ring of stones on its 2×2 tiles. */
 const portalFoot = (t: number, p: { x: number; y: number }): Rect => ({ x: (p.x + 0.1) * t, y: (p.y + 0.9) * t, width: 1.8 * t, height: 1.1 * t });
 
-/** The ground with `opened` gates open; `closed` = tiles shut now (locked ways out), `more` = anything else that stands in the way, px. */
-export function walkableOf(map: AreaMap, opened: ReadonlySet<string> = new Set(), closed: readonly Box[] = [], more: readonly Rect[] = []): Walkable {
+/** The ground with `opened` gates open; `closed` = tiles shut now (locked ways out), `more` = anything else that stands in the way, px;
+ * `grid` = the area's own by default (the admin tries a draft on the grid it would have). */
+export function walkableOf(map: AreaMap, opened: ReadonlySet<string> = new Set(), closed: readonly Box[] = [], more: readonly Rect[] = [], grid: AreaGrid | null = gridOf(map)): Walkable {
   const t = map.tile;
   const size = { bounds: { x: 0, y: 0, width: map.cols * t, height: map.rows * t }, halfW: AB.explore.feetHalfWidth, halfH: AB.explore.feetHalfHeight };
-  const grid = gridOf(map);
   if (!grid) {
     const blocked = blockedTiles(map, opened, closed);
     const rows = Array.from({ length: map.rows }, (_, y) => blocked.slice(y * map.cols, (y + 1) * map.cols).map((b) => (b ? '0' : '1')).join(''));
@@ -50,8 +53,8 @@ export function walkableOf(map: AreaMap, opened: ReadonlySet<string> = new Set()
   }
   const gates = map.gates.filter((g) => !opened.has(g.id));
   const obstacles = [
-    ...fixedOf(map, grid.rows),
-    ...gates.flatMap((g) => [boxRect(t, g), ...seamOf(map, g.id)]),
+    ...fixedOf(grid),
+    ...gates.flatMap((g) => [boxRect(t, g), ...seamOf(map, g.id, grid)]),
     ...(map.portal ? [portalFoot(t, map.portal)] : []),
     ...closed.map((c) => boxRect(t, c)),
     ...more,

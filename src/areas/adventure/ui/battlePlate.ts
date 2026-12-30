@@ -42,7 +42,7 @@ export function plate(u: UnitVm, think: { delay: number; ms: number } | null = n
       el('b', { class: foe ? 'foe-name' : undefined, text: u.name, attrs: { title: u.name } }),
       u.guarding ? iconOf(ACTION_ART.guard, vi.adventure.battle.guard, 'is-guard') : null,
     ),
-    el('span', { class: 'adventure-ui__plate-hp' }, bar(u.hpPercent, 'hp', u.hpText), el('small', { text: u.hpText })),
+    el('span', { class: 'adventure-ui__plate-hp', attrs: { 'data-battle-hp': u.id, 'data-unit-name': u.name } }, bar(u.hpPercent, 'hp', u.hpText), el('small', { text: u.hpText })),
     foe && (u.statuses.length > 0 || u.corruption > 0)
       ? el('span', { class: 'adventure-ui__plate-foot' }, statusRow(u.statuses, 4, 'adventure-ui__statuses'), u.corruption > 0 ? corruptionPips(u.corruption) : null)
       : null,

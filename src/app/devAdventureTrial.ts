@@ -8,9 +8,9 @@ import { adventureOf, withAdventure } from '../areas/adventure/logic/save/lens';
 import { trialProgress } from '../areas/adventure/logic/trialProgress';
 import type { RosterEntry } from '../core/area-registry/registry';
 import { mulberry32 } from '../core/rng';
-import type { Platform } from '../platform';
 import { scheduleReviewFrames } from './devReviewFrames';
 import { SAVE_CODEC } from './saveCodec';
+import { memoryPlatform } from './devMemoryPlatform';
 
 // Use Phaser's timer in the review shell. An uncapped browser can issue thousands
 // of animation callbacks per second, while hidden Electron windows can receive only one.
@@ -54,20 +54,7 @@ export function trialWorld(mapId: string, now: number) {
   return withAdventure(trip.state, { ...a, run: { ...a.run!, mapId, ...at } });
 }
 
-export function trialPlatform(mapId: string, now: number): Platform {
-  let save = trialWorld(mapId, now);
-  return {
-    kind: 'web', version: null, backups: null,
-    storage: {
-      load: async () => ({ kind: 'ok', save, source: 'primary', fromVersion: save.schemaVersion }),
-      save: async (value) => { save = value; },
-    },
-    instanceGuard: { start: async () => true, isReadOnly: () => false, close() {} },
-    settings: { load: async () => null, save: async () => {} },
-    dialogs: { exportSave: async () => false, importSave: async () => null, openSaveFolder: () => null },
-    onFlushRequest() {}, logError: (where, error) => console.error(where, error),
-  };
-}
+export const trialPlatform = (mapId: string, now: number) => memoryPlatform(trialWorld(mapId, now));
 
 // Prepare the water shader once while still on the loading screen, before the first walk.
 export async function enter(game: import('phaser').Game, flow: import('./areaFlow').AreaFlow) {

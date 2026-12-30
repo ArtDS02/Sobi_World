@@ -530,6 +530,7 @@ export const partC = {
       speed: "Speed x2",
       speedOn: "Speed x2: on",
       waitingFoes: "The enemies are acting...",
+      dock: { attack: "Attack", main: "Skills", sub: "Class", guard: "Guard", flee: "Flee", rage: "Rage", resolving: "Action in progress…" },
       rage: "Rage {percent}%",
       intent: {
         attack: "Will attack {target}",

@@ -53,6 +53,7 @@ bản cuối U7 (2026-12-05). Map sau không được kém Rừng Sâu ở bất
     theo tranh: chân cây chứ không phải tán, mặt cầu đi được trọn bề rộng). `terrain` trong `maps.json` chỉ còn là bản
     quy hoạch. Đổi `terrain`, cổng, lính gác, vật hay gói map thì chạy lại `walkPlugs.py` → `walkGrid.py` → `walkAudit.py`
     (`scripts/maps/`), rồi mở ảnh chồng xem đỏ (chặn mà trống), xanh (đi được mà có vật), lam nhạt (phần cổng, lính gác giữ).
+    Riêng dời một vật rời trong Admin › Bản đồ › Adventure thì công cụ tự cắt lại lưới quanh vật đó.
 16. **Quái còn sống là vật chắn** theo cỡ chân vẽ (`logic/foeBody.ts`), kể cả đang ngủ; hạ rồi thì mở. Phần lối lính gác giữ
     ngoài thân nó phải mọc tinh thể tha hóa (`scene/map2d/guardLine.ts`). `adventureWalkers.test.ts` đi thử cả 41 map.
 

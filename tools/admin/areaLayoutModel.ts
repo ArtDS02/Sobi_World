@@ -55,6 +55,12 @@ export function gridCells(spot: LayoutSpot, columns: number, rows: number): { x:
 
 export const sameLayout = (a: AreaLayoutFile, b: AreaLayoutFile): boolean => JSON.stringify(a) === JSON.stringify(b);
 
+/** The first view that differs between two layouts, null when only the shared numbers do. */
+export function changedView(a: AreaLayoutFile, b: AreaLayoutFile): number | null {
+  const i = b.views.findIndex((view, k) => JSON.stringify(view) !== JSON.stringify(a.views[k]));
+  return i < 0 ? null : i;
+}
+
 /** Design px of a pointer at (`clientX`, `clientY`) over a stage drawn in `rect`. */
 export function toDesign(file: AreaLayoutFile, rect: { left: number; top: number; width: number; height: number }, clientX: number, clientY: number): { x: number; y: number } {
   return { x: ((clientX - rect.left) / rect.width) * file.designSize.width, y: ((clientY - rect.top) / rect.height) * file.designSize.height };

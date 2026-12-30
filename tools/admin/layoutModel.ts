@@ -1,12 +1,12 @@
 // Farm layout editing as pure list operations (DECISIONS AD-1), unit-tested. Placements are the
 // manifest `layout.placements` rows (x, y normalised to the 1600×900 design frame); the editor UI
-// (layout.ts) only calls these and keeps an undo history of whole lists.
+// (layout.ts) only calls these and keeps an undo history of whole lists (EditHistory).
 import type { Placement as FarmPlacement } from '../../src/areas/farm/scene/config/layout';
 import { FARM_VIEW } from '../../src/areas/farm/scene/config/farmView';
 import { placementDepth } from '../../src/areas/farm/scene/view/sceneLayout';
 
-/** A placement of the farm or of the plaza (the plaza adds `portal` and `solid`). */
-export type Placement = FarmPlacement & { portal?: string; solid?: boolean };
+/** A placement of the farm or of the plaza (the plaza adds its doors, stations and signposts). */
+export type Placement = FarmPlacement & { portal?: string; solid?: boolean; sign?: string; station?: string; paintedGround?: boolean };
 
 export interface Design {
   width: number;
@@ -34,6 +34,13 @@ export function drawOrder(list: readonly Placement[], d: Design): number[] {
     .map((p, i) => ({ i, depth: placementDepth(p, i, layout) }))
     .sort((a, b) => a.depth - b.depth || a.i - b.i)
     .map((x) => x.i);
+}
+
+/** The plaza ignores layers: everything sorts by its foot, and a signpost is never cut by the door it names (PlazaScene.drawPlacement). */
+export function plazaDrawOrder(list: readonly Placement[]): number[] {
+  const doors = new Map(list.flatMap((p) => (p.portal ? [[p.portal, p.y] as const] : [])));
+  const depth = (p: Placement) => (p.sign ? Math.max(p.y, (doors.get(p.sign) ?? 0) + 0.0005) : p.y);
+  return list.map((_, i) => i).sort((a, b) => depth(list[a]!) - depth(list[b]!) || a - b);
 }
 
 export const moveTo = (list: readonly Placement[], i: number, xPx: number, yPx: number, d: Design): Placement[] =>
@@ -89,38 +96,4 @@ export function reorder(list: readonly Placement[], i: number, dir: 'up' | 'down
   const [item] = out.splice(i, 1);
   out.splice(target, 0, item!);
   return { list: out, index: target };
-}
-
-/** Undo / redo of whole lists (cheap: a layout is ~20 small objects). */
-export class History {
-  private past: Placement[][] = [];
-  private future: Placement[][] = [];
-  constructor(private readonly limit = 100) {}
-  push(before: readonly Placement[]) {
-    this.past.push([...before]);
-    if (this.past.length > this.limit) this.past.shift();
-    this.future = [];
-  }
-  undo(current: readonly Placement[]): Placement[] | null {
-    const prev = this.past.pop();
-    if (!prev) return null;
-    this.future.push([...current]);
-    return prev;
-  }
-  redo(current: readonly Placement[]): Placement[] | null {
-    const next = this.future.pop();
-    if (!next) return null;
-    this.past.push([...current]);
-    return next;
-  }
-  get canUndo() {
-    return this.past.length > 0;
-  }
-  get canRedo() {
-    return this.future.length > 0;
-  }
-  clear() {
-    this.past = [];
-    this.future = [];
-  }
 }

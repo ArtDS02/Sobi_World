@@ -6,27 +6,20 @@ export type SoundPlace = 'plaza' | 'farm' | 'garden' | 'aquarium' | 'cloud' | 'a
 
 export interface Whereabouts {
   place: SoundPlace;
-  /** Set in the Adventure: in camp, walking a region, or in a fight. */
-  adventure?: { mode: 'camp' | 'explore' | 'battle'; zoneId: string; boss: boolean } | null;
+  inCombat?: boolean;
 }
 
-/** The four late regions, where the dimmer exploring track plays. */
-const DARK_ZONES: ReadonlySet<string> = new Set(['zone_darklamp', 'zone_sleepless', 'zone_storm', 'zone_turtle']);
-
-const PLACE_MUSIC: Record<Exclude<SoundPlace, 'adventure'>, AudioKey> = {
+const PLACE_MUSIC: Record<SoundPlace, AudioKey> = {
   plaza: 'music_plaza',
   farm: 'music_farm',
   garden: 'music_garden',
   aquarium: 'music_aquarium',
   cloud: 'music_cloud',
+  adventure: 'music_adventure_camp',
 };
 
 export function musicFor(at: Whereabouts): AudioKey {
-  if (at.place !== 'adventure') return PLACE_MUSIC[at.place];
-  const a = at.adventure;
-  if (!a || a.mode === 'camp') return 'music_adventure_camp';
-  if (a.mode === 'battle') return a.boss ? 'music_boss' : 'music_battle';
-  return DARK_ZONES.has(a.zoneId) ? 'music_explore_dark' : 'music_explore';
+  return at.place === 'adventure' && at.inCombat ? 'music_battle' : PLACE_MUSIC[at.place];
 }
 
 /** The weather loop over the world; the Adventure has no weather of its own. */

@@ -1,13 +1,12 @@
-// Pure stage pose from the step clock, action beats, reactions and measured anchors. BattleScene applies the transform and
-// shows the resulting key pose or the creature's drawn idle loop (decision 042).
+// Pure stage pose from the step clock, action beats, reactions and measured anchors (decision 042).
 import type { PoseArt } from '../../../../content/schemas/adventure/battleFx';
+import { breathAt, breathOf } from '../logic/map2d/fxMotion';
 import { ENTER_MS, type PlayingStep } from './battleFxView';
 import { addMoves, easeOutBack, settle, type MoveAcc } from './battleMoves';
 import { stepScript, type Side } from './battleScript';
 import { CAST_BY_BODY, CAST_TRACKS, trackFor } from './castTracks';
 import { BODY, READY_LOOPS, bodyOf, lookOf } from './motionProfiles';
 import { bump, clamp01, easeIn, easeInOut, easeOut, hash, idleLife, lerp, REACT_MS, type Pt } from './poseKit';
-/** How long after its release a cast keeps settling (ms). */
 const CAST_SETTLE_MS = 360;
 
 export { easeOutBack, settle };
@@ -55,27 +54,28 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
   const plan = bodyOf(a.art);
   const profile = BODY[plan];
   const dir = a.side === 'ally' ? 1 : -1;
-  // The idle loop: breathing, or bobbing for the ones that fly or float.
-  // A unit near death breathes fast (ANIM-100); every unit has its own phase.
   const idleMs = a.low ? profile.idleMs * 0.6 : profile.idleMs;
   const phase = ((hash(id) >>> 0) % idleMs) / idleMs;
   const cyc = Math.sin(((now / idleMs + phase) % 1) * Math.PI * 2);
   const drawnIdle = !!READY_LOOPS[a.art];
+  // Both teams breathe around their battle anchor using the map's rhythm.
+  const breath = breathOf(id, a.boss ? 'boss' : 'normal', false, a.art.replace(/_p\d+$/, ''));
+  const resting = breathAt(breath, a.low ? now / 0.6 : now, false);
   // Set when a beat or a reaction has the body: the small idle movements leave it alone then.
   let busy = false;
   let dx = 0;
-  let dy = drawnIdle ? 0 : cyc * profile.bob;
+  const bob = -profile.bob * (resting.sy - 1) / breath.amp;
+  let dy = drawnIdle ? 0 : breath.hover ? breath.hover - resting.rise : bob;
   let rot = !drawnIdle && plan === 'aquatic' ? cyc * 1.5 : 0;
-  let sx = drawnIdle ? 1 : 1 - cyc * 0.012;
-  let sy = drawnIdle ? 1 : 1 + cyc * profile.breathe;
+  let sx = drawnIdle ? 1 : resting.sx;
+  let sy = drawnIdle ? 1 : resting.sy;
   let bright = 1;
   let gray = 0;
   let opacity = 1;
   let glow: number | null = null;
   let tint: number | null = null;
   let posture: PoseArt = 'idle';
-  // Bodies that fly or float hover over their shadow; the rest stand on it.
-  let air = drawnIdle ? 0 : profile.bob * (1 - cyc);
+  let air = drawnIdle ? 0 : Math.max(profile.bob, breath.bob) - dy;
   if (a.swaying && !a.frozen) {
     // Dizzy: no breathing, a slow lurch side to side (ANIM-050).
     dy = 0;
@@ -275,8 +275,8 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
         break;
     }
   }
-  if (!drawnIdle && !busy && !a.frozen && !a.swaying) {
-    const life = idleLife(id, now, a.low === true);
+  if (!drawnIdle && !busy && !a.frozen && !a.swaying && a.low) {
+    const life = idleLife(id, now, true);
     dx += life.dx;
     rot += life.rot;
   }
@@ -292,5 +292,7 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
     bright = Math.max(bright, into < 0.6 ? 1.8 - into : 1);
   }
   const ready = drawnIdle && !busy && !a.frozen && !a.swaying && posture === 'idle' && dx === 0 && dy === 0 && rot === 0 && sx === 1 && sy === 1;
+  if (ready && profile.bob > 0) { dy = bob - profile.bob; air = -dy; }
+  if (ready && profile.bob === 0) sx = sy = 1 + (resting.sy - 1) * 0.5;
   return { dx, dy, rot, sx, sy, bright, gray, opacity, glow, tint, posture, air: Math.max(0, air), ...(drawnIdle ? { ready } : {}) };
 }

@@ -9,8 +9,8 @@ import { CONTENT_FILES, EDITABLE_FILES } from './contentCatalog';
 export const OWN_PAGE: Record<string, string> = {
   'farm/species.json': '#/pigs',
   'farm/breeding.json': '#/breeding',
-  'farm/layout.json': '#/layout',
-  'plaza/layout.json': '#/layout',
+  'farm/layout.json': '#/maps/farm',
+  'plaza/layout.json': '#/maps/plaza',
   'farm/season-fx.json': '#/seasons',
   'shared/daynight.json': '#/daynight',
   'shared/shop.json': '#/products',

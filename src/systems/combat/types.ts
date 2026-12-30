@@ -204,13 +204,13 @@ export type BattleEvent =
   | { type: 'round'; round: number }
   | { type: 'turn'; actor: string }
   | { type: 'use'; actor: string; skillId: string | null; ultimate: boolean }
-  | { type: 'damage'; actor: string; target: string; amount: number; crit: boolean; mult: number; skillId: string | null; absorbed: number; element: Element | null }
+  | { type: 'damage'; actor: string; target: string; amount: number; crit: boolean; mult: number; skillId: string | null; absorbed: number; element: Element | null; hpLost?: number }
   | { type: 'miss'; actor: string; target: string; skillId: string | null }
   | { type: 'heal'; actor: string; target: string; amount: number; skillId: string | null }
   | { type: 'status'; actor: string; target: string; status: StatusId; skillId: string | null }
   | { type: 'resist'; target: string; status: StatusId }
   | { type: 'cleanse'; target: string; statuses: StatusId[] }
-  | { type: 'tick'; target: string; status: StatusId; amount: number }
+  | { type: 'tick'; target: string; status: StatusId; amount: number; hpLost?: number }
   | { type: 'reaction'; target: string; reaction: string }
   | { type: 'guard'; actor: string }
   | { type: 'skip'; actor: string; reason: SkipReason }

@@ -59,3 +59,19 @@ Trong bản duyệt, ảnh cùng gói dùng chung một lần đọc chỉ mục
 ### Chiến binh dưới nước
 
 Mười loài lấy từ Aquarium ([decision 092](../../../docs/decisions/092-sinh-vat-duoi-nuoc-adventure.md)). `battle_fx.json → creatures → readyLoop` khai báo điểm neo, nhịp khung và các trang atlas; sân trận chỉ nạp trang của con đang trong đội và nhả khi hết trận.
+
+### Tư thế nghỉ trong trận
+
+Quái có bộ hình vẽ riêng dùng hình nghỉ đầu tiên. Cả hai đội co giãn nhẹ theo nhịp ngoài map, lấy chân làm điểm neo. Loài bay và loài bơi nhấp nhô quanh vị trí đứng. Vòng nghỉ của sinh vật dưới nước giữ tỉ lệ khung hình.
+
+`ui/battleHp.ts` dựng lại HP theo từng sự kiện của bước trận. Thanh máu trên sân và ở dock đổi theo đồng hồ của sân, sau mốc chạm 110 ms ở tốc độ thường.
+
+### HUD chiến đấu
+
+Thanh ngang dưới sân dành phần trái cho thẻ đồng đội có HP, MP, Nộ và trạng thái. Sáu lệnh giữ vị trí ở bên phải qua các pha chọn mục tiêu và thi triển. Danh sách kỹ năng và vật phẩm chỉ mở khi bấm nhóm lệnh tương ứng.
+
+Bóng trên sân có vùng đậm sát chân và vùng mờ lan theo mặt đất. Khi sinh vật nhấc chân, vùng đậm mờ trước. Mũi tên vàng mờ nằm trên đầu sinh vật đang tới lượt, nhấp nhô khi chờ và ẩn lúc bắt đầu hành động.
+
+### Đòn đánh thường của Rêu Con
+
+`ui/battleDrawings.json` lưu tám hình và các mốc đổi hình cho `enemy_mossling`. `ui/battleFrames.ts` đồng bộ clip với mốc chạm của đòn đánh thường. Ở tốc độ thường, hình thứ năm là hình chạm gốc ở 330 ms và clip về tư thế nghỉ ở 620 ms.

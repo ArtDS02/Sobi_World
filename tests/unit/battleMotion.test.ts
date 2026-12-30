@@ -28,13 +28,19 @@ it('plays each ready loop through its exact page boundaries and wraps at the app
   expect(totalFrames).toBe(1088);
 });
 
-it('does not add idle deformation or play the loop over freeze or an action pose', () => {
-  const anchor: PoseAnchor = { side: 'ally', art: 'fish_rua_mai_bac', feet: { x: 200, y: 200 }, width: 100 };
+it('bobs the ready loop without deforming the texture and stops it over freeze or an action pose', () => {
+  const anchor: PoseAnchor = { side: 'ally', art: 'fish_ca_tran_de', feet: { x: 200, y: 200 }, width: 100 };
   const log: BattleEvent[] = [{ type: 'turn', actor: ally }, { type: 'use', actor: ally, skillId: null, ultimate: false }, hit(ally, foe)];
   const motion = stepMotion(battle, log);
   const step = { motion, enter: false } as Parameters<typeof poseOf>[3];
   const anchors = new Map([[ally, anchor]]);
-  expect(poseOf(ally, anchor, anchors, step, -1, 500)).toMatchObject({ ready: true, sx: 1, sy: 1, dx: 0, dy: 0, rot: 0 });
+  const resting = poseOf(ally, anchor, anchors, step, -1, 500);
+  expect(resting).toMatchObject({ ready: true, sx: 1, sy: 1, dx: 0, rot: 0 });
+  expect(resting.dy).toBeLessThan(0);
+  expect(resting.air).toBe(-resting.dy);
+  const turtle = poseOf(ally, { ...anchor, art: 'fish_rua_mai_bac' }, anchors, step, -1, 500);
+  expect(turtle).toMatchObject({ ready: true, dx: 0, dy: 0, sx: turtle.sy });
+  expect(turtle.sy).not.toBe(1);
   expect(poseOf(ally, { ...anchor, frozen: true }, anchors, step, -1, 500).ready).toBe(false);
   expect(poseOf(ally, anchor, anchors, step, motion.beats[0]!.impact - 1, 500).ready).toBe(false);
 });

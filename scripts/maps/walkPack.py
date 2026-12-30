@@ -28,6 +28,19 @@ def areas():
     return {m["id"]: m for m in data}
 
 
+MOVABLE = dict(chest="chests", node="nodes", puzzle="puzzles", spring="springs", npc="npcs", lore="lore")
+
+
+def stands(area):
+    """{(kind, id): foot (game px)} of the things maps.json places by themselves: the game draws them there, wherever the pack was baked
+    (src/areas/adventure/logic/map2d/placeObjects.ts)."""
+    t = area["tile"]
+    out = {(kind, o["id"]): ((o["x"] + 0.5) * t, (o["y"] + 1) * t) for kind, key in MOVABLE.items() for o in area[key]}
+    if area.get("shrine"):
+        out["shrine", area["shrine"]["id"]] = ((area["shrine"]["x"] + 1) * t, (area["shrine"]["y"] + 2) * t)
+    return out
+
+
 def ellipse(shape, cx, cy, rx, ry):
     """Cells whose middle lies in the oval (game px)."""
     ys, xs = np.mgrid[0 : shape[0], 0 : shape[1]]
@@ -46,6 +59,7 @@ class Pack:
             at += size
         self.w, self.h = self.data["width"], self.data["height"]
         self.shape = (self.h // CELL, self.w // CELL)
+        self.stands = stands(areas()[name])
         self.taken = {o["file"] for o in self.data.get("objects", [])}
         self.pieces = [p for p in self.data["pieces"] if not p.get("monster") and not p.get("variantOf") and p["key"] not in self.taken]
 
@@ -191,7 +205,8 @@ class Pack:
         for o in self.data.get("objects", []):
             if o["kind"] in ("gate", "exit", "portal") or o["state"] in ("open", "on"):
                 continue
-            p = dict(o, x=o["chan"][0], y=o["chan"][1], key=o["file"])
+            x, y = self.stands.get((o["kind"], o["id"]), o["chan"])
+            p = dict(o, x=x, y=y, key=o["file"])
             lab, n = nd.label(self.alpha(p["key"], p["w"], p["h"]) > 128) if o["kind"] == "prop" else (None, 1)
             parts = [b for b in nd.find_objects(lab) if b[1].stop - b[1].start >= 14 and b[0].stop - b[0].start >= 24] if n > 1 else []
             if len(parts) > 2:  # stones in a ring: each on its own foot, the middle is open

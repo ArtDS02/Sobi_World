@@ -232,7 +232,7 @@ describe('statuses (§10)', () => {
     const s = structuredClone(state);
     of(s, 'e').statuses.push({ id: 'poison', turns: 3, amount: 0, stacks: 2, source: 'NATURE' });
     const r = play(s, { kind: 'guard' });
-    expect(r.events).toContainEqual({ type: 'tick', target: 'e', status: 'poison', amount: 20 });
+    expect(r.events).toContainEqual({ type: 'tick', target: 'e', status: 'poison', amount: 20, hpLost: 20 });
   });
 
   it('stun skips one turn, then the target is immune for a turn', () => {

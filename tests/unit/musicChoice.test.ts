@@ -1,23 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { ambienceFor, musicFor, newsCue, type Whereabouts } from '../../src/areas/farm/scene/audio/musicChoice';
-import { adventureWhere } from '../../src/app/soundscape';
-import { ENEMIES, ZONE_LIST } from '../../src/areas/adventure/logic/config/content';
+import { ambienceFor, musicFor, newsCue } from '../../src/areas/farm/scene/audio/musicChoice';
+import { adventureInCombat } from '../../src/app/soundscape';
 import type { WorldSave } from '../../src/core/save/world';
 
-const adv = (mode: 'camp' | 'explore' | 'battle', zoneId = 'zone_forest', boss = false): Whereabouts => ({ place: 'adventure', adventure: { mode, zoneId, boss } });
-
 describe('which track plays', () => {
-  it('one per place; the farm keeps the old track until our own is switched on', () => {
-    const places = ['plaza', 'farm', 'garden', 'aquarium', 'cloud'] as const;
-    expect(places.map((place) => musicFor({ place }))).toEqual(['music_plaza', 'music_farm', 'music_garden', 'music_aquarium', 'music_cloud']);
+  it('plays one background track per place', () => {
+    const places = ['plaza', 'farm', 'garden', 'aquarium', 'cloud', 'adventure'] as const;
+    expect(places.map((place) => musicFor({ place }))).toEqual(['music_plaza', 'music_farm', 'music_garden', 'music_aquarium', 'music_cloud', 'music_adventure_camp']);
   });
 
-  it('the Adventure: camp, exploring (dim in the four late regions), battle, guardian battle', () => {
-    expect(musicFor({ place: 'adventure' })).toBe('music_adventure_camp');
-    expect(musicFor(adv('camp'))).toBe('music_adventure_camp');
-    expect(ZONE_LIST.map((z) => musicFor(adv('explore', z.id)))).toEqual([...Array(4).fill('music_explore'), ...Array(4).fill('music_explore_dark')]);
-    expect(musicFor(adv('battle'))).toBe('music_battle');
-    expect(musicFor(adv('battle', 'zone_storm', true))).toBe('music_boss');
+  it('switches to the combat track only in Adventure', () => {
+    expect(musicFor({ place: 'adventure', inCombat: true })).toBe('music_battle');
+    expect(musicFor({ place: 'plaza', inCombat: true })).toBe('music_plaza');
   });
 
   it('rain over the world, wind in snow and fog, nothing in the sun or in the Adventure', () => {
@@ -40,19 +34,17 @@ describe('which track plays', () => {
   });
 });
 
-describe('where the party is', () => {
+describe('when Adventure plays combat music', () => {
   const world = (run: unknown) => ({ areas: { sobi_adventure: { run } } }) as unknown as WorldSave;
-  const run = (over: object) => ({ zoneId: 'zone_forest', phase: 'explore', report: null, battle: null, ...over });
-  const boss = Object.entries(ENEMIES).find(([, e]) => e.boss)![0];
-  const fight = (id: string) => ({ combatants: [{ id: `${id}#0`, side: 'enemy' }] });
+  const run = (over: object) => ({ phase: 'explore', report: null, ...over });
 
-  it('camp, walking, fighting, guardian, and the victory board', () => {
-    expect(adventureWhere(world(null)).mode).toBe('camp');
-    expect(adventureWhere(world(run({ phase: 'done' }))).mode).toBe('camp');
-    expect(adventureWhere(world(run({}))).mode).toBe('explore');
-    expect(adventureWhere(world(run({ phase: 'battle', battle: fight('nobody') })))).toMatchObject({ mode: 'battle', boss: false });
-    expect(adventureWhere(world(run({ phase: 'battle', battle: fight(boss) })))).toMatchObject({ mode: 'battle', boss: true });
-    expect(adventureWhere(world(run({ report: { battle: {}, kind: 'boss' } })))).toMatchObject({ mode: 'battle', boss: true });
-    expect(adventureWhere(world(run({ report: { battle: null, kind: 'normal' } }))).mode).toBe('explore');
+  it('uses the same track during battles and their reports', () => {
+    expect(adventureInCombat(world(null))).toBe(false);
+    expect(adventureInCombat(world(run({})))).toBe(false);
+    expect(adventureInCombat(world(run({ phase: 'battle' })))).toBe(true);
+    expect(adventureInCombat(world(run({ report: { battle: {}, kind: 'normal' } })))).toBe(true);
+    expect(adventureInCombat(world(run({ report: { battle: {}, kind: 'boss' } })))).toBe(true);
+    expect(adventureInCombat(world(run({ report: { battle: null, kind: 'normal' } })))).toBe(false);
+    expect(adventureInCombat(world(run({ phase: 'done', report: { battle: {} } })))).toBe(false);
   });
 });

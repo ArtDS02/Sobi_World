@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { PlayingStep } from '../../src/areas/adventure/ui/battleFxView';
 import lineagesRaw from '../../content/adventure/lineages.json';
 import { deliveryOf } from '../../src/areas/adventure/ui/battleMotion';
+import { drawing } from '../../src/areas/adventure/ui/battleFrames';
 import { altOf, gestureOf, perfOf } from '../../src/areas/adventure/ui/battlePerf';
 import { Performer, RIGS } from '../../src/systems/animation';
 
@@ -15,6 +16,34 @@ describe('battle perf (puppets on the battle stage)', () => {
     const w = perfOf('a', step(), 100, 'attack', false);
     expect(w.action).toBe('attack');
     expect(w.timing).toEqual({ t: 100, marks: { release: 220, contact: 330, end: 650 } });
+  });
+
+  it('only the Mossling basic attack uses eight frames, ending before the reaction tail', () => {
+    const art = 'enemy_mossling';
+    const at = (t: number, s = step(), creature = art) => drawing(creature, perfOf('a', s, t, 'attack', false), 0)!;
+    const starts = [0, 100, 165, 247, 330, 403, 475, 548];
+    const clip = at(0).clip;
+    expect(clip).toHaveLength(8);
+    expect(drawing(art, { action: 'basic_attack' }, 0)?.clip).toEqual(clip);
+    starts.forEach((start, index) => {
+      expect(at(start).cell).toEqual(clip[index]);
+      if (index > 0) expect(at(start - 1).cell).toEqual(clip[index - 1]);
+    });
+    expect(at(330).cell).toEqual(['adv_enemy_mossling_attack_3', 414, 366]);
+    expect(at(619).cell).toEqual(clip[7]);
+    expect(at(620).cell[0]).toBe('adv_enemy_mossling_idle_1');
+
+    const fast = step({
+      beats: [{ ...beat, pose: 'attack', delivery: 'melee', release: 110, impact: 165, end: 325 }],
+      speed: 0.5,
+    });
+    expect(at(164, fast).cell).toEqual(clip[3]);
+    expect(at(165, fast).cell).toEqual(clip[4]);
+    expect(at(310, fast).cell[0]).toBe('adv_enemy_mossling_idle_1');
+
+    const skill = step({ beats: [{ ...beat, pose: 'attack', delivery: 'melee', skillId: 'skill_e_vine_lash' }] });
+    expect(at(330, skill).clip).toHaveLength(4);
+    expect(at(330, step(), 'enemy_gale_sparrow').clip).toHaveLength(4);
   });
 
   it('the target is hurt from the impact, for as long as the reaction plays, then idles', () => {

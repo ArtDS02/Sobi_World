@@ -1,0 +1,14 @@
+import { openBrowser } from '../anim-review/lib/session';
+import { passFilms } from '../lib/passFilms';
+const { browser } = await openBrowser(true);
+const page = await (await browser.newContext({ viewport: { width: 1600, height: 900 } })).newPage();
+await page.goto(process.argv[2] + '?phase=day', { timeout: 60000 }); await passFilms(page);
+await page.locator('.plazabar__dock').waitFor({ timeout: 60_000 }); await page.waitForTimeout(2000);
+await page.locator('.plazabar__area--farm').click(); await page.waitForTimeout(3000);
+const st = (n: string) => page.evaluate(`(() => { const o = [...document.querySelectorAll('*')].filter((e) => e.scrollTop > 0).map((e) => e.className + ':' + e.scrollTop); return '${n} ' + JSON.stringify(o) + ' doc ' + document.documentElement.scrollHeight + '/' + innerHeight; })()`).then((x) => console.log(x));
+await st('start');
+await page.locator('.c-sidemenu__toggle:visible').first().click(); await page.waitForTimeout(400); await st('side menu open');
+await page.locator('.c-sidemenu__item:visible').nth(1).click({ timeout: 3000 }); await page.waitForTimeout(600); await st('shop open');
+await page.keyboard.press('Escape'); await page.waitForTimeout(400); await st('closed');
+for (let i = 0; i < 25; i++) await page.keyboard.press('Tab'); await st('after 25 tabs');
+await browser.close();

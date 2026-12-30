@@ -13,9 +13,8 @@ describe('battle HUD phases (ANIM-010)', () => {
     expect(hudPhase(base)).toBe('idle');
   });
 
-  it('the dock leaves while a skill plays and is open while we choose', () => {
-    expect(HUD_LAYOUT.resolving.dock).toBe('hidden');
-    expect(HUD_LAYOUT.choosing.dock).toBe('open');
+  it('shows only HP on plates while a skill plays', () => {
+    expect(HUD_LAYOUT.choosing.plates).toBe('full');
     expect(HUD_LAYOUT.resolving.plates).toBe('hp-only');
   });
 

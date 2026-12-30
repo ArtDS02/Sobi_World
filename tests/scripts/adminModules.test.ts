@@ -27,7 +27,7 @@ import { ITEM_ID_VALUES } from '../../src/core/config/ids';
 import { CURRENCY_VALUES, PRODUCT_CATEGORY_VALUES, PRODUCTS } from '../../src/core/config/products';
 import { mulberry32 } from '../../src/core/rng';
 import { newGame } from '../../src/areas/farm/logic/save/newFarm';
-import { History, add, duplicate, reorder, type Placement } from '../../tools/admin/layoutModel';
+import { add, duplicate, reorder, type Placement } from '../../tools/admin/layoutModel';
 import { activeCount, byText, emptyState, facetCounts, fold, runQuery } from '../../tools/admin/listQuery';
 import * as F from '../../tools/admin/farmEdits';
 import * as W from '../../tools/admin/worldEdits';
@@ -153,14 +153,10 @@ describe('layout', () => {
     expect(dup[t + 1]!.role).toBeUndefined();
     expect(layoutIssues([...list, list[t]!], { assetIds: artIds, troughId: TROUGH_PROP_ID }).some((i) => /1 máng/.test(i.text))).toBe(true);
   });
-  it('reorders inside a layer and undoes', () => {
+  it('reorders inside a layer', () => {
     const l: Placement[] = [{ id: 'a', layer: 4, x: 0, y: 0 }, { id: 'x', layer: 0, x: 0, y: 0 }, { id: 'b', layer: 4, x: 0, y: 0 }];
     expect(reorder(l, 0, 'up').list.map((p) => p.id)).toEqual(['x', 'b', 'a']);
     expect(reorder(l, 2, 'back').list.map((p) => p.id)).toEqual(['b', 'a', 'x']);
-    const h = new History();
-    h.push(l);
-    expect(h.undo([])).toEqual(l);
-    expect(h.redo(l)).toEqual([]);
   });
 });
 
