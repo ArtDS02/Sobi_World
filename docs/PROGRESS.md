@@ -1,6 +1,8 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
+**Sobi World 1.1.1** Bản cập nhật Adventure gom HP, MP và Nộ vào HUD ngang, giữ sáu lệnh ở vị trí cố định. Hai đội nhún nhẹ khi chờ, máu trừ sau khi chiêu chạm, bóng bám chân và mũi tên chỉ lượt vàng mờ. Bản này cũng có font mới từ nhánh chính.
+
 **Adventure · Rêu Con** Đòn đánh thường dùng tám khung, dài 620 ms và chạm ở 330 ms bằng hình gốc. Bốn tư thế chuyển tiếp đã được cắt và đưa vào manifest.
 
 **Adventure · 19/12/2026** Đã chuyển 3.848 khung của 81 bộ sang WebP 90, lưu PNG gốc trong art_inbox. Giữ 33 địch đang dùng và 48 bộ dự phòng. Ba ca map hết lượt, cả ba trượt lưới B3b. Giữ nguyên map trong game. Xem [quyết định 099](decisions/099-adventure-webp-va-luoi.md).
