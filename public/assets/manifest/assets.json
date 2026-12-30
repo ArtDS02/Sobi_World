@@ -34259,12 +34259,12 @@
     {
       "id": "music_farm",
       "status": "production",
-      "asset": "audio/music_farm.mp3",
+      "asset": "audio/area/farm.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.37,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.3,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "ui_click",
@@ -34791,52 +34791,52 @@
     {
       "id": "music_plaza",
       "status": "production",
-      "asset": "audio/music_plaza.mp3",
+      "asset": "audio/area/plaza.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.26,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_garden",
       "status": "production",
-      "asset": "audio/music_garden.mp3",
+      "asset": "audio/area/garden.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.27,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_aquarium",
       "status": "production",
-      "asset": "audio/music_aquarium.mp3",
+      "asset": "audio/area/aquarium.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.25,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_cloud",
       "status": "production",
-      "asset": "audio/music_cloud.mp3",
+      "asset": "audio/area/cloud.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.25,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_adventure_camp",
       "status": "production",
-      "asset": "audio/music_adventure_camp.mp3",
+      "asset": "audio/area/adventure.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.36,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.27,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_explore",
@@ -34861,12 +34861,12 @@
     {
       "id": "music_battle",
       "status": "production",
-      "asset": "audio/music_battle.mp3",
+      "asset": "audio/area/combat.mp3",
       "kind": "music",
       "loop": true,
-      "volume": 0.37,
-      "credit": "Sobi Farm — composed and synthesised in scripts/art/music.ts",
-      "license": "Original work, project-owned"
+      "volume": 0.26,
+      "credit": "Provided by the Sobi World project owner",
+      "license": "Project-owner authorized for Sobi World integration; redistribution terms unverified"
     },
     {
       "id": "music_boss",

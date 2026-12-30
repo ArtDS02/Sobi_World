@@ -6,6 +6,7 @@ export const partA = {
     loading: "Loading...",
     worldLoading: {
       lore: "Every living creature carries a part of Sobi Essence.",
+      firefly: "Tap the firefly",
       boot: "Getting Sobi World ready",
       plaza: "Opening Sobi Plaza",
       travel: "Heading to {name}",

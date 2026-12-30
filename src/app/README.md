@@ -6,6 +6,8 @@ Ghép mọi lớp: `main.ts`/`start.ts` khởi động, `areas.ts` đăng ký Ar
 GĐ13: `main.ts` đọc `settings.json` trước khi nạp game để chọn ngôn ngữ (`i18n/language.ts` đổ bảng chuỗi tiếng Anh lên `vi`, `core/content/load.ts` nhận bộ dịch chữ trong `content/*.json`); `display.ts` nối cỡ chữ, chế độ màu, rung màn hình và ngôn ngữ với kho cài đặt (đổi ngôn ngữ thì lưu save rồi tải lại màn hình).
 
 `worldLoadingFlow.ts` nối màn hình tải chung với tiến độ Phaser và khung hình đầu của cảnh đích. Chuyển khu nhanh đi thẳng vào cảnh.
+Ảnh nền phủ kín cửa sổ, ưu tiên vùng có đàn heo khi phải cắt khung. Bấm vào màn hình hoặc kích hoạt đom đóm bằng bàn phím để tạo tia sáng.
+Chế độ giảm chuyển động trong game hoặc hệ điều hành tắt hiệu ứng này.
 
 Font Sobi World Display được đóng gói qua CSS trong `src/styles`. `start.ts` chờ font trước khi Phaser đo chữ. Giao diện DOM và Phaser cùng dùng font này, với font hệ thống cho ký hiệu ngoài bộ chữ.
 

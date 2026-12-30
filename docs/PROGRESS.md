@@ -22,6 +22,26 @@
 
 ## Nhật ký
 
+### 2026-12-30 — Admin: trang Cân bằng & tiến trình (nhánh `update-1-1`, chưa commit)
+- ✅ Trang `#/tuning` gom 2.371 số từ 34 file content thành năm tab: Tiến trình, Giá, Phần thưởng, Tỉ lệ rơi, Công thức. Hệ quả (lời mỗi giờ, tỉ lệ thật, lộ trình mở khóa) đổi ngay theo nháp.
+- ✅ Cùng luồng với Bản đồ: lưu nháp, xem trong game theo cấp và số xu chọn trước, áp dụng nhiều file cùng lúc, lịch sử. Thêm Mô phỏng 30 ngày bằng bot của `sim:full`.
+- 🧪 Nghiệm thu Chrome ngầm trên bản sao: `art_inbox/.codex/admin-redesign/check-tuning.mjs`. Số trong `content/` chưa đổi.
+- ✅ Chủ dự án đã duyệt trang (2026-12-31). Khi áp dụng số mới thì cập nhật `docs/GAME_BALANCE.md`.
+
+### 2026-12-30 — Admin: tab Adventure trên map 2D nhiều lớp (nhánh `update-1-1`, chưa commit)
+- ✅ 41 map mở ngay trong tab Bản đồ bằng đúng tranh của game. Dời rương, tài nguyên, suối, lữ khách, bia, câu đố, đền, quái tự do theo ô; cùng luồng nháp, xem trong game, áp dụng, lịch sử.
+- ✅ Game vẽ vật theo `maps.json` thay vì chỗ ghi sẵn trong gói tranh (`placeObjects.ts`). Dời vật thì `walk.json` được cắt lại quanh vật, không để lại tường vô hình.
+- 🧪 Nghiệm thu Chrome ngầm trên bản sao: `art_inbox/.codex/admin-redesign/check-adventure.mjs` (rương, suối, quái, bia ở bốn map).
+- ⚠️ `walkGrid.py`, `walkAudit.py` chưa chạy lại được trên máy này (thiếu numpy). Lưới cắt lại viết bằng TypeScript theo `walkPack.py`.
+- ✅ Chủ dự án đã duyệt tab Adventure (2026-12-30).
+
+### 2026-12-30 — Admin: năm khu chỉnh trong tab Bản đồ (nhánh `update-1-1`, chưa commit)
+- ✅ Sảnh, Aquarium, Cloud chỉnh ngay trong tab Bản đồ như Farm, Garden. Cùng luồng: lưu nháp, xem trong game với hồ sơ tạm, áp dụng có kiểm tra và sao lưu, mở bản cũ thành nháp.
+- ✅ Sửa lỗi cũ: chỉnh một cổng Sảnh (trừ Farm) làm mất đường vào khu; tab Farm, Sảnh nạp 878 MB ảnh, mở mất 11 giây, nay 6–8 MB và dưới 2 giây.
+- 🧪 `typecheck`, `guard`, `assets:check` xanh; 3.322 test. Nghiệm thu Chrome ngầm trên bản sao dự án cho cả năm khu: `art_inbox/.codex/admin-redesign/check-areas.mjs`.
+- ⚠️ `lint` còn 2 lỗi có sẵn trong tệp tạm `scripts/maps/_tmpShip.ts`.
+- ✅ Chủ dự án đã duyệt cả năm tab (2026-12-30).
+
 ### 2026-12-26 — Bản cập nhật 1.1.0 theo góp ý của chủ dự án (nhánh `update-1-1`)
 - ✅ Adventure: phim chỉ chiếu theo việc vừa làm, mở và tan bằng sương; lưới đi 10 px khớp nét vẽ 41 map; quái chặn đường; cổng chỉ ở khu có trùm; chuyển khu bằng màn đen trượt; trận đấu, trại làm lại.
 - ✅ 122 kỹ năng mới từ `v6-r4` (decision 111). Menu, mọi bảng theo khung chung, 4 thanh âm lượng. Bộ ánh sáng và thời tiết chung `src/ui/world/env/` cho 5 khu.

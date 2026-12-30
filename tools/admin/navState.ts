@@ -7,17 +7,17 @@ export interface NavPrefs {
   icons: boolean;
 }
 
-export function readPrefs(storage: Pick<Storage, 'getItem'> | null = safeStorage()): NavPrefs {
+export function readPrefs(storage: Pick<Storage, 'getItem'> | null = safeStorage(), defaultCollapsed: readonly string[] = []): NavPrefs {
   try {
     const raw = storage?.getItem(KEY);
-    if (!raw) return { collapsed: [], icons: false };
+    if (!raw) return { collapsed: [...defaultCollapsed], icons: false };
     const p = JSON.parse(raw) as Partial<NavPrefs>;
     return {
       collapsed: Array.isArray(p.collapsed) ? p.collapsed.filter((g): g is string => typeof g === 'string') : [],
       icons: p.icons === true,
     };
   } catch {
-    return { collapsed: [], icons: false };
+    return { collapsed: [...defaultCollapsed], icons: false };
   }
 }
 

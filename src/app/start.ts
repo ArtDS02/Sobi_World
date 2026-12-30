@@ -48,7 +48,7 @@ import type { Place } from '../areas/farm/ui/appTypes';
 import { renderManifestError } from '../areas/farm/ui/screens/statusScreen';
 import type { WorldLoading } from '../ui/components/worldLoading';
 import { createWorldLoadingFlow } from './worldLoadingFlow';
-export async function start(root: HTMLElement, loading: WorldLoading) {
+export async function start(root: HTMLElement, loading: WorldLoading, preview: import('./devLayoutPreview').LayoutPreview | null = null) {
   const assets = await loadAssetRegistry();
   if (!assets.ok) return loading.showError(renderManifestError(assets.message));
   loading.art(assets.registry.url('bg_loading_world'));
@@ -88,7 +88,8 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   const fxDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') ? await import('./devFx') : null; const fxParams = fxDev?.readFxParams(location.search) ?? null; // dev-only hook, never saved (devFx.ts)
   const map2dDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') && new URLSearchParams(location.search).has('map2d') ? await import('./devMap2d') : null; // layered 2D map pilot (F8), never saved
   const trial = import.meta.env.DEV && trialMap() ? await import('./devAdventureTrial') : null;
-  const platform = trial ? trial.trialPlatform(trialMap()!, clock.now()) : createPlatform(parseWorldSave);
+  const layoutTrial = import.meta.env.DEV && preview ? await (preview.map ? import('./devAdventureLayout') : import('./devMemoryPlatform')) : null;
+  const platform = layoutTrial && preview ? layoutTrial.layoutPreviewPlatform(clock.now(), preview) : trial ? trial.trialPlatform(trialMap()!, clock.now()) : createPlatform(parseWorldSave);
   const realWorld = createGameStore({
     clock, storage: platform.storage,
     instanceGuard: platform.instanceGuard,
@@ -136,7 +137,6 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   let director: FeedbackDirector | null = null; const vfxScenes: Pick<AdventureScene, 'playVfx'>[] = []; // each scene plays only its own effects
   const host: WorldHost = {
     setPrompt: prompt.set,
-    // A station leads to a panel (`panel:orders`), a door to a place.
     go: (place) => (place.startsWith('panel:') ? app?.openPanel(place.slice(6) as PanelId) : void flow.go(place)),
     now: () => (fxDev && fxParams ? fxDev.shiftNow(clock.now(), fxParams) : clock.now()),
     reduceMotion: () => store.getSnapshot().save?.settings.reduceMotion ?? false, effects: () => store.getSnapshot().save?.settings.effects ?? 'full',
@@ -171,7 +171,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     calm: () => launched && plazaUp && !host.paused() && !overlays.adventureUi.battleStage()?.active,
     sound: sound.film,
     quiet: () => { const resume = input.suspend(); audio.hush(true); return () => (resume(), audio.hush(false)); },
-    enabled: !trial && filmsWanted(location.search, navigator.webdriver),
+    enabled: !trial && !preview && filmsWanted(location.search, navigator.webdriver),
   });
   if (platform.kind !== 'desktop') {
     const unlock = () => (audio.unlock(), soundscape());
@@ -221,7 +221,12 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         host,
         portals,
         // Drawn at once: a save from a clock that ran ahead changes nothing for a while, and the dock would stay away.
-        ready: () => { plazaUp = true; app?.refresh(); if (trial && farmView) void trial.enter(farmView.game(), flow); },
+        ready: () => {
+          plazaUp = true;
+          app?.refresh();
+          if (trial && farmView) void trial.enter(farmView.game(), flow);
+          if (layoutTrial && preview && farmView) layoutTrial.enterPreview(farmView.game(), flow, preview.area);
+        },
       });
       const garden = new GardenScene({
         read: () => overlays.gardenUi.sceneState(),

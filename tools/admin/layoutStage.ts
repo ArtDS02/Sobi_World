@@ -6,22 +6,23 @@ import type { BackdropPalette } from '../../src/core/config/seasons';
 import { paintBackdrop } from '../../src/areas/farm/scene/view/backdropPaint';
 import { paintSky } from '../../src/areas/farm/scene/view/skyPaint';
 import { esc } from './labels';
-import { boxOf, drawOrder, type Design, type Placement } from './layoutModel';
+import { captureLayoutDrag } from './layoutDrag';
+import { boxOf, drawOrder, moveTo, plazaDrawOrder, type Design, type Placement } from './layoutModel';
 
 export interface StageHooks {
   list: () => readonly Placement[];
   selected: () => number | null;
   select: (i: number | null) => void;
-  /** Live drag/resize preview (no history entry). */
-  live: (i: number, next: Placement) => void;
-  /** End of a drag/resize: `before` is the list when it started. */
-  commit: (before: readonly Placement[]) => void;
+  /** End of a drag/resize. Movement is drawn locally until it is committed. */
+  commit: (i: number, next: Placement | null) => void;
   drop: (id: string, xPx: number, yPx: number) => void;
   urlOf: (id: string) => string | null;
-  options: () => { preview: boolean; walk: boolean; snap: number };
+  options: () => { preview: boolean; walk: boolean; snap: number; hidden?: number; locked?: number };
   walkArea: { x: number; y: number; width: number; height: number };
   /** Season palette of the painted backdrop (SE-1); absent = the default (summer) look. */
   palette?: BackdropPalette;
+  /** The plaza: its painted picture (design px) instead of the farm's ground, and its own drawing order. */
+  plaza?: { backdrop: { url: string; x: number; y: number; width: number; height: number } | null; spawn: { x: number; y: number } };
 }
 
 const natural = new Map<string, { w: number; h: number }>();
@@ -47,12 +48,14 @@ export async function preloadSizes(urls: (string | null)[]) {
   );
 }
 
+export const hasSize = (url: string | null) => !url || natural.has(url);
 export const sizeOf = (url: string | null) => (url && natural.get(url)) || { w: 120, h: 120 };
 
 export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
-  host.innerHTML = `<div class="stage" tabindex="0" aria-label="Khung nông trại 1600×900">
+  const backdrop = h.plaza?.backdrop;
+  host.innerHTML = `<div class="stage${h.plaza ? ' stage--plaza' : ''}" tabindex="0" aria-label="Khung bố cục ${d.width} × ${d.height}">
       <div class="stage__world" style="width:${d.width}px;height:${d.height}px">
-        <canvas width="${d.width}" height="${d.height}"></canvas><div class="stage__walk"></div><div class="stage__items"></div>
+        <canvas width="${d.width}" height="${d.height}"></canvas>${backdrop ? `<img class="stage__backdrop" src="${esc(backdrop.url)}" alt="" draggable="false" style="left:${backdrop.x}px;top:${backdrop.y}px;width:${backdrop.width}px;height:${backdrop.height}px">` : ''}<div class="stage__walk"></div>${h.plaza ? '<i class="stage__spawn" title="Điểm xuất hiện"></i>' : ''}<div class="stage__items"></div>
       </div></div>`;
   const stage = host.querySelector<HTMLElement>('.stage')!;
   const world = host.querySelector<HTMLElement>('.stage__world')!;
@@ -66,17 +69,22 @@ export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
     left: `${w.x * d.width}px`, top: `${w.y * d.height}px`, width: `${w.width * d.width}px`, height: `${w.height * d.height}px`,
   });
 
-  let k = 1;
+  if (h.plaza) Object.assign(host.querySelector<HTMLElement>('.stage__spawn')!.style, { left: `${h.plaza.spawn.x * d.width}px`, top: `${h.plaza.spawn.y * d.height}px` });
+
   const fit = () => {
-    k = stage.clientWidth / d.width;
+    const k = stage.clientWidth / d.width;
     world.style.transform = `scale(${k})`;
     stage.style.height = `${d.height * k}px`;
   };
-  new ResizeObserver(fit).observe(stage);
   fit();
+  const observer = new ResizeObserver(() => {
+    if (stage.isConnected) fit();
+    else observer.disconnect();
+  });
+  observer.observe(stage);
   const toWorld = (e: { clientX: number; clientY: number }) => {
     const r = world.getBoundingClientRect();
-    return { x: (e.clientX - r.left) / k, y: (e.clientY - r.top) / k };
+    return { x: (e.clientX - r.left) * d.width / r.width, y: (e.clientY - r.top) * d.height / r.height };
   };
 
   const styleOf = (p: Placement, z: number) => {
@@ -87,16 +95,18 @@ export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
 
   const draw = () => {
     const list = h.list();
-    const order = drawOrder(list, d);
     const sel = h.selected();
+    const order = h.plaza ? plazaDrawOrder(list) : drawOrder(list, d);
+    const door = sel === null ? undefined : (list[sel]?.portal ?? list[sel]?.sign);
     const o = h.options();
     stage.classList.toggle('is-preview', o.preview);
     stage.classList.toggle('show-walk', o.walk && !o.preview);
     items.innerHTML = order
       .map((i, z) => {
         const p = list[i]!;
+        if (p.layer === o.hidden) return '';
         const url = h.urlOf(p.id);
-        const cls = ['stage__item', i === sel ? 'is-selected' : '', p.visible === false ? 'is-hidden' : '', p.locked ? 'is-locked' : ''].join(' ');
+        const cls = ['stage__item', i === sel ? 'is-selected' : '', p.visible === false || (p.paintedGround && backdrop) ? 'is-hidden' : '', door && (p.portal ?? p.sign) === door ? 'is-hit' : '', p.locked ? 'is-locked' : ''].join(' ');
         return `<div class="${cls}" data-i="${i}" style="${styleOf(p, z + 1)}" title="${esc(p.label ?? p.id)}">
           ${url ? `<img src="${esc(url)}" alt="" draggable="false" />` : `<span class="stage__missing">${esc(p.id)}</span>`}
           ${i === sel && !p.locked ? '<span class="stage__handle" data-handle></span>' : ''}</div>`;
@@ -111,14 +121,14 @@ export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
   };
 
   stage.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || !e.isPrimary || h.options().preview) return;
     const el = (e.target as HTMLElement).closest<HTMLElement>('.stage__item');
     stage.focus({ preventScroll: true });
     if (!el) return h.select(null);
     const i = Number(el.dataset.i);
     const p0 = h.list()[i]!;
     if (h.selected() !== i) h.select(i);
-    if (p0.locked || h.options().preview) return;
-    const before = [...h.list()];
+    if (p0.locked || p0.layer === h.options().locked) return;
     const start = toWorld(e);
     const resizing = !!(e.target as HTMLElement).closest('[data-handle]');
     const b0 = boxOf(p0, sizeOf(h.urlOf(p0.id)), d);
@@ -126,14 +136,11 @@ export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
       const g = h.options().snap;
       return g > 1 ? Math.round(v / g) * g : v;
     };
-    let moved = false;
-    const move = (ev: PointerEvent) => {
+    let next: Placement | null = null;
+    captureLayoutDrag(stage, e, (ev) => {
       const at = toWorld(ev);
       const dx = at.x - start.x;
       const dy = at.y - start.y;
-      if (!moved && Math.hypot(dx, dy) < 2) return;
-      moved = true;
-      let next: Placement;
       if (resizing) {
         const width = Math.max(8, Math.round(b0.w + dx));
         const keep = !p0.height || ev.shiftKey;
@@ -141,32 +148,26 @@ export function mountStage(host: HTMLElement, d: Design, h: StageHooks) {
           ? { ...p0, width, ...(p0.height ? { height: Math.round((b0.h * width) / b0.w) } : {}) }
           : { ...p0, width, height: Math.max(8, Math.round(b0.h + dy)) };
       } else {
-        next = { ...p0, x: Math.round((snap(p0.x * d.width + dx) / d.width) * 10000) / 10000, y: Math.round((snap(p0.y * d.height + dy) / d.height) * 10000) / 10000 };
+        next = moveTo([p0], 0, snap(p0.x * d.width + dx), snap(p0.y * d.height + dy), d)[0]!;
       }
-      h.live(i, next);
       restyle(i, next);
-    };
-    const up = () => {
-      window.removeEventListener('pointermove', move);
-      window.removeEventListener('pointerup', up);
-      if (moved) h.commit(before);
-    };
-    window.addEventListener('pointermove', move);
-    window.addEventListener('pointerup', up);
+    }, (commit) => {
+      if (stage.isConnected) h.commit(i, commit ? next : null);
+    });
     e.preventDefault();
   });
 
   stage.addEventListener('dragover', (e) => {
-    if (e.dataTransfer?.types.includes('text/x-unin-asset')) e.preventDefault();
+    if (!h.options().preview && e.dataTransfer?.types.includes('text/x-unin-asset')) e.preventDefault();
   });
   stage.addEventListener('drop', (e) => {
     const id = e.dataTransfer?.getData('text/x-unin-asset');
-    if (!id) return;
+    if (!id || h.options().preview) return;
     e.preventDefault();
     const at = toWorld(e);
     h.drop(id, at.x, at.y);
   });
 
   draw();
-  return { draw, stage };
+  return { draw, stage, select: h.select };
 }

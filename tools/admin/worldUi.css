@@ -1,7 +1,7 @@
 /* World pages design system (reference: "Xưởng animation trận"). Extends admin.css tokens, adds no second palette.
    Page rules live under `.wpage` (set by main.ts on the content of World pages), so Farm / Asset / System pages are untouched. */
 :root {
-  /* surfaces: a violet-tinted panel on the page, a stronger header strip */
+  /* Surfaces use the shared Admin accent. */
   --w-panel: color-mix(in srgb, var(--brand) 7%, var(--surface));
   --w-panel-head: color-mix(in srgb, var(--brand) 16%, var(--surface));
   --w-border: color-mix(in srgb, var(--brand) 28%, var(--line));
@@ -49,8 +49,9 @@ details.wpanel:not([open]) > .wpanel__head::after { transform: rotate(-90deg); }
 .wpage .btn { border-radius: var(--w-radius-sm); padding: 8px 18px; border-color: var(--w-border); }
 .wpage .btn-small { min-height: 36px; font-size: var(--w-fs-label); padding: 4px 14px; }
 .wpage .btn:active:not(:disabled) { transform: translateY(1px); }
-.wpage .btn-primary { background: var(--brand-strong); border-color: var(--brand-strong); color: #fff; }
+.wpage .btn-primary { background: var(--brand-strong); border-color: var(--brand-strong); color: var(--on-brand); }
 .wpage .btn-danger, .wpage .btn-ghost-danger { color: var(--error); }
+.wpage .btn-danger { background: var(--error-soft); }
 .wpage .btn-danger:hover:not(:disabled), .wpage .btn-ghost-danger:hover:not(:disabled) { border-color: var(--error); background: var(--error-soft); }
 .wpage .rsel, .wpage .rsel--compact { min-height: var(--w-ctl-h); padding: 4px 12px; border-color: var(--w-border); border-radius: var(--w-radius-sm); font-size: var(--w-fs-body); }
 .wpage .rsel--compact .rsel__img { width: 36px; height: 28px; }

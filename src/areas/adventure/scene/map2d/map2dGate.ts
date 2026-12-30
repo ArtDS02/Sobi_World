@@ -8,6 +8,7 @@ import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { trialMap } from '../../logic/config/reviewScope';
 import { bindPack } from '../../logic/map2d/bind';
+import { placeObjects } from '../../logic/map2d/placeObjects';
 import { DEFAULT_PACK_BASE, packBaseOf } from '../../logic/map2d/flag';
 import { packFiles, parsePack, type Pack } from '../../logic/map2d/pack';
 import type { MapRenderer } from '../mapRenderer';
@@ -111,6 +112,7 @@ export class Map2dGate {
     if (fits === undefined) {
       const bound = bindPack(this.pack, map);
       if (!bound.ok && this.pack.mapId === map.id) console.warn(`map2d: the pack does not fit '${map.id}': ${bound.reason}`);
+      if (bound.ok) this.pack = placeObjects(this.pack, map);
       this.refused.set(map.id, (fits = bound.ok));
     }
     return fits;

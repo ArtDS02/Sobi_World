@@ -4,6 +4,7 @@ export const vi = {
     loading: "Đang tải...",
     worldLoading: {
       lore: "Mọi sinh vật đều mang một phần Sobi Essence.",
+      firefly: "Chạm đom đóm",
       boot: "Đang chuẩn bị Sobi World",
       plaza: "Đang mở Sảnh Sobi",
       travel: "Đang đến {name}",

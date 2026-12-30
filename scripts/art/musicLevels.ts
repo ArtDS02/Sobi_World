@@ -8,7 +8,7 @@ import { AUDIO_KEYS } from '../../src/core/config/assetIds';
 import { WORK_SFX_IDS } from './sfx';
 
 const MANIFEST = join('public', 'assets', 'manifest', 'assets.json');
-const AUDIO = join('public', 'assets', 'audio');
+const ASSETS = join('public', 'assets');
 
 /** Music sits where the first farm track always sat: its integrated loudness after the volume (LUFS). */
 const MUSIC_TARGET = -25.6;
@@ -40,11 +40,12 @@ function loudest(file: string): number {
 }
 
 const text = readFileSync(MANIFEST, 'utf8');
-const manifest = JSON.parse(text) as { audio: Record<string, unknown>[] };
-const known = new Map(manifest.audio.map((row) => [row.id as string, row]));
+const manifest = JSON.parse(text) as { audio: { id: string; asset: string }[] };
+const known = new Map(manifest.audio.map((row) => [row.id, row]));
 
 const rows = AUDIO_KEYS.map((id) => {
-  const file = join(AUDIO, `${id}.mp3`);
+  const asset = known.get(id)?.asset ?? `audio/${id}.mp3`;
+  const file = join(ASSETS, asset);
   const isMusic = id.startsWith('music_');
   const level = isMusic ? integrated(file) : loudest(file);
   const target = isMusic ? MUSIC_TARGET : (TARGETS[id] ?? EFFECT_TARGET);

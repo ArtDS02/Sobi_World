@@ -124,6 +124,9 @@ export interface PlacementRow {
   action?: string;
   visible?: boolean;
   portal?: string;
+  /** Plaza: the door this signpost names, and the art drawn while its own is a placeholder. */
+  sign?: string;
+  fallback?: string;
 }
 
 export interface LayoutRules {
@@ -148,7 +151,7 @@ export function layoutIssues(rows: readonly PlacementRow[], r: LayoutRules): Iss
     if (p.rotation !== undefined && !(Math.abs(p.rotation) <= 360)) push('error', 'Góc xoay phải trong ±360°');
     if (p.visible === false && p.action) push('warn', 'Đang ẩn nhưng có hành động — người chơi không bấm được');
   });
-  if (r.plaza) return sortIssues([...issues, ...plazaIssues(rows, r.plaza.portals)]);
+  if (r.plaza) return sortIssues([...issues, ...plazaIssues(rows, r.plaza.portals, r.assetIds)]);
   const troughs = rows.filter((p) => p.role === 'trough' || p.id === r.troughId);
   if (troughs.length > 1) issues.push({ level: 'error', speciesId: null, text: 'Chỉ được 1 máng ăn trong layout' });
   if (troughs.filter((p) => p.visible !== false).length === 0)
@@ -161,8 +164,29 @@ export function layoutIssues(rows: readonly PlacementRow[], r: LayoutRules): Iss
   return sortIssues(issues);
 }
 
+export interface SpotFile {
+  designSize: { width: number; height: number };
+  views: readonly { id: string; spots: Readonly<Record<string, unknown>> }[];
+}
+
+/** The scenes read their spots by view order and key: a new layout keeps the frame, the views and the spots of the one on disk. */
+export function spotReferenceProblems(saved: SpotFile, next: SpotFile): string[] {
+  const problems: string[] = [];
+  if (saved.designSize.width !== next.designSize.width || saved.designSize.height !== next.designSize.height) problems.push('Khung thiết kế phải giữ nguyên.');
+  const ids = (f: SpotFile) => f.views.map((v) => v.id).join(', ');
+  if (ids(saved) !== ids(next)) return [...problems, `Danh sách cảnh phải giữ nguyên: ${ids(saved)}`];
+  saved.views.forEach((view, i) => {
+    const now = next.views[i]!.spots;
+    const lost = Object.keys(view.spots).filter((key) => !(key in now));
+    const extra = Object.keys(now).filter((key) => !(key in view.spots));
+    if (lost.length) problems.push(`${view.id}: thiếu ${lost.join(', ')}`);
+    if (extra.length) problems.push(`${view.id}: game không dùng ${extra.join(', ')}`);
+  });
+  return problems;
+}
+
 /** The plaza has one visible door for every Area (spec §3.1) and no door the game does not know. */
-function plazaIssues(rows: readonly PlacementRow[], portals: readonly string[]): Issue[] {
+function plazaIssues(rows: readonly PlacementRow[], portals: readonly string[], assetIds: ReadonlySet<string>): Issue[] {
   const issues: Issue[] = [];
   const doors = rows.filter((p) => p.portal !== undefined);
   for (const id of portals) {
@@ -172,6 +196,11 @@ function plazaIssues(rows: readonly PlacementRow[], portals: readonly string[]):
   for (const p of doors) {
     if (!portals.includes(p.portal!)) issues.push({ level: 'error', speciesId: `${p.id}`, text: `Cổng "${p.portal}" không thuộc Area nào` });
   }
+  rows.forEach((p, i) => {
+    const ref = `#${i + 1} ${p.id}`;
+    if (p.sign !== undefined && !portals.includes(p.sign)) issues.push({ level: 'error', speciesId: ref, text: `Biển tên trỏ tới cổng "${p.sign}" không tồn tại` });
+    if (p.fallback !== undefined && !assetIds.has(p.fallback)) issues.push({ level: 'error', speciesId: ref, text: `Ảnh thay thế "${p.fallback}" không có trong manifest` });
+  });
   return issues;
 }
 

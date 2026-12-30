@@ -1,0 +1,19 @@
+/* The stage of "Bản đồ › Adventure" (adventureLayout.ts): the painted area on a canvas, its things as boxes over it. */
+.av-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.av-wait { display: grid; place-items: center; min-height: 320px; color: #e4f1ea; }
+.av-spot { position: absolute; box-sizing: border-box; padding: 0; border: 0; border-radius: 4px; background: transparent; touch-action: none; cursor: grab; }
+.av-spot:active { cursor: grabbing; }
+.av-spot.is-locked { cursor: not-allowed; }
+.av-spot:hover { outline: 1px solid #f9fff8b0; }
+.av-spot:focus-visible, .av-spot.is-sel { outline: 2px solid #f9fff8; box-shadow: 0 0 0 4px #377a6a; }
+.av-spot.is-sel.is-locked { outline-style: dashed; }
+.av-tile { position: absolute; box-sizing: border-box; border: 2px solid #8ff0c8; background: #8ff0c840; pointer-events: none; }
+.av-tile.is-fixed { border: 3px dashed #ffd54a; background: #ffd54a33; }
+.show-workshop-grid .av-stage::after { z-index: 5000; background-size: calc(100% / var(--av-cols)) calc(100% / var(--av-rows)); }
+.av-group { margin-bottom: 8px; }
+.av-group summary { cursor: pointer; padding: 6px 2px; font-weight: 700; }
+.av-group summary small, .av-group .workshop-object small { font-weight: 400; color: var(--muted); }
+.av-note { padding: 8px 10px; border-radius: 8px; background: var(--warn-soft); color: var(--warn); }
+.av-issues { margin: 0; padding: 0; display: grid; gap: 6px; list-style: none; }
+.av-issues li { padding: 7px 9px; border-radius: 8px; background: var(--error-soft); color: var(--error); overflow-wrap: anywhere; }
+.av-links a { display: block; padding: 4px 0; color: var(--brand); }

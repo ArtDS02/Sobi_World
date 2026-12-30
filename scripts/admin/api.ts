@@ -27,12 +27,15 @@
 //   GET  /adventure/assets · POST /adventure/assets/{save,upload,delete} → the decoration library (scripts/admin/mapAssets.ts)
 import { adventureVotes } from './adventureReview';
 import { readFileSync } from 'node:fs';
+import { isDeepStrictEqual } from 'node:util';
+import { contentJson } from '../content/format';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Plugin, ViteDevServer } from 'vite';
 import { appendPigRowsText, type SpeciesRowData } from './speciesText';
 import {
   CONTENT_FILE,
   readContent,
+  schemaProblems,
   readIds,
   regenerateIds,
   savedBreedIds,
@@ -44,9 +47,11 @@ import type { DayNightSettings } from '../../src/core/config/dayNight';
 import { dayNightIssues } from '../../src/core/engine/dayNight';
 import { validateSpecies, type ValidateInput } from './validate';
 import { MANIFEST, assetFiles, writeText, filesPayload, importArt, readPigs, registerExisting, uploadArt } from './artFiles';
+import { adventureLayoutVersion, applyAdventureLayout, replaceFile, type AdventureLayoutBody } from './adventureLayoutApi';
+import { applyTuning, simulateTuning, tuningVersion } from './tuningApi';
 import { buildInfo, openFolder } from './buildInfo';
 import type { RowTexts } from './contentCatalog';
-import { listContentBackups, readContentBackup } from './contentBackup';
+import { backupBeforeWrite, listContentBackups, readContentBackup } from './contentBackup';
 import { readContentFiles, saveContentFile } from './contentSave';
 import { deleteAsset, assetUse, saveAsset, uploadAsset } from './mapAssets';
 import { mapHistory, publishMaps, restoreVersion } from './mapPublishApi';
@@ -57,7 +62,7 @@ import { archiveProfile, listProfiles, readProfile, savesRoot, setSavesRoot, wri
 import type { GeneticsRules, Mutation } from '../../src/areas/farm/logic/config/breedingRules';
 import type { GeneBonuses } from '../../src/areas/farm/logic/config/genePool';
 import type { SeasonFxTuning } from '../../src/areas/farm/scene/config/seasonFx';
-import { layoutIssues, pairIssues, productIssues, type PairRuleRow, type PlacementRow, type ProductRow } from './rules';
+import { layoutIssues, pairIssues, productIssues, spotReferenceProblems, type PairRuleRow, type PlacementRow, type ProductRow, type SpotFile } from './rules';
 
 const LAYOUT_DEFAULT = 'scripts/admin/layoutDefault.json';
 
@@ -71,6 +76,50 @@ function remember(id: string, r: Result) {
 type Result = { status: number; body: unknown };
 type Mod = Record<string, unknown>;
 
+let contentWrites: Promise<unknown> = Promise.resolve();
+function writeSerially<T>(write: () => Promise<T>): Promise<T> {
+  const result = contentWrites.then(write);
+  contentWrites = result.catch(() => {});
+  return result;
+}
+
+/** The Areas whose layout goes through draft → trial → apply, with the schema of each file. */
+const WORKSHOP_SCHEMA: Readonly<Record<string, readonly [path: string, exportName: string]>> = {
+  plaza: ['/content/schemas/plaza/layout.ts', 'plazaLayoutSchema'],
+  farm: ['/content/schemas/farm/layout.ts', 'layoutFileSchema'],
+  garden: ['/content/schemas/shared/areaLayout.ts', 'gardenLayoutFileSchema'],
+  aquarium: ['/content/schemas/shared/areaLayout.ts', 'aquariumLayoutFileSchema'],
+  cloud: ['/content/schemas/shared/areaLayout.ts', 'cloudLayoutFileSchema'],
+};
+const workshopFile = (area: unknown) => typeof area === 'string' && Object.hasOwn(WORKSHOP_SCHEMA, area) ? `${area}/layout.json` : null;
+
+async function applyWorkshopLayout(body: { area?: string; base?: unknown; value?: unknown }, load: (p: string) => Promise<Mod>): Promise<Result> {
+  const file = workshopFile(body.area);
+  if (!file || !body.base || !body.value) return { status: 400, body: { error: 'Thiếu khu, bố cục gốc hoặc bản nháp.' } };
+  const [schemaPath, exportName] = WORKSHOP_SCHEMA[body.area!]!;
+  const errors = schemaProblems((await load(schemaPath))[exportName], body.value);
+  if (errors.length) return { status: 400, body: { error: errors.join('\n') } };
+  if (body.area === 'farm' || body.area === 'plaza') {
+    const assets = await load('/src/core/config/assetIds.ts');
+    const { placements } = body.value as { placements: PlacementRow[] };
+    const bad = refuse(layoutIssues(placements, { assetIds: artIds(), troughId: assets.TROUGH_PROP_ID as string, ...(body.area === 'plaza' ? { plaza: { portals: portalIds() } } : {}) }));
+    if (bad) return bad;
+  }
+  const path = `content/${file}`;
+  const before = readFileSync(path, 'utf8');
+  const saved: unknown = JSON.parse(before);
+  if (isDeepStrictEqual(saved, body.value)) return { status: 200, body: { ok: true } };
+  if (!isDeepStrictEqual(saved, body.base)) {
+    return { status: 409, body: { error: 'Bố cục trên đĩa đã đổi. Bản nháp vẫn được giữ. Tải lại Admin để xem và xử lý xung đột.' } };
+  }
+  if (body.area !== 'farm' && body.area !== 'plaza') {
+    const lost = spotReferenceProblems(saved as SpotFile, body.value as SpotFile);
+    if (lost.length) return { status: 400, body: { error: lost.join('\n') } };
+  }
+  backupBeforeWrite(file, before, Date.now());
+  replaceFile(path, contentJson(body.value));
+  return { status: 200, body: { ok: true } };
+}
 
 type Rules = Pick<ValidateInput, 'rarities' | 'families' | 'tiers' | 'maxLevel'>;
 
@@ -319,13 +368,46 @@ async function route(server: ViteDevServer, req: IncomingMessage): Promise<Resul
       return saveSeasonFx((await body<{ tuning: SeasonFxTuning }>()).tuning, load);
     case 'GET /layout-default':
       return { status: 200, body: { placements: JSON.parse(readFileSync(LAYOUT_DEFAULT, 'utf8')) } };
-    case 'POST /layout':
-      return saveLayout(await body<{ placements: PlacementRow[]; target?: string; plaza?: PlazaMeta }>(), load);
+    case 'POST /layout': {
+      const b = await body<{ placements: PlacementRow[]; target?: string; plaza?: PlazaMeta }>();
+      return writeSerially(() => saveLayout(b, load));
+    }
+    case 'GET /layout-workshop/version': {
+      const file = workshopFile(url.searchParams.get('area'));
+      const name = url.searchParams.get('name');
+      if (url.searchParams.get('area') === 'adventure' && name) return adventureLayoutVersion(url.searchParams.get('map') ?? '', name, load);
+      if (!file || !name) return { status: 400, body: { error: 'Thiếu khu hoặc phiên bản.' } };
+      try {
+        return { status: 200, body: { value: JSON.parse(readContentBackup(file, name)) } };
+      } catch {
+        return { status: 404, body: { error: 'Không đọc được phiên bản đã chọn.' } };
+      }
+    }
+    case 'POST /layout-workshop/apply': {
+      const b = await body<{ area?: string; base?: unknown; value?: unknown } & AdventureLayoutBody>();
+      const invalidate = () => server.moduleGraph.invalidateAll();
+      if (b.area === 'adventure') return writeSerially(() => applyAdventureLayout(b, { load, invalidate }));
+      return writeSerially(async () => {
+        const result = await applyWorkshopLayout(b, load);
+        if (result.status === 200) server.moduleGraph.invalidateAll();
+        return result;
+      });
+    }
+    case 'GET /tuning/version':
+      return tuningVersion(url.searchParams.get('name') ?? '');
+    case 'POST /tuning/apply': {
+      const b = await body<{ base?: unknown; value?: unknown }>();
+      return writeSerially(() => applyTuning(b, { load, invalidate: () => server.moduleGraph.invalidateAll() }));
+    }
+    case 'POST /tuning/simulate': {
+      const b = await body<{ base?: unknown; value?: unknown }>();
+      return simulateTuning(b, { load, invalidate: () => server.moduleGraph.invalidateAll() }, writeSerially);
+    }
     case 'GET /content':
       return { status: 200, body: readContentFiles() };
     case 'POST /content': {
       const b = await body<{ file: string; value: unknown; texts?: RowTexts; requestId?: string }>();
-      const r = await saveContentFile(b, { load, invalidate: () => server.moduleGraph.invalidateAll() });
+      const r = await writeSerially(() => saveContentFile(b, { load, invalidate: () => server.moduleGraph.invalidateAll() }));
       if (b.requestId) remember(b.requestId, r);
       return r;
     }
@@ -340,7 +422,7 @@ async function route(server: ViteDevServer, req: IncomingMessage): Promise<Resul
       } catch (e) {
         return { status: 400, body: { error: `Không đọc được bản sao lưu: ${e instanceof Error ? e.message : String(e)}` } };
       }
-      return saveContentFile({ file: b.file, value }, { load, invalidate: () => server.moduleGraph.invalidateAll() });
+      return writeSerially(() => saveContentFile({ file: b.file, value }, { load, invalidate: () => server.moduleGraph.invalidateAll() }));
     }
     case 'GET /content/result': {
       const r = results.get(url.searchParams.get('id') ?? '');

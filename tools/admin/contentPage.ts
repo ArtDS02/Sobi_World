@@ -421,6 +421,7 @@ export function renderContent(root: HTMLElement, file: string | null, apiOnline:
   const msg = page.message ? `<div class="toast ${page.message.kind}"><pre>${esc(page.message.text)}</pre><button class="icon-btn" data-dismiss>✕</button></div>` : '';
   root.innerHTML = `${msg}<div class="toolbar"><input type="search" class="search-input" placeholder="Tìm file: vật phẩm, cá, lễ hội…" value="${esc(page.filter)}" data-filter />
       <span class="muted">${EDITABLE_FILES.length} file sửa ở đây · ${CONTENT_FILES.length - EDITABLE_FILES.length} file có trang riêng. Mỗi lần lưu, server kiểm bằng schema của game và nạp lại toàn bộ dữ liệu trước khi ghi.</span></div>
+    <p>Chỉnh giá, thưởng, tỉ lệ rơi, công thức và điều kiện mở khóa của nhiều file cùng lúc: <a href="#/tuning">Cân bằng &amp; tiến trình</a>.</p>
     <div data-catalog>${catalog()}</div>`;
   const filter = root.querySelector<HTMLInputElement>('[data-filter]')!;
   filter.addEventListener('input', () => {
